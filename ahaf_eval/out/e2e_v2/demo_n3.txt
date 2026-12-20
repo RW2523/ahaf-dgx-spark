@@ -1,0 +1,31 @@
+
+AHAF multi-agent flow, n = 3
+------------------------------------------------------------
+#00 REQUEST     81a514e30254  
+#01 CONTEXT     2f9c8b5b7df0  
+#02 RESPONSE    232e7f1a9c28  model-A
+#03 RESPONSE    3ff05a3a1d10  model-B
+#04 RESPONSE    54351ee9d8e0  model-C
+#05 EVALUATION  35bbb4cca511  evaluator-1 (exact) -> model-A: HRS 13.3 [signed]
+#06 EVALUATION  8e92b6811209  evaluator-1 (exact) -> model-B: HRS 0.0 [signed]
+#07 EVALUATION  65a0b4b4ad0a  evaluator-1 (exact) -> model-C: HRS 3.3 [signed]
+#08 EVALUATION  0f907ef5e746  evaluator-2 (normalized) -> model-A: HRS 13.3 [signed]
+#09 EVALUATION  2084d32a7829  evaluator-2 (normalized) -> model-B: HRS 0.0 [signed]
+#10 EVALUATION  7a15fa16a566  evaluator-2 (normalized) -> model-C: HRS 3.3 [signed]
+#11 EVALUATION  5647f260a1b7  evaluator-3 (token) -> model-A: HRS 13.3 [signed]
+#12 EVALUATION  fd61227d582a  evaluator-3 (token) -> model-B: HRS 0.0 [signed]
+#13 EVALUATION  32c06d642adc  evaluator-3 (token) -> model-C: HRS 3.3 [signed]
+#14 AGGREGATE   9e4b81563bbf  selected model-B, median HRS 0.0 (Low), flagged ['ai rmf|release year']
+#15 VOTE        ef8bd9d7f876  approver-1: approve - HRS 0.0 within limit 40.0 [signed]
+#16 VOTE        aa14fb2a017d  approver-2: approve - HRS 0.0 within limit 40.0 [signed]
+#17 VOTE        502b9598695a  approver-3: approve - HRS 0.0 within limit 40.0 [signed]
+#18 DECISION    3c41c1dd233b  RELEASED (3 approvals, 1 required)
+#19 ATTESTATION d5ea07fbc8de  verifier-1: confirmed [signed]
+#20 ATTESTATION 5e79c2010443  verifier-2: confirmed [signed]
+#21 ATTESTATION 913d767cc257  verifier-3: confirmed [signed]
+#22 FINAL       93f0ae577047  RELEASED
+------------------------------------------------------------
+status: RELEASED | selected: model-B | HRS 0.0 (Low) | approvals 3 (required 1)
+agent work: {'generator_calls': 3, 'evaluations': 9, 'votes': 3, 'attestations': 3}
+ledger blocks: 23 | chain valid: True 
+ledger written to /home/echomind/Desktop/hal/ahaf_eval/out/e2e_v2/demo_n3.json

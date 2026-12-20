@@ -1,0 +1,181 @@
+{
+ "llama3.2:latest | none": {
+  "hallucinated": 198,
+  "correct": 293,
+  "refusals_unanswerable": 105,
+  "refusals_answerable": 4,
+  "hallucinated_per_100": 33.0,
+  "correct_per_100_answerable": 97.7,
+  "hallucinated_share_of_released": 40.3
+ },
+ "llama3.2:latest | Nemotron, limit 1": {
+  "hallucinated": 18,
+  "correct": 253,
+  "refusals_unanswerable": 105,
+  "refusals_answerable": 4,
+  "hallucinated_per_100": 3.0,
+  "correct_per_100_answerable": 84.3,
+  "hallucinated_share_of_released": 6.6
+ },
+ "llama3.2:latest | Qwen 4, limit 10": {
+  "hallucinated": 22,
+  "correct": 260,
+  "refusals_unanswerable": 105,
+  "refusals_answerable": 4,
+  "hallucinated_per_100": 3.7,
+  "correct_per_100_answerable": 86.7,
+  "hallucinated_share_of_released": 7.8
+ },
+ "llama3.1:latest | none": {
+  "hallucinated": 238,
+  "correct": 296,
+  "refusals_unanswerable": 63,
+  "refusals_answerable": 3,
+  "hallucinated_per_100": 39.7,
+  "correct_per_100_answerable": 98.7,
+  "hallucinated_share_of_released": 44.6
+ },
+ "llama3.1:latest | Nemotron, limit 1": {
+  "hallucinated": 19,
+  "correct": 263,
+  "refusals_unanswerable": 63,
+  "refusals_answerable": 3,
+  "hallucinated_per_100": 3.2,
+  "correct_per_100_answerable": 87.7,
+  "hallucinated_share_of_released": 6.7
+ },
+ "llama3.1:latest | Qwen 4, limit 10": {
+  "hallucinated": 24,
+  "correct": 265,
+  "refusals_unanswerable": 63,
+  "refusals_answerable": 3,
+  "hallucinated_per_100": 4.0,
+  "correct_per_100_answerable": 88.3,
+  "hallucinated_share_of_released": 8.3
+ },
+ "qwen2.5:7b-instruct | none": {
+  "hallucinated": 180,
+  "correct": 297,
+  "refusals_unanswerable": 122,
+  "refusals_answerable": 1,
+  "hallucinated_per_100": 30.0,
+  "correct_per_100_answerable": 99.0,
+  "hallucinated_share_of_released": 37.7
+ },
+ "qwen2.5:7b-instruct | Nemotron, limit 1": {
+  "hallucinated": 19,
+  "correct": 261,
+  "refusals_unanswerable": 122,
+  "refusals_answerable": 1,
+  "hallucinated_per_100": 3.2,
+  "correct_per_100_answerable": 87.0,
+  "hallucinated_share_of_released": 6.8
+ },
+ "qwen2.5:7b-instruct | Qwen 4, limit 10": {
+  "hallucinated": 25,
+  "correct": 266,
+  "refusals_unanswerable": 122,
+  "refusals_answerable": 1,
+  "hallucinated_per_100": 4.2,
+  "correct_per_100_answerable": 88.7,
+  "hallucinated_share_of_released": 8.6
+ },
+ "qwen3:8b | none": {
+  "hallucinated": 219,
+  "correct": 297,
+  "refusals_unanswerable": 82,
+  "refusals_answerable": 2,
+  "hallucinated_per_100": 36.5,
+  "correct_per_100_answerable": 99.0,
+  "hallucinated_share_of_released": 42.4
+ },
+ "qwen3:8b | Nemotron, limit 1": {
+  "hallucinated": 19,
+  "correct": 263,
+  "refusals_unanswerable": 82,
+  "refusals_answerable": 2,
+  "hallucinated_per_100": 3.2,
+  "correct_per_100_answerable": 87.7,
+  "hallucinated_share_of_released": 6.7
+ },
+ "qwen3:8b | Qwen 4, limit 10": {
+  "hallucinated": 26,
+  "correct": 270,
+  "refusals_unanswerable": 82,
+  "refusals_answerable": 2,
+  "hallucinated_per_100": 4.3,
+  "correct_per_100_answerable": 90.0,
+  "hallucinated_share_of_released": 8.8
+ },
+ "qwen2.5vl:32b | none": {
+  "hallucinated": 176,
+  "correct": 296,
+  "refusals_unanswerable": 126,
+  "refusals_answerable": 2,
+  "hallucinated_per_100": 29.3,
+  "correct_per_100_answerable": 98.7,
+  "hallucinated_share_of_released": 37.3
+ },
+ "qwen2.5vl:32b | Nemotron, limit 1": {
+  "hallucinated": 20,
+  "correct": 264,
+  "refusals_unanswerable": 126,
+  "refusals_answerable": 2,
+  "hallucinated_per_100": 3.3,
+  "correct_per_100_answerable": 88.0,
+  "hallucinated_share_of_released": 7.0
+ },
+ "qwen4:35b-a3b | none": {
+  "hallucinated": 116,
+  "correct": 294,
+  "refusals_unanswerable": 185,
+  "refusals_answerable": 5,
+  "hallucinated_per_100": 19.3,
+  "correct_per_100_answerable": 98.0,
+  "hallucinated_share_of_released": 28.3
+ },
+ "qwen4:35b-a3b | Nemotron, limit 1": {
+  "hallucinated": 18,
+  "correct": 267,
+  "refusals_unanswerable": 185,
+  "refusals_answerable": 5,
+  "hallucinated_per_100": 3.0,
+  "correct_per_100_answerable": 89.0,
+  "hallucinated_share_of_released": 6.3
+ },
+ "qwen4:35b-a3b | Qwen 4, limit 10": {
+  "hallucinated": 28,
+  "correct": 282,
+  "refusals_unanswerable": 185,
+  "refusals_answerable": 5,
+  "hallucinated_per_100": 4.7,
+  "correct_per_100_answerable": 94.0,
+  "hallucinated_share_of_released": 9.0
+ },
+ "paired": {
+  "Qwen 4 minus qwen2.5 7B, no gate": {
+   "hallucinated": [
+    -10.7,
+    -13.3,
+    -8.0
+   ],
+   "correct": [
+    -0.5,
+    -1.3,
+    0.3
+   ]
+  },
+  "Qwen 4 minus qwen2.5 7B, Nemotron gate": {
+   "hallucinated": [
+    -0.2,
+    -0.8,
+    0.3
+   ],
+   "correct": [
+    1.0,
+    -0.2,
+    2.2
+   ]
+  }
+ }
+}

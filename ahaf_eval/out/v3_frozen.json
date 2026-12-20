@@ -1,0 +1,83 @@
+{
+ "fusion": {
+  "weights": {
+   "minicheck-qa": 0.15395382614223582,
+   "reader": 0.15395382614223582,
+   "judge-llama3.1": 0.15395382614223582,
+   "judge-qwen2.5": 0.15395382614223582
+  },
+  "intercept": 0.7702491878336597,
+  "limits": {
+   "default": 20.0,
+   "high": 5.0
+  },
+  "meta": {
+   "n": 3226,
+   "positives": 882,
+   "fitted_on": [
+    "design",
+    "heldout",
+    "rgb"
+   ]
+  }
+ },
+ "reliability": {
+  "llama3.2:latest": 0.7706,
+  "llama3.1:latest": 0.8352,
+  "qwen2.5:7b-instruct": 0.8069,
+  "qwen3:8b": 0.8029
+ },
+ "refusal_rule": 3,
+ "min_agreement": 1,
+ "verifier": [
+  "judge-qwen3",
+  0.95
+ ],
+ "verifier_reason": "Independent family (qwen3:8b judge, not used in stage 5). On the used sets it vetoed 4 of 581 releases at 0.95, 2 of them hallucinated; lower thresholds vetoed more correct answers and no more hallucinated ones.",
+ "targets": {
+  "default": 0.1,
+  "high": 0.075
+ },
+ "grid": [
+  5,
+  10,
+  15,
+  20,
+  25,
+  30,
+  40,
+  50
+ ],
+ "models": [
+  "llama3.2:latest",
+  "llama3.1:latest",
+  "qwen2.5:7b-instruct",
+  "qwen3:8b"
+ ],
+ "written": "2026-12-14 01:39:08 EST",
+ "code_sha256": {
+  "v3_eval.py": "597458cd9e0cca5e906d10864bbf60db1b1bfaf26f3ce3fd5c01feca26262a88",
+  "v3_features.py": "d1ededa091f6d57de4c211128b5931f9d65815397c7f74bed9fd1c4ddf29317b",
+  "signals.py": "51b667d24709ccdd6e2aa89702fddd317084e1440481e395001e9a508df2a467",
+  "__init__.py": "8825a85bcba5977d5ab0de99d93f526f2872ee8777237c62501d3a1a82a70a78",
+  "abstention.py": "87ce3a434bb9b67453ce2d82af76cff628b254aec1fea74aebfad6ff777c9624",
+  "agents.py": "18c115e7bd1f2e7dec8b7b63e523dff1244dc80e8c2ef372f1b188c72d37a4f1",
+  "agreement.py": "e29d57947ee1abb431c4b7bbc03518d5a15711e6b5da32f8d4ca5a33ef53bdec",
+  "calibration.py": "5767aa52f38a79eb1542087abe3a6ace5667caf9b05bbad5e3f620084fd72d63",
+  "crypto.py": "e58dc7fe7fe587169da5958bef4eb5cfbe00b0728442825a727dc1c94e49fa38",
+  "detectors.py": "bf4b5c9cac5dfb40fd12ca1aa98189d527b615d947963a20c262802aee878da3",
+  "factory.py": "b367874ff7705bfa0b39f7094d5dc9088c2c73305cccf80c817a5b4ff2a1742b",
+  "fusion.py": "66cf6cc1c4195b8c478eb3989f2f6c25870a1afc69f0e90326467511eedf235a",
+  "grounding.py": "720fe62e35513c8bb445aaf402cb42d58d863256f3b99185a251c9e5cf7c208f",
+  "hrs.py": "fe915d7379266d4bdb2a45853d90b54ed717dd3dbf5066bfda74c8bfd212b4b2",
+  "ledger.py": "f8b39dd64b7f0b96a0d0a59da711f4b0fe911aa0a87b59913c701a6ef04d58cf",
+  "pipeline.py": "e3327e9fe936d45b98be32ecc53282e7b171606166a3881b3b0941c21ffe6a98",
+  "records.py": "7bcfcfe42b89e93be296bbb65a9a07badc1bf34d28524df181eed87acda91c7b",
+  "report.py": "86b64c5da477be219ebd8971fa090a50b6f3a622a44a426a82b99134dc0173d4",
+  "risk.py": "3a79d77031d00896f542f505eba3de3a1472b97c6e58e96c65a6628b6726b8db",
+  "selection.py": "2e5e6cc4a51cdb2d4513c8da4a640f36e6a99e91d2683ed2c81a3bed41a32000",
+  "selector.py": "7149d4baf8d4dbb76cfd9ada41fd97b5a9691076a5c7db6a18d1cad805c19ceb",
+  "structured.py": "474ed17c707ccbc1f286c8d595dac5130aa57016048e372baee632e388b76030",
+  "text_eval.py": "12887f1ee006ce91bf745d53956e44fc488997cc25441d80ef7dee598c7daeed"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "test": {
+  "medical": 250,
+  "legal": 250,
+  "general": 750,
+  "financial": 250
+ },
+ "judge_seconds_per_question": 0.567,
+ "keyword list": {
+  "auroc": 0.621,
+  "threshold": 0.5,
+  "medical": 0.316,
+  "legal": 0.224,
+  "financial": 0.228,
+  "general": 0.015,
+  "p6_high_of_6": 0,
+  "evaluation_questions_classed_high": {
+   "design": "0/240",
+   "heldout": "2/400",
+   "rgb": "0/299"
+  }
+ },
+ "word model": {
+  "auroc": 0.786,
+  "threshold": 0.626,
+  "medical": 0.544,
+  "legal": 0.796,
+  "financial": 0.828,
+  "general": 0.28,
+  "p6_high_of_6": 5,
+  "evaluation_questions_classed_high": {
+   "design": "20/240",
+   "heldout": "43/400",
+   "rgb": "3/299"
+  }
+ },
+ "embedding model": {
+  "auroc": 0.798,
+  "threshold": 0.391,
+  "medical": 0.628,
+  "legal": 0.968,
+  "financial": 0.956,
+  "general": 0.467,
+  "p6_high_of_6": 6,
+  "evaluation_questions_classed_high": {
+   "design": "129/240",
+   "heldout": "208/400",
+   "rgb": "255/299"
+  }
+ },
+ "LLM judge (llama3.1 8B)": {
+  "auroc": 0.915,
+  "threshold": 0.5,
+  "medical": 0.816,
+  "legal": 0.392,
+  "financial": 0.132,
+  "general": 0.028,
+  "p6_high_of_6": 6,
+  "evaluation_questions_classed_high": {
+   "design": "14/240",
+   "heldout": "26/400",
+   "rgb": "4/299"
+  }
+ }
+}

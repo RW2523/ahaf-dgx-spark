@@ -1,0 +1,2415 @@
+{
+ "oracle_fast_share_by_phase": [
+  0.72204,
+  0.53928,
+  0.781655
+ ],
+ "runs": {
+  "static": [
+   {
+    "phases": [
+     {
+      "fast_share": 0.462625,
+      "residual": 0.025938935422858685,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.5155,
+      "residual": 0.13126414484319432,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.522,
+      "residual": 0.12324393358876118,
+      "champion_at_end": "A"
+     }
+    ],
+    "overall": {
+     "fast_share": 0.4963,
+     "residual": 0.08946201894015716
+    },
+    "events": [
+     [
+      99,
+      null,
+      "A"
+     ]
+    ],
+    "ledger_records": 1,
+    "ledger_valid": true,
+    "delay_to_B_after_degradation": null,
+    "delay_A_removed": null,
+    "delay_to_E": null
+   },
+   {
+    "phases": [
+     {
+      "fast_share": 0.2665,
+      "residual": 0.009380863039399626,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.2886666666666667,
+      "residual": 0.09237875288683603,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.304,
+      "residual": 0.11293859649122807,
+      "champion_at_end": "A"
+     }
+    ],
+    "overall": {
+     "fast_share": 0.2844,
+     "residual": 0.06786216596343178
+    },
+    "events": [
+     [
+      168,
+      null,
+      "A"
+     ]
+    ],
+    "ledger_records": 1,
+    "ledger_valid": true,
+    "delay_to_B_after_degradation": null,
+    "delay_A_removed": null,
+    "delay_to_E": null
+   },
+   {
+    "phases": [
+     {
+      "fast_share": 0.2255,
+      "residual": 0.006097560975609756,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.24416666666666667,
+      "residual": 0.089419795221843,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.25616666666666665,
+      "residual": 0.08197787898503578,
+      "champion_at_end": "A"
+     }
+    ],
+    "overall": {
+     "fast_share": 0.2403,
+     "residual": 0.055763628797336665
+    },
+    "events": [
+     [
+      202,
+      null,
+      "A"
+     ]
+    ],
+    "ledger_records": 1,
+    "ledger_valid": true,
+    "delay_to_B_after_degradation": null,
+    "delay_A_removed": null,
+    "delay_to_E": null
+   },
+   {
+    "phases": [
+     {
+      "fast_share": 0.473,
+      "residual": 0.029862579281183934,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.529,
+      "residual": 0.12539382482671707,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.5375,
+      "residual": 0.1407751937984496,
+      "champion_at_end": "A"
+     }
+    ],
+    "overall": {
+     "fast_share": 0.50915,
+     "residual": 0.09476578611411175
+    },
+    "events": [
+     [
+      99,
+      null,
+      "A"
+     ]
+    ],
+    "ledger_records": 1,
+    "ledger_valid": true,
+    "delay_to_B_after_degradation": null,
+    "delay_A_removed": null,
+    "delay_to_E": null
+   },
+   {
+    "phases": [
+     {
+      "fast_share": 0.5825,
+      "residual": 0.06201716738197425,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.671,
+      "residual": 0.15846994535519127,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.673,
+      "residual": 0.1589895988112927,
+      "champion_at_end": "A"
+     }
+    ],
+    "overall": {
+     "fast_share": 0.6362,
+     "residual": 0.12331027978623074
+    },
+    "events": [
+     [
+      99,
+      null,
+      "A"
+     ]
+    ],
+    "ledger_records": 1,
+    "ledger_valid": true,
+    "delay_to_B_after_degradation": null,
+    "delay_A_removed": null,
+    "delay_to_E": null
+   },
+   {
+    "phases": [
+     {
+      "fast_share": 0.4665,
+      "residual": 0.027867095391211148,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.5375,
+      "residual": 0.12806201550387597,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.5235,
+      "residual": 0.13944603629417382,
+      "champion_at_end": "A"
+     }
+    ],
+    "overall": {
+     "fast_share": 0.5049,
+     "residual": 0.09457318280847693
+    },
+    "events": [
+     [
+      142,
+      null,
+      "A"
+     ]
+    ],
+    "ledger_records": 1,
+    "ledger_valid": true,
+    "delay_to_B_after_degradation": null,
+    "delay_A_removed": null,
+    "delay_to_E": null
+   },
+   {
+    "phases": [
+     {
+      "fast_share": 0.31475,
+      "residual": 0.011914217633042097,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.354,
+      "residual": 0.09934086629001883,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.3541666666666667,
+      "residual": 0.10070588235294117,
+      "champion_at_end": "A"
+     }
+    ],
+    "overall": {
+     "fast_share": 0.33835,
+     "residual": 0.06723806709029112
+    },
+    "events": [
+     [
+      181,
+      null,
+      "A"
+     ]
+    ],
+    "ledger_records": 1,
+    "ledger_valid": true,
+    "delay_to_B_after_degradation": null,
+    "delay_A_removed": null,
+    "delay_to_E": null
+   },
+   {
+    "phases": [
+     {
+      "fast_share": 0.524375,
+      "residual": 0.03504171632896305,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.6035,
+      "residual": 0.1444352388842861,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.6053333333333333,
+      "residual": 0.1428964757709251,
+      "champion_at_end": "A"
+     }
+    ],
+    "overall": {
+     "fast_share": 0.5724,
+     "residual": 0.10386093640810622
+    },
+    "events": [
+     [
+      99,
+      null,
+      "A"
+     ]
+    ],
+    "ledger_records": 1,
+    "ledger_valid": true,
+    "delay_to_B_after_degradation": null,
+    "delay_A_removed": null,
+    "delay_to_E": null
+   },
+   {
+    "phases": [
+     {
+      "fast_share": 0.241125,
+      "residual": 0.006220839813374806,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.2713333333333333,
+      "residual": 0.08783783783783784,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.27066666666666667,
+      "residual": 0.09051724137931035,
+      "champion_at_end": "A"
+     }
+    ],
+    "overall": {
+     "fast_share": 0.25905,
+     "residual": 0.058289905423663385
+    },
+    "events": [
+     [
+      191,
+      null,
+      "A"
+     ]
+    ],
+    "ledger_records": 1,
+    "ledger_valid": true,
+    "delay_to_B_after_degradation": null,
+    "delay_A_removed": null,
+    "delay_to_E": null
+   },
+   {
+    "phases": [
+     {
+      "fast_share": 0.314125,
+      "residual": 0.011142061281337047,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.36583333333333334,
+      "residual": 0.110250569476082,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.373,
+      "residual": 0.10500446827524576,
+      "champion_at_end": "A"
+     }
+    ],
+    "overall": {
+     "fast_share": 0.3473,
+     "residual": 0.07270371436798158
+    },
+    "events": [
+     [
+      139,
+      null,
+      "A"
+     ]
+    ],
+    "ledger_records": 1,
+    "ledger_valid": true,
+    "delay_to_B_after_degradation": null,
+    "delay_A_removed": null,
+    "delay_to_E": null
+   }
+  ],
+  "adaptive": [
+   {
+    "phases": [
+     {
+      "fast_share": 0.413125,
+      "residual": 0.021482602118003027,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.22616666666666665,
+      "residual": 0.04126750184229919,
+      "champion_at_end": "B"
+     },
+     {
+      "fast_share": 0.5123333333333333,
+      "residual": 0.02309694209499024,
+      "champion_at_end": "E"
+     }
+    ],
+    "overall": {
+     "fast_share": 0.3868,
+     "residual": 0.02559462254395036
+    },
+    "events": [
+     [
+      99,
+      null,
+      "A"
+     ],
+     [
+      227,
+      "A",
+      null
+     ],
+     [
+      264,
+      null,
+      "A"
+     ],
+     [
+      2172,
+      "A",
+      null
+     ],
+     [
+      2359,
+      null,
+      "A"
+     ],
+     [
+      8629,
+      "A",
+      null
+     ],
+     [
+      8630,
+      null,
+      "B"
+     ],
+     [
+      9764,
+      "B",
+      null
+     ],
+     [
+      10096,
+      null,
+      "B"
+     ],
+     [
+      11367,
+      "B",
+      null
+     ],
+     [
+      11525,
+      null,
+      "B"
+     ],
+     [
+      11532,
+      "B",
+      null
+     ],
+     [
+      11533,
+      null,
+      "B"
+     ],
+     [
+      11963,
+      "B",
+      null
+     ],
+     [
+      12087,
+      null,
+      "C"
+     ],
+     [
+      12359,
+      "C",
+      null
+     ],
+     [
+      12607,
+      null,
+      "B"
+     ],
+     [
+      13482,
+      "B",
+      null
+     ],
+     [
+      13483,
+      null,
+      "B"
+     ],
+     [
+      13485,
+      "B",
+      null
+     ],
+     [
+      13489,
+      null,
+      "B"
+     ],
+     [
+      13502,
+      "B",
+      null
+     ],
+     [
+      13895,
+      null,
+      "B"
+     ],
+     [
+      14492,
+      "B",
+      null
+     ],
+     [
+      14505,
+      null,
+      "E"
+     ],
+     [
+      18458,
+      "E",
+      null
+     ],
+     [
+      18557,
+      null,
+      "E"
+     ]
+    ],
+    "ledger_records": 226,
+    "ledger_valid": true,
+    "delay_to_B_after_degradation": 630,
+    "delay_A_removed": 629,
+    "delay_to_E": 505
+   },
+   {
+    "phases": [
+     {
+      "fast_share": 0.42325,
+      "residual": 0.025398700531600708,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.23283333333333334,
+      "residual": 0.04509663564781675,
+      "champion_at_end": "B"
+     },
+     {
+      "fast_share": 0.4865,
+      "residual": 0.021925316889345667,
+      "champion_at_end": "E"
+     }
+    ],
+    "overall": {
+     "fast_share": 0.3851,
+     "residual": 0.02765515450532329
+    },
+    "events": [
+     [
+      168,
+      null,
+      "A"
+     ],
+     [
+      8113,
+      "A",
+      null
+     ],
+     [
+      8170,
+      null,
+      "A"
+     ],
+     [
+      8173,
+      "A",
+      null
+     ],
+     [
+      8174,
+      null,
+      "A"
+     ],
+     [
+      8177,
+      "A",
+      null
+     ],
+     [
+      8178,
+      null,
+      "A"
+     ],
+     [
+      8257,
+      "A",
+      null
+     ],
+     [
+      8385,
+      null,
+      "B"
+     ],
+     [
+      8386,
+      "B",
+      null
+     ],
+     [
+      8522,
+      null,
+      "B"
+     ],
+     [
+      8523,
+      "B",
+      null
+     ],
+     [
+      8688,
+      null,
+      "B"
+     ],
+     [
+      9088,
+      "B",
+      null
+     ],
+     [
+      9128,
+      null,
+      "B"
+     ],
+     [
+      9929,
+      "B",
+      null
+     ],
+     [
+      9932,
+      null,
+      "B"
+     ],
+     [
+      9989,
+      "B",
+      null
+     ],
+     [
+      10077,
+      null,
+      "B"
+     ],
+     [
+      10688,
+      "B",
+      null
+     ],
+     [
+      10689,
+      null,
+      "B"
+     ],
+     [
+      10697,
+      "B",
+      null
+     ],
+     [
+      10705,
+      null,
+      "B"
+     ],
+     [
+      10786,
+      "B",
+      null
+     ],
+     [
+      11032,
+      null,
+      "B"
+     ],
+     [
+      11219,
+      "B",
+      null
+     ],
+     [
+      11233,
+      null,
+      "B"
+     ],
+     [
+      12171,
+      "B",
+      null
+     ],
+     [
+      12172,
+      null,
+      "B"
+     ],
+     [
+      12186,
+      "B",
+      null
+     ],
+     [
+      12191,
+      null,
+      "B"
+     ],
+     [
+      12226,
+      "B",
+      null
+     ],
+     [
+      12228,
+      null,
+      "B"
+     ],
+     [
+      12230,
+      "B",
+      null
+     ],
+     [
+      12238,
+      null,
+      "B"
+     ],
+     [
+      12439,
+      "B",
+      null
+     ],
+     [
+      12482,
+      null,
+      "B"
+     ],
+     [
+      12929,
+      "B",
+      null
+     ],
+     [
+      13229,
+      null,
+      "B"
+     ],
+     [
+      14556,
+      "B",
+      null
+     ],
+     [
+      14557,
+      null,
+      "E"
+     ],
+     [
+      16371,
+      "E",
+      null
+     ],
+     [
+      16472,
+      null,
+      "E"
+     ],
+     [
+      18309,
+      "E",
+      null
+     ],
+     [
+      18458,
+      null,
+      "E"
+     ]
+    ],
+    "ledger_records": 237,
+    "ledger_valid": true,
+    "delay_to_B_after_degradation": 385,
+    "delay_A_removed": 113,
+    "delay_to_E": 557
+   },
+   {
+    "phases": [
+     {
+      "fast_share": 0.355875,
+      "residual": 0.01966982788900597,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.20616666666666666,
+      "residual": 0.039611964430072755,
+      "champion_at_end": "B"
+     },
+     {
+      "fast_share": 0.4781666666666667,
+      "residual": 0.01812478215406065,
+      "champion_at_end": "E"
+     }
+    ],
+    "overall": {
+     "fast_share": 0.34765,
+     "residual": 0.022580181216740974
+    },
+    "events": [
+     [
+      202,
+      null,
+      "A"
+     ],
+     [
+      1494,
+      "A",
+      null
+     ],
+     [
+      1734,
+      null,
+      "A"
+     ],
+     [
+      2278,
+      "A",
+      null
+     ],
+     [
+      2287,
+      null,
+      "A"
+     ],
+     [
+      4494,
+      "A",
+      null
+     ],
+     [
+      4621,
+      null,
+      "A"
+     ],
+     [
+      5845,
+      "A",
+      null
+     ],
+     [
+      5860,
+      null,
+      "A"
+     ],
+     [
+      5940,
+      "A",
+      null
+     ],
+     [
+      6050,
+      null,
+      "A"
+     ],
+     [
+      6079,
+      "A",
+      null
+     ],
+     [
+      6087,
+      null,
+      "A"
+     ],
+     [
+      6129,
+      "A",
+      null
+     ],
+     [
+      6167,
+      null,
+      "A"
+     ],
+     [
+      6184,
+      "A",
+      null
+     ],
+     [
+      6199,
+      null,
+      "A"
+     ],
+     [
+      8863,
+      "A",
+      null
+     ],
+     [
+      8872,
+      null,
+      "B"
+     ],
+     [
+      8888,
+      "B",
+      null
+     ],
+     [
+      8903,
+      null,
+      "B"
+     ],
+     [
+      8912,
+      "B",
+      null
+     ],
+     [
+      9014,
+      null,
+      "B"
+     ],
+     [
+      10434,
+      "B",
+      null
+     ],
+     [
+      10553,
+      null,
+      "B"
+     ],
+     [
+      10572,
+      "B",
+      null
+     ],
+     [
+      10750,
+      null,
+      "B"
+     ],
+     [
+      10829,
+      "B",
+      null
+     ],
+     [
+      10869,
+      null,
+      "B"
+     ],
+     [
+      11035,
+      "B",
+      null
+     ],
+     [
+      11084,
+      null,
+      "B"
+     ],
+     [
+      11915,
+      "B",
+      null
+     ],
+     [
+      12059,
+      null,
+      "B"
+     ],
+     [
+      12068,
+      "B",
+      null
+     ],
+     [
+      12069,
+      null,
+      "B"
+     ],
+     [
+      12145,
+      "B",
+      null
+     ],
+     [
+      12156,
+      null,
+      "B"
+     ],
+     [
+      12240,
+      "B",
+      null
+     ],
+     [
+      12408,
+      null,
+      "B"
+     ],
+     [
+      12412,
+      "B",
+      null
+     ],
+     [
+      12418,
+      null,
+      "B"
+     ],
+     [
+      12425,
+      "B",
+      null
+     ],
+     [
+      12428,
+      null,
+      "B"
+     ],
+     [
+      12476,
+      "B",
+      null
+     ],
+     [
+      12499,
+      null,
+      "B"
+     ],
+     [
+      12513,
+      "B",
+      null
+     ],
+     [
+      12514,
+      null,
+      "B"
+     ],
+     [
+      12539,
+      "B",
+      null
+     ],
+     [
+      12573,
+      null,
+      "B"
+     ],
+     [
+      12576,
+      "B",
+      null
+     ],
+     [
+      12947,
+      null,
+      "B"
+     ],
+     [
+      13189,
+      "B",
+      null
+     ],
+     [
+      13200,
+      null,
+      "B"
+     ],
+     [
+      13214,
+      "B",
+      null
+     ],
+     [
+      13307,
+      null,
+      "B"
+     ],
+     [
+      14617,
+      "B",
+      null
+     ],
+     [
+      14631,
+      null,
+      "E"
+     ]
+    ],
+    "ledger_records": 236,
+    "ledger_valid": true,
+    "delay_to_B_after_degradation": 872,
+    "delay_A_removed": 863,
+    "delay_to_E": 631
+   },
+   {
+    "phases": [
+     {
+      "fast_share": 0.446,
+      "residual": 0.031109865470852018,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.26666666666666666,
+      "residual": 0.034375,
+      "champion_at_end": "B"
+     },
+     {
+      "fast_share": 0.51,
+      "residual": 0.03071895424836601,
+      "champion_at_end": "E"
+     }
+    ],
+    "overall": {
+     "fast_share": 0.4114,
+     "residual": 0.03159941662615459
+    },
+    "events": [
+     [
+      99,
+      null,
+      "A"
+     ],
+     [
+      8169,
+      "A",
+      null
+     ],
+     [
+      8305,
+      null,
+      "B"
+     ],
+     [
+      8954,
+      "B",
+      null
+     ],
+     [
+      8957,
+      null,
+      "B"
+     ],
+     [
+      8977,
+      "B",
+      null
+     ],
+     [
+      8989,
+      null,
+      "B"
+     ],
+     [
+      8993,
+      "B",
+      null
+     ],
+     [
+      8994,
+      null,
+      "B"
+     ],
+     [
+      9021,
+      "B",
+      null
+     ],
+     [
+      9028,
+      null,
+      "B"
+     ],
+     [
+      9459,
+      "B",
+      null
+     ],
+     [
+      9636,
+      null,
+      "B"
+     ],
+     [
+      11624,
+      "B",
+      null
+     ],
+     [
+      11659,
+      null,
+      "B"
+     ],
+     [
+      11971,
+      "B",
+      null
+     ],
+     [
+      11975,
+      null,
+      "B"
+     ],
+     [
+      11991,
+      "B",
+      null
+     ],
+     [
+      11997,
+      null,
+      "B"
+     ],
+     [
+      12021,
+      "B",
+      null
+     ],
+     [
+      12038,
+      null,
+      "B"
+     ],
+     [
+      12369,
+      "B",
+      null
+     ],
+     [
+      12371,
+      null,
+      "B"
+     ],
+     [
+      12373,
+      "B",
+      null
+     ],
+     [
+      12374,
+      null,
+      "B"
+     ],
+     [
+      12407,
+      "B",
+      null
+     ],
+     [
+      12750,
+      null,
+      "B"
+     ],
+     [
+      12802,
+      "B",
+      null
+     ],
+     [
+      12846,
+      null,
+      "A"
+     ],
+     [
+      13058,
+      "A",
+      null
+     ],
+     [
+      13059,
+      null,
+      "B"
+     ],
+     [
+      13218,
+      "B",
+      null
+     ],
+     [
+      13225,
+      null,
+      "B"
+     ],
+     [
+      13232,
+      "B",
+      null
+     ],
+     [
+      13410,
+      null,
+      "B"
+     ],
+     [
+      14416,
+      "B",
+      "E"
+     ]
+    ],
+    "ledger_records": 250,
+    "ledger_valid": true,
+    "delay_to_B_after_degradation": 305,
+    "delay_A_removed": 169,
+    "delay_to_E": 416
+   },
+   {
+    "phases": [
+     {
+      "fast_share": 0.46125,
+      "residual": 0.034417344173441736,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.25383333333333336,
+      "residual": 0.030860144451739988,
+      "champion_at_end": "B"
+     },
+     {
+      "fast_share": 0.5205,
+      "residual": 0.025616394492475183,
+      "champion_at_end": "E"
+     }
+    ],
+    "overall": {
+     "fast_share": 0.4168,
+     "residual": 0.03047024952015355
+    },
+    "events": [
+     [
+      99,
+      null,
+      "A"
+     ],
+     [
+      7308,
+      "A",
+      null
+     ],
+     [
+      7464,
+      null,
+      "A"
+     ],
+     [
+      8067,
+      "A",
+      null
+     ],
+     [
+      8091,
+      null,
+      "A"
+     ],
+     [
+      8126,
+      "A",
+      null
+     ],
+     [
+      8168,
+      null,
+      "B"
+     ],
+     [
+      11628,
+      "B",
+      null
+     ],
+     [
+      11629,
+      null,
+      "B"
+     ],
+     [
+      11912,
+      "B",
+      null
+     ],
+     [
+      11983,
+      null,
+      "B"
+     ],
+     [
+      12729,
+      "B",
+      null
+     ],
+     [
+      12819,
+      null,
+      "B"
+     ],
+     [
+      13748,
+      "B",
+      null
+     ],
+     [
+      13757,
+      null,
+      "B"
+     ],
+     [
+      13799,
+      "B",
+      null
+     ],
+     [
+      13800,
+      null,
+      "B"
+     ],
+     [
+      14473,
+      "B",
+      "E"
+     ],
+     [
+      17543,
+      "E",
+      null
+     ],
+     [
+      17642,
+      null,
+      "E"
+     ]
+    ],
+    "ledger_records": 187,
+    "ledger_valid": true,
+    "delay_to_B_after_degradation": 168,
+    "delay_A_removed": 67,
+    "delay_to_E": 473
+   },
+   {
+    "phases": [
+     {
+      "fast_share": 0.384375,
+      "residual": 0.023089430894308944,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.2515,
+      "residual": 0.04042412193505633,
+      "champion_at_end": "B"
+     },
+     {
+      "fast_share": 0.5553333333333333,
+      "residual": 0.04111644657863145,
+      "champion_at_end": "E"
+     }
+    ],
+    "overall": {
+     "fast_share": 0.3958,
+     "residual": 0.033981808994441635
+    },
+    "events": [
+     [
+      142,
+      null,
+      "A"
+     ],
+     [
+      2776,
+      "A",
+      null
+     ],
+     [
+      2919,
+      null,
+      "A"
+     ],
+     [
+      6208,
+      "A",
+      null
+     ],
+     [
+      6444,
+      null,
+      "A"
+     ],
+     [
+      6456,
+      "A",
+      null
+     ],
+     [
+      6457,
+      null,
+      "A"
+     ],
+     [
+      7156,
+      "A",
+      null
+     ],
+     [
+      7169,
+      null,
+      "A"
+     ],
+     [
+      8274,
+      "A",
+      null
+     ],
+     [
+      8283,
+      null,
+      "B"
+     ],
+     [
+      8523,
+      "B",
+      null
+     ],
+     [
+      8568,
+      null,
+      "B"
+     ],
+     [
+      11229,
+      "B",
+      null
+     ],
+     [
+      11773,
+      null,
+      "B"
+     ],
+     [
+      12670,
+      "B",
+      null
+     ],
+     [
+      12671,
+      null,
+      "B"
+     ],
+     [
+      12682,
+      "B",
+      null
+     ],
+     [
+      12686,
+      null,
+      "B"
+     ],
+     [
+      12687,
+      "B",
+      null
+     ],
+     [
+      12689,
+      null,
+      "B"
+     ],
+     [
+      12749,
+      "B",
+      null
+     ],
+     [
+      13153,
+      null,
+      "B"
+     ],
+     [
+      13264,
+      "B",
+      null
+     ],
+     [
+      13390,
+      null,
+      "B"
+     ],
+     [
+      13765,
+      "B",
+      null
+     ],
+     [
+      13882,
+      null,
+      "B"
+     ],
+     [
+      13968,
+      "B",
+      null
+     ],
+     [
+      13981,
+      null,
+      "B"
+     ],
+     [
+      13986,
+      "B",
+      null
+     ],
+     [
+      13989,
+      null,
+      "B"
+     ],
+     [
+      14004,
+      "B",
+      null
+     ],
+     [
+      14005,
+      null,
+      "B"
+     ],
+     [
+      14025,
+      "B",
+      null
+     ],
+     [
+      14114,
+      null,
+      "E"
+     ]
+    ],
+    "ledger_records": 225,
+    "ledger_valid": true,
+    "delay_to_B_after_degradation": 283,
+    "delay_A_removed": 274,
+    "delay_to_E": 114
+   },
+   {
+    "phases": [
+     {
+      "fast_share": 0.454625,
+      "residual": 0.03381908166070938,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.27366666666666667,
+      "residual": 0.05115712545676005,
+      "champion_at_end": null
+     },
+     {
+      "fast_share": 0.5606666666666666,
+      "residual": 0.04221165279429251,
+      "champion_at_end": "E"
+     }
+    ],
+    "overall": {
+     "fast_share": 0.43215,
+     "residual": 0.04037949785953951
+    },
+    "events": [
+     [
+      181,
+      null,
+      "A"
+     ],
+     [
+      8474,
+      "A",
+      null
+     ],
+     [
+      8475,
+      null,
+      "B"
+     ],
+     [
+      9148,
+      "B",
+      null
+     ],
+     [
+      9150,
+      null,
+      "B"
+     ],
+     [
+      9159,
+      "B",
+      null
+     ],
+     [
+      9163,
+      null,
+      "B"
+     ],
+     [
+      9227,
+      "B",
+      null
+     ],
+     [
+      9228,
+      null,
+      "B"
+     ],
+     [
+      11420,
+      "B",
+      null
+     ],
+     [
+      11620,
+      null,
+      "B"
+     ],
+     [
+      12561,
+      "B",
+      null
+     ],
+     [
+      12861,
+      null,
+      "B"
+     ],
+     [
+      13689,
+      "B",
+      null
+     ],
+     [
+      14080,
+      null,
+      "B"
+     ],
+     [
+      14194,
+      "B",
+      "E"
+     ],
+     [
+      17350,
+      "E",
+      null
+     ],
+     [
+      17449,
+      null,
+      "B"
+     ],
+     [
+      17451,
+      "B",
+      null
+     ],
+     [
+      17457,
+      null,
+      "E"
+     ]
+    ],
+    "ledger_records": 262,
+    "ledger_valid": true,
+    "delay_to_B_after_degradation": 475,
+    "delay_A_removed": 474,
+    "delay_to_E": 194
+   },
+   {
+    "phases": [
+     {
+      "fast_share": 0.471625,
+      "residual": 0.03604558706599523,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.2075,
+      "residual": 0.030522088353413655,
+      "champion_at_end": "B"
+     },
+     {
+      "fast_share": 0.5381666666666667,
+      "residual": 0.03158872716011149,
+      "champion_at_end": "E"
+     }
+    ],
+    "overall": {
+     "fast_share": 0.41235,
+     "residual": 0.03346671516915242
+    },
+    "events": [
+     [
+      99,
+      null,
+      "A"
+     ],
+     [
+      358,
+      "A",
+      null
+     ],
+     [
+      381,
+      null,
+      "A"
+     ],
+     [
+      775,
+      "A",
+      null
+     ],
+     [
+      776,
+      null,
+      "A"
+     ],
+     [
+      887,
+      "A",
+      null
+     ],
+     [
+      1059,
+      null,
+      "A"
+     ],
+     [
+      4673,
+      "A",
+      null
+     ],
+     [
+      4813,
+      null,
+      "B"
+     ],
+     [
+      5571,
+      "B",
+      "A"
+     ],
+     [
+      8043,
+      "A",
+      null
+     ],
+     [
+      8396,
+      null,
+      "B"
+     ],
+     [
+      8558,
+      "B",
+      null
+     ],
+     [
+      8703,
+      null,
+      "B"
+     ],
+     [
+      9364,
+      "B",
+      null
+     ],
+     [
+      9391,
+      null,
+      "B"
+     ],
+     [
+      9527,
+      "B",
+      null
+     ],
+     [
+      9537,
+      null,
+      "B"
+     ],
+     [
+      9563,
+      "B",
+      null
+     ],
+     [
+      9564,
+      null,
+      "B"
+     ],
+     [
+      9578,
+      "B",
+      null
+     ],
+     [
+      9891,
+      null,
+      "B"
+     ],
+     [
+      12580,
+      "B",
+      null
+     ],
+     [
+      12700,
+      null,
+      "B"
+     ],
+     [
+      12924,
+      "B",
+      null
+     ],
+     [
+      13005,
+      null,
+      "B"
+     ],
+     [
+      14193,
+      "B",
+      null
+     ],
+     [
+      14307,
+      null,
+      "E"
+     ],
+     [
+      14344,
+      "E",
+      null
+     ],
+     [
+      14377,
+      null,
+      "E"
+     ],
+     [
+      17824,
+      "E",
+      null
+     ],
+     [
+      17928,
+      null,
+      "E"
+     ]
+    ],
+    "ledger_records": 223,
+    "ledger_valid": true,
+    "delay_to_B_after_degradation": 396,
+    "delay_A_removed": 43,
+    "delay_to_E": 307
+   },
+   {
+    "phases": [
+     {
+      "fast_share": 0.449,
+      "residual": 0.029788418708240536,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.29383333333333334,
+      "residual": 0.05728871242200794,
+      "champion_at_end": "B"
+     },
+     {
+      "fast_share": 0.4588333333333333,
+      "residual": 0.02361060661096985,
+      "champion_at_end": "E"
+     }
+    ],
+    "overall": {
+     "fast_share": 0.4054,
+     "residual": 0.03367044893931919
+    },
+    "events": [
+     [
+      191,
+      null,
+      "A"
+     ],
+     [
+      4610,
+      "A",
+      null
+     ],
+     [
+      4746,
+      null,
+      "A"
+     ],
+     [
+      7486,
+      "A",
+      null
+     ],
+     [
+      7641,
+      null,
+      "A"
+     ],
+     [
+      8580,
+      "A",
+      null
+     ],
+     [
+      8605,
+      null,
+      "B"
+     ],
+     [
+      10224,
+      "B",
+      null
+     ],
+     [
+      10373,
+      null,
+      "B"
+     ],
+     [
+      10608,
+      "B",
+      null
+     ],
+     [
+      10904,
+      null,
+      "B"
+     ],
+     [
+      11069,
+      "B",
+      null
+     ],
+     [
+      11082,
+      null,
+      "B"
+     ],
+     [
+      11105,
+      "B",
+      null
+     ],
+     [
+      11108,
+      null,
+      "B"
+     ],
+     [
+      11610,
+      "B",
+      null
+     ],
+     [
+      12062,
+      null,
+      "B"
+     ],
+     [
+      14182,
+      "B",
+      null
+     ],
+     [
+      14347,
+      null,
+      "E"
+     ],
+     [
+      14430,
+      "E",
+      null
+     ],
+     [
+      14435,
+      null,
+      "E"
+     ],
+     [
+      16519,
+      "E",
+      null
+     ],
+     [
+      16618,
+      null,
+      "E"
+     ]
+    ],
+    "ledger_records": 214,
+    "ledger_valid": true,
+    "delay_to_B_after_degradation": 605,
+    "delay_A_removed": 580,
+    "delay_to_E": 347
+   },
+   {
+    "phases": [
+     {
+      "fast_share": 0.43975,
+      "residual": 0.028140989198408187,
+      "champion_at_end": "A"
+     },
+     {
+      "fast_share": 0.19433333333333333,
+      "residual": 0.044596912521440824,
+      "champion_at_end": null
+     },
+     {
+      "fast_share": 0.5068333333333334,
+      "residual": 0.019730351857941468,
+      "champion_at_end": "E"
+     }
+    ],
+    "overall": {
+     "fast_share": 0.38625,
+     "residual": 0.02731391585760518
+    },
+    "events": [
+     [
+      139,
+      null,
+      "A"
+     ],
+     [
+      6867,
+      "A",
+      null
+     ],
+     [
+      7009,
+      null,
+      "A"
+     ],
+     [
+      7146,
+      "A",
+      null
+     ],
+     [
+      7153,
+      null,
+      "A"
+     ],
+     [
+      8289,
+      "A",
+      null
+     ],
+     [
+      8550,
+      null,
+      "B"
+     ],
+     [
+      9909,
+      "B",
+      null
+     ],
+     [
+      10071,
+      null,
+      "B"
+     ],
+     [
+      10330,
+      "B",
+      null
+     ],
+     [
+      10331,
+      null,
+      "B"
+     ],
+     [
+      10416,
+      "B",
+      null
+     ],
+     [
+      11102,
+      null,
+      "B"
+     ],
+     [
+      12865,
+      "B",
+      null
+     ],
+     [
+      12882,
+      null,
+      "B"
+     ],
+     [
+      13288,
+      "B",
+      null
+     ],
+     [
+      13602,
+      null,
+      "B"
+     ],
+     [
+      13813,
+      "B",
+      null
+     ],
+     [
+      14018,
+      null,
+      "B"
+     ],
+     [
+      14306,
+      "B",
+      null
+     ],
+     [
+      14339,
+      null,
+      "E"
+     ]
+    ],
+    "ledger_records": 219,
+    "ledger_valid": true,
+    "delay_to_B_after_degradation": 550,
+    "delay_A_removed": 289,
+    "delay_to_E": 339
+   }
+  ]
+ },
+ "summary": {
+  "static": {
+   "phase1_fast": {
+    "mean": 0.38709999999999994,
+    "sd": 0.12204108939205681,
+    "n": 10
+   },
+   "phase1_resid": {
+    "mean": 0.022548303654895442,
+    "sd": 0.016616081892468482,
+    "n": 10
+   },
+   "phase1_champions": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "phase2_fast": {
+    "mean": 0.43805000000000005,
+    "sd": 0.14345045699164263,
+    "n": 10
+   },
+   "phase2_resid": {
+    "mean": 0.11668529911258825,
+    "sd": 0.02332906699167637,
+    "n": 10
+   },
+   "phase2_champions": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "phase3_fast": {
+    "mean": 0.44193333333333334,
+    "sd": 0.14057384773373272,
+    "n": 10
+   },
+   "phase3_resid": {
+    "mean": 0.11964953057473635,
+    "sd": 0.024135857866299713,
+    "n": 10
+   },
+   "phase3_champions": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "overall_fast": {
+    "mean": 0.41883499999999996,
+    "sd": 0.1339658222271636,
+    "n": 10
+   },
+   "overall_resid": {
+    "mean": 0.08278296856997874,
+    "sd": 0.02075998797273546,
+    "n": 10
+   },
+   "delay_A_removed": null,
+   "delay_to_E": null,
+   "ledger_valid_all": true
+  },
+  "adaptive": {
+   "phase1_fast": {
+    "mean": 0.4298875,
+    "sd": 0.03454564236267723,
+    "n": 10
+   },
+   "phase1_resid": {
+    "mean": 0.028296184771056575,
+    "sd": 0.005427121776400596,
+    "n": 10
+   },
+   "phase1_champions": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "phase2_fast": {
+    "mean": 0.24064999999999998,
+    "sd": 0.03096946973319943,
+    "n": 10
+   },
+   "phase2_resid": {
+    "mean": 0.04152002070606075,
+    "sd": 0.00808906114094664,
+    "n": 10
+   },
+   "phase2_champions": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    null,
+    "B",
+    "B",
+    null
+   ],
+   "phase3_fast": {
+    "mean": 0.5127333333333334,
+    "sd": 0.03106482469503624,
+    "n": 10
+   },
+   "phase3_resid": {
+    "mean": 0.027774017488118453,
+    "sd": 0.008034739255417095,
+    "n": 10
+   },
+   "phase3_champions": [
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+   ],
+   "overall_fast": {
+    "mean": 0.39797,
+    "sd": 0.022203087623121242,
+    "n": 10
+   },
+   "overall_resid": {
+    "mean": 0.030671201123238068,
+    "sd": 0.0048428055563077355,
+    "n": 10
+   },
+   "delay_A_removed": {
+    "mean": 350.1,
+    "sd": 261.1610422708563,
+    "n": 10
+   },
+   "delay_to_E": {
+    "mean": 388.3,
+    "sd": 152.53265224206913,
+    "n": 10
+   },
+   "ledger_valid_all": true
+  }
+ }
+}

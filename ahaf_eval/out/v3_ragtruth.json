@@ -1,0 +1,253 @@
+{
+ "train_answers": 1201,
+ "test_answers": 2700,
+ "weights": {
+  "QA": {
+   "number": 0.08279138544487692,
+   "entity": 0.016736329869794116,
+   "overlap": 0.0,
+   "minicheck": 0.0,
+   "structured": 0.0
+  },
+  "Summary": {
+   "number": 0.053294236571527855,
+   "entity": 0.09416392341774431,
+   "overlap": 0.0,
+   "minicheck": 0.19232546306562207,
+   "structured": 0.0
+  },
+  "Data2txt": {
+   "number": 0.2541081940334355,
+   "entity": 0.13059402232942752,
+   "overlap": 0.0,
+   "minicheck": 0.0,
+   "structured": 0.37552712958368184
+  }
+ },
+ "auroc": {
+  "lexical_median": {
+   "all": 0.768,
+   "QA": 0.712,
+   "Summary": 0.637,
+   "Data2txt": 0.673
+  },
+  "minicheck": {
+   "all": 0.743,
+   "QA": 0.638,
+   "Summary": 0.717,
+   "Data2txt": 0.476
+  },
+  "structured": {
+   "all": 0.758,
+   "QA": 0.716,
+   "Summary": 0.635,
+   "Data2txt": 0.784
+  },
+  "fused": {
+   "all": 0.813,
+   "QA": 0.718,
+   "Summary": 0.7,
+   "Data2txt": 0.779
+  }
+ },
+ "reliability_train": {
+  "gpt-3.5-turbo-0613": 0.87,
+  "gpt-4-0613": 0.855,
+  "llama-2-13b-chat": 0.4,
+  "llama-2-70b-chat": 0.567,
+  "llama-2-7b-chat": 0.425,
+  "mistral-7B-instruct": 0.34
+ },
+ "most_reliable_model": "gpt-3.5-turbo-0613",
+ "equal_coverage": {
+  "180": {
+   "six, lowest lexical score (original)": {
+    "released": 261,
+    "hallucinated": 6,
+    "share": 2.3
+   },
+   "six, lowest fused score": {
+    "released": 113,
+    "hallucinated": 6,
+    "share": 5.3
+   },
+   "six, fused + reliability": {
+    "released": 113,
+    "hallucinated": 4,
+    "share": 3.5
+   },
+   "gpt-3.5-turbo-0613 alone, lexical": {
+    "released": 175,
+    "hallucinated": 2,
+    "share": 1.1
+   },
+   "gpt-3.5-turbo-0613 alone, fused": {
+    "released": 180,
+    "hallucinated": 3,
+    "share": 1.7
+   }
+  },
+  "225": {
+   "six, lowest lexical score (original)": {
+    "released": 261,
+    "hallucinated": 6,
+    "share": 2.3
+   },
+   "six, lowest fused score": {
+    "released": 113,
+    "hallucinated": 6,
+    "share": 5.3
+   },
+   "six, fused + reliability": {
+    "released": 113,
+    "hallucinated": 4,
+    "share": 3.5
+   },
+   "gpt-3.5-turbo-0613 alone, lexical": {
+    "released": 221,
+    "hallucinated": 4,
+    "share": 1.8
+   },
+   "gpt-3.5-turbo-0613 alone, fused": {
+    "released": 225,
+    "hallucinated": 5,
+    "share": 2.2
+   }
+  },
+  "261": {
+   "six, lowest lexical score (original)": {
+    "released": 261,
+    "hallucinated": 6,
+    "share": 2.3
+   },
+   "six, lowest fused score": {
+    "released": 261,
+    "hallucinated": 8,
+    "share": 3.1
+   },
+   "six, fused + reliability": {
+    "released": 261,
+    "hallucinated": 6,
+    "share": 2.3
+   },
+   "gpt-3.5-turbo-0613 alone, lexical": {
+    "released": 261,
+    "hallucinated": 7,
+    "share": 2.7
+   },
+   "gpt-3.5-turbo-0613 alone, fused": {
+    "released": 261,
+    "hallucinated": 6,
+    "share": 2.3
+   }
+  },
+  "315": {
+   "six, lowest lexical score (original)": {
+    "released": 315,
+    "hallucinated": 17,
+    "share": 5.4
+   },
+   "six, lowest fused score": {
+    "released": 315,
+    "hallucinated": 13,
+    "share": 4.1
+   },
+   "six, fused + reliability": {
+    "released": 315,
+    "hallucinated": 10,
+    "share": 3.2
+   },
+   "gpt-3.5-turbo-0613 alone, lexical": {
+    "released": 314,
+    "hallucinated": 15,
+    "share": 4.8
+   },
+   "gpt-3.5-turbo-0613 alone, fused": {
+    "released": 315,
+    "hallucinated": 12,
+    "share": 3.8
+   }
+  },
+  "360": {
+   "six, lowest lexical score (original)": {
+    "released": 360,
+    "hallucinated": 31,
+    "share": 8.6
+   },
+   "six, lowest fused score": {
+    "released": 360,
+    "hallucinated": 24,
+    "share": 6.7
+   },
+   "six, fused + reliability": {
+    "released": 360,
+    "hallucinated": 20,
+    "share": 5.6
+   },
+   "gpt-3.5-turbo-0613 alone, lexical": {
+    "released": 360,
+    "hallucinated": 21,
+    "share": 5.8
+   },
+   "gpt-3.5-turbo-0613 alone, fused": {
+    "released": 360,
+    "hallucinated": 22,
+    "share": 6.1
+   }
+  },
+  "405": {
+   "six, lowest lexical score (original)": {
+    "released": 404,
+    "hallucinated": 49,
+    "share": 12.1
+   },
+   "six, lowest fused score": {
+    "released": 405,
+    "hallucinated": 36,
+    "share": 8.9
+   },
+   "six, fused + reliability": {
+    "released": 405,
+    "hallucinated": 32,
+    "share": 7.9
+   },
+   "gpt-3.5-turbo-0613 alone, lexical": {
+    "released": 400,
+    "hallucinated": 31,
+    "share": 7.8
+   },
+   "gpt-3.5-turbo-0613 alone, fused": {
+    "released": 405,
+    "hallucinated": 31,
+    "share": 7.7
+   }
+  },
+  "450": {
+   "six, lowest lexical score (original)": {
+    "released": 450,
+    "hallucinated": 70,
+    "share": 15.6
+   },
+   "six, lowest fused score": {
+    "released": 450,
+    "hallucinated": 50,
+    "share": 11.1
+   },
+   "six, fused + reliability": {
+    "released": 450,
+    "hallucinated": 46,
+    "share": 10.2
+   },
+   "gpt-3.5-turbo-0613 alone, lexical": {
+    "released": 450,
+    "hallucinated": 46,
+    "share": 10.2
+   },
+   "gpt-3.5-turbo-0613 alone, fused": {
+    "released": 450,
+    "hallucinated": 46,
+    "share": 10.2
+   }
+  }
+ }
+}

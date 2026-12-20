@@ -1,0 +1,71 @@
+{
+ "right document handed over": {
+  "evidence_found_pct": null,
+  "no gate": {
+   "hallucinated": 180,
+   "correct": 297,
+   "honest refusal": 122,
+   "false refusal": 1,
+   "nothing": 0,
+   "hallucinated_per_100": 30.0,
+   "correct_per_100_answerable": 99.0,
+   "hallucinated_share_of_released": 37.7
+  },
+  "gate": {
+   "hallucinated": 19,
+   "correct": 261,
+   "honest refusal": 122,
+   "false refusal": 1,
+   "nothing": 197,
+   "hallucinated_per_100": 3.2,
+   "correct_per_100_answerable": 87.0,
+   "hallucinated_share_of_released": 6.8
+  }
+ },
+ "bm25": {
+  "evidence_found_pct": 93.3,
+  "no gate": {
+   "hallucinated": 229,
+   "correct": 289,
+   "honest refusal": 77,
+   "false refusal": 5,
+   "nothing": 0,
+   "hallucinated_per_100": 38.2,
+   "correct_per_100_answerable": 96.3,
+   "hallucinated_share_of_released": 44.2
+  },
+  "gate": {
+   "hallucinated": 16,
+   "correct": 245,
+   "honest refusal": 77,
+   "false refusal": 5,
+   "nothing": 257,
+   "hallucinated_per_100": 2.7,
+   "correct_per_100_answerable": 81.7,
+   "hallucinated_share_of_released": 6.1
+  }
+ },
+ "hybrid+rerank": {
+  "evidence_found_pct": 97.3,
+  "no gate": {
+   "hallucinated": 282,
+   "correct": 288,
+   "honest refusal": 29,
+   "false refusal": 1,
+   "nothing": 0,
+   "hallucinated_per_100": 47.0,
+   "correct_per_100_answerable": 96.0,
+   "hallucinated_share_of_released": 49.5
+  },
+  "gate": {
+   "hallucinated": 29,
+   "correct": 247,
+   "honest refusal": 29,
+   "false refusal": 1,
+   "nothing": 294,
+   "hallucinated_per_100": 4.8,
+   "correct_per_100_answerable": 82.3,
+   "hallucinated_share_of_released": 10.5
+  }
+ }
+}

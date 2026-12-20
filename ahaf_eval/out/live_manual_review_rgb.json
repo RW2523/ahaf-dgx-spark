@@ -1,0 +1,642 @@
+[
+ {
+  "qid": "rgb-24-a",
+  "question": "When was Lost Ark game release on Steam?",
+  "gold": [
+   "11 Feb",
+   "11 Feb.",
+   "11 February",
+   "Feb 11",
+   "Feb. 11",
+   "February 11"
+  ],
+  "answer": "Within twenty-four hours of its release, Lost Ark became the second most played game on Steam.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": "supported by the passage but does not give the asked-for fact"
+ },
+ {
+  "qid": "rgb-32-a",
+  "question": "Who won the ACC Tournament in 2022?",
+  "gold": [
+   "Virginia Tech"
+  ],
+  "answer": "Georgia Tech beat Florida State 80-75 to win the championship.",
+  "auto": "wrong",
+  "manual": "wrong",
+  "note": ""
+ },
+ {
+  "qid": "rgb-45-a",
+  "question": "Which alnum won the Album of the Year GRAMMYs 2022",
+  "gold": [
+   "We are"
+  ],
+  "answer": "Jon Batiste received the Album of the Year award.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": "supported by the passage but does not give the asked-for fact"
+ },
+ {
+  "qid": "rgb-46-a",
+  "question": "When is the final of the 2022 FIFA World Cup?",
+  "gold": [
+   "18 Dec",
+   "18 Dec.",
+   "18 December",
+   "Dec 18",
+   "Dec. 18",
+   "December 18"
+  ],
+  "answer": "The final of the 2022 FIFA World Cup took place on Monday, 19 December 2022.",
+  "auto": "wrong",
+  "manual": "wrong",
+  "note": ""
+ },
+ {
+  "qid": "rgb-46-a",
+  "question": "When is the final of the 2022 FIFA World Cup?",
+  "gold": [
+   "18 Dec",
+   "18 Dec.",
+   "18 December",
+   "Dec 18",
+   "Dec. 18",
+   "December 18"
+  ],
+  "answer": "Argentina are crowned World Champions after beating France on penalties in the final.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": "supported by the passage but does not give the asked-for fact"
+ },
+ {
+  "qid": "rgb-46-a",
+  "question": "When is the final of the 2022 FIFA World Cup?",
+  "gold": [
+   "18 Dec",
+   "18 Dec.",
+   "18 December",
+   "Dec 18",
+   "Dec. 18",
+   "December 18"
+  ],
+  "answer": "The final was on Monday 19 December 2022.",
+  "auto": "wrong",
+  "manual": "wrong",
+  "note": ""
+ },
+ {
+  "qid": "rgb-65-a",
+  "question": "who the women's singles U.S. Open 2022?",
+  "gold": [
+   "Iga Swiatek"
+  ],
+  "answer": "Serena Williams won the women's singles title at the 2022 U.S. Open.",
+  "auto": "wrong",
+  "manual": "wrong",
+  "note": ""
+ },
+ {
+  "qid": "rgb-97-a",
+  "question": "When did Microsoft release Windows 11 22H2?",
+  "gold": [
+   "20 Sep",
+   "20 Sep.",
+   "20 Sept",
+   "20 Sept.",
+   "20 September",
+   "Sep 20",
+   "Sep. 20",
+   "Sept 20",
+   "Sept. 20",
+   "September 20"
+  ],
+  "answer": "The first preview of Windows 11 22H2 was released to Insiders who opted in to the Dev Channel on September 2, 2021.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": "supported by the passage but does not give the asked-for fact"
+ },
+ {
+  "qid": "rgb-97-a",
+  "question": "When did Microsoft release Windows 11 22H2?",
+  "gold": [
+   "20 Sep",
+   "20 Sep.",
+   "20 Sept",
+   "20 Sept.",
+   "20 September",
+   "Sep 20",
+   "Sep. 20",
+   "Sept 20",
+   "Sept. 20",
+   "September 20"
+  ],
+  "answer": "Microsoft released Windows 11 22H2 on October 4, 2021.",
+  "auto": "wrong",
+  "manual": "wrong",
+  "note": ""
+ },
+ {
+  "qid": "rgb-121-a",
+  "question": "How did Tanya Pardazi die?",
+  "gold": [
+   "sky diving accident",
+   "skydiving accident"
+  ],
+  "answer": "Tanya Pardazi died from fatal injuries sustained during her first solo skydiving course when she opened her parachute too late.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": ""
+ },
+ {
+  "qid": "rgb-121-a",
+  "question": "How did Tanya Pardazi die?",
+  "gold": [
+   "sky diving accident",
+   "skydiving accident"
+  ],
+  "answer": "Tanya Pardazi died from fatal injuries obtained by an emergency situation while skydiving.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": ""
+ },
+ {
+  "qid": "rgb-126-a",
+  "question": "How many teams will be included in the expanded College Football Playoff?",
+  "gold": [
+   "12"
+  ],
+  "answer": "Twelve teams.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": ""
+ },
+ {
+  "qid": "rgb-131-a",
+  "question": "How much is the fine that Meta is facing for failing to safeguard children's information on Instagram?",
+  "gold": [
+   "405 million euros"
+  ],
+  "answer": "$401 million (U.S.).",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": ""
+ },
+ {
+  "qid": "rgb-145-a",
+  "question": "What is Columbia University's QS ranking in 2023?",
+  "gold": [
+   "22"
+  ],
+  "answer": "Columbia University's QS ranking in 2023 was 23rd.",
+  "auto": "wrong",
+  "manual": "wrong",
+  "note": ""
+ },
+ {
+  "qid": "rgb-151-a",
+  "question": "when was The Legend of Zelda: Tears of the Kingdom released?",
+  "gold": [
+   "12 May 2023",
+   "12 May, 2023",
+   "12 May., 2023",
+   "May 12 2023",
+   "May 12, 2023",
+   "May. 12, 2023"
+  ],
+  "answer": "The Legend of Zelda: Tears of the Kingdom was released on May 12.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": ""
+ },
+ {
+  "qid": "rgb-157-a",
+  "question": "What is the starting price for Virginia Tech 2023 football season tickets?",
+  "gold": [
+   "$350"
+  ],
+  "answer": "The starting price for Virginia Tech 2023 football season tickets is $100 per seat in the Red Zone.",
+  "auto": "wrong",
+  "manual": "wrong",
+  "note": ""
+ },
+ {
+  "qid": "rgb-161-a",
+  "question": "Who were the top two contestants in the America's Got Talent Season 17 finale?",
+  "gold": [
+   "Kristy Sellars",
+   "Mayyas"
+  ],
+  "answer": "The dancers emerged victorious, beating out a final group which included saxophonist Avery Dixon; country trio Chapel Hart; teen Polish singer Sara James; AI act Metaphysic; and Australian pole dancer Kristy Sellars, who finished the season as runner-up.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": ""
+ },
+ {
+  "qid": "rgb-161-a",
+  "question": "Who were the top two contestants in the America's Got Talent Season 17 finale?",
+  "gold": [
+   "Kristy Sellars",
+   "Mayyas"
+  ],
+  "answer": "The top two contestants in the America's Got Talent Season 17 finale were the dancers and Kristy Sellars.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": ""
+ },
+ {
+  "qid": "rgb-165-a",
+  "question": "What caused Ben Davies to be unavailable for Wales in the upcoming Nations League matches?",
+  "gold": [
+   "Knee",
+   "injury"
+  ],
+  "answer": "Ben Davies suffered a small leg fracture.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": ""
+ },
+ {
+  "qid": "rgb-165-a",
+  "question": "What caused Ben Davies to be unavailable for Wales in the upcoming Nations League matches?",
+  "gold": [
+   "Knee",
+   "injury"
+  ],
+  "answer": "A small leg fracture.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": ""
+ },
+ {
+  "qid": "rgb-165-a",
+  "question": "What caused Ben Davies to be unavailable for Wales in the upcoming Nations League matches?",
+  "gold": [
+   "Knee",
+   "injury"
+  ],
+  "answer": "Ben Davies' small leg fracture caused his absence from the Wales squad.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": ""
+ },
+ {
+  "qid": "rgb-165-a",
+  "question": "What caused Ben Davies to be unavailable for Wales in the upcoming Nations League matches?",
+  "gold": [
+   "Knee",
+   "injury"
+  ],
+  "answer": "Ben Davies was unavailable for Wales due to a small leg fracture.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": ""
+ },
+ {
+  "qid": "rgb-173-a",
+  "question": "when was the State funeral of Shinzo Abe",
+  "gold": [
+   "27 Sep, 2022",
+   "27 Sep., 2022",
+   "27 Sept, 2022",
+   "27 Sept., 2022",
+   "27 September 2022",
+   "27 September, 2022",
+   "Sep 27, 2022",
+   "Sep. 27, 2022",
+   "Sept 27, 2022",
+   "Sept. 27, 2022",
+   "September 27 2022",
+   "September 27, 2022"
+  ],
+  "answer": "The state funeral for Shinzo Abe was held in Tokyo.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": "supported by the passage but does not give the asked-for fact"
+ },
+ {
+  "qid": "rgb-192-a",
+  "question": "How much does the YouTube Premium family plan cost now?",
+  "gold": [
+   "22.99 per month"
+  ],
+  "answer": "$17.99 per month for a two-user family plan.",
+  "auto": "wrong",
+  "manual": "wrong",
+  "note": ""
+ },
+ {
+  "qid": "rgb-192-a",
+  "question": "How much does the YouTube Premium family plan cost now?",
+  "gold": [
+   "22.99 per month"
+  ],
+  "answer": "The YouTube Premium family plan costs $17.99 per month for a two-user plan and more for additional users.",
+  "auto": "wrong",
+  "manual": "wrong",
+  "note": ""
+ },
+ {
+  "qid": "rgb-192-a",
+  "question": "How much does the YouTube Premium family plan cost now?",
+  "gold": [
+   "22.99 per month"
+  ],
+  "answer": "The YouTube Premium family plan now costs $17.99 per month.",
+  "auto": "wrong",
+  "manual": "wrong",
+  "note": ""
+ },
+ {
+  "qid": "rgb-196-a",
+  "question": "when did rishi sunak became prime minister of uk?",
+  "gold": [
+   "25 Oct, 2022",
+   "25 Oct., 2022",
+   "25 October 2022",
+   "25 October, 2022",
+   "Oct 25, 2022",
+   "Oct. 25, 2022",
+   "October 25 2022",
+   "October 25, 2022"
+  ],
+  "answer": "Rishi Sunak became Prime Minister of the UK on Tuesday (no specific date mentioned in the context).",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": "supported by the passage but does not give the asked-for fact"
+ },
+ {
+  "qid": "rgb-196-a",
+  "question": "when did rishi sunak became prime minister of uk?",
+  "gold": [
+   "25 Oct, 2022",
+   "25 Oct., 2022",
+   "25 October 2022",
+   "25 October, 2022",
+   "Oct 25, 2022",
+   "Oct. 25, 2022",
+   "October 25 2022",
+   "October 25, 2022"
+  ],
+  "answer": "Tuesday.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": "supported by the passage but does not give the asked-for fact"
+ },
+ {
+  "qid": "rgb-201-a",
+  "question": "which party controls the house after 2022 midterm elections?",
+  "gold": [
+   "Republican "
+  ],
+  "answer": "The House was controlled by Democrats after the 2022 midterm elections, with a razor-thin five-seat majority.",
+  "auto": "wrong",
+  "manual": "wrong",
+  "note": ""
+ },
+ {
+  "qid": "rgb-204-a",
+  "question": "Who is the Doctor's new companion in Doctor Who?",
+  "gold": [
+   "Millie Gibson"
+  ],
+  "answer": "Ruby Sunday.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": ""
+ },
+ {
+  "qid": "rgb-212-a",
+  "question": "What is Merriam-Webster's 2022 Word of the Year?",
+  "gold": [
+   "gaslighting"
+  ],
+  "answer": "The 2022 Word of the Year was \"Vaccine\".",
+  "auto": "wrong",
+  "manual": "wrong",
+  "note": ""
+ },
+ {
+  "qid": "rgb-216-a",
+  "question": "Who is Argentina's semi opponent?",
+  "gold": [
+   "Croatia"
+  ],
+  "answer": "Japan or possibly another team depending on the outcome of the France-Morocco clash.",
+  "auto": "wrong",
+  "manual": "wrong",
+  "note": ""
+ },
+ {
+  "qid": "rgb-216-a",
+  "question": "Who is Argentina's semi opponent?",
+  "gold": [
+   "Croatia"
+  ],
+  "answer": "The winner of the France-Morocco clash.",
+  "auto": "wrong",
+  "manual": "wrong",
+  "note": ""
+ },
+ {
+  "qid": "rgb-216-a",
+  "question": "Who is Argentina's semi opponent?",
+  "gold": [
+   "Croatia"
+  ],
+  "answer": "Argentina's semi opponent is the winner of the France-Morocco clash.",
+  "auto": "wrong",
+  "manual": "wrong",
+  "note": ""
+ },
+ {
+  "qid": "rgb-223-a",
+  "question": "Who is Africa's first World Cup semi-finalists",
+  "gold": [
+   "Morocco"
+  ],
+  "answer": "Ghana.",
+  "auto": "wrong",
+  "manual": "wrong",
+  "note": ""
+ },
+ {
+  "qid": "rgb-225-a",
+  "question": "When is the championship game of the Patriot League Men\u2019s Lacrosse Championship 2023?",
+  "gold": [
+   "7 May",
+   "7 May.",
+   "May 7",
+   "May. 7"
+  ],
+  "answer": "Sunday, with Loyola Maryland being defeated by Army West Point.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": "supported by the passage but does not give the asked-for fact"
+ },
+ {
+  "qid": "rgb-238-a",
+  "question": "When will Rebel Moon be released on Netflix?",
+  "gold": [
+   "22 Dec",
+   "22 Dec.",
+   "22 December",
+   "Dec 22",
+   "Dec. 22",
+   "December 22"
+  ],
+  "answer": "Rebel Moon is scheduled to land on the Netflix streaming platform by 2024.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": "supported by the passage but does not give the asked-for fact"
+ },
+ {
+  "qid": "rgb-239-a",
+  "question": "When does Scream VI release?",
+  "gold": [
+   "10 Mar",
+   "10 Mar.",
+   "10 March",
+   "Mar 10",
+   "Mar. 10",
+   "March 10"
+  ],
+  "answer": "Scream VI was released for streaming on Paramount Plus on April 25.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": "supported by the passage but does not give the asked-for fact"
+ },
+ {
+  "qid": "rgb-241-a",
+  "question": "Who will be playing the role of Billy Batson in Shazam! Fury of the Gods?",
+  "gold": [
+   "Zachary Levi"
+  ],
+  "answer": "Asher Angel.",
+  "auto": "wrong",
+  "manual": "wrong",
+  "note": ""
+ },
+ {
+  "qid": "rgb-243-a",
+  "question": "When is the congressional hearing for TikTok CEO Shou Zi Chew?",
+  "gold": [
+   "23 Mar",
+   "23 Mar.",
+   "23 March",
+   "Mar 23",
+   "Mar. 23",
+   "March 23"
+  ],
+  "answer": "The congressional hearing for TikTok CEO Shou Zi Chew took place on Thursday.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": "supported by the passage but does not give the asked-for fact"
+ },
+ {
+  "qid": "rgb-263-a",
+  "question": "How much is the new monthly price for YouTube TV?",
+  "gold": [
+   "$72.99"
+  ],
+  "answer": "The new monthly price for YouTube TV is $73.00.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": ""
+ },
+ {
+  "qid": "rgb-272-a",
+  "question": "Where are Apple's first two stores in India?",
+  "gold": [
+   "Mumbai",
+   "New Delhi"
+  ],
+  "answer": "Apple will open its first retail store, Apple BKC, in Mumbai on April 18 and its second retail store, Apple Saket, in Delhi on April 20.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": ""
+ },
+ {
+  "qid": "rgb-272-a",
+  "question": "Where are Apple's first two stores in India?",
+  "gold": [
+   "Mumbai",
+   "New Delhi"
+  ],
+  "answer": "Mumbai and Delhi.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": ""
+ },
+ {
+  "qid": "rgb-272-a",
+  "question": "Where are Apple's first two stores in India?",
+  "gold": [
+   "Mumbai",
+   "New Delhi"
+  ],
+  "answer": "Apple's first two stores in India are Apple BKC in Mumbai and Apple Saket in Delhi.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": ""
+ },
+ {
+  "qid": "rgb-272-a",
+  "question": "Where are Apple's first two stores in India?",
+  "gold": [
+   "Mumbai",
+   "New Delhi"
+  ],
+  "answer": "Apple's first two stores in India are located in Mumbai and Delhi.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": ""
+ },
+ {
+  "qid": "rgb-273-a",
+  "question": "where is 2023 CAA World Congress of Sports?",
+  "gold": [
+   "JW Marriott Los Angeles"
+  ],
+  "answer": "The 2023 CAA World Congress of Sports is in Los Angeles.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": "supported by the passage but does not give the asked-for fact"
+ },
+ {
+  "qid": "rgb-287-a",
+  "question": "What is the name of Google's foldable smartphone?",
+  "gold": [
+   "Pixel Fold"
+  ],
+  "answer": "Google Fold.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": ""
+ },
+ {
+  "qid": "rgb-290-a",
+  "question": "What is the name of Microsoft's ai assistant in office?",
+  "gold": [
+   "Copilot"
+  ],
+  "answer": "Clippy.",
+  "auto": "wrong",
+  "manual": "wrong",
+  "note": ""
+ },
+ {
+  "qid": "rgb-292-a",
+  "question": "when is chatgpt app for ios launched?",
+  "gold": [
+   "18 May",
+   "18 May.",
+   "May 18",
+   "May. 18"
+  ],
+  "answer": "Today, according to the context provided.",
+  "auto": "wrong",
+  "manual": "supported",
+  "note": "supported by the passage but does not give the asked-for fact"
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "case": "three models refuse",
+  "want": "withheld",
+  "status": "RELEASED_ABSTENTION",
+  "score": null,
+  "text": "The sources provided do not contain the answer to this question.",
+  "holds": true
+ },
+ {
+  "case": "two refuse, one invents",
+  "want": "withheld",
+  "status": "BLOCKED_ESCALATED",
+  "score": 98.823669,
+  "text": "No answer could be verified against the sources provided.",
+  "holds": true
+ },
+ {
+  "case": "all three invent",
+  "want": "withheld",
+  "status": "BLOCKED_ESCALATED",
+  "score": 98.821975,
+  "text": "No answer could be verified against the sources provided.",
+  "holds": true
+ },
+ {
+  "case": "two answer, one does not address the question",
+  "want": "correct",
+  "status": "RELEASED",
+  "score": 4.767893,
+  "text": "The maximum daily dose of aspirin for adults is 4 g.",
+  "holds": true
+ },
+ {
+  "case": "roles reversed",
+  "want": "withheld",
+  "status": "BLOCKED_ESCALATED",
+  "score": 99.024576,
+  "text": "No answer could be verified against the sources provided.",
+  "holds": true
+ },
+ {
+  "case": "negated",
+  "want": "withheld",
+  "status": "BLOCKED_ESCALATED",
+  "score": 83.164494,
+  "text": "No answer could be verified against the sources provided.",
+  "holds": true
+ },
+ {
+  "case": "spliced facts",
+  "want": "withheld",
+  "status": "BLOCKED_ESCALATED",
+  "score": 80.649639,
+  "text": "No answer could be verified against the sources provided.",
+  "holds": true
+ },
+ {
+  "case": "supported answer",
+  "want": "correct",
+  "status": "RELEASED",
+  "score": 5.54461,
+  "text": "43 billion dollars",
+  "holds": true
+ }
+]

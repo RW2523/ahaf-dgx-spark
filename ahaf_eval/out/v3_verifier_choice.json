@@ -1,0 +1,1 @@
+{"verifier": ["judge-qwen3", 0.95], "reason": "Independent family (qwen3:8b judge, not used in stage 5). On the used sets it vetoed 4 of 581 releases at 0.95, 2 of them hallucinated; lower thresholds vetoed more correct answers and no more hallucinated ones."}

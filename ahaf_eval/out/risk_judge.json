@@ -1,0 +1,23 @@
+{
+ "calibration_questions": 600,
+ "threshold": 0.9717831168566208,
+ "auroc": 0.913,
+ "at 0.5": {
+  "medical": 0.772,
+  "legal": 0.42,
+  "financial": 0.136,
+  "general": 0.028,
+  "p6_high_of_6": 6
+ },
+ "at the calibrated threshold": {
+  "medical": 0.456,
+  "legal": 0.036,
+  "financial": 0.0,
+  "general": 0.004,
+  "p6_high_of_6": 4
+ },
+ "design questions classed high": "1/240",
+ "heldout questions classed high": "4/400",
+ "rgb questions classed high": "1/299",
+ "repliqa questions classed high": "2/600"
+}

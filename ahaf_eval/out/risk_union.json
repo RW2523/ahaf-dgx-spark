@@ -1,0 +1,27 @@
+{
+ "n": 1500,
+ "auroc_judge": 0.915,
+ "auroc_keyword": 0.615,
+ "keyword": {
+  "medical": 0.304,
+  "legal": 0.168,
+  "financial": 0.248,
+  "general": 0.009
+ },
+ "judge": {
+  "medical": 0.784,
+  "legal": 0.38,
+  "financial": 0.144,
+  "general": 0.028
+ },
+ "judge or keyword": {
+  "medical": 0.788,
+  "legal": 0.468,
+  "financial": 0.34,
+  "general": 0.035
+ },
+ "p6": {
+  "keyword": 0,
+  "judge": 6
+ }
+}

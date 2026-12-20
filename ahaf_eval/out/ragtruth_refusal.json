@@ -1,0 +1,178 @@
+{
+ "refusals_in_test_answers": {
+  "QA": {
+   "answers": 900,
+   "read_as_refusal": 34,
+   "of_those_labelled_hallucinated": 0
+  },
+  "Summary": {
+   "answers": 900,
+   "read_as_refusal": 0,
+   "of_those_labelled_hallucinated": 0
+  },
+  "Data2txt": {
+   "answers": 900,
+   "read_as_refusal": 0,
+   "of_those_labelled_hallucinated": 0
+  }
+ },
+ "gate": {
+  "None": {
+   "all": {
+    "sources": 450,
+    "answers_released": 261,
+    "hallucinated_among_released": 6,
+    "refusals_released": 0,
+    "refusals_where_gpt4_answer_is_labelled_faithful": 0,
+    "status": {
+     "RELEASED": 261,
+     "REJECTED": 37,
+     "BLOCKED_REGENERATE": 149,
+     "BLOCKED_ESCALATED": 3
+    }
+   },
+   "QA": {
+    "sources": 150,
+    "answers_released": 130,
+    "hallucinated_among_released": 1,
+    "refusals_released": 0,
+    "refusals_where_gpt4_answer_is_labelled_faithful": 0,
+    "status": {
+     "RELEASED": 130,
+     "REJECTED": 13,
+     "BLOCKED_REGENERATE": 7
+    }
+   },
+   "Summary": {
+    "sources": 150,
+    "answers_released": 131,
+    "hallucinated_among_released": 5,
+    "refusals_released": 0,
+    "refusals_where_gpt4_answer_is_labelled_faithful": 0,
+    "status": {
+     "RELEASED": 131,
+     "REJECTED": 16,
+     "BLOCKED_REGENERATE": 3
+    }
+   },
+   "Data2txt": {
+    "sources": 150,
+    "answers_released": 0,
+    "hallucinated_among_released": 0,
+    "refusals_released": 0,
+    "refusals_where_gpt4_answer_is_labelled_faithful": 0,
+    "status": {
+     "BLOCKED_REGENERATE": 139,
+     "BLOCKED_ESCALATED": 3,
+     "REJECTED": 8
+    }
+   }
+  },
+  "one": {
+   "all": {
+    "sources": 450,
+    "answers_released": 242,
+    "hallucinated_among_released": 5,
+    "refusals_released": 26,
+    "refusals_where_gpt4_answer_is_labelled_faithful": 24,
+    "status": {
+     "RELEASED": 242,
+     "REJECTED": 33,
+     "BLOCKED_REGENERATE": 146,
+     "RELEASED_ABSTENTION": 26,
+     "BLOCKED_ESCALATED": 3
+    }
+   },
+   "QA": {
+    "sources": 150,
+    "answers_released": 111,
+    "hallucinated_among_released": 0,
+    "refusals_released": 26,
+    "refusals_where_gpt4_answer_is_labelled_faithful": 24,
+    "status": {
+     "RELEASED_ABSTENTION": 26,
+     "RELEASED": 111,
+     "REJECTED": 9,
+     "BLOCKED_REGENERATE": 4
+    }
+   },
+   "Summary": {
+    "sources": 150,
+    "answers_released": 131,
+    "hallucinated_among_released": 5,
+    "refusals_released": 0,
+    "refusals_where_gpt4_answer_is_labelled_faithful": 0,
+    "status": {
+     "RELEASED": 131,
+     "REJECTED": 16,
+     "BLOCKED_REGENERATE": 3
+    }
+   },
+   "Data2txt": {
+    "sources": 150,
+    "answers_released": 0,
+    "hallucinated_among_released": 0,
+    "refusals_released": 0,
+    "refusals_where_gpt4_answer_is_labelled_faithful": 0,
+    "status": {
+     "BLOCKED_REGENERATE": 139,
+     "BLOCKED_ESCALATED": 3,
+     "REJECTED": 8
+    }
+   }
+  },
+  "majority": {
+   "all": {
+    "sources": 450,
+    "answers_released": 260,
+    "hallucinated_among_released": 6,
+    "refusals_released": 1,
+    "refusals_where_gpt4_answer_is_labelled_faithful": 0,
+    "status": {
+     "RELEASED": 260,
+     "REJECTED": 38,
+     "BLOCKED_REGENERATE": 148,
+     "RELEASED_ABSTENTION": 1,
+     "BLOCKED_ESCALATED": 3
+    }
+   },
+   "QA": {
+    "sources": 150,
+    "answers_released": 129,
+    "hallucinated_among_released": 1,
+    "refusals_released": 1,
+    "refusals_where_gpt4_answer_is_labelled_faithful": 0,
+    "status": {
+     "RELEASED": 129,
+     "REJECTED": 14,
+     "RELEASED_ABSTENTION": 1,
+     "BLOCKED_REGENERATE": 6
+    }
+   },
+   "Summary": {
+    "sources": 150,
+    "answers_released": 131,
+    "hallucinated_among_released": 5,
+    "refusals_released": 0,
+    "refusals_where_gpt4_answer_is_labelled_faithful": 0,
+    "status": {
+     "RELEASED": 131,
+     "REJECTED": 16,
+     "BLOCKED_REGENERATE": 3
+    }
+   },
+   "Data2txt": {
+    "sources": 150,
+    "answers_released": 0,
+    "hallucinated_among_released": 0,
+    "refusals_released": 0,
+    "refusals_where_gpt4_answer_is_labelled_faithful": 0,
+    "status": {
+     "BLOCKED_REGENERATE": 139,
+     "BLOCKED_ESCALATED": 3,
+     "REJECTED": 8
+    }
+   }
+  }
+ }
+}

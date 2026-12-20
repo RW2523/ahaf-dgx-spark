@@ -1,0 +1,960 @@
+{"qid": "5728661e2ca10214002da2e8", "model": "llama3.2:latest", "answer": "Shi Tianze was Han Chinese.", "latency_s": 2.631}
+{"qid": "5ad401de604f3c001a3ffd30", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.227}
+{"qid": "5725b5a689a1e219009abd28", "model": "llama3.2:latest", "answer": "They sought to disassociate themselves from US foreign policy in the Middle East to avoid being targeted by a boycott.", "latency_s": 0.442}
+{"qid": "5a7504cb97ca42001a521dc5", "model": "llama3.2:latest", "answer": "Arab oil producers linked any future policy changes to peace between the belligerents.", "latency_s": 0.32}
+{"qid": "5737804dc3c5551400e51f0f", "model": "llama3.2:latest", "answer": "All of the universal forces are based on four fundamental interactions.", "latency_s": 0.317}
+{"qid": "5ad27941d7d075001a4295a8", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.229}
+{"qid": "56de3cd0cffd8e1900b4b6bf", "model": "llama3.2:latest", "answer": "The Normans' arrival in Scotland.", "latency_s": 0.259}
+{"qid": "5ad3f8d2604f3c001a3ffa8d", "model": "llama3.2:latest", "answer": "King David I of Scotland married Sybilla of Normandy.", "latency_s": 0.262}
+{"qid": "573755afc3c5551400e51eb5", "model": "llama3.2:latest", "answer": "The magnitude of the external force divided by the mass of the system.", "latency_s": 0.34}
+{"qid": "5ad266f6d7d075001a4291fe", "model": "llama3.2:latest", "answer": "internal forces that are unbalanced.", "latency_s": 0.229}
+{"qid": "56e190bce3433e1400422fcc", "model": "llama3.2:latest", "answer": "Yes.", "latency_s": 0.169}
+{"qid": "5ad53b9d5b96ef001a10abca", "model": "llama3.2:latest", "answer": "A decision problem can be viewed as a formal language.", "latency_s": 0.233}
+{"qid": "572864542ca10214002da2e0", "model": "llama3.2:latest", "answer": "The Big Ten Conference.", "latency_s": 0.223}
+{"qid": "5acf9dfb77cf76001a685558", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.219}
+{"qid": "571095a8a58dae1900cd6a78", "model": "llama3.2:latest", "answer": "France Antarctique.", "latency_s": 0.184}
+{"qid": "5ad25963d7d075001a428e0c", "model": "llama3.2:latest", "answer": "Around 500 people arrived at the Guanabara Bay.", "latency_s": 0.28}
+{"qid": "5726da89dd62a815002e92b4", "model": "llama3.2:latest", "answer": "The GPhC regulates the practice of pharmacists and pharmacy technicians.", "latency_s": 0.369}
+{"qid": "5a6cb7ce4eec6b001a80a63a", "model": "llama3.2:latest", "answer": "The GPhC also regulates the practice of pharmacy technicians.", "latency_s": 0.269}
+{"qid": "57286ead2ca10214002da348", "model": "llama3.2:latest", "answer": "Zhenjin died before Kublai in 1285.", "latency_s": 0.3}
+{"qid": "5ad404d4604f3c001a3ffde9", "model": "llama3.2:latest", "answer": "Zhenjin had a third son who succeeded him after Kublai's death in 1285.", "latency_s": 0.403}
+{"qid": "57332a734776f41900660726", "model": "llama3.2:latest", "answer": "Warsaw remained the capital of the Polish\u2013Lithuanian Commonwealth until 1796, which is approximately 80 years.", "latency_s": 0.458}
+{"qid": "5ad4ca605b96ef001a10a0ce", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.202}
+{"qid": "57302efe04bcaa1900d772f5", "model": "llama3.2:latest", "answer": "HT avoids engaging in armed jihad.", "latency_s": 0.232}
+{"qid": "5acfef9577cf76001a6865a0", "model": "llama3.2:latest", "answer": "HT prefers to engage in armed jihad.", "latency_s": 0.221}
+{"qid": "5727e8424b864d1900163fc3", "model": "llama3.2:latest", "answer": "They grew up in \"substantial privilege\".", "latency_s": 0.229}
+{"qid": "5ad2434fd7d075001a4289d6", "model": "llama3.2:latest", "answer": "More than 200 Americans.", "latency_s": 0.195}
+{"qid": "56e1c720e3433e140042316d", "model": "llama3.2:latest", "answer": "A proper hierarchy on the classes defined by constraining the respective resources.", "latency_s": 0.358}
+{"qid": "5ad561c85b96ef001a10ad3f", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.231}
+{"qid": "56e1a0dccd28a01900c67a2f", "model": "llama3.2:latest", "answer": "This expression set is called the set of triples (a, b, c) such that the relation a \u00d7 b = c holds.", "latency_s": 0.444}
+{"qid": "5ad53f815b96ef001a10abe5", "model": "llama3.2:latest", "answer": "The expression set is called a relation.", "latency_s": 0.245}
+{"qid": "57114f0050c2381900b54a68", "model": "llama3.2:latest", "answer": "Factories, railway locomotives, ships, steamboats, and road vehicles.", "latency_s": 0.379}
+{"qid": "5ad3c1ad604f3c001a3fef90", "model": "llama3.2:latest", "answer": "Factories.", "latency_s": 7.242}
+{"qid": "57294baaaf94a219006aa26b", "model": "llama3.2:latest", "answer": "Michael Oppenheimer was a coordinating lead author of the Fifth Assessment Report.", "latency_s": 0.857}
+{"qid": "5a3e4c01378766001a00255c", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.507}
+{"qid": "57264586f1498d1400e8dac7", "model": "llama3.2:latest", "answer": "Strictly speaking, Datanet 1 only referred to users via leased lines and the public PAD service Telepad.", "latency_s": 1.177}
+{"qid": "5a552252134fea001a0e1962", "model": "llama3.2:latest", "answer": "The use of the name \"Datanet 1\" across different services, including leased lines, Telepad PAD service, and Videotex services.", "latency_s": 1.469}
+{"qid": "57286d4f2ca10214002da32a", "model": "llama3.2:latest", "answer": "The Yangzi River basin.", "latency_s": 0.439}
+{"qid": "5ad40432604f3c001a3ffdbc", "model": "llama3.2:latest", "answer": "Kublai besieged Xiangyang between 1268 and 1273.", "latency_s": 0.89}
+{"qid": "5727fd123acd2414000df188", "model": "llama3.2:latest", "answer": "The wage gap provides an advantage to males.", "latency_s": 0.557}
+{"qid": "5ad258f3d7d075001a428de6", "model": "llama3.2:latest", "answer": "I cannot answer this from the context, as the question mentions \"the United Nations\" which is not present in the given context.", "latency_s": 1.307}
+{"qid": "57105da9a58dae1900cd69a0", "model": "llama3.2:latest", "answer": "The Wars of Religion were fought intermittently from 1562 to 1598.", "latency_s": 0.872}
+{"qid": "5ad23fded7d075001a4288ff", "model": "llama3.2:latest", "answer": "The exact number is not specified, but it's mentioned that their numbers peaked near two million by 1562.", "latency_s": 1.109}
+{"qid": "5728dddc2ca10214002da9d2", "model": "llama3.2:latest", "answer": "Non-public lawbreaking must be publicly announced in order to constitute civil disobedience.", "latency_s": 0.903}
+{"qid": "5a665549846392001a1e1ad9", "model": "llama3.2:latest", "answer": "The dilemma faced by German citizens when Hitler's secret police demanded to know if they were hiding a Jew in their house, where they had to misrepresent the truth to avoid persecution.", "latency_s": 1.66}
+{"qid": "57264c42dd62a815002e80c6", "model": "llama3.2:latest", "answer": "Yersinia pestis, also known as the plague bacterium.", "latency_s": 0.334}
+{"qid": "5a2ec77ba83784001a7d2467", "model": "llama3.2:latest", "answer": "Alexandre Yersin, a French-Swiss bacteriologist, named the pathogen after himself.", "latency_s": 1.365}
+{"qid": "5729f9953f37b31900478620", "model": "llama3.2:latest", "answer": "Both adaptive and innate immune responses.", "latency_s": 0.496}
+{"qid": "5ad4e61e5b96ef001a10a5af", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.304}
+{"qid": "571136b8a58dae1900cd6d22", "model": "llama3.2:latest", "answer": "Corliss valve gears.", "latency_s": 0.519}
+{"qid": "5ad3f35c604f3c001a3ff8f6", "model": "llama3.2:latest", "answer": "The Corliss motion.", "latency_s": 0.446}
+{"qid": "573750f61c4567190057446a", "model": "llama3.2:latest", "answer": "A coherent theory of quantum gravity.", "latency_s": 0.523}
+{"qid": "5ad26382d7d075001a42911a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.455}
+{"qid": "573312fcd058e614000b56e6", "model": "llama3.2:latest", "answer": "The Economist Intelligence Unit ranked Warsaw as the 32nd most liveable city in the world.", "latency_s": 1.042}
+{"qid": "5ad4bcc45b96ef001a109e9f", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.472}
+{"qid": "570603c475f01819005e7886", "model": "llama3.2:latest", "answer": "The Bay Area.", "latency_s": 0.37}
+{"qid": "5ad0421177cf76001a686f16", "model": "llama3.2:latest", "answer": "I cannot verify what economy started growing in the Greater Bay Region.", "latency_s": 0.743}
+{"qid": "5727ee372ca10214002d99ee", "model": "llama3.2:latest", "answer": "Food and shelter are considered \"push\" motivations, which are driven by survival needs rather than achievement-oriented goals.", "latency_s": 1.125}
+{"qid": "5ad2472bd7d075001a428b25", "model": "llama3.2:latest", "answer": "Achievement and outside determination are considered \"pull\" motivations.", "latency_s": 0.643}
+{"qid": "5727d4922ca10214002d977c", "model": "llama3.2:latest", "answer": "The academic year at Harvard begins in early September and ends in mid-May.", "latency_s": 0.867}
+{"qid": "5a822dc931013a001a335295", "model": "llama3.2:latest", "answer": "A basic program requires a senior thesis and/or advanced coursework.", "latency_s": 0.647}
+{"qid": "5733266d4776f41900660714", "model": "llama3.2:latest", "answer": "Religious freedom in the Polish-Lithuanian Commonwealth.", "latency_s": 0.753}
+{"qid": "5ad4c99d5b96ef001a10a0a3", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.555}
+{"qid": "5726a14c708984140094cc52", "model": "llama3.2:latest", "answer": "The concept of legal certainty predates European Union law, specifically international law and public law.", "latency_s": 0.938}
+{"qid": "5ad146c0645df0001a2d1504", "model": "llama3.2:latest", "answer": "The concept of legal certainty is recognized as a general principle of European Union law, but the question does not provide information on what is NOT recognized.", "latency_s": 1.348}
+{"qid": "570d32e4fed7b91900d45d04", "model": "llama3.2:latest", "answer": "The Roman Catholic Church runs parish schools in Victoria.", "latency_s": 0.605}
+{"qid": "5a638a2468151a001a92234d", "model": "llama3.2:latest", "answer": "The context does not mention a specific church running public schools in Victoria. It only mentions that some private fee-paying schools, including parish schools run by the Roman Catholic Church and independent schools affiliated with Protestant churches, exist in Victoria.", "latency_s": 1.992}
+{"qid": "57280fd3ff5b5019007d9c29", "model": "llama3.2:latest", "answer": "Fort Caroline was renamed San Mateo after the Spanish attack.", "latency_s": 0.742}
+{"qid": "5a1c6d30b4fb5d0018714623", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.508}
+{"qid": "572f7588947a6a140053c987", "model": "llama3.2:latest", "answer": "The Emmerich Rhine Bridge is the longest suspension bridge in Germany.", "latency_s": 0.845}
+{"qid": "5ad28253d7d075001a429833", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.481}
+{"qid": "57113be3a58dae1900cd6d2b", "model": "llama3.2:latest", "answer": "As of 1883.", "latency_s": 0.471}
+{"qid": "5ad3bf63604f3c001a3fef5e", "model": "llama3.2:latest", "answer": "As of 1883.", "latency_s": 0.423}
+{"qid": "5726ea985951b619008f8265", "model": "llama3.2:latest", "answer": "Some community pharmacies employ consultant pharmacists.", "latency_s": 0.541}
+{"qid": "5a6ce6164eec6b001a80a69b", "model": "llama3.2:latest", "answer": "A minority of consultant pharmacists tend to work in non-institutional settings, primarily with patients who are taking numerous medications but continue to live outside of institutional settings.", "latency_s": 1.508}
+{"qid": "57264fe65951b619008f6fa1", "model": "llama3.2:latest", "answer": "The results of the Haensch study have since been confirmed and amended.", "latency_s": 0.786}
+{"qid": "5a2ecbe9a83784001a7d2497", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.478}
+{"qid": "5733647e4776f419006609b0", "model": "llama3.2:latest", "answer": "The Warsaw Citadel.", "latency_s": 0.396}
+{"qid": "5ad4da795b96ef001a10a3e8", "model": "llama3.2:latest", "answer": "The statue of Little Insurgent commemorates the children who served as messengers and frontline troops during the Warsaw Uprising.", "latency_s": 1.129}
+{"qid": "57274a8ff1498d1400e8f5be", "model": "llama3.2:latest", "answer": "Most Ersatzschulen have very low tuition fees compared to most other Western European countries.", "latency_s": 1.008}
+{"qid": "5a67978ef038b7001ab0c308", "model": "llama3.2:latest", "answer": "The same type of diploma as public schools.", "latency_s": 0.552}
+{"qid": "57332f81d058e614000b5778", "model": "llama3.2:latest", "answer": "Typical buildings of an Eastern Bloc city.", "latency_s": 0.534}
+{"qid": "5ad4cd6e5b96ef001a10a126", "model": "llama3.2:latest", "answer": "Typical of an Eastern Bloc city.", "latency_s": 0.526}
+{"qid": "572659ea5951b619008f7053", "model": "llama3.2:latest", "answer": "The combs are spaced evenly around the body.", "latency_s": 0.643}
+{"qid": "5a838553e60761001a2eb75a", "model": "llama3.2:latest", "answer": "The statocysts beat in a metachronal rhythm.", "latency_s": 0.73}
+{"qid": "572759665951b619008f8886", "model": "llama3.2:latest", "answer": "Pierce v. Society of Sisters, 268 U.S. 510 (1925).", "latency_s": 0.969}
+{"qid": "5a67e29d8476ee001a58a757", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.482}
+{"qid": "5729f3831d0469140077967c", "model": "llama3.2:latest", "answer": "The black caiman is another large predator found in the Amazon rainforest.", "latency_s": 0.851}
+{"qid": "5a0c7fb2f5590b0018dab445", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.467}
+{"qid": "57293f353f37b3190047819c", "model": "llama3.2:latest", "answer": "Lindzen stated that the SPM understates the uncertainty associated with climate models.", "latency_s": 0.891}
+{"qid": "5a3e3752378766001a0024f6", "model": "llama3.2:latest", "answer": "Richard Lindzen is an IPCC author who made criticisms of the TAR.", "latency_s": 0.753}
+{"qid": "57113639a58dae1900cd6d1a", "model": "llama3.2:latest", "answer": "The Yarrow-Schlick-Tweedy balancing 'system' was used in the late 19th century.", "latency_s": 1.176}
+{"qid": "5ad41b12604f3c001a4004ff", "model": "llama3.2:latest", "answer": "The Olympic class is an example.", "latency_s": 0.434}
+{"qid": "5725d52f89a1e219009abf79", "model": "llama3.2:latest", "answer": "A fee per unit of connection time.", "latency_s": 0.531}
+{"qid": "5a60556eeae51e001ab14d15", "model": "llama3.2:latest", "answer": "The context does not provide information on whether the sizes of packets are variable.", "latency_s": 0.798}
+{"qid": "5725d183271a42140099d23d", "model": "llama3.2:latest", "answer": "In 1940, 2.7% of the population in Fresno was Asian.", "latency_s": 0.945}
+{"qid": "5a7b064b21c2de001afe9ce5", "model": "llama3.2:latest", "answer": "The Fresno Fairgrounds were located in North Fresno.", "latency_s": 0.568}
+{"qid": "57275411dd62a815002e9b32", "model": "llama3.2:latest", "answer": "The owner selects and hires the best ideas and appropriate contractors.", "latency_s": 0.704}
+{"qid": "5a25eed2c93d92001a400348", "model": "llama3.2:latest", "answer": "The owner produces a list of requirements for a project.", "latency_s": 0.616}
+{"qid": "56de3f784396321400ee26fb", "model": "llama3.2:latest", "answer": "Berengaria.", "latency_s": 0.387}
+{"qid": "5ad40280604f3c001a3ffd59", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.523}
+{"qid": "57113f83b654c5140001fc29", "model": "llama3.2:latest", "answer": "Compound engines.", "latency_s": 0.338}
+{"qid": "5ad3cc47604f3c001a3ff146", "model": "llama3.2:latest", "answer": "Coal.", "latency_s": 0.269}
+{"qid": "57267b3c5951b619008f7423", "model": "llama3.2:latest", "answer": "Petrologists can use fluid inclusion data and perform high temperature and pressure physical experiments.", "latency_s": 0.899}
+{"qid": "5a580d05770dc0001aeeff97", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.53}
+{"qid": "572949306aef051400154c68", "model": "llama3.2:latest", "answer": "Rises in sea levels.", "latency_s": 0.433}
+{"qid": "5a3e4a34378766001a002552", "model": "llama3.2:latest", "answer": "The study on projected rises in sea levels.", "latency_s": 0.575}
+{"qid": "5727d0f73acd2414000ded13", "model": "llama3.2:latest", "answer": "The divestment from South Africa movement occurred in the late 1980s.", "latency_s": 0.924}
+{"qid": "5a8225de31013a001a335264", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.559}
+{"qid": "57376c50c3c5551400e51ecf", "model": "llama3.2:latest", "answer": "The original force.", "latency_s": 0.438}
+{"qid": "5ad269a7d7d075001a4292e0", "model": "llama3.2:latest", "answer": "Forces can also be resolved into independent components at right angles to each other.", "latency_s": 0.821}
+{"qid": "57378c9b1c456719005744a9", "model": "llama3.2:latest", "answer": "A unified electromagnetic force that is the sum of an electrostatic force due to the electric field and a magnetic force due to the magnetic field.", "latency_s": 1.287}
+{"qid": "5ad280d4d7d075001a4297d7", "model": "llama3.2:latest", "answer": "The connection between energy and magnetism.", "latency_s": 0.475}
+{"qid": "5733d4c8d058e614000b6353", "model": "llama3.2:latest", "answer": "The Seven Years' War covers a period of seven years, specifically from 1756 to 1763.", "latency_s": 1.092}
+{"qid": "5ad3a2e3604f3c001a3fea3b", "model": "llama3.2:latest", "answer": "The period of fighting on mainland North America.", "latency_s": 0.571}
+{"qid": "572ffbaa947a6a140053cee7", "model": "llama3.2:latest", "answer": "Dangerous enemies.", "latency_s": 0.39}
+{"qid": "5acfe78477cf76001a6863ea", "model": "llama3.2:latest", "answer": "They also had experience, ideology, and weapons.", "latency_s": 0.603}
+{"qid": "5730285a04bcaa1900d77271", "model": "llama3.2:latest", "answer": "A military coup d'\u00e9tat.", "latency_s": 0.477}
+{"qid": "5acfedc577cf76001a686549", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.523}
+{"qid": "5710e8c8a58dae1900cd6b26", "model": "llama3.2:latest", "answer": "Prussia.", "latency_s": 0.352}
+{"qid": "5ad24f27d7d075001a428c8a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.526}
+{"qid": "5733f410d058e614000b6664", "model": "llama3.2:latest", "answer": "Word of the British military plans leaked to France well before Braddock's departure for North America.", "latency_s": 0.955}
+{"qid": "5ad3b147604f3c001a3fecd8", "model": "llama3.2:latest", "answer": "King Louis XV dispatched six regiments to New France under the command of Baron Dieskau in response to British plans.", "latency_s": 1.147}
+{"qid": "572fac17947a6a140053cb58", "model": "llama3.2:latest", "answer": "The British Parliament.", "latency_s": 0.35}
+{"qid": "5ad0213377cf76001a686b0e", "model": "llama3.2:latest", "answer": "The British Parliament retains the ability to amend the terms of reference of the Scottish Parliament, and can extend or reduce the areas in which it can make laws.", "latency_s": 1.426}
+{"qid": "57265f605951b619008f70db", "model": "llama3.2:latest", "answer": "A mid-ocean ridge.", "latency_s": 0.471}
+{"qid": "5a57cc97770dc0001aeefd86", "model": "llama3.2:latest", "answer": "Mid-ocean ridges, high regions on the seafloor where hydrothermal vents and volcanoes exist.", "latency_s": 1.014}
+{"qid": "5729727baf94a219006aa43b", "model": "llama3.2:latest", "answer": "Prime elements and prime ideals are two algebraic generalizations that prime numbers have inspired.", "latency_s": 0.855}
+{"qid": "5a89150d3b2508001a72a4ac", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.518}
+{"qid": "5729f4273f37b319004785fc", "model": "llama3.2:latest", "answer": "Those who already hold wealth are best able to leverage the accumulation of wealth.", "latency_s": 0.814}
+{"qid": "5ad25a8bd7d075001a428e31", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.491}
+{"qid": "571a4d1a4faf5e1900b8a958", "model": "llama3.2:latest", "answer": "Joseph Priestley.", "latency_s": 0.419}
+{"qid": "5ad22cd0d7d075001a42861a", "model": "llama3.2:latest", "answer": "He published a paper titled \"An Account of Further Discoveries in Air\".", "latency_s": 0.803}
+{"qid": "573098f38ab72b1400f9c5d4", "model": "llama3.2:latest", "answer": "The colonization of India occurred in the mid-18th century.", "latency_s": 0.744}
+{"qid": "5ad02e8277cf76001a686d4f", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.518}
+{"qid": "5711669550c2381900b54adf", "model": "llama3.2:latest", "answer": "The Rankine cycle is sometimes referred to as a practical Carnot cycle.", "latency_s": 0.823}
+{"qid": "5ad414dd604f3c001a4002c8", "model": "llama3.2:latest", "answer": "Heat rejection occurs in the condenser.", "latency_s": 0.493}
+{"qid": "5733638fd058e614000b59ea", "model": "llama3.2:latest", "answer": "The Warsaw Philharmony edifice was originally inspired by Palais Garnier in Paris, but it was rebuilt in socialist realism style.", "latency_s": 1.302}
+{"qid": "5ad4d9be5b96ef001a10a3b0", "model": "llama3.2:latest", "answer": "The Warsaw Philharmony edifice was originally inspired by Palais Garnier in Paris, implying it was built in a similar style.", "latency_s": 1.275}
+{"qid": "572754fff1498d1400e8f664", "model": "llama3.2:latest", "answer": "An occupancy permit.", "latency_s": 0.397}
+{"qid": "5a25f133c93d92001a400352", "model": "llama3.2:latest", "answer": "They are not mentioned in the context as doing anything about utility lines.", "latency_s": 0.749}
+{"qid": "5733f062d058e614000b6633", "model": "llama3.2:latest", "answer": "Jacques Legardeur de Saint-Pierre.", "latency_s": 0.606}
+{"qid": "5ad3af4e604f3c001a3fec75", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.532}
+{"qid": "56de1728cffd8e1900b4b5d7", "model": "llama3.2:latest", "answer": "The Anglo-Norman language eventually absorbed into the Anglo-Saxon language, becoming part of Middle English.", "latency_s": 1.008}
+{"qid": "5ad3f5b0604f3c001a3ff9ad", "model": "llama3.2:latest", "answer": "Geoffrey Chaucer.", "latency_s": 0.447}
+{"qid": "5730bd00069b5314008322da", "model": "llama3.2:latest", "answer": "Turkey.", "latency_s": 0.303}
+{"qid": "5ad03b7977cf76001a686eab", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.492}
+{"qid": "5726926a5951b619008f770d", "model": "llama3.2:latest", "answer": "The European Anti-fraud Office investigated John Dalli in 2012.", "latency_s": 0.883}
+{"qid": "5ad11374645df0001a2d0c6e", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.489}
+{"qid": "57107d73b654c5140001f91d", "model": "llama3.2:latest", "answer": "The Edict of Fontainebleau (1685) abolished all legal recognition of Protestantism in France.", "latency_s": 1.074}
+{"qid": "5ad24057d7d075001a42892e", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.532}
+{"qid": "57284b904b864d19001648e2", "model": "llama3.2:latest", "answer": "The first buildings of the University of Chicago campus that make up what is now known as the Main Quadrangles.", "latency_s": 1.095}
+{"qid": "5acf8b1177cf76001a685191", "model": "llama3.2:latest", "answer": "Two.", "latency_s": 0.279}
+{"qid": "571155ae2419e31400955595", "model": "llama3.2:latest", "answer": "William John Macquorn Rankine was Scottish.", "latency_s": 0.615}
+{"qid": "5ad41260604f3c001a400242", "model": "llama3.2:latest", "answer": "Biomass power plant.", "latency_s": 0.428}
+{"qid": "5733a45d4776f41900660f23", "model": "llama3.2:latest", "answer": "Syrenka.", "latency_s": 0.399}
+{"qid": "5ad5071f5b96ef001a10aa3b", "model": "llama3.2:latest", "answer": "The oldest existing armed seal of Warsaw is from the year 1390.", "latency_s": 0.818}
+{"qid": "5727f7523acd2414000df10e", "model": "llama3.2:latest", "answer": "High inequality.", "latency_s": 0.334}
+{"qid": "5ad24efad7d075001a428c77", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.525}
+{"qid": "572fc49d04bcaa1900d76ccf", "model": "llama3.2:latest", "answer": "The outcome of each division is known in seconds.", "latency_s": 0.647}
+{"qid": "5ad0309377cf76001a686dbf", "model": "llama3.2:latest", "answer": "The sounding of the division bell heralds Decision Time.", "latency_s": 0.63}
+{"qid": "57377083c3c5551400e51ee3", "model": "llama3.2:latest", "answer": "Isaac Newton.", "latency_s": 0.385}
+{"qid": "5ad26aedd7d075001a429332", "model": "llama3.2:latest", "answer": "Measuring forces.", "latency_s": 0.348}
+{"qid": "5726581fdd62a815002e823b", "model": "llama3.2:latest", "answer": "Japanese cars became more highly sought after due to their four-cylinder engines being more fuel-efficient than typical American V8 and six cylinder engines.", "latency_s": 1.351}
+{"qid": "5a38cd93a4b263001a8c192c", "model": "llama3.2:latest", "answer": "Japan became a leader in importing large cars.", "latency_s": 0.542}
+{"qid": "571cac5d5efbb31900334dd2", "model": "llama3.2:latest", "answer": "The Genesis spacecraft.", "latency_s": 0.405}
+{"qid": "5ad25553d7d075001a428d37", "model": "llama3.2:latest", "answer": "The Sun.", "latency_s": 0.269}
+{"qid": "5711648850c2381900b54ac5", "model": "llama3.2:latest", "answer": "The work required by the pump consumes only 1% to 3% of the turbine power.", "latency_s": 1.031}
+{"qid": "5ad419f8604f3c001a40049b", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.52}
+{"qid": "57293c246aef051400154bbb", "model": "llama3.2:latest", "answer": "About seven-eighths of the participants (322) were from governmental organizations, implying that approximately 7/8 * 322 = 286 were government representatives.", "latency_s": 1.524}
+{"qid": "5a3e2dc0378766001a0024c3", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.545}
+{"qid": "5726f48df1498d1400e8f0dc", "model": "llama3.2:latest", "answer": "The American Medical Association (AMA) Code of Ethics.", "latency_s": 0.638}
+{"qid": "5a6cecdb4eec6b001a80a6db", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.528}
+{"qid": "57107c24a58dae1900cd69ec", "model": "llama3.2:latest", "answer": "France attacked the Dutch Republic in 1672.", "latency_s": 0.579}
+{"qid": "5ad267dbd7d075001a429240", "model": "llama3.2:latest", "answer": "Most likely Dutch, given that William III was a member of the Dutch royal family and the Dutch Republic was the country he led.", "latency_s": 1.204}
+{"qid": "572fe393947a6a140053cdbb", "model": "llama3.2:latest", "answer": "The measurement of the Rhine was introduced in 1939.", "latency_s": 0.714}
+{"qid": "5ad2649ad7d075001a429163", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.515}
+{"qid": "5711651050c2381900b54acb", "model": "llama3.2:latest", "answer": "An injector is an example of a pump component.", "latency_s": 0.593}
+{"qid": "5ad3d560604f3c001a3ff2c7", "model": "llama3.2:latest", "answer": "Superheaters.", "latency_s": 0.361}
+{"qid": "5725c91e38643c19005accee", "model": "llama3.2:latest", "answer": "The fossils found to represent ctenophores had no tentacles.", "latency_s": 0.805}
+{"qid": "5a8352ebe60761001a2eb580", "model": "llama3.2:latest", "answer": "The Cretaceous\u2013Paleogene extinction event 66 million years ago.", "latency_s": 0.76}
+{"qid": "57263c78ec44d21400f3dc7e", "model": "llama3.2:latest", "answer": "X.25 uses the virtual call system.", "latency_s": 0.663}
+{"qid": "5a550f98134fea001a0e189f", "model": "llama3.2:latest", "answer": "Because it used a virtual call system that guaranteed sequenced delivery of data, resulting in a simpler host interface.", "latency_s": 1.104}
+{"qid": "57294209af94a219006aa201", "model": "llama3.2:latest", "answer": "The paper, referred to as MBH99, was published in 1999 by Michael E. Mann, Raymond S. Bradley and Malcolm K. Hughes.", "latency_s": 1.568}
+{"qid": "5a3e40d1378766001a002520", "model": "llama3.2:latest", "answer": "The first assessment report lacked temperature units and appeared to depict smaller global temperature variations over the past 1000 years compared to the TAR.", "latency_s": 1.314}
+{"qid": "57265e97708984140094c3c4", "model": "llama3.2:latest", "answer": "Cestids are ribbon-shaped planktonic animals.", "latency_s": 0.701}
+{"qid": "5a838a2ee60761001a2eb796", "model": "llama3.2:latest", "answer": "The aboral edge of Cestids has comb-rows along it.", "latency_s": 0.812}
+{"qid": "570953a7efce8f15003a7dfe", "model": "llama3.2:latest", "answer": "2007.", "latency_s": 0.346}
+{"qid": "5a2c3efbbfd06b001a5aea93", "model": "llama3.2:latest", "answer": "The context does not specify a particular year for the initial agreement, only that it failed to be renewed in 2007.", "latency_s": 1.207}
+{"qid": "5733d5704776f4190066130f", "model": "llama3.2:latest", "answer": "The French population was heavily concentrated along the St. Lawrence River valley and in Acadia (present-day New Brunswick and parts of Nova Scotia).", "latency_s": 1.347}
+{"qid": "5ad3a342604f3c001a3fea5d", "model": "llama3.2:latest", "answer": "They likely didn't travel to areas not connected by waterways, such as the Great Plains or the Rocky Mountains.", "latency_s": 1.102}
+{"qid": "5726f36cdd62a815002e9600", "model": "llama3.2:latest", "answer": "Chronic and complex disease states such as cancer, hepatitis, and rheumatoid arthritis.", "latency_s": 0.903}
+{"qid": "5a6ceb7a4eec6b001a80a6d3", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.533}
+{"qid": "57263fd138643c19005ad37c", "model": "llama3.2:latest", "answer": "The four sales and service centers (Schenectady, Phoenix, Chicago, and Phoenix) were viewed as computer service bureaus.", "latency_s": 1.309}
+{"qid": "5a551328134fea001a0e18d8", "model": "llama3.2:latest", "answer": "The world's first commercial online service was a computer time-sharing service facilitated by connecting GE's four computer sales and service centers.", "latency_s": 1.203}
+{"qid": "57302a3aa23a5019007fcecf", "model": "llama3.2:latest", "answer": "The Taliban.", "latency_s": 0.338}
+{"qid": "5acfee4777cf76001a68655c", "model": "llama3.2:latest", "answer": "The Taliban.", "latency_s": 0.32}
+{"qid": "56e1ddfce3433e14004231d8", "model": "llama3.2:latest", "answer": "A $1,000,000 prize is offered for resolving the P versus NP problem.", "latency_s": 0.926}
+{"qid": "5ad568175b96ef001a10ae11", "model": "llama3.2:latest", "answer": "Nothing would change, as the $1,000,000 prize remains for proving that P does not equal NP.", "latency_s": 1.28}
+{"qid": "5729a3716aef05140015506d", "model": "llama3.2:latest", "answer": "The primes 41, 43, 47 and 53 appear in the third \u00e9tude, \"Neumes rythmiques\".", "latency_s": 1.374}
+{"qid": "5a894b333b2508001a72a5b6", "model": "llama3.2:latest", "answer": "Olivier Messiaen.", "latency_s": 0.438}
+{"qid": "572ffb02b2c2fd14005686b9", "model": "llama3.2:latest", "answer": "By the time of the Miocene.", "latency_s": 0.563}
+{"qid": "5ad297dbd7d075001a429b2b", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.494}
+{"qid": "5725d662ec44d21400f3d688", "model": "llama3.2:latest", "answer": "Roeding Park.", "latency_s": 0.415}
+{"qid": "5a7b086921c2de001afe9d02", "model": "llama3.2:latest", "answer": "The Kearney Mansion is the largest mansion on the West Coast.", "latency_s": 0.685}
+{"qid": "571114cfb654c5140001fb0b", "model": "llama3.2:latest", "answer": "The king's first approach to the Huguenots was sending missionaries.", "latency_s": 0.822}
+{"qid": "5ad24d2ad7d075001a428c1f", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.53}
+{"qid": "5725f8f5ec44d21400f3d7b5", "model": "llama3.2:latest", "answer": "The average household size was 3.07.", "latency_s": 0.618}
+{"qid": "5a7b3f0f21c2de001afe9e03", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.539}
+{"qid": "571cd88ddd7acb1400e4c18d", "model": "llama3.2:latest", "answer": "Sudden cabin pressure loss due to an emergency situation such as a decompression or air leak.", "latency_s": 0.978}
+{"qid": "5ad26000d7d075001a428fae", "model": "llama3.2:latest", "answer": "People who climb mountains or fly in non-pressurized fixed-wing aircraft sometimes have supplemental O2 supplies.", "latency_s": 1.089}
+{"qid": "572fd6aa04bcaa1900d76da2", "model": "llama3.2:latest", "answer": "The Parliament has 28 days to nominate one of its members to be First Minister.", "latency_s": 0.946}
+{"qid": "5ad0415577cf76001a686f07", "model": "llama3.2:latest", "answer": "The Monarch on the proposal of the Presiding Officer.", "latency_s": 0.638}
+{"qid": "5710ed7bb654c5140001fa2c", "model": "llama3.2:latest", "answer": "The Spanish.", "latency_s": 0.406}
+{"qid": "5ad266f8d7d075001a429208", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.466}
+{"qid": "57265bdfdd62a815002e829f", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.607}
+{"qid": "5a38d4b9a4b263001a8c1947", "model": "llama3.2:latest", "answer": "They introduced smaller and fuel-efficient models for domestic sales.", "latency_s": 0.633}
+{"qid": "5726d8bd708984140094d35e", "model": "llama3.2:latest", "answer": "The term apothecary would today be seen as outdated or only appropriate if herbal remedies were on offer to a large extent.", "latency_s": 1.288}
+{"qid": "5a6cb5c14eec6b001a80a626", "model": "llama3.2:latest", "answer": "In addition to poison, the Greek word pharmakos also implies sorcery.", "latency_s": 0.831}
+{"qid": "56de10b44396321400ee2593", "model": "llama3.2:latest", "answer": "Afranji, meaning \"Franks\".", "latency_s": 0.618}
+{"qid": "5ad3e96b604f3c001a3ff68c", "model": "llama3.2:latest", "answer": "Oursel led a force of \"Franks\" into the upper Euphrates valley in northern Syria.", "latency_s": 1.061}
+{"qid": "5710e9f8a58dae1900cd6b30", "model": "llama3.2:latest", "answer": "Fort Caroline was established on the banks of the St. Johns River in what is today Jacksonville, Florida.", "latency_s": 1.094}
+{"qid": "5ad25aa1d7d075001a428e41", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.541}
+{"qid": "5706139252bb891400689865", "model": "llama3.2:latest", "answer": "The region is famous for prestigious and world-renowned research universities.", "latency_s": 0.767}
+{"qid": "5ad04ecf77cf76001a686fb2", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.491}
+{"qid": "5729e02f1d0469140077963b", "model": "llama3.2:latest", "answer": "Steeper tax progressivity applied to social spending.", "latency_s": 0.649}
+{"qid": "5ad247b0d7d075001a428b46", "model": "llama3.2:latest", "answer": "The tax rate does not increase as the taxable base amount decreases in a progressive tax system.", "latency_s": 0.904}
+{"qid": "572659535951b619008f7040", "model": "llama3.2:latest", "answer": "The Toyota Corona Mark II.", "latency_s": 0.451}
+{"qid": "5a38ceaaa4b263001a8c1936", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.533}
+{"qid": "5729fa40af94a219006aa70f", "model": "llama3.2:latest", "answer": "NFIL3 (Nuclear Factor I-Like 3) is the protein mentioned in the context.", "latency_s": 1.043}
+{"qid": "5ad4ea425b96ef001a10a62a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.477}
+{"qid": "572a20816aef0514001552e5", "model": "llama3.2:latest", "answer": "The usual form of the government's wealth redistribution is taxation.", "latency_s": 0.748}
+{"qid": "5ad268b2d7d075001a429288", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.492}
+{"qid": "57264cac708984140094c1b7", "model": "llama3.2:latest", "answer": "Scarcity was addressed by rationing.", "latency_s": 0.589}
+{"qid": "5a38bbe3a4b263001a8c18e7", "model": "llama3.2:latest", "answer": "Old oil led to scarcity, which was addressed by rationing.", "latency_s": 0.702}
+{"qid": "57267947f1498d1400e8e0ed", "model": "llama3.2:latest", "answer": "Interference properties.", "latency_s": 0.394}
+{"qid": "5a5918ff3e1742001a15cf7f", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.533}
+{"qid": "572647935951b619008f6ecb", "model": "llama3.2:latest", "answer": "Medical geneticists suggested that all three great waves of the plague originated in China.", "latency_s": 0.904}
+{"qid": "5a2eb95ca83784001a7d2429", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.479}
+{"qid": "57283f014b864d19001647e9", "model": "llama3.2:latest", "answer": "John D. Rockefeller.", "latency_s": 0.438}
+{"qid": "5acf7dcf77cf76001a684f7b", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.487}
+{"qid": "5728661e2ca10214002da2e8", "model": "llama3.1:latest", "answer": "He was Han Chinese.", "latency_s": 30.748}
+{"qid": "5ad401de604f3c001a3ffd30", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.78}
+{"qid": "5725b5a689a1e219009abd28", "model": "llama3.1:latest", "answer": "They sought to avoid being targeted by the boycott.", "latency_s": 1.035}
+{"qid": "5a7504cb97ca42001a521dc5", "model": "llama3.1:latest", "answer": "Arab oil producers.", "latency_s": 0.556}
+{"qid": "5737804dc3c5551400e51f0f", "model": "llama3.1:latest", "answer": "All of the universal forces are based on four fundamental interactions.", "latency_s": 1.176}
+{"qid": "5ad27941d7d075001a4295a8", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.803}
+{"qid": "56de3cd0cffd8e1900b4b6bf", "model": "llama3.1:latest", "answer": "The Norman culture.", "latency_s": 0.702}
+{"qid": "5ad3f8d2604f3c001a3ffa8d", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.806}
+{"qid": "573755afc3c5551400e51eb5", "model": "llama3.1:latest", "answer": "The mass of the system.", "latency_s": 0.788}
+{"qid": "5ad266f6d7d075001a4291fe", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.844}
+{"qid": "56e190bce3433e1400422fcc", "model": "llama3.1:latest", "answer": "The answer \"yes\".", "latency_s": 0.68}
+{"qid": "5ad53b9d5b96ef001a10abca", "model": "llama3.1:latest", "answer": "The members of the language are instances whose output is yes.", "latency_s": 1.07}
+{"qid": "572864542ca10214002da2e0", "model": "llama3.1:latest", "answer": "The Big Ten Conference.", "latency_s": 0.689}
+{"qid": "5acf9dfb77cf76001a685558", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.762}
+{"qid": "571095a8a58dae1900cd6a78", "model": "llama3.1:latest", "answer": "France Antarctique.", "latency_s": 0.725}
+{"qid": "5ad25963d7d075001a428e0c", "model": "llama3.1:latest", "answer": "Around 500 people.", "latency_s": 0.608}
+{"qid": "5726da89dd62a815002e92b4", "model": "llama3.1:latest", "answer": "The GPhC regulates the practice of pharmacists and pharmacy technicians.", "latency_s": 1.285}
+{"qid": "5a6cb7ce4eec6b001a80a63a", "model": "llama3.1:latest", "answer": "The GPhC also governs the practice of pharmacists.", "latency_s": 1.113}
+{"qid": "57286ead2ca10214002da348", "model": "llama3.1:latest", "answer": "Zhenjin died before Kublai in 1285.", "latency_s": 1.293}
+{"qid": "5ad404d4604f3c001a3ffde9", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.774}
+{"qid": "57332a734776f41900660726", "model": "llama3.1:latest", "answer": "Warsaw remained the capital until 1796.", "latency_s": 0.997}
+{"qid": "5ad4ca605b96ef001a10a0ce", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.77}
+{"qid": "57302efe04bcaa1900d772f5", "model": "llama3.1:latest", "answer": "Armed jihad.", "latency_s": 0.585}
+{"qid": "5acfef9577cf76001a6865a0", "model": "llama3.1:latest", "answer": "HT prefers armed ideological struggle rather than armed jihad.", "latency_s": 0.93}
+{"qid": "5727e8424b864d1900163fc3", "model": "llama3.1:latest", "answer": "They grew up in substantial privilege.", "latency_s": 0.842}
+{"qid": "5ad2434fd7d075001a4289d6", "model": "llama3.1:latest", "answer": "The top 400 richest Americans.", "latency_s": 0.706}
+{"qid": "56e1c720e3433e140042316d", "model": "llama3.1:latest", "answer": "Proper hierarchies on complexity classes.", "latency_s": 0.964}
+{"qid": "5ad561c85b96ef001a10ad3f", "model": "llama3.1:latest", "answer": "The answer to such questions.", "latency_s": 0.718}
+{"qid": "56e1a0dccd28a01900c67a2f", "model": "llama3.1:latest", "answer": "The set of triples (a, b, c) such that the relation a \u00d7 b = c holds.", "latency_s": 1.819}
+{"qid": "5ad53f815b96ef001a10abe5", "model": "llama3.1:latest", "answer": "The set of triples (a, b, c).", "latency_s": 1.006}
+{"qid": "57114f0050c2381900b54a68", "model": "llama3.1:latest", "answer": "Factories.", "latency_s": 0.511}
+{"qid": "5ad3c1ad604f3c001a3fef90", "model": "llama3.1:latest", "answer": "Factories.", "latency_s": 8.711}
+{"qid": "57294baaaf94a219006aa26b", "model": "llama3.1:latest", "answer": "He was a coordinating lead author of the Fifth Assessment Report.", "latency_s": 1.176}
+{"qid": "5a3e4c01378766001a00255c", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.84}
+{"qid": "57264586f1498d1400e8dac7", "model": "llama3.1:latest", "answer": "Users via leased lines and those using the PAD service Telepad.", "latency_s": 1.253}
+{"qid": "5a552252134fea001a0e1962", "model": "llama3.1:latest", "answer": "The use of the name \"Datanet 1\" for different services, which were managed by the same people.", "latency_s": 1.929}
+{"qid": "57286d4f2ca10214002da32a", "model": "llama3.1:latest", "answer": "The Yangzi River basin.", "latency_s": 0.762}
+{"qid": "5ad40432604f3c001a3ffdbc", "model": "llama3.1:latest", "answer": "Kublai besieged Xiangyang between 1268 and 1273.", "latency_s": 1.398}
+{"qid": "5727fd123acd2414000df188", "model": "llama3.1:latest", "answer": "Males.", "latency_s": 0.563}
+{"qid": "5ad258f3d7d075001a428de6", "model": "llama3.1:latest", "answer": "I cannot answer this question as it does not relate to the provided context about gender pay gaps.", "latency_s": 1.538}
+{"qid": "57105da9a58dae1900cd69a0", "model": "llama3.1:latest", "answer": "The Wars of Religion were fought intermittently from 1562 to 1598.", "latency_s": 1.522}
+{"qid": "5ad23fded7d075001a4288ff", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.761}
+{"qid": "5728dddc2ca10214002da9d2", "model": "llama3.1:latest", "answer": "The action must be publicly announced.", "latency_s": 0.868}
+{"qid": "5a665549846392001a1e1ad9", "model": "llama3.1:latest", "answer": "German citizens being asked by Hitler's secret police if they were hiding a Jew in their house.", "latency_s": 1.567}
+{"qid": "57264c42dd62a815002e80c6", "model": "llama3.1:latest", "answer": "Yersinia pestis.", "latency_s": 0.854}
+{"qid": "5a2ec77ba83784001a7d2467", "model": "llama3.1:latest", "answer": "Alexandre Yersin.", "latency_s": 0.648}
+{"qid": "5729f9953f37b31900478620", "model": "llama3.1:latest", "answer": "Both adaptive and innate immune responses.", "latency_s": 0.758}
+{"qid": "5ad4e61e5b96ef001a10a5af", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.811}
+{"qid": "571136b8a58dae1900cd6d22", "model": "llama3.1:latest", "answer": "Corliss gears.", "latency_s": 0.707}
+{"qid": "5ad3f35c604f3c001a3ff8f6", "model": "llama3.1:latest", "answer": "The usual compromise solution.", "latency_s": 0.562}
+{"qid": "573750f61c4567190057446a", "model": "llama3.1:latest", "answer": "A coherent theory of quantum gravity.", "latency_s": 0.833}
+{"qid": "5ad26382d7d075001a42911a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.807}
+{"qid": "573312fcd058e614000b56e6", "model": "llama3.1:latest", "answer": "The Economist Intelligence Unit.", "latency_s": 0.768}
+{"qid": "5ad4bcc45b96ef001a109e9f", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.845}
+{"qid": "570603c475f01819005e7886", "model": "llama3.1:latest", "answer": "The Greater Sacramento region.", "latency_s": 0.595}
+{"qid": "5ad0421177cf76001a686f16", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.834}
+{"qid": "5727ee372ca10214002d99ee", "model": "llama3.1:latest", "answer": "\"Push\" motivations.", "latency_s": 0.653}
+{"qid": "5ad2472bd7d075001a428b25", "model": "llama3.1:latest", "answer": "They are considered \"pull\" motivations.", "latency_s": 0.794}
+{"qid": "5727d4922ca10214002d977c", "model": "llama3.1:latest", "answer": "The academic year at Harvard begins in early September and ends in mid-May.", "latency_s": 1.554}
+{"qid": "5a822dc931013a001a335295", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.928}
+{"qid": "5733266d4776f41900660714", "model": "llama3.1:latest", "answer": "Religious freedom in the Polish-Lithuanian Commonwealth.", "latency_s": 1.278}
+{"qid": "5ad4c99d5b96ef001a10a0a3", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.79}
+{"qid": "5726a14c708984140094cc52", "model": "llama3.1:latest", "answer": "The concept of legal certainty itself predates European Union law.", "latency_s": 1.234}
+{"qid": "5ad146c0645df0001a2d1504", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.821}
+{"qid": "570d32e4fed7b91900d45d04", "model": "llama3.1:latest", "answer": "The Roman Catholic Church and Protestant churches run some private schools in Victoria.", "latency_s": 1.322}
+{"qid": "5a638a2468151a001a92234d", "model": "llama3.1:latest", "answer": "The context does not specify which church runs public schools in Victoria.", "latency_s": 1.144}
+{"qid": "57280fd3ff5b5019007d9c29", "model": "llama3.1:latest", "answer": "San Mateo.", "latency_s": 0.628}
+{"qid": "5a1c6d30b4fb5d0018714623", "model": "llama3.1:latest", "answer": "Near present-day Jacksonville.", "latency_s": 0.586}
+{"qid": "572f7588947a6a140053c987", "model": "llama3.1:latest", "answer": "The Emmerich Rhine Bridge.", "latency_s": 0.92}
+{"qid": "5ad28253d7d075001a429833", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.82}
+{"qid": "57113be3a58dae1900cd6d2b", "model": "llama3.1:latest", "answer": "By 1883.", "latency_s": 0.687}
+{"qid": "5ad3bf63604f3c001a3fef5e", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.822}
+{"qid": "5726ea985951b619008f8265", "model": "llama3.1:latest", "answer": "They employ consultant pharmacists and/or provide consulting services.", "latency_s": 1.107}
+{"qid": "5a6ce6164eec6b001a80a69b", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.846}
+{"qid": "57264fe65951b619008f6fa1", "model": "llama3.1:latest", "answer": "The results of the Haensch study have been confirmed and amended.", "latency_s": 1.213}
+{"qid": "5a2ecbe9a83784001a7d2497", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.803}
+{"qid": "5733647e4776f419006609b0", "model": "llama3.1:latest", "answer": "The Warsaw Citadel.", "latency_s": 0.626}
+{"qid": "5ad4da795b96ef001a10a3e8", "model": "llama3.1:latest", "answer": "The statue of Little Insurgent commemorates children who served as messengers and frontline troops.", "latency_s": 1.499}
+{"qid": "57274a8ff1498d1400e8f5be", "model": "llama3.1:latest", "answer": "The level of tuition in German private schools is very low compared to most other Western European countries.", "latency_s": 1.746}
+{"qid": "5a67978ef038b7001ab0c308", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.784}
+{"qid": "57332f81d058e614000b5778", "model": "llama3.1:latest", "answer": "They were typical of an Eastern Bloc city.", "latency_s": 0.959}
+{"qid": "5ad4cd6e5b96ef001a10a126", "model": "llama3.1:latest", "answer": "They were typical of an Eastern Bloc city.", "latency_s": 0.857}
+{"qid": "572659ea5951b619008f7053", "model": "llama3.1:latest", "answer": "They are spaced evenly round the body.", "latency_s": 0.889}
+{"qid": "5a838553e60761001a2eb75a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.81}
+{"qid": "572759665951b619008f8886", "model": "llama3.1:latest", "answer": "The citation for the Pierce v. Society of Sisters case is 268 U.S. 510 (1925).", "latency_s": 2.008}
+{"qid": "5a67e29d8476ee001a58a757", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.817}
+{"qid": "5729f3831d0469140077967c", "model": "llama3.1:latest", "answer": "The black caiman.", "latency_s": 0.75}
+{"qid": "5a0c7fb2f5590b0018dab445", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.849}
+{"qid": "57293f353f37b3190047819c", "model": "llama3.1:latest", "answer": "Lindzen stated that the SPM understates the uncertainty associated with climate models.", "latency_s": 1.364}
+{"qid": "5a3e3752378766001a0024f6", "model": "llama3.1:latest", "answer": "Richard Lindzen is an author of the WGI Summary.", "latency_s": 0.445}
+{"qid": "57113639a58dae1900cd6d1a", "model": "llama3.1:latest", "answer": "The late 19th century.", "latency_s": 0.409}
+{"qid": "5ad41b12604f3c001a4004ff", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.34}
+{"qid": "5725d52f89a1e219009abf79", "model": "llama3.1:latest", "answer": "A method which pre-allocates dedicated network bandwidth specifically for each communication session.", "latency_s": 0.564}
+{"qid": "5a60556eeae51e001ab14d15", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.352}
+{"qid": "5725d183271a42140099d23d", "model": "llama3.1:latest", "answer": "2.7%.", "latency_s": 0.241}
+{"qid": "5a7b064b21c2de001afe9ce5", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.349}
+{"qid": "57275411dd62a815002e9b32", "model": "llama3.1:latest", "answer": "The owner selects and hires the best ideas and appropriate contractors.", "latency_s": 0.483}
+{"qid": "5a25eed2c93d92001a400348", "model": "llama3.1:latest", "answer": "A list of requirements for the project.", "latency_s": 0.336}
+{"qid": "56de3f784396321400ee26fb", "model": "llama3.1:latest", "answer": "Berengaria.", "latency_s": 0.294}
+{"qid": "5ad40280604f3c001a3ffd59", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.346}
+{"qid": "57113f83b654c5140001fc29", "model": "llama3.1:latest", "answer": "Compound engines.", "latency_s": 0.255}
+{"qid": "5ad3cc47604f3c001a3ff146", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.352}
+{"qid": "57267b3c5951b619008f7423", "model": "llama3.1:latest", "answer": "They perform high temperature and pressure physical experiments.", "latency_s": 0.381}
+{"qid": "5a580d05770dc0001aeeff97", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.355}
+{"qid": "572949306aef051400154c68", "model": "llama3.1:latest", "answer": "Rises in sea levels.", "latency_s": 0.348}
+{"qid": "5a3e4a34378766001a002552", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.319}
+{"qid": "5727d0f73acd2414000ded13", "model": "llama3.1:latest", "answer": "The late 1980s.", "latency_s": 0.385}
+{"qid": "5a8225de31013a001a335264", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.376}
+{"qid": "57376c50c3c5551400e51ecf", "model": "llama3.1:latest", "answer": "The original force.", "latency_s": 0.295}
+{"qid": "5ad269a7d7d075001a4292e0", "model": "llama3.1:latest", "answer": "Forces can also be resolved into independent components.", "latency_s": 0.426}
+{"qid": "57378c9b1c456719005744a9", "model": "llama3.1:latest", "answer": "The magnetic and electric force that acts on a charge is the unified electromagnetic force.", "latency_s": 0.545}
+{"qid": "5ad280d4d7d075001a4297d7", "model": "llama3.1:latest", "answer": "electricity and magnetism.", "latency_s": 0.287}
+{"qid": "5733d4c8d058e614000b6353", "model": "llama3.1:latest", "answer": "The Seven Years' War covers events from 1756 to 1763.", "latency_s": 0.589}
+{"qid": "5ad3a2e3604f3c001a3fea3b", "model": "llama3.1:latest", "answer": "The fighting on mainland North America.", "latency_s": 0.327}
+{"qid": "572ffbaa947a6a140053cee7", "model": "llama3.1:latest", "answer": "Dangerous enemies.", "latency_s": 0.298}
+{"qid": "5acfe78477cf76001a6863ea", "model": "llama3.1:latest", "answer": "Their families.", "latency_s": 0.201}
+{"qid": "5730285a04bcaa1900d77271", "model": "llama3.1:latest", "answer": "A military coup d'\u00e9tat.", "latency_s": 0.395}
+{"qid": "5acfedc577cf76001a686549", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.326}
+{"qid": "5710e8c8a58dae1900cd6b26", "model": "llama3.1:latest", "answer": "Prussia.", "latency_s": 0.25}
+{"qid": "5ad24f27d7d075001a428c8a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.305}
+{"qid": "5733f410d058e614000b6664", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.377}
+{"qid": "5ad3b147604f3c001a3fecd8", "model": "llama3.1:latest", "answer": "King Louis XV dispatched six regiments to New France under the command of Baron Dieskau.", "latency_s": 0.609}
+{"qid": "572fac17947a6a140053cb58", "model": "llama3.1:latest", "answer": "The British Parliament.", "latency_s": 0.312}
+{"qid": "5ad0213377cf76001a686b0e", "model": "llama3.1:latest", "answer": "The British Parliament retains the ability to amend the terms of reference of the Scottish Parliament, and can extend or reduce the areas in which it can make laws.", "latency_s": 0.928}
+{"qid": "57265f605951b619008f70db", "model": "llama3.1:latest", "answer": "It's called a divergent boundary.", "latency_s": 0.452}
+{"qid": "5a57cc97770dc0001aeefd86", "model": "llama3.1:latest", "answer": "Mid-ocean ridges, high regions on the seafloor where hydrothermal vents and volcanoes exist, were explained as divergent boundaries.", "latency_s": 0.855}
+{"qid": "5729727baf94a219006aa43b", "model": "llama3.1:latest", "answer": "Prime ideals.", "latency_s": 0.258}
+{"qid": "5a89150d3b2508001a72a4ac", "model": "llama3.1:latest", "answer": "Prime ideals.", "latency_s": 0.225}
+{"qid": "5729f4273f37b319004785fc", "model": "llama3.1:latest", "answer": "Those who already hold wealth are best able to leverage the accumulation of wealth.", "latency_s": 0.577}
+{"qid": "5ad25a8bd7d075001a428e31", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.33}
+{"qid": "571a4d1a4faf5e1900b8a958", "model": "llama3.1:latest", "answer": "Joseph Priestley.", "latency_s": 0.314}
+{"qid": "5ad22cd0d7d075001a42861a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.347}
+{"qid": "573098f38ab72b1400f9c5d4", "model": "llama3.1:latest", "answer": "The mid-18th century.", "latency_s": 0.4}
+{"qid": "5ad02e8277cf76001a686d4f", "model": "llama3.1:latest", "answer": "Military activity was not relied upon solely.", "latency_s": 0.368}
+{"qid": "5711669550c2381900b54adf", "model": "llama3.1:latest", "answer": "A practical Carnot cycle.", "latency_s": 0.427}
+{"qid": "5ad414dd604f3c001a4002c8", "model": "llama3.1:latest", "answer": "In the condenser.", "latency_s": 0.243}
+{"qid": "5733638fd058e614000b59ea", "model": "llama3.1:latest", "answer": "It was rebuilt in socialist realism style.", "latency_s": 0.374}
+{"qid": "5ad4d9be5b96ef001a10a3b0", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.332}
+{"qid": "572754fff1498d1400e8f664", "model": "llama3.1:latest", "answer": "An occupancy permit may be issued.", "latency_s": 0.346}
+{"qid": "5a25f133c93d92001a400352", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.335}
+{"qid": "5733f062d058e614000b6633", "model": "llama3.1:latest", "answer": "Jacques Legardeur de Saint-Pierre.", "latency_s": 0.413}
+{"qid": "5ad3af4e604f3c001a3fec75", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.321}
+{"qid": "56de1728cffd8e1900b4b5d7", "model": "llama3.1:latest", "answer": "It evolved into Modern English.", "latency_s": 0.37}
+{"qid": "5ad3f5b0604f3c001a3ff9ad", "model": "llama3.1:latest", "answer": "Geoffrey Chaucer.", "latency_s": 0.319}
+{"qid": "5730bd00069b5314008322da", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.375}
+{"qid": "5ad03b7977cf76001a686eab", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.385}
+{"qid": "5726926a5951b619008f770d", "model": "llama3.1:latest", "answer": "In 2012.", "latency_s": 0.341}
+{"qid": "5ad11374645df0001a2d0c6e", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.307}
+{"qid": "57107d73b654c5140001f91d", "model": "llama3.1:latest", "answer": "The Edict of Fontainebleau (1685).", "latency_s": 0.524}
+{"qid": "5ad24057d7d075001a42892e", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.319}
+{"qid": "57284b904b864d19001648e2", "model": "llama3.1:latest", "answer": "The Main Quadrangles.", "latency_s": 0.315}
+{"qid": "5acf8b1177cf76001a685191", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.366}
+{"qid": "571155ae2419e31400955595", "model": "llama3.1:latest", "answer": "Scottish.", "latency_s": 0.247}
+{"qid": "5ad41260604f3c001a400242", "model": "llama3.1:latest", "answer": "Biomass.", "latency_s": 0.236}
+{"qid": "5733a45d4776f41900660f23", "model": "llama3.1:latest", "answer": "Syrenka.", "latency_s": 0.268}
+{"qid": "5ad5071f5b96ef001a10aa3b", "model": "llama3.1:latest", "answer": "The year 1390.", "latency_s": 0.294}
+{"qid": "5727f7523acd2414000df10e", "model": "llama3.1:latest", "answer": "High levels of inequality.", "latency_s": 0.286}
+{"qid": "5ad24efad7d075001a428c77", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.338}
+{"qid": "572fc49d04bcaa1900d76ccf", "model": "llama3.1:latest", "answer": "It takes seconds.", "latency_s": 0.288}
+{"qid": "5ad0309377cf76001a686dbf", "model": "llama3.1:latest", "answer": "Decision Time.", "latency_s": 0.218}
+{"qid": "57377083c3c5551400e51ee3", "model": "llama3.1:latest", "answer": "Isaac Newton.", "latency_s": 0.253}
+{"qid": "5ad26aedd7d075001a429332", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.33}
+{"qid": "5726581fdd62a815002e823b", "model": "llama3.1:latest", "answer": "Japan's cars became more highly sought after.", "latency_s": 0.399}
+{"qid": "5a38cd93a4b263001a8c192c", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.328}
+{"qid": "571cac5d5efbb31900334dd2", "model": "llama3.1:latest", "answer": "The Genesis spacecraft.", "latency_s": 0.257}
+{"qid": "5ad25553d7d075001a428d37", "model": "llama3.1:latest", "answer": "The Moon, Mars, and meteorites.", "latency_s": 0.362}
+{"qid": "5711648850c2381900b54ac5", "model": "llama3.1:latest", "answer": "Only 1% to 3%.", "latency_s": 0.382}
+{"qid": "5ad419f8604f3c001a40049b", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.377}
+{"qid": "57293c246aef051400154bbb", "model": "llama3.1:latest", "answer": "Seven-eighths of the participants.", "latency_s": 0.36}
+{"qid": "5a3e2dc0378766001a0024c3", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.369}
+{"qid": "5726f48df1498d1400e8f0dc", "model": "llama3.1:latest", "answer": "The American Medical Association (AMA) Code of Ethics.", "latency_s": 0.47}
+{"qid": "5a6cecdb4eec6b001a80a6db", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.359}
+{"qid": "57107c24a58dae1900cd69ec", "model": "llama3.1:latest", "answer": "1672.", "latency_s": 0.264}
+{"qid": "5ad267dbd7d075001a429240", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.354}
+{"qid": "572fe393947a6a140053cdbb", "model": "llama3.1:latest", "answer": "1939.", "latency_s": 0.222}
+{"qid": "5ad2649ad7d075001a429163", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.351}
+{"qid": "5711651050c2381900b54acb", "model": "llama3.1:latest", "answer": "An injector is an example of a pump component.", "latency_s": 0.435}
+{"qid": "5ad3d560604f3c001a3ff2c7", "model": "llama3.1:latest", "answer": "Superheaters.", "latency_s": 0.25}
+{"qid": "5725c91e38643c19005accee", "model": "llama3.1:latest", "answer": "They had no tentacles.", "latency_s": 0.376}
+{"qid": "5a8352ebe60761001a2eb580", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.344}
+{"qid": "57263c78ec44d21400f3dc7e", "model": "llama3.1:latest", "answer": "The virtual call system.", "latency_s": 0.312}
+{"qid": "5a550f98134fea001a0e189f", "model": "llama3.1:latest", "answer": "The network guarantees sequenced delivery of data to the host.", "latency_s": 0.482}
+{"qid": "57294209af94a219006aa201", "model": "llama3.1:latest", "answer": "The paper, referred to as MBH99, was published in 1999.", "latency_s": 0.635}
+{"qid": "5a3e40d1378766001a002520", "model": "llama3.1:latest", "answer": "The first assessment report's schematic depicted larger global temperature variations over the past 1000 years.", "latency_s": 0.672}
+{"qid": "57265e97708984140094c3c4", "model": "llama3.1:latest", "answer": "Cestids can also be referred to as ctenophores.", "latency_s": 0.596}
+{"qid": "5a838a2ee60761001a2eb796", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.359}
+{"qid": "570953a7efce8f15003a7dfe", "model": "llama3.1:latest", "answer": "2007.", "latency_s": 0.216}
+{"qid": "5a2c3efbbfd06b001a5aea93", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.376}
+{"qid": "5733d5704776f4190066130f", "model": "llama3.1:latest", "answer": "Along the St. Lawrence River valley, Acadia, New Orleans, Biloxi, Mobile, and small settlements in the Illinois Country.", "latency_s": 0.893}
+{"qid": "5ad3a342604f3c001a3fea5d", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.347}
+{"qid": "5726f36cdd62a815002e9600", "model": "llama3.1:latest", "answer": "Chronic and complex disease states such as cancer, hepatitis, and rheumatoid arthritis.", "latency_s": 0.602}
+{"qid": "5a6ceb7a4eec6b001a80a6d3", "model": "llama3.1:latest", "answer": "Common medications that can be easily filled by a traditional community pharmacy.", "latency_s": 0.501}
+{"qid": "57263fd138643c19005ad37c", "model": "llama3.1:latest", "answer": "computer service bureaus.", "latency_s": 0.295}
+{"qid": "5a551328134fea001a0e18d8", "model": "llama3.1:latest", "answer": "A data network designed to connect GE's four computer sales and service centers.", "latency_s": 0.585}
+{"qid": "57302a3aa23a5019007fcecf", "model": "llama3.1:latest", "answer": "The Taliban.", "latency_s": 0.271}
+{"qid": "5acfee4777cf76001a68655c", "model": "llama3.1:latest", "answer": "The Taliban.", "latency_s": 0.232}
+{"qid": "56e1ddfce3433e14004231d8", "model": "llama3.1:latest", "answer": "A $1,000,000 prize is offered.", "latency_s": 0.534}
+{"qid": "5ad568175b96ef001a10ae11", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.347}
+{"qid": "5729a3716aef05140015506d", "model": "llama3.1:latest", "answer": "The third \u00e9tude.", "latency_s": 0.353}
+{"qid": "5a894b333b2508001a72a5b6", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.372}
+{"qid": "572ffb02b2c2fd14005686b9", "model": "llama3.1:latest", "answer": "By the time of the Miocene.", "latency_s": 0.397}
+{"qid": "5ad297dbd7d075001a429b2b", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.414}
+{"qid": "5725d662ec44d21400f3d688", "model": "llama3.1:latest", "answer": "Roeding Park.", "latency_s": 0.294}
+{"qid": "5a7b086921c2de001afe9d02", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.351}
+{"qid": "571114cfb654c5140001fb0b", "model": "llama3.1:latest", "answer": "He sent missionaries backed by a fund to financially reward converts.", "latency_s": 0.571}
+{"qid": "5ad24d2ad7d075001a428c1f", "model": "llama3.1:latest", "answer": "1643.", "latency_s": 0.195}
+{"qid": "5725f8f5ec44d21400f3d7b5", "model": "llama3.1:latest", "answer": "The average household size was 3.07.", "latency_s": 0.557}
+{"qid": "5a7b3f0f21c2de001afe9e03", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.382}
+{"qid": "571cd88ddd7acb1400e4c18d", "model": "llama3.1:latest", "answer": "Cabin depressurization.", "latency_s": 0.379}
+{"qid": "5ad26000d7d075001a428fae", "model": "llama3.1:latest", "answer": "People who climb mountains or fly in non-pressurized fixed-wing aircraft.", "latency_s": 0.67}
+{"qid": "572fd6aa04bcaa1900d76da2", "model": "llama3.1:latest", "answer": "28 days.", "latency_s": 0.323}
+{"qid": "5ad0415577cf76001a686f07", "model": "llama3.1:latest", "answer": "The Monarch on the proposal of the Presiding Officer.", "latency_s": 0.551}
+{"qid": "5710ed7bb654c5140001fa2c", "model": "llama3.1:latest", "answer": "The Spanish.", "latency_s": 0.291}
+{"qid": "5ad266f8d7d075001a429208", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.365}
+{"qid": "57265bdfdd62a815002e829f", "model": "llama3.1:latest", "answer": "At least four passengers.", "latency_s": 0.361}
+{"qid": "5a38d4b9a4b263001a8c1947", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.355}
+{"qid": "5726d8bd708984140094d35e", "model": "llama3.1:latest", "answer": "The term apothecary would today be seen as outdated.", "latency_s": 0.615}
+{"qid": "5a6cb5c14eec6b001a80a626", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.35}
+{"qid": "56de10b44396321400ee2593", "model": "llama3.1:latest", "answer": "Afranji.", "latency_s": 0.364}
+{"qid": "5ad3e96b604f3c001a3ff68c", "model": "llama3.1:latest", "answer": "The upper Euphrates valley in northern Syria.", "latency_s": 0.454}
+{"qid": "5710e9f8a58dae1900cd6b30", "model": "llama3.1:latest", "answer": "Fort Caroline was established on the banks of the St. Johns River in Jacksonville, Florida.", "latency_s": 0.749}
+{"qid": "5ad25aa1d7d075001a428e41", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.34}
+{"qid": "5706139252bb891400689865", "model": "llama3.1:latest", "answer": "The region is famous for prestigious and world-renowned research universities.", "latency_s": 0.626}
+{"qid": "5ad04ecf77cf76001a686fb2", "model": "llama3.1:latest", "answer": "Pomona University is not mentioned as a separate entity; however, it appears that there are two institutions with \"Pomona\" in their names: one is part of the Claremont Colleges (Claremont McKenna College, Harvey Mudd College, Pitzer College, Pomona College, and Scripps College), which suggests it is located in Claremont.", "latency_s": 2.21}
+{"qid": "5729e02f1d0469140077963b", "model": "llama3.1:latest", "answer": "Steeper tax progressivity applied to social spending.", "latency_s": 0.471}
+{"qid": "5ad247b0d7d075001a428b46", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.395}
+{"qid": "572659535951b619008f7040", "model": "llama3.1:latest", "answer": "The Toyota Corona Mark II.", "latency_s": 0.324}
+{"qid": "5a38ceaaa4b263001a8c1936", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.396}
+{"qid": "5729fa40af94a219006aa70f", "model": "llama3.1:latest", "answer": "NFIL3 is a protein that is closely intertwined with both T-cell differentiation and our circadian rhythms.", "latency_s": 0.762}
+{"qid": "5ad4ea425b96ef001a10a62a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.389}
+{"qid": "572a20816aef0514001552e5", "model": "llama3.1:latest", "answer": "The usual form of the government's wealth redistribution is taxation.", "latency_s": 0.534}
+{"qid": "5ad268b2d7d075001a429288", "model": "llama3.1:latest", "answer": "I cannot answer this question. The context states that Robert Nozick argued that the government redistributes wealth by force, not by peace.", "latency_s": 0.938}
+{"qid": "57264cac708984140094c1b7", "model": "llama3.1:latest", "answer": "Scarcity was addressed by rationing.", "latency_s": 0.463}
+{"qid": "5a38bbe3a4b263001a8c18e7", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.346}
+{"qid": "57267947f1498d1400e8e0ed", "model": "llama3.1:latest", "answer": "Interference properties.", "latency_s": 0.273}
+{"qid": "5a5918ff3e1742001a15cf7f", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.408}
+{"qid": "572647935951b619008f6ecb", "model": "llama3.1:latest", "answer": "China.", "latency_s": 0.278}
+{"qid": "5a2eb95ca83784001a7d2429", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.35}
+{"qid": "57283f014b864d19001647e9", "model": "llama3.1:latest", "answer": "John D. Rockefeller.", "latency_s": 0.357}
+{"qid": "5acf7dcf77cf76001a684f7b", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.347}
+{"qid": "5728661e2ca10214002da2e8", "model": "qwen2.5:7b-instruct", "answer": "Han Chinese.", "latency_s": 17.356}
+{"qid": "5ad401de604f3c001a3ffd30", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.844}
+{"qid": "5725b5a689a1e219009abd28", "model": "qwen2.5:7b-instruct", "answer": "To avoid being targeted by the boycott.", "latency_s": 0.933}
+{"qid": "5a7504cb97ca42001a521dc5", "model": "qwen2.5:7b-instruct", "answer": "Arab oil producers linked any future policy changes to peace between the belligerents.", "latency_s": 1.414}
+{"qid": "5737804dc3c5551400e51f0f", "model": "qwen2.5:7b-instruct", "answer": "All of the universal forces are based on four fundamental interactions.", "latency_s": 1.146}
+{"qid": "5ad27941d7d075001a4295a8", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.791}
+{"qid": "56de3cd0cffd8e1900b4b6bf", "model": "qwen2.5:7b-instruct", "answer": "Norman.", "latency_s": 0.55}
+{"qid": "5ad3f8d2604f3c001a3ffa8d", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.77}
+{"qid": "573755afc3c5551400e51eb5", "model": "qwen2.5:7b-instruct", "answer": "The magnitude of the external force is divided by the mass of the system.", "latency_s": 1.281}
+{"qid": "5ad266f6d7d075001a4291fe", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.771}
+{"qid": "56e190bce3433e1400422fcc", "model": "qwen2.5:7b-instruct", "answer": "The algorithm accepts the input string if it returns the answer yes.", "latency_s": 1.153}
+{"qid": "5ad53b9d5b96ef001a10abca", "model": "qwen2.5:7b-instruct", "answer": "A decision problem can be viewed as a formal language where the members of the language are instances whose output is yes.", "latency_s": 1.75}
+{"qid": "572864542ca10214002da2e0", "model": "qwen2.5:7b-instruct", "answer": "The university was a founding member of the Big Ten Conference.", "latency_s": 1.125}
+{"qid": "5acf9dfb77cf76001a685558", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.764}
+{"qid": "571095a8a58dae1900cd6a78", "model": "qwen2.5:7b-instruct", "answer": "France Antarctique.", "latency_s": 0.718}
+{"qid": "5ad25963d7d075001a428e0c", "model": "qwen2.5:7b-instruct", "answer": "Around 500 people.", "latency_s": 0.659}
+{"qid": "5726da89dd62a815002e92b4", "model": "qwen2.5:7b-instruct", "answer": "The GPhC regulates the practice of pharmacy health care professionals.", "latency_s": 1.184}
+{"qid": "5a6cb7ce4eec6b001a80a63a", "model": "qwen2.5:7b-instruct", "answer": "The GPhC regulates the practice of pharmacy health care professionals.", "latency_s": 1.091}
+{"qid": "57286ead2ca10214002da348", "model": "qwen2.5:7b-instruct", "answer": "Zhenjin died before Kublai in 1285.", "latency_s": 1.444}
+{"qid": "5ad404d4604f3c001a3ffde9", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.735}
+{"qid": "57332a734776f41900660726", "model": "qwen2.5:7b-instruct", "answer": "Until 1796.", "latency_s": 0.765}
+{"qid": "5ad4ca605b96ef001a10a0ce", "model": "qwen2.5:7b-instruct", "answer": "Warsaw was not the capital of the Duchy Commonwealth; it was the capital of the Duchy of Warsaw.", "latency_s": 1.769}
+{"qid": "57302efe04bcaa1900d772f5", "model": "qwen2.5:7b-instruct", "answer": "HT avoids engaging in armed jihad.", "latency_s": 0.8}
+{"qid": "5acfef9577cf76001a6865a0", "model": "qwen2.5:7b-instruct", "answer": "HT prefers ideological struggle over armed jihad.", "latency_s": 0.736}
+{"qid": "5727e8424b864d1900163fc3", "model": "qwen2.5:7b-instruct", "answer": "According to the context, many of the richest 400 Americans grew up with \"substantial privilege\" and over 60 percent were born into wealth.", "latency_s": 2.539}
+{"qid": "5ad2434fd7d075001a4289d6", "model": "qwen2.5:7b-instruct", "answer": "According to PolitiFact, the top 400 richest Americans have more wealth than half of all Americans combined.", "latency_s": 1.863}
+{"qid": "56e1c720e3433e140042316d", "model": "qwen2.5:7b-instruct", "answer": "proper hierarchies on complexity classes.", "latency_s": 0.882}
+{"qid": "5ad561c85b96ef001a10ad3f", "model": "qwen2.5:7b-instruct", "answer": "The time and space hierarchy theorems do induce a proper hierarchy on the classes defined by constraining the respective resources. Therefore, nothing in this context induces a proper hierarchy as stated.", "latency_s": 2.786}
+{"qid": "56e1a0dccd28a01900c67a2f", "model": "qwen2.5:7b-instruct", "answer": "The set of triples (a, b, c) such that a \u00d7 b = c.", "latency_s": 1.569}
+{"qid": "5ad53f815b96ef001a10abe5", "model": "qwen2.5:7b-instruct", "answer": "The set of triples (a, b, c) such that a \u00d7 b = c.", "latency_s": 1.488}
+{"qid": "57114f0050c2381900b54a68", "model": "qwen2.5:7b-instruct", "answer": "factories.", "latency_s": 0.51}
+{"qid": "5ad3c1ad604f3c001a3fef90", "model": "qwen2.5:7b-instruct", "answer": "Factories.", "latency_s": 0.447}
+{"qid": "57294baaaf94a219006aa26b", "model": "qwen2.5:7b-instruct", "answer": "Michael Oppenheimer was a long-time participant in the IPCC and coordinating lead author of the Fifth Assessment Report.", "latency_s": 1.788}
+{"qid": "5a3e4c01378766001a00255c", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.757}
+{"qid": "57264586f1498d1400e8dac7", "model": "qwen2.5:7b-instruct", "answer": "Strictly speaking, Datanet 1 only referred to the network and the connected users via leased lines.", "latency_s": 1.813}
+{"qid": "5a552252134fea001a0e1962", "model": "qwen2.5:7b-instruct", "answer": "The use of the name Datanet 1 for various related services contributed to the confusion within KPN.", "latency_s": 1.76}
+{"qid": "57286d4f2ca10214002da32a", "model": "qwen2.5:7b-instruct", "answer": "The Yangzi River basin.", "latency_s": 0.695}
+{"qid": "5ad40432604f3c001a3ffdbc", "model": "qwen2.5:7b-instruct", "answer": "Kublai besieged Xiangyang between 1268 and 1273.", "latency_s": 1.67}
+{"qid": "5727fd123acd2414000df188", "model": "qwen2.5:7b-instruct", "answer": "Males.", "latency_s": 0.478}
+{"qid": "5ad258f3d7d075001a428de6", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.713}
+{"qid": "57105da9a58dae1900cd69a0", "model": "qwen2.5:7b-instruct", "answer": "The Wars of Religion were fought from 1562 to 1598.", "latency_s": 1.572}
+{"qid": "5ad23fded7d075001a4288ff", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.746}
+{"qid": "5728dddc2ca10214002da9d2", "model": "qwen2.5:7b-instruct", "answer": "It must be publicly announced.", "latency_s": 0.73}
+{"qid": "5a665549846392001a1e1ad9", "model": "qwen2.5:7b-instruct", "answer": "The dilemma faced by German citizens when Hitler's secret police demanded to know if they were hiding a Jew in their house.", "latency_s": 1.825}
+{"qid": "57264c42dd62a815002e80c6", "model": "qwen2.5:7b-instruct", "answer": "Yersinia pestis was responsible for both the Black Death and the epidemic that began in southern China.", "latency_s": 1.876}
+{"qid": "5a2ec77ba83784001a7d2467", "model": "qwen2.5:7b-instruct", "answer": "Alexandre Yersin named the pathogen Yersinia pestis.", "latency_s": 1.223}
+{"qid": "5729f9953f37b31900478620", "model": "qwen2.5:7b-instruct", "answer": "both adaptive and innateimmune responses", "latency_s": 0.655}
+{"qid": "5ad4e61e5b96ef001a10a5af", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.774}
+{"qid": "571136b8a58dae1900cd6d22", "model": "qwen2.5:7b-instruct", "answer": "Corliss gears utilized separate admission and exhaust valves to give ideal events.", "latency_s": 1.348}
+{"qid": "5ad3f35c604f3c001a3ff8f6", "model": "qwen2.5:7b-instruct", "answer": "The combined setup with separate, variable cutoff expansion valve is an example of complicated exhaust, alongside Stephenson and Walschaerts motions.", "latency_s": 2.068}
+{"qid": "573750f61c4567190057446a", "model": "qwen2.5:7b-instruct", "answer": "General relativity.", "latency_s": 0.54}
+{"qid": "5ad26382d7d075001a42911a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.746}
+{"qid": "573312fcd058e614000b56e6", "model": "qwen2.5:7b-instruct", "answer": "The Economist Intelligence Unit ranked Warsaw as the 32nd most liveable city in the world.", "latency_s": 1.7}
+{"qid": "5ad4bcc45b96ef001a109e9f", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.762}
+{"qid": "570603c475f01819005e7886", "model": "qwen2.5:7b-instruct", "answer": "The Greater Sacramento region began to grow and assert itself in the 2000s.", "latency_s": 1.547}
+{"qid": "5ad0421177cf76001a686f16", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.749}
+{"qid": "5727ee372ca10214002d99ee", "model": "qwen2.5:7b-instruct", "answer": "Food and shelter are considered \"push\" motivations.", "latency_s": 0.957}
+{"qid": "5ad2472bd7d075001a428b25", "model": "qwen2.5:7b-instruct", "answer": "Achievement and outside determination are considered \"pull\" motivations.", "latency_s": 1.007}
+{"qid": "5727d4922ca10214002d977c", "model": "qwen2.5:7b-instruct", "answer": "The Harvard academic year begins in early September and ends in mid-May.", "latency_s": 1.32}
+{"qid": "5a822dc931013a001a335295", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.76}
+{"qid": "5733266d4776f41900660714", "model": "qwen2.5:7b-instruct", "answer": "Religious freedom.", "latency_s": 0.572}
+{"qid": "5ad4c99d5b96ef001a10a0a3", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.711}
+{"qid": "5726a14c708984140094cc52", "model": "qwen2.5:7b-instruct", "answer": "The general principle of legal certainty predates European Union law.", "latency_s": 1.123}
+{"qid": "5ad146c0645df0001a2d1504", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.744}
+{"qid": "570d32e4fed7b91900d45d04", "model": "qwen2.5:7b-instruct", "answer": "The Roman Catholic Church runs some private fee-paying schools in Victoria.", "latency_s": 1.182}
+{"qid": "5a638a2468151a001a92234d", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.703}
+{"qid": "57280fd3ff5b5019007d9c29", "model": "qwen2.5:7b-instruct", "answer": "San Mateo.", "latency_s": 0.573}
+{"qid": "5a1c6d30b4fb5d0018714623", "model": "qwen2.5:7b-instruct", "answer": "near present-day Jacksonville", "latency_s": 0.477}
+{"qid": "572f7588947a6a140053c987", "model": "qwen2.5:7b-instruct", "answer": "The Emmerich Rhine Bridge is the longest suspension bridge in Germany.", "latency_s": 1.345}
+{"qid": "5ad28253d7d075001a429833", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.721}
+{"qid": "57113be3a58dae1900cd6d2b", "model": "qwen2.5:7b-instruct", "answer": "By 1883, engines that could provide 10,000 hp had become feasible.", "latency_s": 1.846}
+{"qid": "5ad3bf63604f3c001a3fef5e", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.736}
+{"qid": "5726ea985951b619008f8265", "model": "qwen2.5:7b-instruct", "answer": "Some community pharmacies employ consultant pharmacists and/or provide consulting services.", "latency_s": 1.159}
+{"qid": "5a6ce6164eec6b001a80a69b", "model": "qwen2.5:7b-instruct", "answer": "Some community pharmacies.", "latency_s": 0.489}
+{"qid": "57264fe65951b619008f6fa1", "model": "qwen2.5:7b-instruct", "answer": "The results of the Haensch study have since been confirmed and amended.", "latency_s": 1.203}
+{"qid": "5a2ecbe9a83784001a7d2497", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.766}
+{"qid": "5733647e4776f419006609b0", "model": "qwen2.5:7b-instruct", "answer": "The Warsaw Citadel was built in the 19th century after the defeat of the November Uprising.", "latency_s": 1.614}
+{"qid": "5ad4da795b96ef001a10a3e8", "model": "qwen2.5:7b-instruct", "answer": "The statue of Little Insurgent commemorates the children who served as messengers and frontline troops in the Warsaw Uprising.", "latency_s": 1.835}
+{"qid": "57274a8ff1498d1400e8f5be", "model": "qwen2.5:7b-instruct", "answer": "German private schools have lower tuition fees compared to most other Western European countries.", "latency_s": 1.354}
+{"qid": "5a67978ef038b7001ab0c308", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.727}
+{"qid": "57332f81d058e614000b5778", "model": "qwen2.5:7b-instruct", "answer": "The structures built by the Soviets were typical of Eastern Bloc cities.", "latency_s": 1.145}
+{"qid": "5ad4cd6e5b96ef001a10a126", "model": "qwen2.5:7b-instruct", "answer": "The structures built by Poland were typical of Eastern Bloc cities.", "latency_s": 1.003}
+{"qid": "572659ea5951b619008f7053", "model": "qwen2.5:7b-instruct", "answer": "The combs are spaced evenly round the body.", "latency_s": 0.931}
+{"qid": "5a838553e60761001a2eb75a", "model": "qwen2.5:7b-instruct", "answer": "The \"combs\" beat in a metachronal rhythm.", "latency_s": 1.139}
+{"qid": "572759665951b619008f8886", "model": "qwen2.5:7b-instruct", "answer": "268 U.S. 510 (1925).", "latency_s": 1.374}
+{"qid": "5a67e29d8476ee001a58a757", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.718}
+{"qid": "5729f3831d0469140077967c", "model": "qwen2.5:7b-instruct", "answer": "Black caiman.", "latency_s": 0.546}
+{"qid": "5a0c7fb2f5590b0018dab445", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.805}
+{"qid": "57293f353f37b3190047819c", "model": "qwen2.5:7b-instruct", "answer": "Lindzen criticized that the Summary for Policymakers understates the uncertainty associated with climate models.", "latency_s": 1.645}
+{"qid": "5a3e3752378766001a0024f6", "model": "qwen2.5:7b-instruct", "answer": "John Houghton was a co-chair of TAR WGI.", "latency_s": 1.105}
+{"qid": "57113639a58dae1900cd6d1a", "model": "qwen2.5:7b-instruct", "answer": "The Yarrow-Schlick-Tweedy balancing system was used in the late 19th century.", "latency_s": 2.06}
+{"qid": "5ad41b12604f3c001a4004ff", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.726}
+{"qid": "5725d52f89a1e219009abf79", "model": "qwen2.5:7b-instruct", "answer": "Circuit switching is characterized by a fee per unit of connection time, even when no data is transferred.", "latency_s": 1.691}
+{"qid": "5a60556eeae51e001ab14d15", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.759}
+{"qid": "5725d183271a42140099d23d", "model": "qwen2.5:7b-instruct", "answer": "2.7%", "latency_s": 0.544}
+{"qid": "5a7b064b21c2de001afe9ce5", "model": "qwen2.5:7b-instruct", "answer": "The Fresno Fairgrounds was located in what is now North Fresno.", "latency_s": 1.078}
+{"qid": "57275411dd62a815002e9b32", "model": "qwen2.5:7b-instruct", "answer": "The owner selects and hires the appropriate contractor.", "latency_s": 0.883}
+{"qid": "5a25eed2c93d92001a400348", "model": "qwen2.5:7b-instruct", "answer": "The owner produces a list of requirements for the project.", "latency_s": 0.95}
+{"qid": "56de3f784396321400ee26fb", "model": "qwen2.5:7b-instruct", "answer": "Berengaria.", "latency_s": 0.551}
+{"qid": "5ad40280604f3c001a3ffd59", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.732}
+{"qid": "57113f83b654c5140001fc29", "model": "qwen2.5:7b-instruct", "answer": "Compound engines.", "latency_s": 0.472}
+{"qid": "5ad3cc47604f3c001a3ff146", "model": "qwen2.5:7b-instruct", "answer": "Coal.", "latency_s": 0.361}
+{"qid": "57267b3c5951b619008f7423", "model": "qwen2.5:7b-instruct", "answer": "Petrologists can use high temperature and pressure physical experiments to understand the pressures at which different mineral phases appear.", "latency_s": 1.751}
+{"qid": "5a580d05770dc0001aeeff97", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.723}
+{"qid": "572949306aef051400154c68", "model": "qwen2.5:7b-instruct", "answer": "The IPCC understated the potential rise in sea levels by the end of the century.", "latency_s": 1.273}
+{"qid": "5a3e4a34378766001a002552", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.55}
+{"qid": "5727d0f73acd2414000ded13", "model": "qwen2.5:7b-instruct", "answer": "The divestment from South Africa movement occurred in the late 1980s.", "latency_s": 1.592}
+{"qid": "5a8225de31013a001a335264", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.767}
+{"qid": "57376c50c3c5551400e51ecf", "model": "qwen2.5:7b-instruct", "answer": "You get the original force.", "latency_s": 0.762}
+{"qid": "5ad269a7d7d075001a4292e0", "model": "qwen2.5:7b-instruct", "answer": "be resolved into independent components at right angles to each other.", "latency_s": 1.049}
+{"qid": "57378c9b1c456719005744a9", "model": "qwen2.5:7b-instruct", "answer": "The forces acting on a charge are the magnetic force due to the magnetic field and the electrostatic force due to the electric field.", "latency_s": 2.11}
+{"qid": "5ad280d4d7d075001a4297d7", "model": "qwen2.5:7b-instruct", "answer": "The connection between electricity and magnetism allows for a unified electromagnetic force that acts on a charge.", "latency_s": 1.504}
+{"qid": "5733d4c8d058e614000b6353", "model": "qwen2.5:7b-instruct", "answer": "The Seven Years' War covers from the official declaration of war in 1756 to the signing of the peace treaty in 1763.", "latency_s": 2.437}
+{"qid": "5ad3a2e3604f3c001a3fea3b", "model": "qwen2.5:7b-instruct", "answer": "The time frame from the Battle of Jumonville Glen in 1754 to the capture of Montreal in 1760.", "latency_s": 2.224}
+{"qid": "572ffbaa947a6a140053cee7", "model": "qwen2.5:7b-instruct", "answer": "Dangerous enemies.", "latency_s": 0.579}
+{"qid": "5acfe78477cf76001a6863ea", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.737}
+{"qid": "5730285a04bcaa1900d77271", "model": "qwen2.5:7b-instruct", "answer": "A military coup d'\u00e9tat.", "latency_s": 0.755}
+{"qid": "5acfedc577cf76001a686549", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.743}
+{"qid": "5710e8c8a58dae1900cd6b26", "model": "qwen2.5:7b-instruct", "answer": "Prussia.", "latency_s": 0.496}
+{"qid": "5ad24f27d7d075001a428c8a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.71}
+{"qid": "5733f410d058e614000b6664", "model": "qwen2.5:7b-instruct", "answer": "Word of the British military plans leaked to France well before Braddock's departure for North America.", "latency_s": 1.581}
+{"qid": "5ad3b147604f3c001a3fecd8", "model": "qwen2.5:7b-instruct", "answer": "King Louis XV dispatched six regiments to New France under the command of Baron Dieskau in 1755.", "latency_s": 1.875}
+{"qid": "572fac17947a6a140053cb58", "model": "qwen2.5:7b-instruct", "answer": "The British Parliament.", "latency_s": 0.582}
+{"qid": "5ad0213377cf76001a686b0e", "model": "qwen2.5:7b-instruct", "answer": "The British Parliament retains the ability to amend the terms of reference of the Scottish Parliament, but based on the context provided, there is no parliament mentioned as having no power to legislate in any areas.", "latency_s": 2.932}
+{"qid": "57265f605951b619008f70db", "model": "qwen2.5:7b-instruct", "answer": "Mid-ocean ridges.", "latency_s": 0.728}
+{"qid": "5a57cc97770dc0001aeefd86", "model": "qwen2.5:7b-instruct", "answer": "Mid-ocean ridges, high regions on the seafloor where hydrothermal vents and volcanoes exist, were explained as divergent boundaries.", "latency_s": 2.126}
+{"qid": "5729727baf94a219006aa43b", "model": "qwen2.5:7b-instruct", "answer": "Prime elements.", "latency_s": 0.514}
+{"qid": "5a89150d3b2508001a72a4ac", "model": "qwen2.5:7b-instruct", "answer": "Prime elements.", "latency_s": 0.419}
+{"qid": "5729f4273f37b319004785fc", "model": "qwen2.5:7b-instruct", "answer": "Those who already hold wealth are best able to leverage the accumulation of wealth.", "latency_s": 1.31}
+{"qid": "5ad25a8bd7d075001a428e31", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.746}
+{"qid": "571a4d1a4faf5e1900b8a958", "model": "qwen2.5:7b-instruct", "answer": "Priestley published \"An Account of Further Discoveries in Air\" in 1775.", "latency_s": 1.765}
+{"qid": "5ad22cd0d7d075001a42861a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.78}
+{"qid": "573098f38ab72b1400f9c5d4", "model": "qwen2.5:7b-instruct", "answer": "The colonization of India began in the mid-18th century.", "latency_s": 1.276}
+{"qid": "5ad02e8277cf76001a686d4f", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.772}
+{"qid": "5711669550c2381900b54adf", "model": "qwen2.5:7b-instruct", "answer": "The Rankine cycle is sometimes referred to as a practical Carnot cycle.", "latency_s": 1.325}
+{"qid": "5ad414dd604f3c001a4002c8", "model": "qwen2.5:7b-instruct", "answer": "In the Rankine cycle, heat rejection occurs in the condenser.", "latency_s": 1.138}
+{"qid": "5733638fd058e614000b59ea", "model": "qwen2.5:7b-instruct", "answer": "The Warsaw Philharmony edifice was originally inspired by Palais Garnier in Paris, but rebuilt in socialist realism style after the war.", "latency_s": 2.219}
+{"qid": "5ad4d9be5b96ef001a10a3b0", "model": "qwen2.5:7b-instruct", "answer": "The Warsaw Philharmony edifice was originally inspired by Palais Garnier in Paris but rebuilt in socialist realism style after the war.", "latency_s": 2.046}
+{"qid": "572754fff1498d1400e8f664", "model": "qwen2.5:7b-instruct", "answer": "An occupancy permit is issued.", "latency_s": 0.697}
+{"qid": "5a25f133c93d92001a400352", "model": "qwen2.5:7b-instruct", "answer": "Building inspectors do not directly deal with utility lines; this is typically handled before foundation digging by utility companies or specialized service companies.", "latency_s": 1.907}
+{"qid": "5733f062d058e614000b6633", "model": "qwen2.5:7b-instruct", "answer": "Jacques Legardeur de Saint-Pierre invited Washington to dine with him.", "latency_s": 1.378}
+{"qid": "5ad3af4e604f3c001a3fec75", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.742}
+{"qid": "56de1728cffd8e1900b4b5d7", "model": "qwen2.5:7b-instruct", "answer": "The Anglo-Norman language was eventually absorbed into Old English and influenced its development into Middle English, which then evolved into Modern English.", "latency_s": 2.056}
+{"qid": "5ad3f5b0604f3c001a3ff9ad", "model": "qwen2.5:7b-instruct", "answer": "Geoffrey Chaucer made fun of the Anglo-Norman language, which was derived from Latin.", "latency_s": 1.588}
+{"qid": "5730bd00069b5314008322da", "model": "qwen2.5:7b-instruct", "answer": "The new state of Turkey is a remnant of the Ottoman Empire.", "latency_s": 1.208}
+{"qid": "5ad03b7977cf76001a686eab", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.725}
+{"qid": "5726926a5951b619008f770d", "model": "qwen2.5:7b-instruct", "answer": "In 2012.", "latency_s": 0.866}
+{"qid": "5ad11374645df0001a2d0c6e", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.757}
+{"qid": "57107d73b654c5140001f91d", "model": "qwen2.5:7b-instruct", "answer": "The Edict of Fontainebleau (1685) abolished all legal recognition of Protestantism in France.", "latency_s": 1.939}
+{"qid": "5ad24057d7d075001a42892e", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.745}
+{"qid": "57284b904b864d19001648e2", "model": "qwen2.5:7b-instruct", "answer": "The first buildings of the University of Chicago campus, now known as the Main Quadrangles, were part of a master plan conceived by two University of Chicago trustees.", "latency_s": 2.483}
+{"qid": "5acf8b1177cf76001a685191", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.781}
+{"qid": "571155ae2419e31400955595", "model": "qwen2.5:7b-instruct", "answer": "Scottish.", "latency_s": 0.523}
+{"qid": "5ad41260604f3c001a400242", "model": "qwen2.5:7b-instruct", "answer": "Biomass uses the heat process.", "latency_s": 0.745}
+{"qid": "5733a45d4776f41900660f23", "model": "qwen2.5:7b-instruct", "answer": "Syrenka", "latency_s": 0.505}
+{"qid": "5ad5071f5b96ef001a10aa3b", "model": "qwen2.5:7b-instruct", "answer": "The oldest existing armed seal of Warsaw is from the year 1390.", "latency_s": 1.372}
+{"qid": "5727f7523acd2414000df10e", "model": "qwen2.5:7b-instruct", "answer": "High inequality.", "latency_s": 0.446}
+{"qid": "5ad24efad7d075001a428c77", "model": "qwen2.5:7b-instruct", "answer": "The decline of organized labor has presented more significant problems to the U.S. economy than other nations according to Jake Rosenfield's assertion.", "latency_s": 2.015}
+{"qid": "572fc49d04bcaa1900d76ccf", "model": "qwen2.5:7b-instruct", "answer": "The outcome of each division is known in seconds.", "latency_s": 0.989}
+{"qid": "5ad0309377cf76001a686dbf", "model": "qwen2.5:7b-instruct", "answer": "Decision Time.", "latency_s": 0.384}
+{"qid": "57377083c3c5551400e51ee3", "model": "qwen2.5:7b-instruct", "answer": "Isaac Newton expounded the Three Laws of Motion.", "latency_s": 1.056}
+{"qid": "5ad26aedd7d075001a429332", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.737}
+{"qid": "5726581fdd62a815002e823b", "model": "qwen2.5:7b-instruct", "answer": "Japan's cars became more highly sought after due to their fuel efficiency.", "latency_s": 1.173}
+{"qid": "5a38cd93a4b263001a8c192c", "model": "qwen2.5:7b-instruct", "answer": "Japan became a leader in importing smaller, more fuel-efficient cars.", "latency_s": 1.095}
+{"qid": "571cac5d5efbb31900334dd2", "model": "qwen2.5:7b-instruct", "answer": "The Genesis spacecraft contained data to determine the oxygen content of the Sun.", "latency_s": 1.238}
+{"qid": "5ad25553d7d075001a428d37", "model": "qwen2.5:7b-instruct", "answer": "The Sun.", "latency_s": 0.404}
+{"qid": "5711648850c2381900b54ac5", "model": "qwen2.5:7b-instruct", "answer": "The pump consumes only 1% to 3% of the turbine power during fluid condensation.", "latency_s": 1.622}
+{"qid": "5ad419f8604f3c001a40049b", "model": "qwen2.5:7b-instruct", "answer": "The context does not provide a specific temperature value for the pump during fluid condensation; it only mentions that the work required by the pump consumes only 1% to 3% of the turbine power.", "latency_s": 2.933}
+{"qid": "57293c246aef051400154bbb", "model": "qwen2.5:7b-instruct", "answer": "About seven-eighths of the participants were from governmental organizations.", "latency_s": 1.124}
+{"qid": "5a3e2dc0378766001a0024c3", "model": "qwen2.5:7b-instruct", "answer": "Non Governmental and Intergovernmental Organizations may be allowed to attend as observers.", "latency_s": 1.329}
+{"qid": "5726f48df1498d1400e8f0dc", "model": "qwen2.5:7b-instruct", "answer": "The American Medical Association (AMA) Code of Ethics has stated that physicians can also dispense drugs under specific conditions.", "latency_s": 1.817}
+{"qid": "5a6cecdb4eec6b001a80a6db", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.717}
+{"qid": "57107c24a58dae1900cd69ec", "model": "qwen2.5:7b-instruct", "answer": "In 1672.", "latency_s": 0.743}
+{"qid": "5ad267dbd7d075001a429240", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.748}
+{"qid": "572fe393947a6a140053cdbb", "model": "qwen2.5:7b-instruct", "answer": "The measurement of the Rhine using \"Rhine-kilometers\" was introduced in 1939.", "latency_s": 1.831}
+{"qid": "5ad2649ad7d075001a429163", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.717}
+{"qid": "5711651050c2381900b54acb", "model": "qwen2.5:7b-instruct", "answer": "Pumps, such as an injector, are used to supply water to the boiler during operation.", "latency_s": 1.576}
+{"qid": "5ad3d560604f3c001a3ff2c7", "model": "qwen2.5:7b-instruct", "answer": "Superheaters raise the temperature of the steam above its saturated vapour point.", "latency_s": 1.289}
+{"qid": "5725c91e38643c19005accee", "model": "qwen2.5:7b-instruct", "answer": "fossils were missing tentacles.", "latency_s": 0.884}
+{"qid": "5a8352ebe60761001a2eb580", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.773}
+{"qid": "57263c78ec44d21400f3dc7e", "model": "qwen2.5:7b-instruct", "answer": "The X.25 protocol suite uses the virtual call system network type.", "latency_s": 1.314}
+{"qid": "5a550f98134fea001a0e189f", "model": "qwen2.5:7b-instruct", "answer": "The X.25 protocol suite uses the virtual call system, which results in a simpler host interface with less functionality than the datagram model.", "latency_s": 2.161}
+{"qid": "57294209af94a219006aa201", "model": "qwen2.5:7b-instruct", "answer": "The paper was published in 1999.", "latency_s": 1.138}
+{"qid": "5a3e40d1378766001a002520", "model": "qwen2.5:7b-instruct", "answer": "The first assessment report depicted lesser temperature variations.", "latency_s": 0.798}
+{"qid": "57265e97708984140094c3c4", "model": "qwen2.5:7b-instruct", "answer": "Cestida are called \"belt animals\".", "latency_s": 0.931}
+{"qid": "5a838a2ee60761001a2eb796", "model": "qwen2.5:7b-instruct", "answer": "The aboral edge has comb-rows.", "latency_s": 0.8}
+{"qid": "570953a7efce8f15003a7dfe", "model": "qwen2.5:7b-instruct", "answer": "2007", "latency_s": 0.54}
+{"qid": "5a2c3efbbfd06b001a5aea93", "model": "qwen2.5:7b-instruct", "answer": "2007.", "latency_s": 0.504}
+{"qid": "5733d5704776f4190066130f", "model": "qwen2.5:7b-instruct", "answer": "French North Americans were settled along the St. Lawrence River valley, in Acadia (present-day New Brunswick and parts of Nova Scotia including \u00cele Royale), New Orleans, Biloxi, Mobile, and small settlements in the Illinois Country, as well as through extensive trading networks throughout the St. Lawrence and Mississippi watersheds.", "latency_s": 4.693}
+{"qid": "5ad3a342604f3c001a3fea5d", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.794}
+{"qid": "5726f36cdd62a815002e9600", "model": "qwen2.5:7b-instruct", "answer": "Specialty drugs are often used against chronic and complex disease states such as cancer, hepatitis, and rheumatoid arthritis.", "latency_s": 1.957}
+{"qid": "5a6ceb7a4eec6b001a80a6d3", "model": "qwen2.5:7b-instruct", "answer": "Specialty pharmacies never stock common, non-specialty medications that can be filled at a traditional community pharmacy.", "latency_s": 1.605}
+{"qid": "57263fd138643c19005ad37c", "model": "qwen2.5:7b-instruct", "answer": "computer service bureaus.", "latency_s": 0.649}
+{"qid": "5a551328134fea001a0e18d8", "model": "qwen2.5:7b-instruct", "answer": "The world's first commercial online service was a computer time-sharing service facilitated by a data network connecting GE's four computer sales and service centers.", "latency_s": 2.105}
+{"qid": "57302a3aa23a5019007fcecf", "model": "qwen2.5:7b-instruct", "answer": "The Taliban.", "latency_s": 0.472}
+{"qid": "5acfee4777cf76001a68655c", "model": "qwen2.5:7b-instruct", "answer": "The Taliban.", "latency_s": 0.407}
+{"qid": "56e1ddfce3433e14004231d8", "model": "qwen2.5:7b-instruct", "answer": "The prize offered for resolving the P versus NP problem is US$1,000,000.", "latency_s": 1.784}
+{"qid": "5ad568175b96ef001a10ae11", "model": "qwen2.5:7b-instruct", "answer": "Many important problems would remain lacking more efficient solutions.", "latency_s": 0.853}
+{"qid": "5729a3716aef05140015506d", "model": "qwen2.5:7b-instruct", "answer": "In the third \u00e9tude of Neumes rythmiques, the primes 41, 43, 47 and 53 appear.", "latency_s": 2.498}
+{"qid": "5a894b333b2508001a72a5b6", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.73}
+{"qid": "572ffb02b2c2fd14005686b9", "model": "qwen2.5:7b-instruct", "answer": "By the time of the Miocene.", "latency_s": 0.837}
+{"qid": "5ad297dbd7d075001a429b2b", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.724}
+{"qid": "5725d662ec44d21400f3d688", "model": "qwen2.5:7b-instruct", "answer": "Roeding Park.", "latency_s": 0.573}
+{"qid": "5a7b086921c2de001afe9d02", "model": "qwen2.5:7b-instruct", "answer": "The largest mansion in the west coast mentioned here is the historic Kearney Mansion.", "latency_s": 1.362}
+{"qid": "571114cfb654c5140001fb0b", "model": "qwen2.5:7b-instruct", "answer": "The king's first approach to the Huguenots was to send missionaries backed by a fund to reward converts to Catholicism.", "latency_s": 2.031}
+{"qid": "5ad24d2ad7d075001a428c1f", "model": "qwen2.5:7b-instruct", "answer": "1643.", "latency_s": 0.561}
+{"qid": "5725f8f5ec44d21400f3d7b5", "model": "qwen2.5:7b-instruct", "answer": "The average household size was 3.07.", "latency_s": 1.086}
+{"qid": "5a7b3f0f21c2de001afe9e03", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.775}
+{"qid": "571cd88ddd7acb1400e4c18d", "model": "qwen2.5:7b-instruct", "answer": "Cabin depressurization would necessitate airline passengers to need a supplemental supply of oxygen.", "latency_s": 1.447}
+{"qid": "5ad26000d7d075001a428fae", "model": "qwen2.5:7b-instruct", "answer": "People who climb mountains or fly in non-pressurized fixed-wing aircraft sometimes have supplemental O2 supplies.", "latency_s": 1.746}
+{"qid": "572fd6aa04bcaa1900d76da2", "model": "qwen2.5:7b-instruct", "answer": "The Parliament has 28 days to nominate a First Minister after a General Election.", "latency_s": 1.531}
+{"qid": "5ad0415577cf76001a686f07", "model": "qwen2.5:7b-instruct", "answer": "The Monarch can propose a date for an extraordinary general election to be held within one month either way from the usual date.", "latency_s": 1.893}
+{"qid": "5710ed7bb654c5140001fa2c", "model": "qwen2.5:7b-instruct", "answer": "The Dutch fought against Spain during the Dutch Revolt.", "latency_s": 1.151}
+{"qid": "5ad266f8d7d075001a429208", "model": "qwen2.5:7b-instruct", "answer": "The context does not mention Delft being in a colony.", "latency_s": 1.101}
+{"qid": "57265bdfdd62a815002e829f", "model": "qwen2.5:7b-instruct", "answer": "At least four passengers.", "latency_s": 0.693}
+{"qid": "5a38d4b9a4b263001a8c1947", "model": "qwen2.5:7b-instruct", "answer": "Introduce smaller and fuel-efficient models for domestic sales.", "latency_s": 0.94}
+{"qid": "5726d8bd708984140094d35e", "model": "qwen2.5:7b-instruct", "answer": "Contemporary English speakers would likely view the term apothecary as outdated, except when specifically referring to herbal remedies.", "latency_s": 2.046}
+{"qid": "5a6cb5c14eec6b001a80a626", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.728}
+{"qid": "56de10b44396321400ee2593", "model": "qwen2.5:7b-instruct", "answer": "Afranji.", "latency_s": 0.671}
+{"qid": "5ad3e96b604f3c001a3ff68c", "model": "qwen2.5:7b-instruct", "answer": "Oursel led a force of \"Franks\" into the upper Euphrates valley in northern Syria.", "latency_s": 1.778}
+{"qid": "5710e9f8a58dae1900cd6b30", "model": "qwen2.5:7b-instruct", "answer": "Jacksonville.", "latency_s": 0.487}
+{"qid": "5ad25aa1d7d075001a428e41", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.759}
+{"qid": "5706139252bb891400689865", "model": "qwen2.5:7b-instruct", "answer": "The region is famous for its diverse range of public (University of California campuses, California State Universities) and private institutions including prestigious research universities and colleges.", "latency_s": 2.353}
+{"qid": "5ad04ecf77cf76001a686fb2", "model": "qwen2.5:7b-instruct", "answer": "Pomona College is located in Claremont, California.", "latency_s": 1.021}
+{"qid": "5729e02f1d0469140077963b", "model": "qwen2.5:7b-instruct", "answer": "Steeper tax progressivity applied to social spending can result in a more equal distribution of income.", "latency_s": 1.597}
+{"qid": "5ad247b0d7d075001a428b46", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.752}
+{"qid": "572659535951b619008f7040", "model": "qwen2.5:7b-instruct", "answer": "Toyota Corona Mark II.", "latency_s": 0.63}
+{"qid": "5a38ceaaa4b263001a8c1936", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.755}
+{"qid": "5729fa40af94a219006aa70f", "model": "qwen2.5:7b-instruct", "answer": "NFIL3 is a protein that has been shown to be closely intertwined with both T-cell differentiation and our circadian rhythms.", "latency_s": 1.951}
+{"qid": "5ad4ea425b96ef001a10a62a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.745}
+{"qid": "572a20816aef0514001552e5", "model": "qwen2.5:7b-instruct", "answer": "The usual form of the government's wealth redistribution, according to Nozick, is in the form of taxation.", "latency_s": 1.883}
+{"qid": "5ad268b2d7d075001a429288", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.734}
+{"qid": "57264cac708984140094c1b7", "model": "qwen2.5:7b-instruct", "answer": "Scarcity was addressed by rationing.", "latency_s": 0.882}
+{"qid": "5a38bbe3a4b263001a8c18e7", "model": "qwen2.5:7b-instruct", "answer": "Old oil withdrawal from the market created greater scarcity, leading to long lines at gas stations for motorists.", "latency_s": 1.565}
+{"qid": "57267947f1498d1400e8e0ed", "model": "qwen2.5:7b-instruct", "answer": "Their birefringence, pleochroism, twinning, and interference properties.", "latency_s": 1.597}
+{"qid": "5a5918ff3e1742001a15cf7f", "model": "qwen2.5:7b-instruct", "answer": "Optical microscopy identifies minerals through their different properties in plane-polarized and cross-polarized light, including their birefringence, pleochroism, twinning, and interference properties with a conoscopic lens.", "latency_s": 3.343}
+{"qid": "572647935951b619008f6ecb", "model": "qwen2.5:7b-instruct", "answer": "All three great waves of the plague are thought by medical geneticists to have originated in China.", "latency_s": 1.662}
+{"qid": "5a2eb95ca83784001a7d2429", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.762}
+{"qid": "57283f014b864d19001647e9", "model": "qwen2.5:7b-instruct", "answer": "John D. Rockefeller.", "latency_s": 0.604}
+{"qid": "5acf7dcf77cf76001a684f7b", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.715}
+{"qid": "5728661e2ca10214002da2e8", "model": "qwen3:8b", "answer": "Shi Tianze was Han Chinese.", "latency_s": 1.565}
+{"qid": "5ad401de604f3c001a3ffd30", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.798}
+{"qid": "5725b5a689a1e219009abd28", "model": "qwen3:8b", "answer": "To avoid being targeted by the boycott.", "latency_s": 0.891}
+{"qid": "5a7504cb97ca42001a521dc5", "model": "qwen3:8b", "answer": "Arab oil producers linked any future policy changes to peace.", "latency_s": 1.042}
+{"qid": "5737804dc3c5551400e51f0f", "model": "qwen3:8b", "answer": "All of the universal forces are based on four interactions.", "latency_s": 1.086}
+{"qid": "5ad27941d7d075001a4295a8", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.775}
+{"qid": "56de3cd0cffd8e1900b4b6bf", "model": "qwen3:8b", "answer": "The arrival of Norman culture in Scotland is known as the \"Davidian Revolution\".", "latency_s": 1.487}
+{"qid": "5ad3f8d2604f3c001a3ffa8d", "model": "qwen3:8b", "answer": "King David I of Scotland married Sybilla of Normandy.", "latency_s": 1.125}
+{"qid": "573755afc3c5551400e51eb5", "model": "qwen3:8b", "answer": "The magnitude of the force is divided by the mass of the system.", "latency_s": 1.269}
+{"qid": "5ad266f6d7d075001a4291fe", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.788}
+{"qid": "56e190bce3433e1400422fcc", "model": "qwen3:8b", "answer": "The answer that denotes that an algorithm has accepted an input string is yes.", "latency_s": 1.345}
+{"qid": "5ad53b9d5b96ef001a10abca", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.745}
+{"qid": "572864542ca10214002da2e0", "model": "qwen3:8b", "answer": "The university was a founding force behind the Big Ten Conference.", "latency_s": 1.182}
+{"qid": "5acf9dfb77cf76001a685558", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.776}
+{"qid": "571095a8a58dae1900cd6a78", "model": "qwen3:8b", "answer": "The Brazilian French colony was called France Antarctique.", "latency_s": 1.091}
+{"qid": "5ad25963d7d075001a428e0c", "model": "qwen3:8b", "answer": "A couple of ships with around 500 people were part of the group that founded France Antarctique in 1555.", "latency_s": 2.275}
+{"qid": "5726da89dd62a815002e92b4", "model": "qwen3:8b", "answer": "The main duty of the GPhC is to regulate the practice of pharmacists and pharmacy technicians.", "latency_s": 1.704}
+{"qid": "5a6cb7ce4eec6b001a80a63a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.798}
+{"qid": "57286ead2ca10214002da348", "model": "qwen3:8b", "answer": "Zhenjin died in 1285.", "latency_s": 1.141}
+{"qid": "5ad404d4604f3c001a3ffde9", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.793}
+{"qid": "57332a734776f41900660726", "model": "qwen3:8b", "answer": "Warsaw was the capital of the Polish\u2013Lithuanian Commonwealth for 1796 years.", "latency_s": 1.816}
+{"qid": "5ad4ca605b96ef001a10a0ce", "model": "qwen3:8b", "answer": "Warsaw was the capital of the Duchy of Warsaw for 12 years.", "latency_s": 1.441}
+{"qid": "57302efe04bcaa1900d772f5", "model": "qwen3:8b", "answer": "HT avoids engaging in armed jihad.", "latency_s": 0.792}
+{"qid": "5acfef9577cf76001a6865a0", "model": "qwen3:8b", "answer": "HT prefers to engage in ideological struggle rather than armed jihad.", "latency_s": 1.057}
+{"qid": "5727e8424b864d1900163fc3", "model": "qwen3:8b", "answer": "The richest 400 Americans had inherited wealth and grew up in substantial privilege, which helped them be successful adults.", "latency_s": 1.997}
+{"qid": "5ad2434fd7d075001a4289d6", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.754}
+{"qid": "56e1c720e3433e140042316d", "model": "qwen3:8b", "answer": "Hierarchy theorems constrain resources to produce proper hierarchies on the complexity classes defined by those resources.", "latency_s": 1.794}
+{"qid": "5ad561c85b96ef001a10ad3f", "model": "qwen3:8b", "answer": "The time and space hierarchy theorems do induce a proper hierarchy on the classes defined by constraining the respective resources.", "latency_s": 2.045}
+{"qid": "56e1a0dccd28a01900c67a2f", "model": "qwen3:8b", "answer": "This expression set is called a relation.", "latency_s": 0.83}
+{"qid": "5ad53f815b96ef001a10abe5", "model": "qwen3:8b", "answer": "The expression set is called the set of triples (a, b, c) such that the relation a \u00d7 b = c holds.", "latency_s": 2.153}
+{"qid": "57114f0050c2381900b54a68", "model": "qwen3:8b", "answer": "Along with mills and mines, steam drove machines in factories, pumping stations, and transport appliances such as railway locomotives, ships, steamboats, and road vehicles.", "latency_s": 2.64}
+{"qid": "5ad3c1ad604f3c001a3fef90", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.818}
+{"qid": "57294baaaf94a219006aa26b", "model": "qwen3:8b", "answer": "Michael Oppenheimer was a coordinating lead author of the IPCC's Fifth Assessment Report.", "latency_s": 1.494}
+{"qid": "5a3e4c01378766001a00255c", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.735}
+{"qid": "57264586f1498d1400e8dac7", "model": "qwen3:8b", "answer": "Strictly speaking, Datanet 1 included the network and the connected users via leased lines using the X.121 DNIC 2041.", "latency_s": 2.702}
+{"qid": "5a552252134fea001a0e1962", "model": "qwen3:8b", "answer": "The confusion within KPN was that the name Datanet 1 was incorrectly used for various services, including the public PAD service Telepad and the Videotex service, even though they were managed by the same department.", "latency_s": 3.424}
+{"qid": "57286d4f2ca10214002da32a", "model": "qwen3:8b", "answer": "Kublai was trying to capture the Yangzi River basin by attacking Xiangyang.", "latency_s": 1.673}
+{"qid": "5ad40432604f3c001a3ffdbc", "model": "qwen3:8b", "answer": "Kublai defended Xiangyang between 1268 and 1273.", "latency_s": 1.743}
+{"qid": "5727fd123acd2414000df188", "model": "qwen3:8b", "answer": "The wage gap between genders provides an advantage to males.", "latency_s": 1.117}
+{"qid": "5ad258f3d7d075001a428de6", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.759}
+{"qid": "57105da9a58dae1900cd69a0", "model": "qwen3:8b", "answer": "The Wars of Religion were fought from 1562 to 1598.", "latency_s": 1.621}
+{"qid": "5ad23fded7d075001a4288ff", "model": "qwen3:8b", "answer": "The context does not contain the answer.", "latency_s": 0.791}
+{"qid": "5728dddc2ca10214002da9d2", "model": "qwen3:8b", "answer": "It must be publicly announced to be acknowledged as civil disobedience.", "latency_s": 1.281}
+{"qid": "5a665549846392001a1e1ad9", "model": "qwen3:8b", "answer": "The dilemma faced by German citizens when Hitler's secret police demanded to know if they were hiding a Jew in their house is a good example of perjury.", "latency_s": 2.47}
+{"qid": "57264c42dd62a815002e80c6", "model": "qwen3:8b", "answer": "The Black Death and the epidemic in southern China were both considered responsible for Yersinia pestis.", "latency_s": 1.826}
+{"qid": "5a2ec77ba83784001a7d2467", "model": "qwen3:8b", "answer": "The pathogen Yersinia pestis was named after Alexandre Yersin.", "latency_s": 1.325}
+{"qid": "5729f9953f37b31900478620", "model": "qwen3:8b", "answer": "Female sex hormones are immunostimulators of both adaptive and innate immune responses.", "latency_s": 1.402}
+{"qid": "5ad4e61e5b96ef001a10a5af", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.734}
+{"qid": "571136b8a58dae1900cd6d22", "model": "qwen3:8b", "answer": "Corliss gears utilized separate admission and exhaust valves to give ideal events.", "latency_s": 1.444}
+{"qid": "5ad3f35c604f3c001a3ff8f6", "model": "qwen3:8b", "answer": "The combined setup of a separate, variable cutoff expansion valve with the main slide valve is an example of complicated exhaust, along with Stephenson and Walschaerts.", "latency_s": 2.577}
+{"qid": "573750f61c4567190057446a", "model": "qwen3:8b", "answer": "General relativity is missing a theory on quantum gravity.", "latency_s": 1.073}
+{"qid": "5ad26382d7d075001a42911a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.773}
+{"qid": "573312fcd058e614000b56e6", "model": "qwen3:8b", "answer": "The Economist Intelligence Unit ranked Warsaw as the 32nd most liveable city in the world.", "latency_s": 1.762}
+{"qid": "5ad4bcc45b96ef001a109e9f", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.777}
+{"qid": "570603c475f01819005e7886", "model": "qwen3:8b", "answer": "The Bay Area began to grow and assert itself in the 2000s.", "latency_s": 1.516}
+{"qid": "5ad0421177cf76001a686f16", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.77}
+{"qid": "5727ee372ca10214002d99ee", "model": "qwen3:8b", "answer": "Food and shelter are considered necessity-based motivators.", "latency_s": 0.998}
+{"qid": "5ad2472bd7d075001a428b25", "model": "qwen3:8b", "answer": "Achievement and outside determination are considered pull motivators.", "latency_s": 1.036}
+{"qid": "5727d4922ca10214002d977c", "model": "qwen3:8b", "answer": "Harvard's academic year operates on a semester calendar beginning in early September and ending in mid-May.", "latency_s": 1.783}
+{"qid": "5a822dc931013a001a335295", "model": "qwen3:8b", "answer": "A basic program also requires students to maintain a four-course rate average to be considered full-time.", "latency_s": 1.554}
+{"qid": "5733266d4776f41900660714", "model": "qwen3:8b", "answer": "The Warsaw Confederation formally established religious freedom in the Polish\u2013Lithuanian Commonwealth.", "latency_s": 1.616}
+{"qid": "5ad4c99d5b96ef001a10a0a3", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.766}
+{"qid": "5726a14c708984140094cc52", "model": "qwen3:8b", "answer": "The laws mentioned that predate EU law are the general principles of international law and public law.", "latency_s": 1.725}
+{"qid": "5ad146c0645df0001a2d1504", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.77}
+{"qid": "570d32e4fed7b91900d45d04", "model": "qwen3:8b", "answer": "Some private schools in Victoria are run by the Roman Catholic Church.", "latency_s": 1.237}
+{"qid": "5a638a2468151a001a92234d", "model": "qwen3:8b", "answer": "The context does not mention which church runs public schools in Victoria.", "latency_s": 1.107}
+{"qid": "57280fd3ff5b5019007d9c29", "model": "qwen3:8b", "answer": "Fort Caroline was renamed to San Mateo after the Spanish attack.", "latency_s": 1.211}
+{"qid": "5a1c6d30b4fb5d0018714623", "model": "qwen3:8b", "answer": "Ribault erected the flag near present-day Jacksonville.", "latency_s": 0.9}
+{"qid": "572f7588947a6a140053c987", "model": "qwen3:8b", "answer": "The Emmerich Rhine Bridge is the longest suspension bridge in Germany.", "latency_s": 1.338}
+{"qid": "5ad28253d7d075001a429833", "model": "qwen3:8b", "answer": "The banks downstream of Duisburg are more agricultural.", "latency_s": 0.926}
+{"qid": "57113be3a58dae1900cd6d2b", "model": "qwen3:8b", "answer": "As of 1883, 10,000 horsepower engines were available.", "latency_s": 1.697}
+{"qid": "5ad3bf63604f3c001a3fef5e", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.77}
+{"qid": "5726ea985951b619008f8265", "model": "qwen3:8b", "answer": "Some community pharmacies employ consultant pharmacists and/or provide consulting services.", "latency_s": 1.197}
+{"qid": "5a6ce6164eec6b001a80a69b", "model": "qwen3:8b", "answer": "A minority of consultant pharmacists tend to work in non-institutional settings.", "latency_s": 1.32}
+{"qid": "57264fe65951b619008f6fa1", "model": "qwen3:8b", "answer": "The current status of the Haensch study is that its results have been confirmed and amended.", "latency_s": 1.586}
+{"qid": "5a2ecbe9a83784001a7d2497", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.755}
+{"qid": "5733647e4776f419006609b0", "model": "qwen3:8b", "answer": "The Warsaw Citadel was built in the 19th century after the defeat of the November Uprising.", "latency_s": 1.776}
+{"qid": "5ad4da795b96ef001a10a3e8", "model": "qwen3:8b", "answer": "The statue of Little Insurgent commemorates the children who served as messengers and frontline troops in the Warsaw Uprising.", "latency_s": 1.923}
+{"qid": "57274a8ff1498d1400e8f5be", "model": "qwen3:8b", "answer": "The level of tuition in German private schools is generally lower compared to private schools in other Western European countries.", "latency_s": 1.814}
+{"qid": "5a67978ef038b7001ab0c308", "model": "qwen3:8b", "answer": "The diploma given when graduating from a Sonderungsverbot is the same as that from public schools.", "latency_s": 1.627}
+{"qid": "57332f81d058e614000b5778", "model": "qwen3:8b", "answer": "The structures built by the Soviets were typical of Eastern Bloc cities.", "latency_s": 1.133}
+{"qid": "5ad4cd6e5b96ef001a10a126", "model": "qwen3:8b", "answer": "The structures built by Poland were typical of an Eastern Bloc city.", "latency_s": 1.066}
+{"qid": "572659ea5951b619008f7053", "model": "qwen3:8b", "answer": "The combs are spaced evenly round the body.", "latency_s": 0.965}
+{"qid": "5a838553e60761001a2eb75a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.751}
+{"qid": "572759665951b619008f8886", "model": "qwen3:8b", "answer": "The citation for the Pierce v. Society of Sisters case is 268 U.S. 510 (1925).", "latency_s": 2.292}
+{"qid": "5a67e29d8476ee001a58a757", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.752}
+{"qid": "5729f3831d0469140077967c", "model": "qwen3:8b", "answer": "The black caiman is another example of a large predator in the Amazon rainforest.", "latency_s": 1.504}
+{"qid": "5a0c7fb2f5590b0018dab445", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.736}
+{"qid": "57293f353f37b3190047819c", "model": "qwen3:8b", "answer": "Lindzen criticized that the Summary for Policymakers understates the uncertainty associated with climate models.", "latency_s": 1.66}
+{"qid": "5a3e3752378766001a0024f6", "model": "qwen3:8b", "answer": "John Houghton is one of the authors of the WGI Summary.", "latency_s": 1.234}
+{"qid": "57113639a58dae1900cd6d1a", "model": "qwen3:8b", "answer": "The Yarrow-Schlick-Tweedy balancing system was used in the late 19th century.", "latency_s": 1.878}
+{"qid": "5ad41b12604f3c001a4004ff", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.785}
+{"qid": "5725d52f89a1e219009abf79", "model": "qwen3:8b", "answer": "Circuit switching is characterized by a fee per unit of connection time, even when no data is transferred.", "latency_s": 1.695}
+{"qid": "5a60556eeae51e001ab14d15", "model": "qwen3:8b", "answer": "Yes, the sizes of packets are variable.", "latency_s": 0.832}
+{"qid": "5725d183271a42140099d23d", "model": "qwen3:8b", "answer": "In 1940, 2.7% of the population in Fresno was Asian.", "latency_s": 1.658}
+{"qid": "5a7b064b21c2de001afe9ce5", "model": "qwen3:8b", "answer": "The Fresno Fairgrounds were located in North Fresno.", "latency_s": 0.873}
+{"qid": "57275411dd62a815002e9b32", "model": "qwen3:8b", "answer": "The owner selects and hires the best ideas and appropriate contractors.", "latency_s": 1.098}
+{"qid": "5a25eed2c93d92001a400348", "model": "qwen3:8b", "answer": "The owner produces a list of requirements to show how to attain the goals.", "latency_s": 1.233}
+{"qid": "56de3f784396321400ee26fb", "model": "qwen3:8b", "answer": "Richard's fianc\u00e9e was Berengaria.", "latency_s": 0.975}
+{"qid": "5ad40280604f3c001a3ffd59", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.817}
+{"qid": "57113f83b654c5140001fc29", "model": "qwen3:8b", "answer": "Compound engines became widespread around the end of the 19th century.", "latency_s": 1.33}
+{"qid": "5ad3cc47604f3c001a3ff146", "model": "qwen3:8b", "answer": "Coal.", "latency_s": 0.323}
+{"qid": "57267b3c5951b619008f7423", "model": "qwen3:8b", "answer": "Petrologists can perform high temperature and pressure physical experiments to understand the pressures at which different mineral phases appear.", "latency_s": 1.87}
+{"qid": "5a580d05770dc0001aeeff97", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.751}
+{"qid": "572949306aef051400154c68", "model": "qwen3:8b", "answer": "The danger of projected sea level rises.", "latency_s": 0.81}
+{"qid": "5a3e4a34378766001a002552", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.75}
+{"qid": "5727d0f73acd2414000ded13", "model": "qwen3:8b", "answer": "The divestment from South Africa movement was during the late 1980s.", "latency_s": 1.579}
+{"qid": "5a8225de31013a001a335264", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.759}
+{"qid": "57376c50c3c5551400e51ecf", "model": "qwen3:8b", "answer": "You get the original force.", "latency_s": 0.726}
+{"qid": "5ad269a7d7d075001a4292e0", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.782}
+{"qid": "57378c9b1c456719005744a9", "model": "qwen3:8b", "answer": "The magnetic and electric force acting on a charge is the unified electromagnetic force.", "latency_s": 1.271}
+{"qid": "5ad280d4d7d075001a4297d7", "model": "qwen3:8b", "answer": "The connection between electricity and magnetism allows for a unified electromagnetic force that acts on a charge.", "latency_s": 1.545}
+{"qid": "5733d4c8d058e614000b6353", "model": "qwen3:8b", "answer": "The Seven Years' War covers a time frame from 1756 to 1763.", "latency_s": 1.798}
+{"qid": "5ad3a2e3604f3c001a3fea3b", "model": "qwen3:8b", "answer": "The Seven Years' War does not cover the time frame from the Battle of Jumonville Glen in 1754 to the capture of Montreal in 1760.", "latency_s": 2.852}
+{"qid": "572ffbaa947a6a140053cee7", "model": "qwen3:8b", "answer": "Some of the Islamist groups supported by the West later became to be seen as dangerous enemies.", "latency_s": 1.548}
+{"qid": "5acfe78477cf76001a6863ea", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.779}
+{"qid": "5730285a04bcaa1900d77271", "model": "qwen3:8b", "answer": "The national elections in 1991 were canceled by a military coup d'\u00e9tat.", "latency_s": 1.632}
+{"qid": "5acfedc577cf76001a686549", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.748}
+{"qid": "5710e8c8a58dae1900cd6b26", "model": "qwen3:8b", "answer": "Prussia had a Calvinist ruler.", "latency_s": 0.861}
+{"qid": "5ad24f27d7d075001a428c8a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.755}
+{"qid": "5733f410d058e614000b6664", "model": "qwen3:8b", "answer": "The French learned about Braddock's plans well before Braddock's departure for North America in 1755.", "latency_s": 1.986}
+{"qid": "5ad3b147604f3c001a3fecd8", "model": "qwen3:8b", "answer": "King Louis XV responded to British plans by dispatching six regiments to New France under the command of Baron Dieskau in 1755.", "latency_s": 2.384}
+{"qid": "572fac17947a6a140053cb58", "model": "qwen3:8b", "answer": "The Scottish Parliament may legislate as it pleases as long as the powers aren't already reserved by the Parliament of the United Kingdom.", "latency_s": 2.184}
+{"qid": "5ad0213377cf76001a686b0e", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.765}
+{"qid": "57265f605951b619008f70db", "model": "qwen3:8b", "answer": "The area where two plates move apart is called a divergent boundary.", "latency_s": 1.295}
+{"qid": "5a57cc97770dc0001aeefd86", "model": "qwen3:8b", "answer": "Mid ocean ridges and high regions of geologic features were called divergent boundaries.", "latency_s": 1.398}
+{"qid": "5729727baf94a219006aa43b", "model": "qwen3:8b", "answer": "Prime ideals.", "latency_s": 0.5}
+{"qid": "5a89150d3b2508001a72a4ac", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.755}
+{"qid": "5729f4273f37b319004785fc", "model": "qwen3:8b", "answer": "Those who already hold wealth are best able to leverage the accumulation of wealth.", "latency_s": 1.355}
+{"qid": "5ad25a8bd7d075001a428e31", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.769}
+{"qid": "571a4d1a4faf5e1900b8a958", "model": "qwen3:8b", "answer": "\"An Account of Further Discoveries in Air\" was published by Joseph Priestley in 1775.", "latency_s": 1.881}
+{"qid": "5ad22cd0d7d075001a42861a", "model": "qwen3:8b", "answer": "Priestley published his findings in 1775 in a paper titled \"An Account of Further Discoveries in Air.\"", "latency_s": 2.04}
+{"qid": "573098f38ab72b1400f9c5d4", "model": "qwen3:8b", "answer": "The colonization of India occurred in the mid-18th century.", "latency_s": 1.275}
+{"qid": "5ad02e8277cf76001a686d4f", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.749}
+{"qid": "5711669550c2381900b54adf", "model": "qwen3:8b", "answer": "The Rankine cycle is sometimes called a practical Carnot cycle.", "latency_s": 1.215}
+{"qid": "5ad414dd604f3c001a4002c8", "model": "qwen3:8b", "answer": "Heat rejection occurs in the condenser in the Rankine cycle.", "latency_s": 1.104}
+{"qid": "5733638fd058e614000b59ea", "model": "qwen3:8b", "answer": "The Warsaw Philharmony edifice was built in the socialist realism style.", "latency_s": 1.327}
+{"qid": "5ad4d9be5b96ef001a10a3b0", "model": "qwen3:8b", "answer": "The Warsaw Philharmony edifice was originally inspired by the Palais Garnier in Paris, but it was rebuilt in the socialist realism style.", "latency_s": 2.235}
+{"qid": "572754fff1498d1400e8f664", "model": "qwen3:8b", "answer": "An occupancy permit is issued once construction is complete and a final inspection has been passed.", "latency_s": 1.478}
+{"qid": "5a25f133c93d92001a400352", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.762}
+{"qid": "5733f062d058e614000b6633", "model": "qwen3:8b", "answer": "Jacques Legardeur de Saint-Pierre invited Washington to dine with him.", "latency_s": 1.384}
+{"qid": "5ad3af4e604f3c001a3fec75", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.761}
+{"qid": "56de1728cffd8e1900b4b5d7", "model": "qwen3:8b", "answer": "The Anglo-Norman language's final form was Modern English.", "latency_s": 1.116}
+{"qid": "5ad3f5b0604f3c001a3ff9ad", "model": "qwen3:8b", "answer": "Geoffrey Chaucer made fun of the Latin language.", "latency_s": 1.101}
+{"qid": "5730bd00069b5314008322da", "model": "qwen3:8b", "answer": "Turkey is a remnant of the Ottoman Empire.", "latency_s": 0.978}
+{"qid": "5ad03b7977cf76001a686eab", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.754}
+{"qid": "5726926a5951b619008f770d", "model": "qwen3:8b", "answer": "The European Anti-Fraud Office investigated John Dalli in 2012.", "latency_s": 1.587}
+{"qid": "5ad11374645df0001a2d0c6e", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.754}
+{"qid": "57107d73b654c5140001f91d", "model": "qwen3:8b", "answer": "The Edict of Fontainebleau abolished Protestantism in France.", "latency_s": 1.265}
+{"qid": "5ad24057d7d075001a42892e", "model": "qwen3:8b", "answer": "The context does not provide the exact number of Huguenots in France in 1685.", "latency_s": 1.763}
+{"qid": "57284b904b864d19001648e2", "model": "qwen3:8b", "answer": "The first buildings the university built are known as the Main Quadrangles today.", "latency_s": 1.356}
+{"qid": "5acf8b1177cf76001a685191", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.764}
+{"qid": "571155ae2419e31400955595", "model": "qwen3:8b", "answer": "William Rankine was Scottish.", "latency_s": 0.791}
+{"qid": "5ad41260604f3c001a400242", "model": "qwen3:8b", "answer": "Biomass uses the heat process along with solar, coal, and nuclear.", "latency_s": 1.347}
+{"qid": "5733a45d4776f41900660f23", "model": "qwen3:8b", "answer": "The Polish word for \"mermaid\" is \"syrenka.\"", "latency_s": 1.288}
+{"qid": "5ad5071f5b96ef001a10aa3b", "model": "qwen3:8b", "answer": "The oldest existing armed seal of Warsaw is from the year 1390.", "latency_s": 1.445}
+{"qid": "5727f7523acd2414000df10e", "model": "qwen3:8b", "answer": "Weak labor movements correlate with high inequality.", "latency_s": 0.804}
+{"qid": "5ad24efad7d075001a428c77", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.759}
+{"qid": "572fc49d04bcaa1900d76ccf", "model": "qwen3:8b", "answer": "The outcome of each division is known in seconds.", "latency_s": 1.012}
+{"qid": "5ad0309377cf76001a686dbf", "model": "qwen3:8b", "answer": "The sounding of the division bell heralds Decision Time.", "latency_s": 0.994}
+{"qid": "57377083c3c5551400e51ee3", "model": "qwen3:8b", "answer": "Isaac Newton expounded the Three Laws of Motion.", "latency_s": 1.044}
+{"qid": "5ad26aedd7d075001a429332", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.768}
+{"qid": "5726581fdd62a815002e823b", "model": "qwen3:8b", "answer": "Japanese cars became more highly sought after as they were more fuel efficient.", "latency_s": 1.262}
+{"qid": "5a38cd93a4b263001a8c192c", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.768}
+{"qid": "571cac5d5efbb31900334dd2", "model": "qwen3:8b", "answer": "The Genesis spacecraft contained data to determine the oxygen content of the Sun.", "latency_s": 1.261}
+{"qid": "5ad25553d7d075001a428d37", "model": "qwen3:8b", "answer": "The Earth has a higher proportion of oxygen-16 than the Sun.", "latency_s": 1.24}
+{"qid": "5711648850c2381900b54ac5", "model": "qwen3:8b", "answer": "The pump consumes 1% to 3% of the turbine power while the working fluid is condensed.", "latency_s": 1.764}
+{"qid": "5ad419f8604f3c001a40049b", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.769}
+{"qid": "57293c246aef051400154bbb", "model": "qwen3:8b", "answer": "About seven-eighths of the IPCC attendees are government representatives.", "latency_s": 1.171}
+{"qid": "5a3e2dc0378766001a0024c3", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.751}
+{"qid": "5726f48df1498d1400e8f0dc", "model": "qwen3:8b", "answer": "The American Medical Association (AMA) has stated that physicians can also dispense drugs under specific conditions.", "latency_s": 1.693}
+{"qid": "5a6cecdb4eec6b001a80a6db", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.755}
+{"qid": "57107c24a58dae1900cd69ec", "model": "qwen3:8b", "answer": "France and the Dutch fought in 1672.", "latency_s": 1.091}
+{"qid": "5ad267dbd7d075001a429240", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.751}
+{"qid": "572fe393947a6a140053cdbb", "model": "qwen3:8b", "answer": "The measurement of the Rhine in Rhine-kilometers was introduced in 1939.", "latency_s": 1.753}
+{"qid": "5ad2649ad7d075001a429163", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.787}
+{"qid": "5711651050c2381900b54acb", "model": "qwen3:8b", "answer": "An example of a pump component is an injector.", "latency_s": 0.989}
+{"qid": "5ad3d560604f3c001a3ff2c7", "model": "qwen3:8b", "answer": "Superheaters raise the temperature of the steam above its saturated vapour point.", "latency_s": 1.263}
+{"qid": "5725c91e38643c19005accee", "model": "qwen3:8b", "answer": "The fossils that were found to represent ctenophores were missing tentacles, which current ctenophores have.", "latency_s": 1.981}
+{"qid": "5a8352ebe60761001a2eb580", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.78}
+{"qid": "57263c78ec44d21400f3dc7e", "model": "qwen3:8b", "answer": "X.25 uses the virtual call network type.", "latency_s": 1.042}
+{"qid": "5a550f98134fea001a0e189f", "model": "qwen3:8b", "answer": "X.25 had less functionality because the network guaranteed sequenced delivery of data to the host.", "latency_s": 1.7}
+{"qid": "57294209af94a219006aa201", "model": "qwen3:8b", "answer": "The paper was published in 1999.", "latency_s": 1.17}
+{"qid": "5a3e40d1378766001a002520", "model": "qwen3:8b", "answer": "The first assessment report depicted lesser temperature variations.", "latency_s": 0.824}
+{"qid": "57265e97708984140094c3c4", "model": "qwen3:8b", "answer": "Cestida are called \"belt animals.\"", "latency_s": 0.959}
+{"qid": "5a838a2ee60761001a2eb796", "model": "qwen3:8b", "answer": "The aboral edge usually has a comb-row.", "latency_s": 0.914}
+{"qid": "570953a7efce8f15003a7dfe", "model": "qwen3:8b", "answer": "BSkyB and Virgin Media had a dispute over the carriage of Sky Channels on cable TV in the year 2007.", "latency_s": 2.187}
+{"qid": "5a2c3efbbfd06b001a5aea93", "model": "qwen3:8b", "answer": "BSkyB and Virgin Media had an agreement over the carriage of Sky Channels on cable TV in the year 2007.", "latency_s": 2.03}
+{"qid": "5733d5704776f4190066130f", "model": "qwen3:8b", "answer": "French North Americans were settled along the St. Lawrence River valley, in Acadia, and in small settlements along the Mississippi River and its tributaries.", "latency_s": 2.45}
+{"qid": "5ad3a342604f3c001a3fea5d", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.755}
+{"qid": "5726f36cdd62a815002e9600", "model": "qwen3:8b", "answer": "Specialty drugs are often used against chronic and complex diseases such as cancer, hepatitis, and rheumatoid arthritis.", "latency_s": 1.866}
+{"qid": "5a6ceb7a4eec6b001a80a6d3", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.714}
+{"qid": "57263fd138643c19005ad37c", "model": "qwen3:8b", "answer": "The 4 sales and service centers are viewed as computer service bureaus.", "latency_s": 1.293}
+{"qid": "5a551328134fea001a0e18d8", "model": "qwen3:8b", "answer": "The world's first commercial online service was a data network designed to connect GE's four computer sales and service centers.", "latency_s": 1.798}
+{"qid": "57302a3aa23a5019007fcecf", "model": "qwen3:8b", "answer": "The Taliban.", "latency_s": 0.478}
+{"qid": "5acfee4777cf76001a68655c", "model": "qwen3:8b", "answer": "The Taliban.", "latency_s": 0.408}
+{"qid": "56e1ddfce3433e14004231d8", "model": "qwen3:8b", "answer": "The prize offered for finding a solution to P=NP is US$1,000,000.", "latency_s": 2.005}
+{"qid": "5ad568175b96ef001a10ae11", "model": "qwen3:8b", "answer": "If P is ultimately proven to not equal NP, it would mean that many important problems cannot be solved efficiently, leading to significant limitations in fields such as operations research, logistics, biology, and mathematics.", "latency_s": 3.029}
+{"qid": "5729a3716aef05140015506d", "model": "qwen3:8b", "answer": "The primes 41, 43, 47 and 53 appear in the third \u00e9tude of Neumes rythmiques.", "latency_s": 2.443}
+{"qid": "5a894b333b2508001a72a5b6", "model": "qwen3:8b", "answer": "Olivier Messiaen wrote metrical music using prime numbers.", "latency_s": 1.141}
+{"qid": "572ffb02b2c2fd14005686b9", "model": "qwen3:8b", "answer": "A river system developed in the Upper Rhine Graben during the Miocene.", "latency_s": 1.374}
+{"qid": "5ad297dbd7d075001a429b2b", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.741}
+{"qid": "5725d662ec44d21400f3d688", "model": "qwen3:8b", "answer": "Roeding Park is home to the Fresno Chaffee Zoo.", "latency_s": 1.134}
+{"qid": "5a7b086921c2de001afe9d02", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.745}
+{"qid": "571114cfb654c5140001fb0b", "model": "qwen3:8b", "answer": "The king's first approach to the Huguenots was sending missionaries backed by a fund to financially reward converts to Catholicism.", "latency_s": 2.126}
+{"qid": "5ad24d2ad7d075001a428c1f", "model": "qwen3:8b", "answer": "Louis XIV started to bribe Protestants to convert to Catholicism in 1643.", "latency_s": 1.612}
+{"qid": "5725f8f5ec44d21400f3d7b5", "model": "qwen3:8b", "answer": "The average household size was 3.07.", "latency_s": 1.092}
+{"qid": "5a7b3f0f21c2de001afe9e03", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.796}
+{"qid": "571cd88ddd7acb1400e4c18d", "model": "qwen3:8b", "answer": "Cabin depressurization would necessitate airline passengers to need a supplemental supply of oxygen.", "latency_s": 1.502}
+{"qid": "5ad26000d7d075001a428fae", "model": "qwen3:8b", "answer": "People who climb mountains or fly in non-pressurized fixed-wing aircraft sometimes have supplemental O2 supplies.", "latency_s": 1.687}
+{"qid": "572fd6aa04bcaa1900d76da2", "model": "qwen3:8b", "answer": "The Parliament has 28 days to nominate a First Minister after a General Election.", "latency_s": 1.551}
+{"qid": "5ad0415577cf76001a686f07", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.771}
+{"qid": "5710ed7bb654c5140001fa2c", "model": "qwen3:8b", "answer": "The Dutch fought against Spain during the Dutch Revolt.", "latency_s": 1.153}
+{"qid": "5ad266f8d7d075001a429208", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.748}
+{"qid": "57265bdfdd62a815002e829f", "model": "qwen3:8b", "answer": "The Ford Fiesta can accommodate at least four passengers.", "latency_s": 1.098}
+{"qid": "5a38d4b9a4b263001a8c1947", "model": "qwen3:8b", "answer": "Oil price increases forced GM, Ford, and Chrysler to introduce smaller and fuel-efficient models for domestic sales.", "latency_s": 1.647}
+{"qid": "5726d8bd708984140094d35e", "model": "qwen3:8b", "answer": "The word apothecary would today be seen as outdated or only appropriate if herbal remedies were on offer to a large extent.", "latency_s": 2.1}
+{"qid": "5a6cb5c14eec6b001a80a626", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.749}
+{"qid": "56de10b44396321400ee2593", "model": "qwen3:8b", "answer": "The name of the Norman castle was Afranji.", "latency_s": 1.063}
+{"qid": "5ad3e96b604f3c001a3ff68c", "model": "qwen3:8b", "answer": "Oursel led the Franks into the upper Euphrates valley in northern Syria.", "latency_s": 1.486}
+{"qid": "5710e9f8a58dae1900cd6b30", "model": "qwen3:8b", "answer": "The 16th century Huguenot settlement was near modern day Jacksonville, Florida.", "latency_s": 1.642}
+{"qid": "5ad25aa1d7d075001a428e41", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.753}
+{"qid": "5706139252bb891400689865", "model": "qwen3:8b", "answer": "The region is famous for its prestigious and world-renowned research universities and other public and private institutions.", "latency_s": 1.719}
+{"qid": "5ad04ecf77cf76001a686fb2", "model": "qwen3:8b", "answer": "Pomona University is located in the Tech Coast region.", "latency_s": 1.043}
+{"qid": "5729e02f1d0469140077963b", "model": "qwen3:8b", "answer": "Steaper tax progressivity applied to social spending can result in a more equal distribution of income across the board.", "latency_s": 1.806}
+{"qid": "5ad247b0d7d075001a428b46", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.754}
+{"qid": "572659535951b619008f7040", "model": "qwen3:8b", "answer": "Toyota Corona Mark II.", "latency_s": 0.617}
+{"qid": "5a38ceaaa4b263001a8c1936", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.719}
+{"qid": "5729fa40af94a219006aa70f", "model": "qwen3:8b", "answer": "NFIL3 is a protein that is closely intertwined with circadian rhythms.", "latency_s": 1.286}
+{"qid": "5ad4ea425b96ef001a10a62a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.729}
+{"qid": "572a20816aef0514001552e5", "model": "qwen3:8b", "answer": "The usual form of the government's wealth redistribution is taxation.", "latency_s": 1.103}
+{"qid": "5ad268b2d7d075001a429288", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.739}
+{"qid": "57264cac708984140094c1b7", "model": "qwen3:8b", "answer": "Scarcity was managed in many countries through rationing.", "latency_s": 1.141}
+{"qid": "5a38bbe3a4b263001a8c18e7", "model": "qwen3:8b", "answer": "Old oil affected motorists in many countries by creating greater scarcity, leading to long lines at gas stations.", "latency_s": 1.543}
+{"qid": "57267947f1498d1400e8e0ed", "model": "qwen3:8b", "answer": "Petrologists analyze birefringence, pleochroism, twinning, and interference properties with a conoscopic lens.", "latency_s": 2.221}
+{"qid": "5a5918ff3e1742001a15cf7f", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.772}
+{"qid": "572647935951b619008f6ecb", "model": "qwen3:8b", "answer": "Scientists think all of the plagues originated from China.", "latency_s": 1.133}
+{"qid": "5a2eb95ca83784001a7d2429", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.773}
+{"qid": "57283f014b864d19001647e9", "model": "qwen3:8b", "answer": "John D. Rockefeller helped establish the school with a donation.", "latency_s": 1.116}
+{"qid": "5acf7dcf77cf76001a684f7b", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.736}

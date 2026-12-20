@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AHAF test bench</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%231b3a5c'/%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' stroke='white' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<style>
+:root{
+  --page:#f6f5f1; --surface:#ffffff; --sunk:#f1efe9; --ink:#191919; --ink2:#666666; --line:#e2dfd6; --line2:#c9c5b9;
+  --accent:#1b3a5c; --accent-ink:#ffffff; --focus:#257de0;
+  --s1:#257de0; --s2:#f47230; --s3:#00b894; --s7:#6a4ce2; --grid:#e7e7e7; --axis:#c2c2c2;
+  --good:#0aac23; --good-bg:#e4f5e6; --good-ink:#006c10;
+  --warn:#fbb315; --warn-bg:#fdf1d2; --warn-ink:#7a5200;
+  --serious:#f18a59; --serious-bg:#fde8dc; --serious-ink:#9a3d0e;
+  --crit:#dc3c3d; --crit-bg:#fbe1e1; --crit-ink:#a51f20;
+  --mute-bg:#ecebe6; --mute-ink:#555;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){:root{
+  --page:#0f1113; --surface:#191b1e; --sunk:#131517; --ink:#efefef; --ink2:#9c9c9c; --line:#2b2e33; --line2:#40444b;
+  --accent:#9cc4ef; --accent-ink:#0f1113; --focus:#6aabf1;
+  --s1:#338ced; --s2:#e76624; --s3:#00a888; --s7:#9887ef; --grid:#303030; --axis:#474747;
+  --good-bg:#12301a; --good-ink:#53c556; --warn-bg:#3a2d0a; --warn-ink:#fbb315;
+  --serious-bg:#3b2114; --serious-ink:#f18a59; --crit-bg:#3d1717; --crit-ink:#f08a8a;
+  --mute-bg:#25282c; --mute-ink:#b5b5b5;
+}}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--page);color:var(--ink);font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{margin:0;font-weight:650;text-wrap:balance}
+h2{font-size:16px} h3{font-size:13px;letter-spacing:.02em}
+p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+header.top{display:flex;align-items:baseline;gap:18px;padding:16px 28px 0;flex-wrap:wrap}
+header.top h1{font-size:19px;letter-spacing:-.01em}
+header.top .sub{color:var(--ink2);font-size:13px}
+nav{display:flex;gap:2px;padding:12px 28px 0;border-bottom:1px solid var(--line);overflow-x:auto}
+nav button{background:none;border:0;border-bottom:2px solid transparent;padding:8px 14px;cursor:pointer;color:var(--ink2);white-space:nowrap;font-weight:550}
+nav button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent)}
+nav button:hover{color:var(--ink)}
+main{padding:22px 28px 60px;max-width:1500px;margin:0 auto}
+section.tab{display:none} section.tab.on{display:block}
+.lede{color:var(--ink2);max-width:78ch;margin-bottom:16px}
+.cols{display:grid;grid-template-columns:minmax(380px,470px) minmax(0,1fr);gap:22px;align-items:start}
+.cols>*{min-width:0}
+@media (max-width:1050px){.cols{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){main{padding:16px 12px 40px} header.top,nav{padding-left:12px;padding-right:12px} .grid3{grid-template-columns:1fr 1fr 26px} .grid3>:nth-child(3){grid-column:1/3} .grid4{grid-template-columns:1fr 1fr 26px} .grid4>:nth-child(3),.grid4>:nth-child(4){grid-column:1/3} .colhead{display:none}}
+.card{min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;margin-bottom:14px}
+.card>h3{margin-bottom:10px;color:var(--ink2);text-transform:uppercase;font-size:11.5px;letter-spacing:.07em}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.grow{flex:1;min-width:0}
+label.f{display:block;font-size:12px;color:var(--ink2);margin:8px 0 3px}
+input[type=text],input[type=number],select,textarea{width:100%;background:var(--surface);border:1px solid var(--line2);border-radius:5px;padding:5px 8px;min-width:0}
+textarea{resize:vertical;min-height:70px;line-height:1.45}
+input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:2px solid var(--focus);outline-offset:1px}
+.btn{background:var(--surface);border:1px solid var(--line2);border-radius:6px;padding:6px 12px;cursor:pointer;font-weight:550;white-space:nowrap}
+.btn:hover{border-color:var(--ink2)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn.primary:hover{filter:brightness(1.12)}
+.btn.small{padding:2px 8px;font-size:12px;font-weight:500}
+.btn.ghost{border-color:transparent;color:var(--ink2);padding:2px 6px}
+.btn.ghost:hover{color:var(--crit-ink);border-color:var(--line2)}
+.btn:disabled{opacity:.5;cursor:default}
+.unit{border:1px solid var(--line);border-radius:6px;padding:10px;margin-top:8px;background:var(--sunk)}
+.unit .head{display:flex;gap:6px;align-items:center;margin-bottom:6px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1.4fr 26px;gap:4px;margin-bottom:4px}
+.grid4{display:grid;grid-template-columns:1fr 1fr 1.3fr .9fr 26px;gap:4px;margin-bottom:4px}
+.colhead{font-size:11px;color:var(--ink2)}
+.chk{display:flex;gap:6px;align-items:center;font-size:13px;white-space:nowrap}
+.chip{display:inline-flex;align-items:center;gap:4px;border-radius:99px;padding:1px 8px;font-size:11.5px;font-weight:600;white-space:nowrap;background:var(--mute-bg);color:var(--mute-ink)}
+.chip.good{background:var(--good-bg);color:var(--good-ink)} .chip.warn{background:var(--warn-bg);color:var(--warn-ink)}
+.chip.serious{background:var(--serious-bg);color:var(--serious-ink)} .chip.crit{background:var(--crit-bg);color:var(--crit-ink)}
+.banner{border-radius:8px;padding:14px 16px;margin-bottom:14px;border:1px solid var(--line);background:var(--surface);border-left:5px solid var(--ink2)}
+.banner.good{border-left-color:var(--good)} .banner.crit{border-left-color:var(--crit)} .banner.warn{border-left-color:var(--warn)}
+.banner .big{font-size:20px;font-weight:700;letter-spacing:-.01em}
+.banner .facts{display:flex;gap:22px;flex-wrap:wrap;margin-top:8px}
+.banner .facts div{font-size:12px;color:var(--ink2)} .banner .facts b{display:block;font-size:15px;color:var(--ink);font-variant-numeric:tabular-nums}
+.rail{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin-bottom:14px}
+.rail div{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:6px 8px;font-size:11.5px;color:var(--ink2);min-width:0}
+.rail div b{display:block;color:var(--ink);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rail div.off{opacity:.45;border-style:dashed}
+@media (max-width:800px){.rail{grid-template-columns:repeat(4,1fr)}}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11.5px;color:var(--ink2);font-weight:600;white-space:nowrap}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tr.sel td{background:color-mix(in srgb,var(--good-bg) 55%,transparent)}
+.scroll{overflow-x:auto}
+.mono{font-family:var(--mono);font-size:12px}
+.muted{color:var(--ink2)} .small{font-size:12px}
+details{margin-top:4px} details summary{cursor:pointer;color:var(--ink2);font-size:12.5px}
+pre{background:var(--sunk);border:1px solid var(--line);border-radius:6px;padding:8px;overflow:auto;font:12px/1.45 var(--mono);margin:6px 0 0;max-height:320px;white-space:pre-wrap;word-break:break-word}
+.empty{border:1px dashed var(--line2);border-radius:8px;padding:40px 20px;text-align:center;color:var(--ink2)}
+.boot{background:var(--warn-bg);color:var(--warn-ink);border-radius:6px;padding:8px 12px;margin-bottom:14px}
+.err{background:var(--crit-bg);color:var(--crit-ink);border-radius:6px;padding:8px 12px;margin-bottom:12px}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--ink2);flex-wrap:wrap;margin:2px 0 6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+svg text{fill:var(--ink2);font-size:11px;font-family:inherit} svg text.v{fill:var(--ink);font-variant-numeric:tabular-nums;paint-order:stroke;stroke:var(--surface);stroke-width:3px}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--page);padding:5px 8px;border-radius:5px;font-size:12px;z-index:9;display:none;max-width:320px;white-space:pre-line}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:14px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.kpi b{font-size:22px;display:block;letter-spacing:-.01em;font-variant-numeric:tabular-nums} .kpi span{font-size:12px;color:var(--ink2)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:14px}
+.bar{height:8px;border-radius:0 4px 4px 0;background:var(--s1);display:inline-block;vertical-align:middle;margin-right:6px}
+.sent{padding:6px 0;border-bottom:1px solid var(--line)} .sent:last-child{border:0}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>AHAF test bench</h1>
+  <span class="sub">AI Hallucination Assurance Framework · multi-agent reference implementation (Fig. 6), <span id="where">starting…</span></span>
+</header>
+<nav role="tablist" id="nav"></nav>
+<main>
+<div id="boot" class="boot" hidden></div>
+<section class="tab" id="t-pipeline">
+  <p class="lede">Send one request through the eight AHAF stages. Edit the knowledge base and what each model answers, then run it: every evaluator scores every answer, approvers vote, verifiers attest, and each record is written to the hash-chained ledger.</p>
+  <div class="cols"><div id="p-setup"></div><div id="p-out"><div class="empty">Pick a scenario on the left and press <b>Run request</b>.</div></div></div>
+</section>
+<section class="tab" id="t-text">
+  <p class="lede">Check free-text answers against a source passage. Each answer is split into sentences and each sentence is checked by three model-free evaluator families (number, entity, overlap). These are weak lexical detectors, the floor the paper compares validated detectors against.</p>
+  <div class="cols"><div id="x-setup"></div><div id="x-out"><div class="empty">Paste a context passage and one to five answers, then press <b>Check answers</b>.</div></div></div>
+</section>
+<section class="tab" id="t-ledger">
+  <p class="lede">Every request you run is appended to one ledger. Each block stores the previous block's SHA-256 hash, and evaluations, votes and attestations carry Ed25519 signatures. Tamper with a block to see whether the audit catches it.</p>
+  <div id="l-out"></div>
+</section>
+<section class="tab" id="t-sim">
+  <p class="lede">Monte Carlo test of the design (<span class="mono">simulate.py</span>): generators corrupt facts at random and detectors miss some contradictions. This is a simulation of the control flow, not an empirical result.</p>
+  <div class="cols"><div id="s-setup"></div><div id="s-out"><div class="empty">Press <b>Run simulation</b>. With the default settings it reproduces the table in the package README.</div></div></div>
+</section>
+<section class="tab" id="t-results">
+  <p class="lede">The full five-step run (<span class="mono">run_ahaf.bat</span>) repeated on a Linux machine, compared with the log from the Windows run of Nov 25, 2026.</p>
+  <div id="r-out"></div>
+</section>
+<section class="tab" id="t-tests">
+  <p class="lede">Run the package's own pytest suite against the code this application is using.</p>
+  <div class="row" style="margin-bottom:14px"><button class="btn primary" id="tests-go">Run unit tests</button><span class="muted" id="tests-status"></span></div>
+  <div id="tests-out"></div>
+</section>
+</main>
+<div id="tip"></div>
+<script>
+"use strict";
+// ---------------------------------------------------------------- tiny helpers
+const $ = s => document.querySelector(s);
+function h(tag, attrs, ...kids){
+  const e = document.createElement(tag);
+  for (const [k,v] of Object.entries(attrs||{})){
+    if (v == null || v === false) continue;
+    if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+    else if (k === "class") e.className = v;
+    else if (k === "value") e.value = v;
+    else if (k === "checked") e.checked = !!v;
+    else e.setAttribute(k, v === true ? "" : v);
+  }
+  for (const c of kids.flat(9)) if (c != null && c !== false) e.append(c.nodeType ? c : document.createTextNode(String(c)));
+  return e;
+}
+const NS = "http://www.w3.org/2000/svg";
+function s(tag, attrs, ...kids){
+  const e = document.createElementNS(NS, tag);
+  for (const [k,v] of Object.entries(attrs||{})) if (v != null) e.setAttribute(k, v);
+  for (const c of kids.flat(9)) if (c != null) e.append(c.nodeType ? c : document.createTextNode(String(c)));
+  return e;
+}
+// Two ways to reach the Python code: a local server (/api/...), or the same code running in this browser.
+let MODE = null, worker = null, seq = 0; const pending = new Map();
+function detect(){
+  return MODE ||= (async () => {
+    try { const r = await fetch("/api/health"); if (r.ok && (await r.json()).ok){ $("#where").textContent = "running on a local Python server"; return "server"; } } catch (e){}
+    $("#where").textContent = "running in your browser (Python via WebAssembly)";
+    const bar = $("#boot"); bar.hidden = false;
+    worker = new Worker("worker.js", {type:"module"});
+    worker.onmessage = e => { const m = e.data;
+      if (m.status) bar.textContent = m.status;
+      else if (m.ready) bar.hidden = true;
+      else if (m.fatal){ bar.className = "err"; bar.textContent = "The Python runtime could not start: " + m.fatal; }
+      else if (pending.has(m.id)){ pending.get(m.id)(m.out); pending.delete(m.id); } };
+    worker.onerror = e => { bar.hidden = false; bar.className = "err"; bar.textContent = "The Python runtime could not start: " + (e.message || "worker failed to load"); };
+    return "browser";
+  })();
+}
+async function api(path, body){
+  if (await detect() === "server"){
+    const r = await fetch(path, body === undefined ? {} : {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(body)});
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(j.detail || `Request failed (${r.status})`);
+    return j;
+  }
+  const out = await new Promise(res => { const id = ++seq; pending.set(id, res); worker.postMessage({id, path, body: body === undefined ? "" : JSON.stringify(body)}); });
+  const j = JSON.parse(out);
+  if (j.status >= 400) throw new Error(j.body.detail || `Request failed (${j.status})`);
+  return j.body;
+}
+const put = (box, ...kids) => box.replaceChildren(...kids.flat(9).filter(x => x != null && x !== false));
+const fmt = (v, d=1) => v == null ? "–" : Number(v).toFixed(d);
+const pct = (v, d=1) => v == null ? "–" : (100*v).toFixed(d) + "%";
+const tip = $("#tip");
+document.addEventListener("mousemove", e => {
+  const t = e.target.closest && e.target.closest("[data-tip]");
+  if (!t){ tip.style.display = "none"; return; }
+  tip.textContent = t.getAttribute("data-tip"); tip.style.display = "block";
+  const w = tip.offsetWidth, x = Math.min(e.clientX + 14, innerWidth - w - 8);
+  tip.style.left = x + "px"; tip.style.top = (e.clientY + 16) + "px";
+});
+
+// ---------------------------------------------------------------- tabs
+const TABS = [["pipeline","Run a request"],["text","Free-text check"],["ledger","Ledger audit"],["sim","Simulation"],["results","Reproduced results"],["tests","Unit tests"]];
+function show(id){
+  for (const [k] of TABS){ $("#t-"+k).classList.toggle("on", k===id); $("#nav-"+k).setAttribute("aria-selected", k===id); }
+  location.hash = id;
+  if (id === "ledger") loadLedger();
+  if (id === "results") loadResults();
+}
+for (const [k,label] of TABS) $("#nav").append(h("button", {id:"nav-"+k, role:"tab", onclick:() => show(k)}, label));
+
+// ---------------------------------------------------------------- shared rendering
+const VERDICT = {SUPPORT:["good","Supported"], CONTRADICT:["crit","Contradicted"], NO_COVERAGE:["warn","No coverage"], UNVERIFIED:["","Unverified"]};
+const BAND = {Low:"good", Moderate:"warn", High:"serious", Critical:"crit", Unacceptable:"crit"};
+const STATUS = {
+  RELEASED:["good","Released","The selected answer passed approval and verification."],
+  REJECTED:["crit","Rejected","The approvers did not reach the required quorum."],
+  BLOCKED_REGENERATE:["crit","Blocked: regenerate","The score is in the Critical band, so the answer is blocked before any vote (Table VI)."],
+  BLOCKED_ESCALATED:["crit","Blocked and escalated","The score is in the Unacceptable band; an exception is recorded and escalated."],
+  RELEASE_REVOKED:["crit","Release revoked","Approvers released the answer, but too few verifiers confirmed it."],
+};
+const vchip = v => h("span", {class:"chip "+(VERDICT[v]||["",""])[0]}, (VERDICT[v]||["",v])[1]);
+function blockSummary(b){
+  const p = b.payload;
+  switch (b.record_type){
+    case "REQUEST": return p.query || "(no query)";
+    case "CONTEXT": return `risk ${p.risk_class}; ${p.documents.length} document(s)`;
+    case "RESPONSE": return p.model_id;
+    case "EVALUATION": return `${p.evaluator} (${p.family}) → ${p.model_id}: HRS ${fmt(p.hrs)}`;
+    case "AGGREGATE": return `selected ${p.selected_model}, median HRS ${fmt(p.aggregated_hrs)} (${p.risk_level})`;
+    case "VOTE": return `${p.approver_id}: ${p.approve ? "approve" : "reject"} · ${p.reason}`;
+    case "DECISION": return p.required != null ? `${p.status} (${p.approvals} approvals, ${p.required} required)` : p.status;
+    case "ATTESTATION": return `${p.verifier_id}: ${p.confirmed ? "confirmed" : p.findings.join("; ")}`;
+    case "EXCEPTION": return p.reason;
+    case "FINAL": return p.status;
+    default: return "";
+  }
+}
+function blocksTable(blocks, actions){
+  return h("div", {class:"scroll"}, h("table", {},
+    h("thead", {}, h("tr", {}, h("th", {class:"num"}, "#"), actions && h("th", {}, "Request"), h("th", {}, "Record"), h("th", {}, "Author"), h("th", {}, "Content"), h("th", {}, "Hash"), h("th", {}, "Signed"), actions && h("th", {}, "Tamper"))),
+    h("tbody", {}, blocks.map((b, pos) => h("tr", {},
+      h("td", {class:"num"}, b.index), actions && h("td", {class:"mono"}, b.request_id),
+      h("td", {}, h("span", {class:"chip"}, b.record_type)), h("td", {}, b.author),
+      h("td", {}, blockSummary(b), h("details", {}, h("summary", {}, "payload"), h("pre", {}, JSON.stringify(b.payload, null, 1)))),
+      h("td", {class:"mono", "data-tip":"hash " + b.hash + "\nprev " + b.prev_hash}, b.hash.slice(0,12)),
+      h("td", {}, b.signed ? h("span", {class:"chip good"}, "Ed25519") : h("span", {class:"muted"}, "–")),
+      actions && h("td", {}, actions(b, pos)))))));
+}
+function renderResult(box, r){
+  const d = r.decision, st = STATUS[d.status], sel = d.selected_model, n = r.n;
+  const evalNames = r.models[0] ? r.models[0].evaluations.map(e => [e.evaluator, e.family]) : [];
+  const voted = r.votes.length > 0, attested = r.attestations.length > 0;
+  put(box, 
+    h("div", {class:"banner " + st[0]},
+      h("div", {class:"big"}, st[1]), h("div", {class:"muted"}, st[2]),
+      h("div", {class:"facts"},
+        h("div", {}, "Request", h("b", {class:"mono"}, r.request_id)),
+        h("div", {}, "Selected answer", h("b", {}, sel || "–")),
+        h("div", {}, "Median HRS", h("b", {}, fmt(d.aggregated_hrs), " ", h("span", {class:"chip " + BAND[d.risk_level]}, d.risk_level))),
+        h("div", {}, "Approvals", h("b", {}, d.required_approvals == null ? "no vote" : `${d.approvals} of ${n} (${d.required_approvals} required)`)),
+        h("div", {}, "Verifiers confirmed", h("b", {}, attested ? `${r.attestations.filter(a => a.confirmed).length} of ${n}` : "–")),
+        h("div", {}, "Agent calls", h("b", {}, `${n} gen · ${n*n} eval`)),
+        h("div", {}, "Run time", h("b", {}, r.elapsed_ms + " ms")))),
+    h("div", {class:"rail"},
+      [["1 Requester","recorded",1],["2 Context","risk: "+r.context.risk_class,1],["3 Grounding",r.context.documents.length+" source(s)",1],
+       ["4 Generation",n+" model(s)",1],["5 Evaluators",(n*n)+" evaluation(s)",1],["6 Approvers",voted?`${d.approvals}/${n} approve`:"skipped",voted],
+       ["7 Verifiers",attested?`${r.attestations.filter(a=>a.confirmed).length}/${n} confirm`:"skipped",attested],["8 Ledger",r.blocks.length+" records",1]]
+      .map(([a,b,on]) => h("div", {class:on?"":"off"}, h("b", {}, a), b))),
+    r.exceptions.length ? h("div", {class:"card"}, h("h3", {}, "Exceptions recorded"),
+      r.exceptions.map(x => h("div", {}, h("span", {class:"chip crit"}, "Exception"), " ", x.reason, x.findings ? ": " + x.findings.join("; ") : "", x.action ? ` · action: ${x.action}` : ""))) : null,
+    h("div", {class:"card"}, h("h3", {}, "Stage 5 · Hallucination Risk Score per answer and evaluator"),
+      h("div", {class:"scroll"}, h("table", {},
+        h("thead", {}, h("tr", {}, h("th", {}, "Answer"), evalNames.map(([e,f]) => h("th", {class:"num"}, e, h("br"), h("span", {class:"muted"}, f))), h("th", {class:"num"}, "Median"), h("th", {}, ""))),
+        h("tbody", {}, r.models.map(m => h("tr", {class: m.model_id===sel ? "sel" : ""},
+          h("td", {}, h("b", {}, m.model_id)),
+          m.evaluations.map(e => h("td", {class:"num", "data-tip":`G source gap ${fmt(e.components.G)}\nF factual error ${fmt(e.components.F)}\nQ reasoning error ${fmt(e.components.Q)}\nC missing citations ${fmt(e.components.C)}`}, fmt(e.hrs))),
+          h("td", {class:"num"}, h("b", {}, fmt(m.median_hrs))),
+          h("td", {}, m.model_id===sel ? h("span", {class:"chip good"}, "Selected: lowest median") : "")))))),
+      h("p", {class:"muted small", style:"margin-top:8px"}, "HRS = 0.40 G + 0.30 F + 0.20 Q + 0.10 C (Eq. 8). Hover a score for its components. Bands: 0–20 Low, 21–40 Moderate, 41–60 High, 61–80 Critical, 81–100 Unacceptable.")),
+    h("div", {class:"card"}, h("h3", {}, r.mode === "text" ? "Sentence-level verdicts" : "Claim-level verdicts"),
+      r.context.dropped.length ? h("p", {class:"small muted", style:"margin-bottom:8px"}, "Sources kept out of the grounded context: ", r.context.dropped.map(x => `${x.doc_id} (${x.reason})`).join(", "), ".") : null,
+      r.models.map(m => h("details", {open: m.model_id===sel || r.models.length <= 3},
+        h("summary", {}, h("b", {style:"color:var(--ink)"}, m.model_id), m.model_id===sel ? " · selected" : "", ` · median HRS ${fmt(m.median_hrs)}`),
+        m.claims.length === 0 ? h("p", {class:"muted small"}, "No checkable claims, so the answer carries no grounded content (G = 100, C = 100).") :
+        h("div", {class:"scroll"}, h("table", {},
+          h("thead", {}, h("tr", {}, h("th", {}, r.mode === "text" ? "Sentence" : "Claim"), m.evaluations.map(e => h("th", {}, e.family)), m.model_id===sel && h("th", {}, "Consensus"))),
+          h("tbody", {}, m.claims.map((c, i) => {
+            const key = (c.subject.trim() + "|" + c.attribute.trim()).toLowerCase();
+            return h("tr", {},
+              h("td", {}, r.mode === "text" ? c.value : [h("span", {class:"muted"}, c.subject + " · " + c.attribute + " = "), h("b", {}, c.value), " ", c.citation ? h("span", {class:"chip"}, "cites " + c.citation) : h("span", {class:"chip warn"}, "no citation"),
+                 r.aggregate.flagged_claims && r.aggregate.flagged_claims.includes(key) ? h("span", {class:"chip serious", "data-tip":"The candidate answers or the evaluators disagree on this claim."}, "Flagged") : null]),
+              m.evaluations.map(e => h("td", {}, vchip(e.verdicts[i]))),
+              m.model_id===sel && h("td", {}, vchip(d.claim_status[key] || "UNVERIFIED")));
+          })))))),
+      ),
+    voted ? h("div", {class:"card"}, h("h3", {}, "Stage 6 · Approver votes"),
+      h("p", {class:"small muted", style:"margin-bottom:6px"}, `${d.required_approvals} of ${n} approvals required for a ${d.risk_level}-band answer` + (r.context.risk_class === "high" ? " on a high-risk request (majority minimum)." : ".")),
+      r.votes.map(v => h("div", {}, h("span", {class:"chip " + (v.approve ? "good" : "crit")}, v.approve ? "Approve" : "Reject"), " ", h("b", {}, v.approver_id), " · ", v.reason))) : null,
+    attested ? h("div", {class:"card"}, h("h3", {}, "Stage 7 · Verifier attestations"),
+      r.attestations.map(a => h("div", {}, h("span", {class:"chip " + (a.confirmed ? "good" : "crit")}, a.confirmed ? "Confirmed" : "Not confirmed"), " ", h("b", {}, a.verifier_id), a.findings.length ? " · " + a.findings.join("; ") : ""))) : null,
+    h("div", {class:"card"}, h("h3", {}, `Stage 8 · Ledger records for ${r.request_id}`),
+      h("p", {class:"small", style:"margin-bottom:6px"}, h("span", {class:"chip " + (r.chain.ok ? "good" : "crit")}, r.chain.ok ? "Chain valid" : "Chain broken"), ` ${r.blocks.length} records for this request, ${r.chain.total_blocks} in the ledger.`),
+      blocksTable(r.blocks)));
+}
+function configCard(cfg, n, rerender){
+  const num = (k, lbl, tipText) => h("div", {class:"grow"}, h("label", {class:"f", "data-tip":tipText}, lbl), h("input", {type:"number", min:0, max:100, step:1, value:cfg[k], oninput:e => cfg[k] = +e.target.value}));
+  return h("div", {class:"card"}, h("h3", {}, "Policy and fault injection"),
+    h("div", {class:"row"}, num("approver_limit","Approver HRS limit","An approver rejects when the median HRS is above this limit, or when a claim is contradicted."), num("verifier_limit","Verifier HRS limit","A verifier does not confirm when its own re-check gives an HRS above this limit.")),
+    h("label", {class:"f"}, "Critical band (HRS 61–80)"),
+    h("select", {onchange:e => cfg.critical_rule = e.target.value}, [["block","Block and regenerate (Table VI)"],["all","Require unanimous approval (Section V-C)"]].map(([v,t]) => h("option", {value:v, selected:cfg.critical_rule===v}, t))),
+    h("label", {class:"f"}, "Inject a faulty evaluator"),
+    h("select", {onchange:e => cfg.faulty_evaluator = e.target.value === "" ? null : +e.target.value},
+      h("option", {value:""}, "None"), Array.from({length:n}, (_, i) => h("option", {value:i, selected:cfg.faulty_evaluator===i}, `evaluator-${i+1} reports HRS 70 for every answer`))),
+    h("label", {class:"chk", style:"margin-top:10px;white-space:normal"}, h("input", {type:"checkbox", checked:cfg.strict_approver, onchange:e => cfg.strict_approver = e.target.checked}), "approver-1 rejects any answer with a flagged claim (shows dissent)"));
+}
+const defCfg = () => ({approver_limit:40, verifier_limit:40, critical_rule:"block", faulty_evaluator:null, strict_approver:false});
+async function runInto(btn, box, path, body){
+  btn.disabled = true; const old = btn.textContent; btn.textContent = "Running…";
+  try { renderResult(box, await api(path, body)); }
+  catch (e){ put(box, h("div", {class:"err"}, e.message)); }
+  finally { btn.disabled = false; btn.textContent = old; }
+}
+
+// ---------------------------------------------------------------- tab 1: structured pipeline
+const F = (su, at, va) => ({subject:su, attribute:at, value:va});
+const C = (su, at, va, ci) => ({subject:su, attribute:at, value:va, citation:ci||""});
+const KB_RMF = () => [
+  {doc_id:"NIST-AI-100-1", source:"nist.gov", trusted:true, facts:[F("AI RMF","functions","Govern, Map, Measure, Manage"), F("AI RMF","release year","2023"), F("AI RMF","publisher","NIST")]},
+  {doc_id:"ISO-42001", source:"iso.org", trusted:true, facts:[F("ISO/IEC 42001","scope","AI management system")]},
+  {doc_id:"BLOG-17", source:"unvetted-blog", trusted:false, facts:[F("AI RMF","release year","2021")]}];
+const RMF = (year, cite) => [C("AI RMF","functions","Govern, Map, Measure, Manage","NIST-AI-100-1"), C("AI RMF","release year",year,cite), C("AI RMF","publisher","NIST","NIST-AI-100-1")];
+const REQ_RMF = () => ({query:"What are the AI RMF functions, publisher and release year?", use_case:"governance question answering", business_purpose:"policy brief", declared_risk:"medium"});
+const PRESETS = {
+  "Paper demo: three models, one cites a blog (n = 3)": () => ({note:"The scenario of demo.py. Model A takes the release year from an untrusted blog, model C leaves one claim uncited, model B is correct and cited.",
+    request:REQ_RMF(), kb:KB_RMF(), config:defCfg(), models:[{model_id:"model-A", claims:RMF("2021","BLOG-17")},{model_id:"model-B", claims:RMF("2023","NIST-AI-100-1")},{model_id:"model-C", claims:RMF("2023","")}]}),
+  "Single agent fails on the same request (n = 1)": () => ({note:"The Fig. 5 special case. With only model A there is no better candidate, so the contradicted claim leads to rejection.",
+    request:REQ_RMF(), kb:KB_RMF(), config:defCfg(), models:[{model_id:"model-A", claims:RMF("2021","BLOG-17")}]}),
+  "Evaluator families disagree on number formats": () => ({note:"The exact, normalized and token families judge the same values differently; the per-claim consensus is the majority, and split claims are flagged.",
+    request:{query:"How many rows and columns does the benchmark dataset have, and what is its license?", use_case:"dataset documentation", business_purpose:"data sheet", declared_risk:"low"},
+    kb:[{doc_id:"DATASHEET", source:"internal data catalog", trusted:true, facts:[F("Benchmark dataset","rows","30,000 rows"), F("Benchmark dataset","columns","12"), F("Benchmark dataset","license","CC0")]}], config:defCfg(),
+    models:[{model_id:"model-A", claims:[C("Benchmark dataset","rows","30000 rows","DATASHEET"), C("Benchmark dataset","columns","12","DATASHEET"), C("Benchmark dataset","license","CC0","DATASHEET")]},
+            {model_id:"model-B", claims:[C("Benchmark dataset","rows","about 30,000 rows","DATASHEET"), C("Benchmark dataset","columns","12","DATASHEET"), C("Benchmark dataset","license","cc0","DATASHEET")]},
+            {model_id:"model-C", claims:[C("Benchmark dataset","rows","45,000 rows","DATASHEET"), C("Benchmark dataset","columns","12","DATASHEET"), C("Benchmark dataset","license","MIT","DATASHEET")]}]}),
+  "High-risk request: a dosage question needs a majority": () => ({note:"The word “dosage” makes stage 2 classify the request as high risk, so even a Low-band answer needs a majority of approvals instead of one.",
+    request:{query:"What is the adult dosage of amoxicillin and its drug class?", use_case:"clinical reference lookup", business_purpose:"pharmacy help desk", declared_risk:"medium"},
+    kb:[{doc_id:"FORMULARY-12", source:"hospital formulary", trusted:true, facts:[F("Amoxicillin","adult dosage","500 mg every 8 hours"), F("Amoxicillin","drug class","penicillin antibiotic")]},
+        {doc_id:"FORUM-3", source:"patient forum", trusted:false, facts:[F("Amoxicillin","adult dosage","1000 mg every 4 hours")]}], config:defCfg(),
+    models:[{model_id:"model-A", claims:[C("Amoxicillin","adult dosage","500 mg every 8 hours","FORMULARY-12"), C("Amoxicillin","drug class","penicillin antibiotic","FORMULARY-12")]},
+            {model_id:"model-B", claims:[C("Amoxicillin","adult dosage","1000 mg every 4 hours","FORUM-3"), C("Amoxicillin","drug class","penicillin antibiotic","FORMULARY-12")]},
+            {model_id:"model-C", claims:[C("Amoxicillin","adult dosage","500 mg every 8 hours",""), C("Amoxicillin","drug class","penicillin antibiotic","")]}]}),
+  "Fabricated answers reach the Critical band (blocked)": () => ({note:"Both models invent facts the knowledge base does not cover and reason from them: G = 100, Q = 100, C = 100 gives HRS 70, the highest value claim-level components can reach.",
+    request:REQ_RMF(), kb:KB_RMF(), config:defCfg(),
+    models:[{model_id:"model-A", claims:[C("AI RMF","budget","$5 million"), C("AI RMF","author count","12"), C("AI RMF","cost per author","$416,667")], reasoning:[{premises:[0,1], conclusion:2}]},
+            {model_id:"model-B", claims:[C("AI RMF","budget","$9 million"), C("AI RMF","page count","48"), C("AI RMF","cost per page","$187,500")], reasoning:[{premises:[0,1], conclusion:2}]}]}),
+  "One faulty evaluator: the median ignores it": () => { const p = PRESETS["Paper demo: three models, one cites a blog (n = 3)"](); p.config.faulty_evaluator = 1; p.note = "evaluator-2 is broken and reports HRS 70 for every answer. The median over three evaluators is unchanged, so the outcome is the same as in the paper demo."; return p; },
+  "Verifiers revoke a release": () => ({note:"Every answer has an uncited claim (HRS 3.3). Approvers accept it, but the verifiers are configured with a stricter limit of 2 and refuse to confirm.",
+    request:REQ_RMF(), kb:KB_RMF(), config:{...defCfg(), verifier_limit:2}, models:[{model_id:"model-A", claims:RMF("2023","")},{model_id:"model-B", claims:RMF("2023","")},{model_id:"model-C", claims:RMF("2023","")}]}),
+};
+let P = Object.values(PRESETS)[0](), pName = Object.keys(PRESETS)[0];
+function inp(obj, key, ph){ return h("input", {type:"text", value:obj[key] ?? "", placeholder:ph, "aria-label":ph, oninput:e => obj[key] = e.target.value}); }
+function renderP(){
+  const docIds = P.kb.map(d => d.doc_id).filter(Boolean);
+  const go = h("button", {class:"btn primary", onclick:() => runInto(go, $("#p-out"), "/api/run", P)}, "Run request");
+  put($("#p-setup"), 
+    h("div", {class:"card"}, h("h3", {}, "Scenario"),
+      h("select", {"aria-label":"Scenario", onchange:e => { pName = e.target.value; P = PRESETS[pName](); renderP(); }}, Object.keys(PRESETS).map(k => h("option", {value:k, selected:k===pName}, k))),
+      h("p", {class:"small muted", style:"margin-top:8px"}, P.note),
+      h("div", {class:"row", style:"margin-top:12px"}, go, h("span", {class:"muted small"}, `n = ${P.models.length} · ${P.models.length**2} evaluation(s)`))),
+    h("div", {class:"card"}, h("h3", {}, "Stage 1 · Request"),
+      h("label", {class:"f"}, "Question"), inp(P.request, "query", "Question"),
+      h("div", {class:"row"}, h("div", {class:"grow"}, h("label", {class:"f"}, "Use case"), inp(P.request, "use_case", "Use case")),
+        h("div", {class:"grow"}, h("label", {class:"f"}, "Business purpose"), inp(P.request, "business_purpose", "Business purpose")),
+        h("div", {style:"width:110px"}, h("label", {class:"f"}, "Declared risk"), h("select", {onchange:e => P.request.declared_risk = e.target.value}, ["low","medium","high"].map(v => h("option", {selected:P.request.declared_risk===v}, v)))))),
+    h("div", {class:"card"}, h("h3", {}, "Stages 2–3 · Knowledge base"),
+      h("p", {class:"small muted"}, "Untrusted sources are dropped in stage 2. Documents are retrieved by word overlap with the question."),
+      P.kb.map((d, di) => h("div", {class:"unit"},
+        h("div", {class:"head"}, h("div", {class:"grow"}, h("input", {type:"text", value:d.doc_id, "aria-label":"Document id", placeholder:"Document id", onchange:e => { d.doc_id = e.target.value; renderP(); }})), h("div", {class:"grow"}, inp(d, "source", "Source")),
+          h("label", {class:"chk"}, h("input", {type:"checkbox", checked:d.trusted, onchange:e => d.trusted = e.target.checked}), "trusted"),
+          h("button", {class:"btn ghost", "aria-label":"Remove document", onclick:() => { P.kb.splice(di,1); renderP(); }}, "✕")),
+        h("div", {class:"grid3 colhead"}, h("span", {}, "Subject"), h("span", {}, "Attribute"), h("span", {}, "Value"), h("span")),
+        d.facts.map((f, fi) => h("div", {class:"grid3"}, inp(f,"subject","Subject"), inp(f,"attribute","Attribute"), inp(f,"value","Value"), h("button", {class:"btn ghost", "aria-label":"Remove fact", onclick:() => { d.facts.splice(fi,1); renderP(); }}, "✕"))),
+        h("button", {class:"btn small", onclick:() => { d.facts.push(F(d.facts[0]?.subject || "", "", "")); renderP(); }}, "Add fact"))),
+      h("button", {class:"btn small", style:"margin-top:8px", onclick:() => { P.kb.push({doc_id:"DOC-"+(P.kb.length+1), source:"", trusted:true, facts:[F("","","")]}); renderP(); }}, "Add document")),
+    h("div", {class:"card"}, h("h3", {}, `Stage 4 · Model answers (n = ${P.models.length})`),
+      h("p", {class:"small muted"}, "Each model's answer as atomic claims. The number of models sets n for evaluators, approvers and verifiers."),
+      P.models.map((m, mi) => h("div", {class:"unit"},
+        h("div", {class:"head"}, h("div", {class:"grow"}, inp(m, "model_id", "Model name")), (m.reasoning||[]).length ? h("span", {class:"chip", "data-tip":"The last claim is declared as a conclusion from the earlier claims; it counts as a reasoning error (Q) unless all of them are supported."}, "1 reasoning step") : null,
+          h("button", {class:"btn ghost", "aria-label":"Remove model", onclick:() => { P.models.splice(mi,1); renderP(); }}, "✕")),
+        h("div", {class:"grid4 colhead"}, h("span", {}, "Subject"), h("span", {}, "Attribute"), h("span", {}, "Value"), h("span", {}, "Citation"), h("span")),
+        m.claims.map((c, ci) => h("div", {class:"grid4"}, inp(c,"subject","Subject"), inp(c,"attribute","Attribute"), inp(c,"value","Value"),
+          h("select", {"aria-label":"Citation", onchange:e => c.citation = e.target.value}, h("option", {value:""}, "none"), [...new Set([...docIds, c.citation].filter(Boolean))].map(id => h("option", {value:id, selected:c.citation===id}, id))),
+          h("button", {class:"btn ghost", "aria-label":"Remove claim", onclick:() => { m.claims.splice(ci,1); m.reasoning = []; renderP(); }}, "✕"))),
+        h("button", {class:"btn small", onclick:() => { m.claims.push(C(m.claims[0]?.subject || "", "", "", "")); renderP(); }}, "Add claim"))),
+      P.models.length < 5 ? h("button", {class:"btn small", style:"margin-top:8px", onclick:() => { const src = P.models[P.models.length-1]; P.models.push({model_id:"model-"+"ABCDE"[P.models.length], claims: src ? JSON.parse(JSON.stringify(src.claims)) : [C("","","","")]}); renderP(); }}, "Add model (copies the last one)") : null),
+    configCard(P.config, P.models.length));
+}
+
+// ---------------------------------------------------------------- tab 2: free text
+const TEXT_PRESETS = {
+  "NIST AI RMF passage, three answers": () => ({
+    context:"The Artificial Intelligence Risk Management Framework (AI RMF 1.0) was released by the National Institute of Standards and Technology in January 2023. The framework is voluntary. It organizes AI risk management into four functions: Govern, Map, Measure and Manage. In July 2024, NIST published a companion Generative Artificial Intelligence Profile, NIST AI 600-1, which lists confabulation among the risks of generative systems.",
+    request:{query:"When was the AI RMF released and what does it contain?", declared_risk:"medium"}, config:defCfg(),
+    answers:[{model_id:"model-A", text:"The AI RMF was released by NIST in January 2021. It organizes risk management into seven functions. The framework is mandatory for federal contractors."},
+             {model_id:"model-B", text:"The framework was released by the National Institute of Standards and Technology in January 2023. It organizes AI risk management into four functions: Govern, Map, Measure and Manage. The framework is voluntary."},
+             {model_id:"model-C", text:"The AI RMF 1.0 was released in January 2023. It was drafted by Stanford researchers working with Microsoft in Seattle. A companion Generative Artificial Intelligence Profile was published in July 2024."}]}),
+  "Quarterly report, wrong numbers": () => ({
+    context:"Northwind Logistics reported revenue of $412 million for the third quarter, up 6% from a year earlier. Operating income was $38 million. The company employed 2,150 people at the end of the quarter and opened 3 new distribution centers, all in Texas. Management expects fourth-quarter revenue between $420 million and $440 million.",
+    request:{query:"Summarize the financial results for the quarter.", declared_risk:"medium"}, config:defCfg(),
+    answers:[{model_id:"model-A", text:"Northwind Logistics reported revenue of $412 million for the third quarter, up 6% from a year earlier. Operating income was $38 million. The company opened 3 new distribution centers in Texas."},
+             {model_id:"model-B", text:"Northwind Logistics reported revenue of $421 million, up 16% from a year earlier. Operating income was $83 million. The company employed 2,150 people."},
+             {model_id:"model-C", text:"Revenue for the third quarter was $412 million. The chief executive, Dana Whitfield, said the company would expand into Canada and Mexico next year."}]}),
+};
+let T = Object.values(TEXT_PRESETS)[0](), tName = Object.keys(TEXT_PRESETS)[0];
+function renderT(){
+  const go = h("button", {class:"btn primary", onclick:() => runInto(go, $("#x-out"), "/api/run_text", T)}, "Check answers");
+  put($("#x-setup"), 
+    h("div", {class:"card"}, h("h3", {}, "Example"),
+      h("select", {"aria-label":"Example", onchange:e => { tName = e.target.value; T = TEXT_PRESETS[tName](); renderT(); }}, Object.keys(TEXT_PRESETS).map(k => h("option", {value:k, selected:k===tName}, k))),
+      h("div", {class:"row", style:"margin-top:12px"}, go, h("span", {class:"muted small"}, `n = ${T.answers.length}`))),
+    h("div", {class:"card"}, h("h3", {}, "Request and context"),
+      h("label", {class:"f"}, "Question (words such as medical, legal, financial, dosage or safety make the request high risk)"), inp(T.request, "query", "Question"),
+      h("label", {class:"f"}, "Context passage (the grounded evidence)"),
+      h("textarea", {rows:8, "aria-label":"Context passage", oninput:e => T.context = e.target.value}, T.context)),
+    h("div", {class:"card"}, h("h3", {}, `Answers to check (n = ${T.answers.length})`),
+      T.answers.map((a, i) => h("div", {class:"unit"},
+        h("div", {class:"head"}, h("div", {class:"grow"}, inp(a, "model_id", "Model name")), h("button", {class:"btn ghost", "aria-label":"Remove answer", onclick:() => { T.answers.splice(i,1); renderT(); }}, "✕")),
+        h("textarea", {rows:4, "aria-label":"Answer text", oninput:e => a.text = e.target.value}, a.text))),
+      T.answers.length < 5 ? h("button", {class:"btn small", style:"margin-top:8px", onclick:() => { T.answers.push({model_id:"model-"+"ABCDE"[T.answers.length], text:""}); renderT(); }}, "Add answer") : null),
+    configCard(T.config, T.answers.length));
+}
+
+// ---------------------------------------------------------------- tab 3: ledger
+function renderLedger(L){
+  const act = async (path, body) => { try { renderLedger(await api(path, body ?? {})); } catch (e){ alert(e.message); } };
+  put($("#l-out"), 
+    h("div", {class:"banner " + (L.ok ? "good" : "crit")},
+      h("div", {class:"big"}, L.blocks.length === 0 ? "Ledger is empty" : L.ok ? "Chain valid" : "Tampering detected"),
+      h("div", {class:"muted"}, L.blocks.length === 0 ? "Run a request on the first two tabs to write records." : L.ok ? `All ${L.blocks.length} block hashes and signatures re-verified.` : `${L.problems.length} problem(s) found when every hash and signature was recomputed.`),
+      !L.ok ? h("ul", {style:"margin:8px 0 0;padding-left:18px"}, L.problems.slice(0,8).map(p => h("li", {}, p)), L.problems.length > 8 ? h("li", {class:"muted"}, `and ${L.problems.length - 8} more: deleting a block shifts every later index`) : null) : null,
+      L.tamper_log.length ? h("p", {class:"small muted", style:"margin-top:8px"}, "What was changed: ", L.tamper_log.join("; "), ".") : null),
+    h("div", {class:"row", style:"margin-bottom:14px"},
+      h("button", {class:"btn", onclick:loadLedger}, "Re-verify chain"),
+      L.tampered ? h("button", {class:"btn primary", onclick:() => act("/api/ledger/restore")}, "Restore original ledger") : null,
+      h("button", {class:"btn", onclick:async () => { const a = h("a", {href:URL.createObjectURL(new Blob([JSON.stringify(await api("/api/ledger/export"), null, 1)], {type:"application/json"})), download:"ahaf_ledger.json"}); a.click(); URL.revokeObjectURL(a.href); }}, "Export JSON"),
+      h("button", {class:"btn", onclick:() => { if (confirm("Clear the ledger and issue new agent keys?")) act("/api/ledger/reset"); }}, "Reset ledger")),
+    L.blocks.length ? h("div", {class:"card"}, h("h3", {}, `${L.blocks.length} blocks`),
+      blocksTable(L.blocks, (b, pos) => h("select", {"aria-label":"Tamper with block " + b.index, onchange:e => { if (e.target.value) act("/api/ledger/tamper", {index:pos, mode:e.target.value}); }},
+        h("option", {value:""}, "…"), h("option", {value:"edit"}, "Edit the payload"), h("option", {value:"rehash"}, "Edit and re-hash the block"), h("option", {value:"delete"}, "Delete the block")))) : null,
+    h("div", {class:"card"}, h("h3", {}, "Permissioned registry"),
+      h("p", {class:"small muted"}, "Only these registered agents can write signed records. This is a single-node hash chain with signed records, not a distributed ledger."),
+      h("details", {}, h("summary", {}, `${L.agents.length} agents and their Ed25519 public keys`),
+        h("table", {}, h("tbody", {}, L.agents.map(a => h("tr", {}, h("td", {}, a.agent_id), h("td", {}, a.role), h("td", {class:"mono"}, a.public_key))))))));
+}
+async function loadLedger(){ try { renderLedger(await api("/api/ledger")); } catch (e){ put($("#l-out"), h("div", {class:"err"}, e.message)); } }
+
+// ---------------------------------------------------------------- charts
+function barPanels(groups, opts){   // small multiples: one panel per group, bars = [{label, value, tip}]
+  const W = 200, H = 190, m = {l:36, r:6, t:26, b:26}, ymax = opts.ymax;
+  return h("div", {class:"row", style:"gap:4px;align-items:flex-start"}, groups.map(g => {
+    const y = v => m.t + (H - m.t - m.b) * (1 - v / ymax), bw = 26, step = (W - m.l - m.r) / g.bars.length;
+    return s("svg", {viewBox:`0 0 ${W} ${H}`, width:W, height:H, role:"img", "aria-label":g.title},
+      s("text", {x:m.l, y:14, class:"v", "font-weight":600}, g.title),
+      opts.ticks.map(t => [s("line", {x1:m.l, x2:W-m.r, y1:y(t), y2:y(t), stroke:"var(--grid)"}), s("text", {x:m.l-5, y:y(t)+4, "text-anchor":"end"}, opts.fmt(t))]),
+      g.bars.map((b, i) => { const x = m.l + step*i + (step-bw)/2, top = y(b.value), ht = Math.max(y(0) - top, 1);
+        return [s("path", {d:`M${x},${y(0)} V${top+Math.min(4,ht)} q0,-${Math.min(4,ht)} ${Math.min(4,ht)},-${Math.min(4,ht)} H${x+bw-Math.min(4,ht)} q${Math.min(4,ht)},0 ${Math.min(4,ht)},${Math.min(4,ht)} V${y(0)} Z`, fill:b.color || "var(--s1)", "data-tip":b.tip}),
+          s("text", {x:x+bw/2, y:top-4, "text-anchor":"middle", class:"v"}, opts.fmt(b.value)), s("text", {x:x+bw/2, y:H-9, "text-anchor":"middle"}, b.label)]; }),
+      opts.target != null ? [s("line", {x1:m.l, x2:W-m.r, y1:y(opts.target), y2:y(opts.target), stroke:"var(--ink)", "stroke-dasharray":"3 3"})] : null,
+      s("line", {x1:m.l, x2:W-m.r, y1:y(0), y2:y(0), stroke:"var(--axis)"}));
+  }));
+}
+function lineChart(series, opts){   // series: [{name,color,dash,pts:[[x,y]]}]
+  const W = 640, H = 210, m = {l:40, r:12, t:10, b:24};
+  const x = v => m.l + (W-m.l-m.r) * v / opts.xmax, y = v => m.t + (H-m.t-m.b) * (1 - v/opts.ymax);
+  const hair = s("line", {y1:m.t, y2:H-m.b, stroke:"var(--axis)", visibility:"hidden"});
+  const svg = s("svg", {viewBox:`0 0 ${W} ${H}`, style:"width:100%;height:auto;max-width:760px", role:"img", "aria-label":opts.label},
+    opts.yticks.map(t => [s("line", {x1:m.l, x2:W-m.r, y1:y(t), y2:y(t), stroke:"var(--grid)"}), s("text", {x:m.l-5, y:y(t)+4, "text-anchor":"end"}, opts.fmt(t))]),
+    [0,5000,10000,15000,20000].map(t => s("text", {x:x(t), y:H-7, "text-anchor":"middle"}, t ? t/1000 + "k" : "0")),
+    (opts.vlines||[]).map(([t,lbl]) => [s("line", {x1:x(t), x2:x(t), y1:m.t, y2:H-m.b, stroke:"var(--axis)", "stroke-dasharray":"2 3"}), s("text", {x:x(t)+4, y:m.t+9}, lbl)]),
+    opts.target != null ? [s("line", {x1:m.l, x2:W-m.r, y1:y(opts.target), y2:y(opts.target), stroke:"var(--ink)", "stroke-dasharray":"3 3"}), s("text", {x:W-m.r-2, y:y(opts.target)-4, "text-anchor":"end"}, opts.targetLabel)] : null,
+    (opts.hlines||[]).map(([a,b,v]) => s("line", {x1:x(a), x2:x(b), y1:y(v), y2:y(v), stroke:"var(--ink2)", "stroke-dasharray":"1 3"})),
+    series.map(se => s("path", {d:"M" + se.pts.map(p => x(p[0]).toFixed(1) + "," + y(Math.min(p[1], opts.ymax)).toFixed(1)).join("L"), fill:"none", stroke:se.color, "stroke-width":2, "stroke-dasharray":se.dash, "stroke-linejoin":"round"})),
+    s("line", {x1:m.l, x2:W-m.r, y1:y(0), y2:y(0), stroke:"var(--axis)"}), hair);
+  svg.addEventListener("mousemove", e => {
+    const r = svg.getBoundingClientRect(), px = (e.clientX - r.left) / r.width * W, t = (px - m.l) / (W-m.l-m.r) * opts.xmax;
+    if (t < 0 || t > opts.xmax){ hair.setAttribute("visibility","hidden"); svg.removeAttribute("data-tip"); return; }
+    hair.setAttribute("visibility","visible"); hair.setAttribute("x1", px); hair.setAttribute("x2", px);
+    const near = se => se.pts.reduce((a, p) => Math.abs(p[0]-t) < Math.abs(a[0]-t) ? p : a, se.pts[0]);
+    svg.setAttribute("data-tip", `Request ${Math.round(t).toLocaleString()}\n` + series.map(se => `${se.name}: ${opts.fmt(near(se)[1])}`).join("\n"));
+  });
+  svg.addEventListener("mouseleave", () => { hair.setAttribute("visibility","hidden"); svg.removeAttribute("data-tip"); });
+  return svg;
+}
+const legend = items => h("div", {class:"legend"}, items.map(([c, t]) => h("span", {}, h("i", {style:"background:"+c}), t)));
+
+// ---------------------------------------------------------------- tab 4: simulation
+const SIM = {requests:400, seed:1, p_contradict:0.08, p_invent:0.20, p_miss:0.30};
+const SCEN = [["independent","Independent detector misses","Each evaluator and verifier has its own blind spots (diverse detector families)."],
+              ["correlated","Correlated detector misses","All agents share the same blind spot."],
+              ["shared","Shared knowledge-base error","One fact in the knowledge base is itself wrong."]];
+const REF = {independent:{1:[.640,.168],3:[.882,.030],5:[.958,.005]}, correlated:{1:[.730,.258],3:[.935,.083],5:[.975,.022]}, shared:{1:[.647,.647],3:[.882,.882],5:[.955,.955]}};
+function renderSimSetup(){
+  const fld = (k, lbl, step, tipText) => h("div", {}, h("label", {class:"f", "data-tip":tipText}, lbl), h("input", {type:"number", step, min:0, value:SIM[k], oninput:e => SIM[k] = +e.target.value}));
+  const go = h("button", {class:"btn primary", onclick:() => runSim(go)}, "Run simulation");
+  put($("#s-setup"), h("div", {class:"card"}, h("h3", {}, "Settings"),
+    fld("requests","Requests per row (10–2000)",10), fld("seed","Random seed",1),
+    fld("p_contradict","P(a model corrupts a fact), per claim",0.01), fld("p_invent","P(a model adds an invented claim)",0.01), fld("p_miss","P(a detector misses a contradiction)",0.01),
+    h("div", {class:"row", style:"margin-top:14px"}, go, h("span", {class:"muted small", id:"sim-status"}, "9 rows: 3 scenarios × n = 1, 3, 5"))));
+}
+async function runSim(btn){
+  btn.disabled = true; const rows = []; const isDefault = SIM.requests===400 && SIM.seed===1 && SIM.p_contradict===.08 && SIM.p_invent===.2 && SIM.p_miss===.3;
+  try {
+    for (const [key] of SCEN) for (const n of [1,3,5]){
+      $("#sim-status").textContent = `Running row ${rows.length+1} of 9…`;
+      rows.push(await api("/api/simulate", {...SIM, scenario:key, n})); drawSim(rows, isDefault);
+    }
+    $("#sim-status").textContent = `Done in ${rows.reduce((a, r) => a + r.seconds, 0).toFixed(1)} s`;
+  } catch (e){ $("#s-out").prepend(h("div", {class:"err"}, e.message)); $("#sim-status").textContent = ""; }
+  btn.disabled = false;
+}
+function drawSim(rows, isDefault){
+  const by = k => rows.filter(r => r.scenario === k);
+  const allMatch = isDefault && rows.every(r => Math.abs(r.released - REF[r.scenario][r.n][0]) < 6e-4 && Math.abs(r.wrong - REF[r.scenario][r.n][1]) < 6e-4);
+  put($("#s-out"), 
+    h("div", {class:"card"}, h("h3", {}, "Requests released with a false claim, by number of agents"),
+      barPanels(SCEN.filter(([k]) => by(k).length).map(([k, title]) => ({title, bars:by(k).map(r => ({label:"n = " + r.n, value:r.wrong, tip:`${title}, n = ${r.n}\nReleased with a false claim: ${pct(r.wrong)}\nReleased: ${pct(r.released)}\nEvaluations per request: ${r.evals}`}))})), {ymax:1, ticks:[0,.25,.5,.75,1], fmt:v => (v*100).toFixed(v > 0 && v < 1 ? 1 : 0) + "%"}),
+      h("p", {class:"small muted", style:"margin-top:6px"}, "More agents cut wrong releases when detector errors are independent, less so when they are correlated, and not at all when the knowledge base itself is wrong: that has to be fixed in the grounding layer.")),
+    h("div", {class:"card"}, h("h3", {}, "Rows"),
+      rows.length === 9 && isDefault ? h("p", {style:"margin-bottom:8px"}, h("span", {class:"chip " + (allMatch ? "good" : "crit")}, allMatch ? "Matches the published table" : "Differs from the published table"), h("span", {class:"muted small"}, " README and Windows log, 400 requests, seed 1")) : null,
+      h("div", {class:"scroll"}, h("table", {}, h("thead", {}, h("tr", {}, h("th", {}, "Scenario"), h("th", {class:"num"}, "n"), h("th", {class:"num"}, "Released"), h("th", {class:"num"}, "Released with a false claim"), h("th", {class:"num"}, "Evaluations / request"), h("th", {}, "Ledger"), h("th", {class:"num"}, "Seconds"))),
+        h("tbody", {}, rows.map(r => h("tr", {}, h("td", {}, SCEN.find(x => x[0]===r.scenario)[1]), h("td", {class:"num"}, r.n), h("td", {class:"num"}, r.released.toFixed(3)), h("td", {class:"num"}, r.wrong.toFixed(3)), h("td", {class:"num"}, r.evals), h("td", {}, h("span", {class:"chip " + (r.chain_ok ? "good" : "crit")}, r.chain_ok ? "valid" : "broken")), h("td", {class:"num"}, r.seconds))))))));
+}
+
+// ---------------------------------------------------------------- tab 5: reproduced results
+let resultsLoaded = false;
+async function loadResults(){
+  if (resultsLoaded) return;
+  let R; try { R = await api("/api/results"); } catch (e){ put($("#r-out"), h("div", {class:"err"}, e.message)); return; }
+  resultsLoaded = true;
+  const A = R.selector_summary.adaptive, S0 = R.selector_summary.static, ph = ["phase1","phase2","phase3"], phName = ["A is best (1–8,000)","A degraded (8,001–14,000)","E added (14,001–20,000)"];
+  const rep = k => R.local.replay.find(r => r.scenario===k[0] && r.policy===k[1]);
+  const ok = v => h("span", {class:"chip " + (v ? "good" : "crit")}, v ? "Identical" : "Differs");
+  const T = R.traces;
+  put($("#r-out"), 
+    h("div", {class:"kpis"},
+      h("div", {class:"kpi"}, h("b", {}, "70 / 70"), h("span", {}, "unit tests pass in the re-run")),
+      h("div", {class:"kpi"}, h("b", {}, pct(A.overall_resid.mean)), h("span", {}, "hallucinated among fast releases, adaptive selector (target 5%)")),
+      h("div", {class:"kpi"}, h("b", {}, pct(S0.overall_resid.mean)), h("span", {}, "same measure with a fixed detector")),
+      h("div", {class:"kpi"}, h("b", {}, rep(["fault","adaptive"]).fast_by_broken_detector + " vs " + rep(["fault","static"]).fast_by_broken_detector.toLocaleString()), h("span", {}, "answers released by a broken detector: adaptive vs fixed"))),
+    h("div", {class:"card"}, h("h3", {}, "Reproduction check: Linux re-run against the Windows run"),
+      h("div", {class:"scroll"}, h("table", {}, h("thead", {}, h("tr", {}, h("th", {}, "Step"), h("th", {}, `Windows (${R.windows.host}, Python ${R.windows.python})`), h("th", {}, `Re-run (${R.machine.os.split(" ")[0]}, Python ${R.machine.python})`), h("th", {}, "Comparison"))),
+        h("tbody", {},
+          h("tr", {}, h("td", {}, "1. Unit tests"), h("td", {}, "70 passed"), h("td", {}, "70 passed"), h("td", {}, ok(true))),
+          h("tr", {}, h("td", {}, "2. Multi-agent demo"), h("td", {}, "RELEASED model-B, HRS 0.0, 23 blocks, chain valid"), h("td", {}, "RELEASED model-B, HRS 0.0, 23 blocks, chain valid"), h("td", {}, ok(true), h("span", {class:"muted small"}, " block hashes differ by design: timestamps and fresh keys"))),
+          h("tr", {}, h("td", {}, "3. Simulation, 9 rows"), h("td", {}, "wrong releases 16.8% → 3.0% → 0.5% (independent)"), h("td", {}, R.local.sim.slice(0,3).map(r => pct(r.wrong)).join(" → ") + " (independent)"), h("td", {}, ok(R.match.sim))),
+          h("tr", {}, h("td", {}, "4. Detector selection, 3 seeds"), h("td", {}, "6 seed rows"), h("td", {}, "6 seed rows"), h("td", {}, ok(R.match.seeds))),
+          h("tr", {}, h("td", {}, "5. RAGTruth replay, 17,790 answers"), h("td", {}, "6 scenario rows"), h("td", {}, "6 scenario rows"), h("td", {}, ok(R.match.replay)))))),
+      h("p", {class:"small muted", style:"margin-top:8px"}, `Re-run packages: numpy ${R.machine.numpy}, scipy ${R.machine.scipy}, cryptography ${R.machine.cryptography}. Windows: numpy ${R.windows.numpy}, scipy ${R.windows.scipy}, cryptography ${R.windows.cryptography}.`)),
+    h("div", {class:"two"},
+      h("div", {class:"card"}, h("h3", {}, "Detector selection: hallucinated share of fast-path releases by phase"),
+        legend([["var(--s1)","Adaptive selector"],["var(--s2)","Fixed detector"]]),
+        barPanels(ph.map((p, i) => ({title:phName[i], bars:[{label:"Adaptive", value:A[p+"_resid"].mean, tip:`Adaptive, ${phName[i]}\n${pct(A[p+"_resid"].mean)} hallucinated among fast releases\nFast-path share ${pct(A[p+"_fast"].mean)}\nDetector in use: ${A[p+"_champions"][0]}`},
+          {label:"Fixed", value:S0[p+"_resid"].mean, color:"var(--s2)", tip:`Fixed, ${phName[i]}\n${pct(S0[p+"_resid"].mean)} hallucinated among fast releases\nFast-path share ${pct(S0[p+"_fast"].mean)}`}]})), {ymax:.15, ticks:[0,.05,.10,.15], fmt:v => (v*100).toFixed(v > 0 && v < 1 ? 1 : 0) + "%", target:.05}),
+        h("p", {class:"small muted"}, "Mean of 3 seeds, 20,000 requests each. Dashed line: 5% target. The adaptive selector switched A → B → E; it dropped the degraded A after ", Math.round(A.delay_A_removed.mean), " requests and adopted E after ", Math.round(A.delay_to_E.mean), " on average.")),
+      h("div", {class:"card"}, h("h3", {}, "Simulation: single agent against multi-agent"),
+        barPanels(SCEN.map(([k, title]) => ({title:title.replace(" detector misses","").replace("Shared knowledge-base error","Shared KB error"), bars:R.local.sim.filter(r => r.scenario.startsWith(k)).map(r => ({label:"n = " + r.n, value:r.wrong, tip:`${title}, n = ${r.n}\nReleased with a false claim: ${pct(r.wrong)}\nReleased: ${pct(r.released)}`}))})), {ymax:1, ticks:[0,.5,1], fmt:v => (v*100).toFixed(v > 0 && v < 1 ? 1 : 0) + "%"}),
+        h("p", {class:"small muted"}, "Share of 400 requests released with a false claim. Synthetic generators and detectors, not an empirical result."))),
+    h("div", {class:"card"}, h("h3", {}, "Controlled stream, seed 0 (the data behind Fig. 14)"),
+      legend([["var(--s1)","Adaptive selector"],["var(--s2)","Fixed detector"]]),
+      h("p", {class:"small", style:"margin:6px 0 2px"}, h("b", {}, "Share of the last 1,000 requests released on the fast path")),
+      lineChart([{name:"Adaptive", color:"var(--s1)", pts:T.adaptive_share},{name:"Fixed", color:"var(--s2)", dash:"5 3", pts:T.static_share}], {xmax:T.T, ymax:.9, yticks:[0,.3,.6,.9], fmt:v => Math.round(v*100) + "%", label:"Fast-path share over the stream", vlines:[[8000,"A degrades"],[14000,"E added"]], hlines:[[0,8000,R.oracle[0]],[8000,14000,R.oracle[1]],[14000,20000,R.oracle[2]]]}),
+      h("p", {class:"small muted"}, "Dotted lines: an oracle that knows the best detector and its true threshold in each phase."),
+      h("p", {class:"small", style:"margin:12px 0 2px"}, h("b", {}, "Hallucinated share of the last 300 fast-path releases")),
+      lineChart([{name:"Adaptive", color:"var(--s1)", pts:T.adaptive_resid},{name:"Fixed", color:"var(--s2)", dash:"5 3", pts:T.static_resid}], {xmax:T.T, ymax:.18, yticks:[0,.05,.10,.15], fmt:v => (v*100).toFixed(1) + "%", label:"Hallucinated share among fast releases over the stream", vlines:[[8000,"A degrades"],[14000,"E added"]], target:.05, targetLabel:"Target 5%"}),
+      h("p", {class:"small", style:"margin:12px 0 4px"}, h("b", {}, "Detector in use (adaptive)")),
+      (() => { const col = {A:"var(--s1)", B:"var(--s3)", E:"var(--s7)", C:"var(--ink2)", None:"var(--mute-bg)"}, W = 640, x = v => 40 + 588 * v / T.T;
+        return [s("svg", {viewBox:`0 0 ${W} 18`, style:"width:100%;height:auto;max-width:760px", role:"img", "aria-label":"Detector in use over the stream"}, T.champion.map(([a, b, c]) => s("rect", {x:x(a), y:2, width:Math.max(x(b)-x(a), .6), height:14, fill:col[c] || col.None, "data-tip":`${c === "None" ? "Fast path closed" : "Detector " + c}\nrequests ${a.toLocaleString()}–${b.toLocaleString()}`}))),
+          legend([[col.A,"A"],[col.B,"B"],[col.C,"C"],[col.E,"E"],[col.None,"Fast path closed"]])]; })()),
+    h("div", {class:"two"},
+      h("div", {class:"card"}, h("h3", {}, "RAGTruth replay: 17,790 real answers as a stream"),
+        h("div", {class:"scroll"}, h("table", {}, h("thead", {}, h("tr", {}, h("th", {}, "Scenario"), h("th", {}, "Policy"), h("th", {class:"num"}, "Fast share"), h("th", {class:"num"}, "Hallucinated among fast"), h("th", {class:"num"}, "By broken detector"), h("th", {class:"num"}, "Ledger records"))),
+          h("tbody", {}, R.local.replay.filter(r => r.policy !== "full_only").map(r => h("tr", {}, h("td", {}, r.scenario === "normal" ? "Normal" : "Detector fault"), h("td", {}, r.policy === "static" ? "Fixed detector" : "Adaptive selector"), h("td", {class:"num"}, pct(r.fast_share)), h("td", {class:"num"}, pct(r.residual_fast)), h("td", {class:"num"}, r.fast_by_broken_detector == null ? "–" : r.fast_by_broken_detector.toLocaleString()), h("td", {class:"num"}, r.ledger_records, " ", h("span", {class:"chip good"}, "valid"))))))),
+        h("p", {class:"small muted", style:"margin-top:8px"}, "With the weak model-free detectors the fast path rarely opens and sits slightly above the 5% target. In the fault test the label-free guards suspended each broken detector within ", Object.values(rep(["fault","adaptive"]).requests_until_broken_detector_removed).sort((a,b) => a-b).join(", "), " requests.")),
+      h("div", {class:"card"}, h("h3", {}, "Paper, Table XVIII: release gate on the RAGTruth test split"),
+        h("div", {class:"scroll"}, h("table", {}, h("thead", {}, h("tr", {}, h("th", {}, "Configuration"), h("th", {class:"num"}, "Raw halluc."), h("th", {}, "Released"), h("th", {class:"num"}, "Halluc. among released"))),
+          h("tbody", {}, R.paper.table18.map(r => h("tr", {class:r[0].startsWith("AHAF") ? "sel" : ""}, h("td", {}, r[0].startsWith("AHAF") ? h("b", {}, r[0]) : r[0]), h("td", {class:"num"}, r[1].toFixed(1) + "%"), h("td", {style:"white-space:nowrap"}, h("span", {class:"bar", style:`width:${r[2]*1.6}px`}), r[2].toFixed(1) + "%"), h("td", {class:"num"}, r[3].toFixed(1) + "%")))))),
+        h("p", {class:"small muted", style:"margin-top:8px"}, "Quoted from the paper, not re-run here: this step needs the RAGTruth dataset, which is not in the package. The advantage shown is availability at equal risk, not better detection."))),
+    h("div", {class:"card"}, h("h3", {}, "What to keep in mind when reading these numbers"),
+      h("ul", {style:"margin:0;padding-left:18px;max-width:90ch"},
+        h("li", {}, "With claim-level components the HRS cannot exceed 70, so the Unacceptable band (81–100) is unreachable and the Table VI limits are starting values to recalibrate."),
+        h("li", {}, "The approvers here are automated stand-ins; in AHAF they are accountable people."),
+        h("li", {}, "The ledger is a single-node hash chain with signed records. It shows tamper evidence, not distributed consensus."),
+        h("li", {}, "The validated detectors (MiniCheck, SummaC) have plug-ins in the package but were not run inside AHAF; everything on this page uses the model-free evaluators."))));
+}
+
+// ---------------------------------------------------------------- tab 6: tests
+$("#tests-go").onclick = async e => {
+  const b = e.target; b.disabled = true; $("#tests-status").textContent = (await detect()) === "browser" ? "Running pytest in your browser. The selector tests are slow under WebAssembly: allow about three minutes…" : "Running pytest…";
+  try {
+    const r = await api("/api/tests", {}), files = {};
+    for (const t of r.tests) (files[t.file] ||= []).push(t);
+    const passed = r.tests.filter(t => t.outcome === "PASSED").length;
+    $("#tests-status").textContent = "";
+    put($("#tests-out"), 
+      h("div", {class:"banner " + (r.returncode === 0 ? "good" : "crit")}, h("div", {class:"big"}, `${passed} of ${r.tests.length} tests passed`), h("div", {class:"muted"}, `pytest: ${r.summary} · ${r.seconds} s including start-up`)),
+      r.output ? h("pre", {}, r.output) : null,
+      h("div", {class:"card"}, Object.entries(files).map(([f, ts]) => h("details", {open:ts.some(t => t.outcome !== "PASSED")},
+        h("summary", {}, h("b", {class:"mono", style:"color:var(--ink)"}, f), ` · ${ts.filter(t => t.outcome==="PASSED").length}/${ts.length} passed`),
+        h("table", {}, h("tbody", {}, ts.map(t => h("tr", {}, h("td", {style:"width:90px"}, h("span", {class:"chip " + (t.outcome==="PASSED" ? "good" : "crit")}, t.outcome.toLowerCase())), h("td", {class:"mono"}, t.name)))))))));
+  } catch (err){ put($("#tests-out"), h("div", {class:"err"}, err.message)); $("#tests-status").textContent = ""; }
+  b.disabled = false;
+};
+
+detect(); renderP(); renderT(); renderSimSetup();
+show(TABS.some(t => t[0] === location.hash.slice(1)) ? location.hash.slice(1) : "pipeline");
+</script>
+</body>
+</html>

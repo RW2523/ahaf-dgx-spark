@@ -1,0 +1,24 @@
+# Python environments, downloaded models, datasets and tools (see README.md for how to get them)
+ahaf_eval/venv/
+ahaf_eval/venv_dec/
+ahaf_eval/models/
+ahaf_eval/data/
+ahaf_eval/tools/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Large outputs that the scripts rebuild
+ahaf_eval/out/live_pairs*.jsonl
+ahaf_eval/out/ragtruth_reduced/
+ahaf_eval/out/next/rag_vectors.npy
+ahaf_eval/out/next/rag_qvec_repliqa.json
+ahaf_eval/out/next/rag_passages.json
+ahaf_eval/out/next/rag_docs.json
+*.log
+
+# Local state and personal notes
+ahaf_site/.netlify/
+ahaf_guide/
+TODO.md
+.claude/

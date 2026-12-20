@@ -1,0 +1,627 @@
+[
+ {
+  "qid": "572995d46aef051400154fea",
+  "question": "According to Wilson's theorem, what factorial must be divisible by p if some integer p > 1 is to be considered prime?",
+  "gold": [
+   "(p \u2212 1)! + 1"
+  ],
+  "answer": "(p - 1)! + 1.",
+  "context": "Giuga's conjecture says that this equation is also a sufficient condition for p to be prime. Another consequence of Fermat's little theorem is the following: if p is a prime number other than 2 and 5, 1/p is always a recurring decimal, whose period is p \u2212 1 or a divisor of p \u2212 1. The fraction 1/p expressed likewise in base q (rather than base 10) has similar effect, provided that p is not a prime factor of q. Wilson's theorem says that an integer p > 1 is prime if and only if the factorial (p \u2212 1)! + 1 is divisible by p. Moreover, an integer n > 4 is composite if and only if (n \u2212 1)! is divisible by n.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "572995d46aef051400154fea",
+  "question": "According to Wilson's theorem, what factorial must be divisible by p if some integer p > 1 is to be considered prime?",
+  "gold": [
+   "(p \u2212 1)! + 1"
+  ],
+  "answer": "The factorial of (p - 1) + 1.",
+  "context": "Giuga's conjecture says that this equation is also a sufficient condition for p to be prime. Another consequence of Fermat's little theorem is the following: if p is a prime number other than 2 and 5, 1/p is always a recurring decimal, whose period is p \u2212 1 or a divisor of p \u2212 1. The fraction 1/p expressed likewise in base q (rather than base 10) has similar effect, provided that p is not a prime factor of q. Wilson's theorem says that an integer p > 1 is prime if and only if the factorial (p \u2212 1)! + 1 is divisible by p. Moreover, an integer n > 4 is composite if and only if (n \u2212 1)! is divisible by n.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "57111380a58dae1900cd6bd8",
+  "question": "When did this leader publish a French language Bible?",
+  "gold": [
+   "1523",
+   "1530"
+  ],
+  "answer": "Olivetan published a French Bible for the remaining French Waldensians.",
+  "context": "Other predecessors of the Reformed church included the pro-reform and Gallican Roman Catholics, such as Jacques Lefevre (c. 1455\u20131536). The Gallicans briefly achieved independence for the French church, on the principle that the religion of France could not be controlled by the Bishop of Rome, a foreign power. During the Protestant Reformation, Lefevre, a professor at the University of Paris, published his French translation of the New Testament in 1523, followed by the whole Bible in the French language in 1530. William Farel was a student of Lefevre who went on to become a leader of the Swiss Reformation, establishing a Protestant government in Geneva. Jean Cauvin (John Calvin), another student at the University of Paris, also converted to Protestantism. Long after the sect was suppressed by Francis I, the remaining French Waldensians, then mostly in the Luberon region, sought to join William Farel, Calvin and the Reformation, and Olivetan published a French Bible for them. The French Confession of 1559 shows a decidedly Calvinistic influence. Sometime between 1550 and 1580, members of the Reformed church in France came to be commonly known as Huguenots.[citation needed]",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "57115dbe2419e314009555a9",
+  "question": "What was the centrifugal governor incapable of doing?",
+  "gold": [
+   "hold a set speed"
+  ],
+  "answer": "The centrifugal governor was incapable of holding a set speed.",
+  "context": "The centrifugal governor was adopted by James Watt for use on a steam engine in 1788 after Watt\u2019s partner Boulton saw one at a flour mill Boulton & Watt were building. The governor could not actually hold a set speed, because it would assume a new constant speed in response to load changes. The governor was able to handle smaller variations such as those caused by fluctuating heat load to the boiler. Also, there was a tendency for oscillation whenever there was a speed change. As a consequence, engines equipped only with this governor were not suitable for operations requiring constant speed, such as cotton spinning. The governor was improved over time and coupled with variable steam cut off, good speed control in response to changes in load was attainable near the end of the 19th century.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "57283c464b864d19001647cc",
+  "question": "How many students does the University of Chicago have enlisted?",
+  "gold": [
+   "15,000",
+   "5,000",
+   "around 15,000"
+  ],
+  "answer": "The University of Chicago has approximately 20,000 students enrolled.",
+  "context": "The University of Chicago (UChicago, Chicago, or U of C) is a private research university in Chicago. The university, established in 1890, consists of The College, various graduate programs, interdisciplinary committees organized into four academic research divisions and seven professional schools. Beyond the arts and sciences, Chicago is also well known for its professional schools, which include the Pritzker School of Medicine, the University of Chicago Booth School of Business, the Law School, the School of Social Service Administration, the Harris School of Public Policy Studies, the Graham School of Continuing Liberal and Professional Studies and the Divinity School. The university currently enrolls approximately 5,000 students in the College and around 15,000 students overall.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "57283c464b864d19001647cc",
+  "question": "How many students does the University of Chicago have enlisted?",
+  "gold": [
+   "15,000",
+   "5,000",
+   "around 15,000"
+  ],
+  "answer": "The University of Chicago enrolls approximately 20,000 students overall.",
+  "context": "The University of Chicago (UChicago, Chicago, or U of C) is a private research university in Chicago. The university, established in 1890, consists of The College, various graduate programs, interdisciplinary committees organized into four academic research divisions and seven professional schools. Beyond the arts and sciences, Chicago is also well known for its professional schools, which include the Pritzker School of Medicine, the University of Chicago Booth School of Business, the Law School, the School of Social Service Administration, the Harris School of Public Policy Studies, the Graham School of Continuing Liberal and Professional Studies and the Divinity School. The university currently enrolls approximately 5,000 students in the College and around 15,000 students overall.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "57264228ec44d21400f3dcf7",
+  "question": "Purpose of Telnet ",
+  "gold": [
+   "a means of making ARPANET technology public",
+   "making ARPANET technology public"
+  ],
+  "answer": "The purpose of Telenet was to make ARPANET technology public.",
+  "context": "Telenet was the first FCC-licensed public data network in the United States. It was founded by former ARPA IPTO director Larry Roberts as a means of making ARPANET technology public. He had tried to interest AT&T in buying the technology, but the monopoly's reaction was that this was incompatible with their future. Bolt, Beranack and Newman (BBN) provided the financing. It initially used ARPANET technology but changed the host interface to X.25 and the terminal interface to X.29. Telenet designed these protocols and helped standardize them in the CCITT. Telenet was incorporated in 1973 and started operations in 1975. It went public in 1979 and was then sold to GTE.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "57264228ec44d21400f3dcf7",
+  "question": "Purpose of Telnet ",
+  "gold": [
+   "a means of making ARPANET technology public",
+   "making ARPANET technology public"
+  ],
+  "answer": "To make ARPANET technology public.",
+  "context": "Telenet was the first FCC-licensed public data network in the United States. It was founded by former ARPA IPTO director Larry Roberts as a means of making ARPANET technology public. He had tried to interest AT&T in buying the technology, but the monopoly's reaction was that this was incompatible with their future. Bolt, Beranack and Newman (BBN) provided the financing. It initially used ARPANET technology but changed the host interface to X.25 and the terminal interface to X.29. Telenet designed these protocols and helped standardize them in the CCITT. Telenet was incorporated in 1973 and started operations in 1975. It went public in 1979 and was then sold to GTE.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "57264228ec44d21400f3dcf7",
+  "question": "Purpose of Telnet ",
+  "gold": [
+   "a means of making ARPANET technology public",
+   "making ARPANET technology public"
+  ],
+  "answer": "The purpose of Telenet was to make ARPANET technology public and provide a public data network.",
+  "context": "Telenet was the first FCC-licensed public data network in the United States. It was founded by former ARPA IPTO director Larry Roberts as a means of making ARPANET technology public. He had tried to interest AT&T in buying the technology, but the monopoly's reaction was that this was incompatible with their future. Bolt, Beranack and Newman (BBN) provided the financing. It initially used ARPANET technology but changed the host interface to X.25 and the terminal interface to X.29. Telenet designed these protocols and helped standardize them in the CCITT. Telenet was incorporated in 1973 and started operations in 1975. It went public in 1979 and was then sold to GTE.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "5728d9403acd2414000e001f",
+  "question": "What group of people cannot be part of civil disobedience?",
+  "gold": [
+   "public",
+   "public agencies",
+   "public official",
+   "sovereign branches of government"
+  ],
+  "answer": "The head of government.",
+  "context": "Civil disobedience is usually defined as pertaining to a citizen's relation to the state and its laws, as distinguished from a constitutional impasse in which two public agencies, especially two equally sovereign branches of government, conflict. For instance, if the head of government of a country were to refuse to enforce a decision of that country's highest court, it would not be civil disobedience, since the head of government would be acting in her or his capacity as public official rather than private citizen.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "572ff7ab04bcaa1900d76f52",
+  "question": "How many main flows are branched off from the Nederrijn?",
+  "gold": [
+   "three"
+  ],
+  "answer": "Two.",
+  "context": "The shape of the Rhine delta is determined by two bifurcations: first, at Millingen aan de Rijn, the Rhine splits into Waal and Pannerdens Kanaal, which changes its name to Nederrijn at Angeren, and second near Arnhem, the IJssel branches off from the Nederrijn. This creates three main flows, two of which change names rather often. The largest and southern main branch begins as Waal and continues as Boven Merwede (\"Upper Merwede\"), Beneden Merwede (\"Lower Merwede\"), Noord River (\"North River\"), Nieuwe Maas (\"New Meuse\"), Het Scheur (\"the Rip\") and Nieuwe Waterweg (\"New Waterway\"). The middle flow begins as Nederrijn, then changes into Lek, then joins the Noord, thereby forming Nieuwe Maas. The northern flow keeps the name IJssel until it flows into Lake IJsselmeer. Three more flows carry significant amounts of water: the Nieuwe Merwede (\"New Merwede\"), which branches off from the southern branch where it changes from Boven to Beneden Merwede; the Oude Maas (\"Old Meuse\"), which branches off from the southern branch where it changes from Beneden Merwede into Noord, and Dordtse Kil, which branches off from Oude Maas.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "5725fe63ec44d21400f3d7e0",
+  "question": "What are the factors that are contributing to the desire to have SR 99 improved to be of interstate standards?",
+  "gold": [
+   "rapidly raising population and traffic in cities along SR 99",
+   "rapidly raising population and traffic in cities along SR 99, as well as the desirability of Federal funding"
+  ],
+  "answer": "Rapidly rising population and traffic in cities along SR 99, as well as the desirability of Federal funding.",
+  "context": "Fresno is the largest U.S. city not directly linked to an Interstate highway. When the Interstate Highway System was created in the 1950s, the decision was made to build what is now Interstate 5 on the west side of the Central Valley, and thus bypass many of the population centers in the region, instead of upgrading what is now State Route 99. Due to rapidly raising population and traffic in cities along SR 99, as well as the desirability of Federal funding, much discussion has been made to upgrade it to interstate standards and eventually incorporate it into the interstate system, most likely as Interstate 9. Major improvements to signage, lane width, median separation, vertical clearance, and other concerns are currently underway.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "5733e771d058e614000b6547",
+  "question": "What issues were not addressed in the Treaty of Aix-la-Chapelle?",
+  "gold": [
+   "The issues of conflicting territorial claims between British and French colonies",
+   "conflicting territorial claims",
+   "conflicting territorial claims between British and French",
+   "conflicting territorial claims between British and French colonies in North America"
+  ],
+  "answer": "The territorial claims between British and French colonies in North America were not resolved by the treaty.",
+  "context": "The War of the Austrian Succession (whose North American theater is known as King George's War) formally ended in 1748 with the signing of the Treaty of Aix-la-Chapelle. The treaty was primarily focused on resolving issues in Europe. The issues of conflicting territorial claims between British and French colonies in North America were turned over to a commission to resolve, but it reached no decision. Frontiers from between Nova Scotia and Acadia in the north, to the Ohio Country in the south, were claimed by both sides. The disputes also extended into the Atlantic Ocean, where both powers wanted access to the rich fisheries of the Grand Banks off Newfoundland.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "572870b2ff5b5019007da223",
+  "question": "What British Prime minister advisor is also a university alumni member?",
+  "gold": [
+   "George Stigler"
+  ],
+  "answer": "Margaret Thatcher.",
+  "context": "In economics, notable Nobel Memorial Prize in Economic Sciences winners Milton Friedman, a major advisor to Republican U.S. President Ronald Reagan and Conservative British Prime Minister Margaret Thatcher, George Stigler, Nobel laureate and proponent of regulatory capture theory, Gary Becker, an important contributor to the family economics branch of economics, Herbert A. Simon, responsible for the modern interpretation of the concept of organizational decision-making, Paul Samuelson, the first American to win the Nobel Memorial Prize in Economic Sciences, and Eugene Fama, known for his work on portfolio theory, asset pricing and stock market behaviour, are all graduates. American economist, social theorist, political philosopher, and author Thomas Sowell is also an alumnus.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "572870b2ff5b5019007da223",
+  "question": "What British Prime minister advisor is also a university alumni member?",
+  "gold": [
+   "George Stigler"
+  ],
+  "answer": "Milton Friedman was a major advisor to Conservative British Prime Minister Margaret Thatcher.",
+  "context": "In economics, notable Nobel Memorial Prize in Economic Sciences winners Milton Friedman, a major advisor to Republican U.S. President Ronald Reagan and Conservative British Prime Minister Margaret Thatcher, George Stigler, Nobel laureate and proponent of regulatory capture theory, Gary Becker, an important contributor to the family economics branch of economics, Herbert A. Simon, responsible for the modern interpretation of the concept of organizational decision-making, Paul Samuelson, the first American to win the Nobel Memorial Prize in Economic Sciences, and Eugene Fama, known for his work on portfolio theory, asset pricing and stock market behaviour, are all graduates. American economist, social theorist, political philosopher, and author Thomas Sowell is also an alumnus.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "572870b2ff5b5019007da223",
+  "question": "What British Prime minister advisor is also a university alumni member?",
+  "gold": [
+   "George Stigler"
+  ],
+  "answer": "Milton Friedman is the British Prime Minister advisor who is also a university alumni member.",
+  "context": "In economics, notable Nobel Memorial Prize in Economic Sciences winners Milton Friedman, a major advisor to Republican U.S. President Ronald Reagan and Conservative British Prime Minister Margaret Thatcher, George Stigler, Nobel laureate and proponent of regulatory capture theory, Gary Becker, an important contributor to the family economics branch of economics, Herbert A. Simon, responsible for the modern interpretation of the concept of organizational decision-making, Paul Samuelson, the first American to win the Nobel Memorial Prize in Economic Sciences, and Eugene Fama, known for his work on portfolio theory, asset pricing and stock market behaviour, are all graduates. American economist, social theorist, political philosopher, and author Thomas Sowell is also an alumnus.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "57113ba6b654c5140001fc23",
+  "question": "What is the escape of the steam unlikely to accomplish in all but the smallest boilers?",
+  "gold": [
+   "dampening the fire"
+  ],
+  "answer": "Lowering steam pressure significantly.",
+  "context": "Lead fusible plugs may be present in the crown of the boiler's firebox. If the water level drops, such that the temperature of the firebox crown increases significantly, the lead melts and the steam escapes, warning the operators, who may then manually suppress the fire. Except in the smallest of boilers the steam escape has little effect on dampening the fire. The plugs are also too small in area to lower steam pressure significantly, depressurizing the boiler. If they were any larger, the volume of escaping steam would itself endanger the crew.[citation needed]",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "57113ba6b654c5140001fc23",
+  "question": "What is the escape of the steam unlikely to accomplish in all but the smallest boilers?",
+  "gold": [
+   "dampening the fire"
+  ],
+  "answer": "Depressurize the boiler.",
+  "context": "Lead fusible plugs may be present in the crown of the boiler's firebox. If the water level drops, such that the temperature of the firebox crown increases significantly, the lead melts and the steam escapes, warning the operators, who may then manually suppress the fire. Except in the smallest of boilers the steam escape has little effect on dampening the fire. The plugs are also too small in area to lower steam pressure significantly, depressurizing the boiler. If they were any larger, the volume of escaping steam would itself endanger the crew.[citation needed]",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "57293d6d1d046914007791b8",
+  "question": "How many lead authors does an IPCC report chapter have?",
+  "gold": [
+   "ten to fifteen"
+  ],
+  "answer": "A typical chapter has 10-15 \"lead authors\".",
+  "context": "Each chapter has a number of authors who are responsible for writing and editing the material. A chapter typically has two \"coordinating lead authors\", ten to fifteen \"lead authors\", and a somewhat larger number of \"contributing authors\". The coordinating lead authors are responsible for assembling the contributions of the other authors, ensuring that they meet stylistic and formatting requirements, and reporting to the Working Group chairs. Lead authors are responsible for writing sections of chapters. Contributing authors prepare text, graphs or data for inclusion by the lead authors.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "57300580b2c2fd140056874d",
+  "question": "When have humans started impacting the delta?",
+  "gold": [
+   "3000 yr BP",
+   "~3000 yr BP"
+  ],
+  "answer": "Since Roman times.",
+  "context": "Since ~3000 yr BP (= years Before Present), human impact is seen in the delta. As a result of increasing land clearance (Bronze Age agriculture), in the upland areas (central Germany), the sediment load of the Rhine has strongly increased and delta growth has sped up. This caused increased flooding and sedimentation, ending peat formation in the delta. The shifting of river channels to new locations, on the floodplain (termed avulsion), was the main process distributing sediment across the subrecent delta. Over the past 6000 years, approximately 80 avulsions have occurred. Direct human impact in the delta started with peat mining, for salt and fuel, from Roman times onward. This was followed by embankment, of the major distributaries and damming of minor distributaries, which took place in the 11\u201313th century AD. Thereafter, canals were dug, bends were short cut and groynes were built, to prevent the river's channels from migrating or silting up.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "57300580b2c2fd140056874d",
+  "question": "When have humans started impacting the delta?",
+  "gold": [
+   "3000 yr BP",
+   "~3000 yr BP"
+  ],
+  "answer": "Direct human impact in the delta started with peat mining, for salt and fuel, from Roman times onward.",
+  "context": "Since ~3000 yr BP (= years Before Present), human impact is seen in the delta. As a result of increasing land clearance (Bronze Age agriculture), in the upland areas (central Germany), the sediment load of the Rhine has strongly increased and delta growth has sped up. This caused increased flooding and sedimentation, ending peat formation in the delta. The shifting of river channels to new locations, on the floodplain (termed avulsion), was the main process distributing sediment across the subrecent delta. Over the past 6000 years, approximately 80 avulsions have occurred. Direct human impact in the delta started with peat mining, for salt and fuel, from Roman times onward. This was followed by embankment, of the major distributaries and damming of minor distributaries, which took place in the 11\u201313th century AD. Thereafter, canals were dug, bends were short cut and groynes were built, to prevent the river's channels from migrating or silting up.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "57300580b2c2fd140056874d",
+  "question": "When have humans started impacting the delta?",
+  "gold": [
+   "3000 yr BP",
+   "~3000 yr BP"
+  ],
+  "answer": "Humans started impacting the delta from Roman times onward with peat mining.",
+  "context": "Since ~3000 yr BP (= years Before Present), human impact is seen in the delta. As a result of increasing land clearance (Bronze Age agriculture), in the upland areas (central Germany), the sediment load of the Rhine has strongly increased and delta growth has sped up. This caused increased flooding and sedimentation, ending peat formation in the delta. The shifting of river channels to new locations, on the floodplain (termed avulsion), was the main process distributing sediment across the subrecent delta. Over the past 6000 years, approximately 80 avulsions have occurred. Direct human impact in the delta started with peat mining, for salt and fuel, from Roman times onward. This was followed by embankment, of the major distributaries and damming of minor distributaries, which took place in the 11\u201313th century AD. Thereafter, canals were dug, bends were short cut and groynes were built, to prevent the river's channels from migrating or silting up.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "5733f309d058e614000b664a",
+  "question": "Why was Tanaghrisson supporting British efforts?",
+  "gold": [
+   "gain the support of the British and regain authority over his own people",
+   "had promised",
+   "regain authority over his own people",
+   "regain authority over his own people. They had been inclined to support the French, with whom they had long trading relationships",
+   "to gain the support of the British and regain authority over his own people"
+  ],
+  "answer": "Tanaghrisson promised support to the British because he wanted their backing, and his people were inclined to support the French.",
+  "context": "After Washington had returned to Williamsburg, Dinwiddie ordered him to lead a larger force to assist Trent in his work. While en route, Washington learned of Trent's retreat. Since Tanaghrisson had promised support to the British, Washington continued toward Fort Duquesne and met with the Mingo leader. Learning of a French scouting party in the area, Washington, with Tanaghrisson and his party, surprised the Canadians on May 28 in what became known as the Battle of Jumonville Glen. They killed many of the Canadians, including their commanding officer, Joseph Coulon de Jumonville, whose head was reportedly split open by Tanaghrisson with a tomahawk. The historian Fred Anderson suggests that Tanaghrisson was acting to gain the support of the British and regain authority over his own people. They had been inclined to support the French, with whom they had long trading relationships. One of Tanaghrisson's men told Contrecoeur that Jumonville had been killed by British musket fire.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "572fc8a904bcaa1900d76d21",
+  "question": "Who decides how land or property is allowed to be used?",
+  "gold": [
+   "Committees",
+   "Private Bill Committees",
+   "Scottish Government."
+  ],
+  "answer": "The Scottish Parliament.",
+  "context": "A further type of committee is normally set up to scrutinise private bills submitted to the Scottish Parliament by an outside party or promoter who is not a member of the Scottish Parliament or Scottish Government. Private bills normally relate to large-scale development projects such as infrastructure projects that require the use of land or property. Private Bill Committees have been set up to consider legislation on issues such as the development of the Edinburgh Tram Network, the Glasgow Airport Rail Link, the Airdrie-Bathgate Rail Link and extensions to the National Gallery of Scotland.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "572fc8a904bcaa1900d76d21",
+  "question": "Who decides how land or property is allowed to be used?",
+  "gold": [
+   "Committees",
+   "Private Bill Committees",
+   "Scottish Government."
+  ],
+  "answer": "The Scottish Parliament decides how land or property is allowed to be used through the process of private bills.",
+  "context": "A further type of committee is normally set up to scrutinise private bills submitted to the Scottish Parliament by an outside party or promoter who is not a member of the Scottish Parliament or Scottish Government. Private bills normally relate to large-scale development projects such as infrastructure projects that require the use of land or property. Private Bill Committees have been set up to consider legislation on issues such as the development of the Edinburgh Tram Network, the Glasgow Airport Rail Link, the Airdrie-Bathgate Rail Link and extensions to the National Gallery of Scotland.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "5733314e4776f4190066076d",
+  "question": "How high is the highest point in Warsaw?",
+  "gold": [
+   "115.7 metres",
+   "452.8 ft"
+  ],
+  "answer": "The highest point on the right side of the city lies at a height of 122.1 metres (400.6 ft).",
+  "context": "Warsaw lies in east-central Poland about 300 km (190 mi) from the Carpathian Mountains and about 260 km (160 mi) from the Baltic Sea, 523 km (325 mi) east of Berlin, Germany. The city straddles the Vistula River. It is located in the heartland of the Masovian Plain, and its average elevation is 100 metres (330 ft) above sea level. The highest point on the left side of the city lies at a height of 115.7 metres (379.6 ft) (\"Redutowa\" bus depot, district of Wola), on the right side \u2013 122.1 metres (400.6 ft) (\"Grosz\u00f3wka\" estate, district of Weso\u0142a, by the eastern border). The lowest point lies at a height 75.6 metres (248.0 ft) (at the right bank of the Vistula, by the eastern border of Warsaw). There are some hills (mostly artificial) located within the confines of the city \u2013 e.g. Warsaw Uprising Hill (121 metres (397.0 ft)), Szcz\u0119\u015bliwice hill (138 metres (452.8 ft) \u2013 the highest point of Warsaw in general).",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "5733314e4776f4190066076d",
+  "question": "How high is the highest point in Warsaw?",
+  "gold": [
+   "115.7 metres",
+   "452.8 ft"
+  ],
+  "answer": "The highest point in Warsaw is 122.1 metres (400.6 ft).",
+  "context": "Warsaw lies in east-central Poland about 300 km (190 mi) from the Carpathian Mountains and about 260 km (160 mi) from the Baltic Sea, 523 km (325 mi) east of Berlin, Germany. The city straddles the Vistula River. It is located in the heartland of the Masovian Plain, and its average elevation is 100 metres (330 ft) above sea level. The highest point on the left side of the city lies at a height of 115.7 metres (379.6 ft) (\"Redutowa\" bus depot, district of Wola), on the right side \u2013 122.1 metres (400.6 ft) (\"Grosz\u00f3wka\" estate, district of Weso\u0142a, by the eastern border). The lowest point lies at a height 75.6 metres (248.0 ft) (at the right bank of the Vistula, by the eastern border of Warsaw). There are some hills (mostly artificial) located within the confines of the city \u2013 e.g. Warsaw Uprising Hill (121 metres (397.0 ft)), Szcz\u0119\u015bliwice hill (138 metres (452.8 ft) \u2013 the highest point of Warsaw in general).",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "56e17644e3433e1400422f43",
+  "question": "What field of computer science is primarily concerned with determining the likelihood of whether or not a problem can ultimately be solved using algorithms?",
+  "gold": [
+   "computability theory"
+  ],
+  "answer": "Computational complexity theory.",
+  "context": "Closely related fields in theoretical computer science are analysis of algorithms and computability theory. A key distinction between analysis of algorithms and computational complexity theory is that the former is devoted to analyzing the amount of resources needed by a particular algorithm to solve a problem, whereas the latter asks a more general question about all possible algorithms that could be used to solve the same problem. More precisely, it tries to classify problems that can or cannot be solved with appropriately restricted resources. In turn, imposing restrictions on the available resources is what distinguishes computational complexity from computability theory: the latter theory asks what kind of problems can, in principle, be solved algorithmically.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "57263ea0271a42140099d7c6",
+  "question": "What did DECnet phase 2 become ",
+  "gold": [
+   "Linux",
+   "open standards",
+   "were open standards with published specifications, and several implementations were developed outside DEC, including one for Linux"
+  ],
+  "answer": "DECnet Phase II became an OSI-compliant networking protocol.",
+  "context": "DECnet is a suite of network protocols created by Digital Equipment Corporation, originally released in 1975 in order to connect two PDP-11 minicomputers. It evolved into one of the first peer-to-peer network architectures, thus transforming DEC into a networking powerhouse in the 1980s. Initially built with three layers, it later (1982) evolved into a seven-layer OSI-compliant networking protocol. The DECnet protocols were designed entirely by Digital Equipment Corporation. However, DECnet Phase II (and later) were open standards with published specifications, and several implementations were developed outside DEC, including one for Linux.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "57263ea0271a42140099d7c6",
+  "question": "What did DECnet phase 2 become ",
+  "gold": [
+   "Linux",
+   "open standards",
+   "were open standards with published specifications, and several implementations were developed outside DEC, including one for Linux"
+  ],
+  "answer": "DECnet Phase II became an open standard.",
+  "context": "DECnet is a suite of network protocols created by Digital Equipment Corporation, originally released in 1975 in order to connect two PDP-11 minicomputers. It evolved into one of the first peer-to-peer network architectures, thus transforming DEC into a networking powerhouse in the 1980s. Initially built with three layers, it later (1982) evolved into a seven-layer OSI-compliant networking protocol. The DECnet protocols were designed entirely by Digital Equipment Corporation. However, DECnet Phase II (and later) were open standards with published specifications, and several implementations were developed outside DEC, including one for Linux.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "57263ea0271a42140099d7c6",
+  "question": "What did DECnet phase 2 become ",
+  "gold": [
+   "Linux",
+   "open standards",
+   "were open standards with published specifications, and several implementations were developed outside DEC, including one for Linux"
+  ],
+  "answer": "DECnet Phase II became an open standard with published specifications.",
+  "context": "DECnet is a suite of network protocols created by Digital Equipment Corporation, originally released in 1975 in order to connect two PDP-11 minicomputers. It evolved into one of the first peer-to-peer network architectures, thus transforming DEC into a networking powerhouse in the 1980s. Initially built with three layers, it later (1982) evolved into a seven-layer OSI-compliant networking protocol. The DECnet protocols were designed entirely by Digital Equipment Corporation. However, DECnet Phase II (and later) were open standards with published specifications, and several implementations were developed outside DEC, including one for Linux.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "5711541350c2381900b54a71",
+  "question": "What is decreased by staging expansion across multiple cylinders?",
+  "gold": [
+   "torque variability"
+  ],
+  "answer": "The magnitude of cylinder heating and cooling is decreased.",
+  "context": "A method to lessen the magnitude of this heating and cooling was invented in 1804 by British engineer Arthur Woolf, who patented his Woolf high-pressure compound engine in 1805. In the compound engine, high-pressure steam from the boiler expands in a high-pressure (HP) cylinder and then enters one or more subsequent lower-pressure (LP) cylinders. The complete expansion of the steam now occurs across multiple cylinders and as less expansion now occurs in each cylinder less heat is lost by the steam in each. This reduces the magnitude of cylinder heating and cooling, increasing the efficiency of the engine. By staging the expansion in multiple cylinders, torque variability can be reduced. To derive equal work from lower-pressure steam requires a larger cylinder volume as this steam occupies a greater volume. Therefore, the bore, and often the stroke, are increased in low-pressure cylinders resulting in larger cylinders.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "5711541350c2381900b54a71",
+  "question": "What is decreased by staging expansion across multiple cylinders?",
+  "gold": [
+   "torque variability"
+  ],
+  "answer": "The magnitude of cylinder heating and cooling is decreased by staging expansion across multiple cylinders.",
+  "context": "A method to lessen the magnitude of this heating and cooling was invented in 1804 by British engineer Arthur Woolf, who patented his Woolf high-pressure compound engine in 1805. In the compound engine, high-pressure steam from the boiler expands in a high-pressure (HP) cylinder and then enters one or more subsequent lower-pressure (LP) cylinders. The complete expansion of the steam now occurs across multiple cylinders and as less expansion now occurs in each cylinder less heat is lost by the steam in each. This reduces the magnitude of cylinder heating and cooling, increasing the efficiency of the engine. By staging the expansion in multiple cylinders, torque variability can be reduced. To derive equal work from lower-pressure steam requires a larger cylinder volume as this steam occupies a greater volume. Therefore, the bore, and often the stroke, are increased in low-pressure cylinders resulting in larger cylinders.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "56e17e6ee3433e1400422f80",
+  "question": "What is one example of an instance that the quantitative answer to the traveling salesman problem fails to answer?",
+  "gold": [
+   "a round trip through all sites in Milan whose total length is at most 10 km",
+   "asking for a round trip through all sites in Milan whose total length is at most 10 km",
+   "round trip through all sites in Milan"
+  ],
+  "answer": "A route from New York to Los Angeles with a distance of exactly 4000 kilometres.",
+  "context": "To further highlight the difference between a problem and an instance, consider the following instance of the decision version of the traveling salesman problem: Is there a route of at most 2000 kilometres passing through all of Germany's 15 largest cities? The quantitative answer to this particular problem instance is of little use for solving other instances of the problem, such as asking for a round trip through all sites in Milan whose total length is at most 10 km. For this reason, complexity theory addresses computational problems and not particular problem instances.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "5733dd4f4776f419006613ac",
+  "question": "How did William Shirley feel about French advancement?",
+  "gold": [
+   "British colonists would not be safe",
+   "British colonists would not be safe as long as the French were present",
+   "forceful"
+  ],
+  "answer": "William Shirley believed that the presence of the French was a threat to British colonists' safety.",
+  "context": "In his extensively detailed report, C\u00e9loron wrote, \"All I can say is that the Natives of these localities are very badly disposed towards the French, and are entirely devoted to the English. I don't know in what way they could be brought back.\" Even before his return to Montreal, reports on the situation in the Ohio Country were making their way to London and Paris, each side proposing that action be taken. William Shirley, the expansionist governor of the Province of Massachusetts Bay, was particularly forceful, stating that British colonists would not be safe as long as the French were present. Conflicts between the colonies, accomplished through raiding parties that included Indian allies, had taken place for decades, leading to a brisk trade in European colonial captives from either side.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "5733dd4f4776f419006613ac",
+  "question": "How did William Shirley feel about French advancement?",
+  "gold": [
+   "British colonists would not be safe",
+   "British colonists would not be safe as long as the French were present",
+   "forceful"
+  ],
+  "answer": "He felt it was a threat to British colonists' safety.",
+  "context": "In his extensively detailed report, C\u00e9loron wrote, \"All I can say is that the Natives of these localities are very badly disposed towards the French, and are entirely devoted to the English. I don't know in what way they could be brought back.\" Even before his return to Montreal, reports on the situation in the Ohio Country were making their way to London and Paris, each side proposing that action be taken. William Shirley, the expansionist governor of the Province of Massachusetts Bay, was particularly forceful, stating that British colonists would not be safe as long as the French were present. Conflicts between the colonies, accomplished through raiding parties that included Indian allies, had taken place for decades, leading to a brisk trade in European colonial captives from either side.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "5733dd4f4776f419006613ac",
+  "question": "How did William Shirley feel about French advancement?",
+  "gold": [
+   "British colonists would not be safe",
+   "British colonists would not be safe as long as the French were present",
+   "forceful"
+  ],
+  "answer": "William Shirley felt that French advancement posed a significant threat to the safety of British colonists.",
+  "context": "In his extensively detailed report, C\u00e9loron wrote, \"All I can say is that the Natives of these localities are very badly disposed towards the French, and are entirely devoted to the English. I don't know in what way they could be brought back.\" Even before his return to Montreal, reports on the situation in the Ohio Country were making their way to London and Paris, each side proposing that action be taken. William Shirley, the expansionist governor of the Province of Massachusetts Bay, was particularly forceful, stating that British colonists would not be safe as long as the French were present. Conflicts between the colonies, accomplished through raiding parties that included Indian allies, had taken place for decades, leading to a brisk trade in European colonial captives from either side.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "57284d484b864d1900164903",
+  "question": "What public policy school found it's home in the building that Ludwig Mies van der Rohe designed?",
+  "gold": [
+   "Harris School of Public Policy Studies",
+   "the Harris School of Public Policy Studies"
+  ],
+  "answer": "The School of Social Service Administration found its home in the building that Ludwig Mies van der Rohe designed.",
+  "context": "After the 1940s, the Gothic style on campus began to give way to modern styles. In 1955, Eero Saarinen was contracted to develop a second master plan, which led to the construction of buildings both north and south of the Midway, including the Laird Bell Law Quadrangle (a complex designed by Saarinen); a series of arts buildings; a building designed by Ludwig Mies van der Rohe for the university's School of Social Service Administration;, a building which is to become the home of the Harris School of Public Policy Studies by Edward Durrell Stone, and the Regenstein Library, the largest building on campus, a brutalist structure designed by Walter Netsch of the Chicago firm Skidmore, Owings & Merrill. Another master plan, designed in 1999 and updated in 2004, produced the Gerald Ratner Athletics Center (2003), the Max Palevsky Residential Commons (2001), South Campus Residence Hall and dining commons (2009), a new children's hospital, and other construction, expansions, and restorations. In 2011, the university completed the glass dome-shaped Joe and Rika Mansueto Library, which provides a grand reading room for the university library and prevents the need for an off-campus book depository.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "572980f9af94a219006aa4d2",
+  "question": "Of what form are Mersenne primes?",
+  "gold": [
+   "2p \u2212 1",
+   "2p \u2212 1,",
+   "2p \u2212 1, where p is an arbitrary prime"
+  ],
+  "answer": "Mersenne primes are of the form $2^p - 1$, where $p$ is an arbitrary prime.",
+  "context": "are prime. Prime numbers of this form are known as factorial primes. Other primes where either p + 1 or p \u2212 1 is of a particular shape include the Sophie Germain primes (primes of the form 2p + 1 with p prime), primorial primes, Fermat primes and Mersenne primes, that is, prime numbers that are of the form 2p \u2212 1, where p is an arbitrary prime. The Lucas\u2013Lehmer test is particularly fast for numbers of this form. This is why the largest known prime has almost always been a Mersenne prime since the dawn of electronic computers.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "57337ddc4776f41900660bbc",
+  "question": "What animals does the Vistula river's ecosystem include?",
+  "gold": [
+   "otter, beaver and hundreds of bird species",
+   "otter, beaver and hundreds of bird species."
+  ],
+  "answer": "The Vistula river's environment includes otters, beavers, and hundreds of bird species.",
+  "context": "There are 13 natural reserves in Warsaw \u2013 among others, Bielany Forest, Kabaty Woods, Czerniak\u00f3w Lake. About 15 kilometres (9 miles) from Warsaw, the Vistula river's environment changes strikingly and features a perfectly preserved ecosystem, with a habitat of animals that includes the otter, beaver and hundreds of bird species. There are also several lakes in Warsaw \u2013 mainly the oxbow lakes, like Czerniak\u00f3w Lake, the lakes in the \u0141azienki or Wilan\u00f3w Parks, Kamionek Lake. There are lot of small lakes in the parks, but only a few are permanent \u2013 the majority are emptied before winter to clean them of plants and sediments.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "57337ddc4776f41900660bbc",
+  "question": "What animals does the Vistula river's ecosystem include?",
+  "gold": [
+   "otter, beaver and hundreds of bird species",
+   "otter, beaver and hundreds of bird species."
+  ],
+  "answer": "The Vistula river's ecosystem includes otters, beavers, and hundreds of bird species.",
+  "context": "There are 13 natural reserves in Warsaw \u2013 among others, Bielany Forest, Kabaty Woods, Czerniak\u00f3w Lake. About 15 kilometres (9 miles) from Warsaw, the Vistula river's environment changes strikingly and features a perfectly preserved ecosystem, with a habitat of animals that includes the otter, beaver and hundreds of bird species. There are also several lakes in Warsaw \u2013 mainly the oxbow lakes, like Czerniak\u00f3w Lake, the lakes in the \u0141azienki or Wilan\u00f3w Parks, Kamionek Lake. There are lot of small lakes in the parks, but only a few are permanent \u2013 the majority are emptied before winter to clean them of plants and sediments.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "57287e512ca10214002da3fa",
+  "question": "How well did the Mongol Emperors know Chinese?",
+  "gold": [
+   "could not master written Chinese, but they could generally converse well",
+   "well"
+  ],
+  "answer": "Most of the Emperors could not master written Chinese.",
+  "context": "Since its invention in 1269, the 'Phags-pa script, a unified script for spelling Mongolian, Tibetan, and Chinese languages, was preserved in the court until the end of the dynasty. Most of the Emperors could not master written Chinese, but they could generally converse well in the language. The Mongol custom of long standing quda/marriage alliance with Mongol clans, the Onggirat, and the Ikeres, kept the imperial blood purely Mongol until the reign of Tugh Temur, whose mother was a Tangut concubine. The Mongol Emperors had built large palaces and pavilions, but some still continued to live as nomads at times. Nevertheless, a few other Yuan emperors actively sponsored cultural activities; an example is Tugh Temur (Emperor Wenzong), who wrote poetry, painted, read Chinese classical texts, and ordered the compilation of books.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "571a53d410f8ca1400304fe6",
+  "question": "Granite is made up largely of what chemical compound?",
+  "gold": [
+   "oxides of silicon",
+   "silicon"
+  ],
+  "answer": "Granite is made up largely of silica (SiO2).",
+  "context": "Oxygen is present in the atmosphere in trace quantities in the form of carbon dioxide (CO\n2). The Earth's crustal rock is composed in large part of oxides of silicon (silica SiO\n2, as found in granite and quartz), aluminium (aluminium oxide Al\n2O\n3, in bauxite and corundum), iron (iron(III) oxide Fe\n2O\n3, in hematite and rust), and calcium carbonate (in limestone). The rest of the Earth's crust is also made of oxygen compounds, in particular various complex silicates (in silicate minerals). The Earth's mantle, of much larger mass than the crust, is largely composed of silicates of magnesium and iron.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "571a53d410f8ca1400304fe6",
+  "question": "Granite is made up largely of what chemical compound?",
+  "gold": [
+   "oxides of silicon",
+   "silicon"
+  ],
+  "answer": "Silica SiO2.",
+  "context": "Oxygen is present in the atmosphere in trace quantities in the form of carbon dioxide (CO\n2). The Earth's crustal rock is composed in large part of oxides of silicon (silica SiO\n2, as found in granite and quartz), aluminium (aluminium oxide Al\n2O\n3, in bauxite and corundum), iron (iron(III) oxide Fe\n2O\n3, in hematite and rust), and calcium carbonate (in limestone). The rest of the Earth's crust is also made of oxygen compounds, in particular various complex silicates (in silicate minerals). The Earth's mantle, of much larger mass than the crust, is largely composed of silicates of magnesium and iron.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "5726487b5951b619008f6ede",
+  "question": "The UK and France had non interruptions in their oil supply as they did not allow which country to use their airfield?",
+  "gold": [
+   "America"
+  ],
+  "answer": "The United States.",
+  "context": "The embargo was not uniform across Europe. Of the nine members of the European Economic Community (EEC), the Netherlands faced a complete embargo, the UK and France received almost uninterrupted supplies (having refused to allow America to use their airfields and embargoed arms and supplies to both the Arabs and the Israelis), while the other six faced partial cutbacks. The UK had traditionally been an ally of Israel, and Harold Wilson's government supported the Israelis during the Six-Day War. His successor, Ted Heath, reversed this policy in 1970, calling for Israel to withdraw to its pre-1967 borders.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "572a1fe16aef0514001552d1",
+  "question": "What does private ownership create a situation of?",
+  "gold": [
+   "a small portion of the population lives off unearned property income",
+   "small portion of the population lives off unearned property income"
+  ],
+  "answer": "Private ownership creates a situation of vast disparities in wealth.",
+  "context": "Socialists attribute the vast disparities in wealth to the private ownership of the means of production by a class of owners, creating a situation where a small portion of the population lives off unearned property income by virtue of ownership titles in capital equipment, financial assets and corporate stock. By contrast, the vast majority of the population is dependent on income in the form of a wage or salary. In order to rectify this situation, socialists argue that the means of production should be socially owned so that income differentials would be reflective of individual contributions to the social product.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "5726a00cf1498d1400e8e551",
+  "question": "What are some of the accepted general principles of European Union law?",
+  "gold": [
+   "fundamental rights (see human rights), proportionality, legal certainty, equality before the law and subsidiarity"
+  ],
+  "answer": "Fundamental rights, proportionality, legal certainty, equality before the law, and subsidiarity.",
+  "context": "The principles of European Union law are rules of law which have been developed by the European Court of Justice that constitute unwritten rules which are not expressly provided for in the treaties but which affect how European Union law is interpreted and applies. In formulating these principles, the courts have drawn on a variety of sources, including: public international law and legal doctrines and principles present in the legal systems of European Union member states and in the jurisprudence of the European Court of Human Rights. Accepted general principles of European Union Law include fundamental rights (see human rights), proportionality, legal certainty, equality before the law and subsidiarity.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "5726a00cf1498d1400e8e551",
+  "question": "What are some of the accepted general principles of European Union law?",
+  "gold": [
+   "fundamental rights (see human rights), proportionality, legal certainty, equality before the law and subsidiarity"
+  ],
+  "answer": "Some of the accepted general principles of European Union law include fundamental rights, proportionality, legal certainty, equality before the law, and subsidiarity.",
+  "context": "The principles of European Union law are rules of law which have been developed by the European Court of Justice that constitute unwritten rules which are not expressly provided for in the treaties but which affect how European Union law is interpreted and applies. In formulating these principles, the courts have drawn on a variety of sources, including: public international law and legal doctrines and principles present in the legal systems of European Union member states and in the jurisprudence of the European Court of Human Rights. Accepted general principles of European Union Law include fundamental rights (see human rights), proportionality, legal certainty, equality before the law and subsidiarity.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "572a135daf94a219006aa7a2",
+  "question": "What is the ability to recognize and adapt to new specific pathogens called?",
+  "gold": [
+   "Adaptive (or acquired) immunity"
+  ],
+  "answer": "Adaptive immunity.",
+  "context": "Pathogens can rapidly evolve and adapt, and thereby avoid detection and neutralization by the immune system; however, multiple defense mechanisms have also evolved to recognize and neutralize pathogens. Even simple unicellular organisms such as bacteria possess a rudimentary immune system, in the form of enzymes that protect against bacteriophage infections. Other basic immune mechanisms evolved in ancient eukaryotes and remain in their modern descendants, such as plants and invertebrates. These mechanisms include phagocytosis, antimicrobial peptides called defensins, and the complement system. Jawed vertebrates, including humans, have even more sophisticated defense mechanisms, including the ability to adapt over time to recognize specific pathogens more efficiently. Adaptive (or acquired) immunity creates immunological memory after an initial response to a specific pathogen, leading to an enhanced response to subsequent encounters with that same pathogen. This process of acquired immunity is the basis of vaccination.",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "5728eef92ca10214002daab0",
+  "question": "What type of punishment is sometimes offered to civil disobedients?",
+  "gold": [
+   "plea bargain",
+   "plead guilty to one misdemeanor count and receive no jail time"
+  ],
+  "answer": "A misdemeanor count with no jail time.",
+  "context": "Sometimes the prosecution proposes a plea bargain to civil disobedients, as in the case of the Camden 28, in which the defendants were offered an opportunity to plead guilty to one misdemeanor count and receive no jail time. In some mass arrest situations, the activists decide to use solidarity tactics to secure the same plea bargain for everyone. But some activists have opted to enter a blind plea, pleading guilty without any plea agreement in place. Mohandas Gandhi pleaded guilty and told the court, \"I am here to . . . submit cheerfully to the highest penalty that can be inflicted upon me for what in law is a deliberate crime and what appears to me to be the highest duty of a citizen.\"",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "5728eef92ca10214002daab0",
+  "question": "What type of punishment is sometimes offered to civil disobedients?",
+  "gold": [
+   "plea bargain",
+   "plead guilty to one misdemeanor count and receive no jail time"
+  ],
+  "answer": "No jail time.",
+  "context": "Sometimes the prosecution proposes a plea bargain to civil disobedients, as in the case of the Camden 28, in which the defendants were offered an opportunity to plead guilty to one misdemeanor count and receive no jail time. In some mass arrest situations, the activists decide to use solidarity tactics to secure the same plea bargain for everyone. But some activists have opted to enter a blind plea, pleading guilty without any plea agreement in place. Mohandas Gandhi pleaded guilty and told the court, \"I am here to . . . submit cheerfully to the highest penalty that can be inflicted upon me for what in law is a deliberate crime and what appears to me to be the highest duty of a citizen.\"",
+  "auto": "wrong",
+  "manual": null
+ },
+ {
+  "qid": "5726577f708984140094c304",
+  "question": "How many people, at most, have died of plague in Baghdad? ",
+  "gold": [
+   "two-thirds of its population"
+  ],
+  "answer": "Two-thirds of Baghdad's population may have been wiped out by the plague.",
+  "context": "The Black Death ravaged much of the Islamic world. Plague was present in at least one location in the Islamic world virtually every year between 1500 and 1850. Plague repeatedly struck the cities of North Africa. Algiers lost 30 to 50 thousand inhabitants to it in 1620\u201321, and again in 1654\u201357, 1665, 1691, and 1740\u201342. Plague remained a major event in Ottoman society until the second quarter of the 19th century. Between 1701 and 1750, thirty-seven larger and smaller epidemics were recorded in Constantinople, and an additional thirty-one between 1751 and 1800. Baghdad has suffered severely from visitations of the plague, and sometimes two-thirds of its population has been wiped out.",
+  "auto": "wrong",
+  "manual": null
+ }
+]

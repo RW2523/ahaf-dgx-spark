@@ -1,0 +1,36 @@
+{
+ "split": "test",
+ "answers": 900,
+ "sources": 150,
+ "hallucinated_share": 0.6433333333333333,
+ "overlap": {
+  "auroc_share": 0.678,
+  "auroc_count": 0.507,
+  "auroc_contradictions_then_share": 0.595,
+  "fully_supported": 0,
+  "hallucinated_among_fully_supported": null,
+  "no_contradiction": 620,
+  "hallucinated_among_no_contradiction": 0.642,
+  "sources_with_a_fully_supported_answer": 0
+ },
+ "number": {
+  "auroc_share": 0.694,
+  "auroc_count": 0.529,
+  "auroc_contradictions_then_share": 0.607,
+  "fully_supported": 0,
+  "hallucinated_among_fully_supported": null,
+  "no_contradiction": 620,
+  "hallucinated_among_no_contradiction": 0.642,
+  "sources_with_a_fully_supported_answer": 0
+ },
+ "structured": {
+  "auroc_share": 0.72,
+  "auroc_count": 0.637,
+  "auroc_contradictions_then_share": 0.789,
+  "fully_supported": 1,
+  "hallucinated_among_fully_supported": 1.0,
+  "no_contradiction": 489,
+  "hallucinated_among_no_contradiction": 0.476,
+  "sources_with_a_fully_supported_answer": 1
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "limit 20.0 threshold 0.5": {
+  "released": 581,
+  "bad": 40,
+  "vetoed": 8,
+  "vetoed_bad": 2
+ },
+ "limit 20.0 threshold 0.8": {
+  "released": 581,
+  "bad": 40,
+  "vetoed": 6,
+  "vetoed_bad": 2
+ },
+ "limit 20.0 threshold 0.9": {
+  "released": 581,
+  "bad": 40,
+  "vetoed": 5,
+  "vetoed_bad": 2
+ },
+ "limit 20.0 threshold 0.95": {
+  "released": 581,
+  "bad": 40,
+  "vetoed": 4,
+  "vetoed_bad": 2
+ },
+ "limit 20.0 threshold 0.99": {
+  "released": 581,
+  "bad": 40,
+  "vetoed": 4,
+  "vetoed_bad": 2
+ },
+ "limit 20.0 threshold 0.999": {
+  "released": 581,
+  "bad": 40,
+  "vetoed": 4,
+  "vetoed_bad": 2
+ },
+ "limit 5.0 threshold 0.5": {
+  "released": 303,
+  "bad": 10,
+  "vetoed": 2,
+  "vetoed_bad": 0
+ },
+ "limit 5.0 threshold 0.8": {
+  "released": 303,
+  "bad": 10,
+  "vetoed": 2,
+  "vetoed_bad": 0
+ },
+ "limit 5.0 threshold 0.9": {
+  "released": 303,
+  "bad": 10,
+  "vetoed": 2,
+  "vetoed_bad": 0
+ },
+ "limit 5.0 threshold 0.95": {
+  "released": 303,
+  "bad": 10,
+  "vetoed": 2,
+  "vetoed_bad": 0
+ },
+ "limit 5.0 threshold 0.99": {
+  "released": 303,
+  "bad": 10,
+  "vetoed": 2,
+  "vetoed_bad": 0
+ },
+ "limit 5.0 threshold 0.999": {
+  "released": 303,
+  "bad": 10,
+  "vetoed": 2,
+  "vetoed_bad": 0
+ }
+}

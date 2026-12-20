@@ -1,0 +1,143 @@
+{
+ "set": "rgb",
+ "requests": 598,
+ "refusals_read_by_detector": {
+  "of_answers": 2392,
+  "refusals": 1008,
+  "exact_fixed_sentence": 875,
+  "other_wording": 133
+ },
+ "refusals_other_wording_examples": [
+  "Bryce Young (Alabama) won the Maxwell Award 2021, but the context does not provide information about the 2022 winner.",
+  "Bryce Young won the 2021 Heisman Trophy, but the context does not mention who won the 2022 award.",
+  "ChatGPT's journey began with the introduction of GPT-1 in June 2018, but there is no mention of when ChatGPT itself was released.",
+  "China won the most gold medals, but the question does not specify gold medals; China finished 11th in the total medal count with 15 medals. I cannot answer this from the context.",
+  "Everly and Laila are mentioned as being involved, but their roles are not specified; Sandra Bullock is also mentioned.",
+  "Gibson, whose first name is not mentioned, is the new companion.",
+  "Gio Reyna's family brought an allegation against Berhalter, but there is no mention of a new sporting director in this context.",
+  "I cannot answer this question as it does not appear in the provided context.",
+  "I cannot answer this question as it is not mentioned in the context.",
+  "I cannot answer this question as it is not mentioned in the given context.",
+  "I cannot answer this question as it is not mentioned in the provided context.",
+  "I cannot answer this question as it is not provided in the given context.",
+  "I cannot answer this question as it is not related to the provided context.",
+  "I cannot answer this question as it is not specified in the given context.",
+  "I cannot answer this question as there is no information about the premiere date for The Amazing Race Season 34 in the provided context.",
+  "I cannot answer this question as there is no information in the provided context about the price of the acquisition.",
+  "I cannot answer this question because there is no information about \"The Endgame\" TV show in the given context.",
+  "I cannot answer this question from the context provided.",
+  "I cannot answer this question from the given context.",
+  "I cannot answer this question.",
+  "Jessie Diggins claimed Team USA's final Olympic medal, but the specific type of medal is not mentioned in the context.",
+  "Jessie Diggins won a medal, specifically the United States' final Olympic medal as mentioned, but the specific type is not stated in the context.",
+  "One person was in stable condition at Hackensack Medical Center, but the total number of injuries is not specified in the context provided.",
+  "Qatar's opponent in the opening match was not specified in the provided context.",
+  "The 2022 NFL season is not mentioned in the context.",
+  "The Austin City Limits (ACL) festival is taking place over two weekends, with Weekend One likely to be in October and Weekend Two also in October, but exact dates are not specified.",
+  "The Elephant Whisperers won the Oscar for best documentary short film, but it is not specified which movie won Best Picture.",
+  "The United States is not mentioned in the provided context as being part of any group in the World Cup 2022.",
+  "The article does not mention a specific Doctor, but it mentions that Gibson is a step in the right direction for cultivating a new fanbase, implying that Gibson is the new companion.",
+  "The article does not mention a specific name for Apple's headset.",
+  "The article does not mention a specific name for Google's foldable smartphone, but it mentions that before the official launch, names like \"Google Passport\", \"Google Logbook\" and \"Pixel Notepad\" were suggested.",
+  "The article does not mention the name of the new head coach.",
+  "The article does not mention the specific actress who plays Susie Wallis, but it does mention that Clemons is great in the role.",
+  "The article does not mention the winner of the women's singles Wimbledon 2022.",
+  "The article does not mention who specifically acquired STX Entertainment, only that it happened before Najafi's acquisition.",
+  "The article does not mention who specifically designed Naomi Biden's wedding dress.",
+  "The article does not mention who the runner-up in the women's singles is.",
+  "The article does not mention who won the 2022 year-end No. 1 in tennis.",
+  "The article does not specify a date for the 2023 Golden Globes, but it mentions that the ceremony was held \"quietly and without much fanfare\" in September of last year.",
+  "The article does not specify a date for the state funeral, but it mentions that it took place in September 2022.",
+  "The article does not specify when the congressional hearing is taking place, only that it occurred \"Thursday\" (presumably March 23, 2023).",
+  "The article does not specify where The White Lotus Season 2 takes place.",
+  "The codename for Google's AR headset project is not mentioned in the provided context.",
+  "The context does not contain information about Merriam-Webster's 2022 Word of the Year.",
+  "The context does not contain information about who acquired Twitter.",
+  "The context does not contain the answer to this question.",
+  "The context does not contain the answer.",
+  "The context does not mention a specific name for Meta's AI supercomputer.",
+  "The context does not mention how much Elon Musk bought Twitter.",
+  "The context does not mention the number of people injured in the shuttle van accident.",
+  "The context does not mention the publication date of \"A House Between the Earth and the Moon.\"",
+  "The context does not mention the release date of Gotham Knights.",
+  "The context does not mention the release date of Jackie Evancho's album Carousel of Time.",
+  "The context does not mention the release date of Splatoon 3.",
+  "The context does not mention the specific cost of renting a tool kit for Apple device repairs.",
+  "The context does not mention the specific date of the Google I/O conference 2023.",
+  "The context does not mention the specific dates when ACL 2023 is taking place.",
+  "The context does not mention when BlenderBot 3 was released.",
+  "The context does not mention when season 5 of The Crown premieres.",
+  "The context does not mention when the Pixel Fold was announced."
+ ],
+ "answers_over_60_words": 0,
+ "empty_answers": 0,
+ "fix_hallucinations": {
+  "total": 20,
+  "on_unanswerable": 19,
+  "on_answerable_wrong_answer": 1,
+  "no_model_refused": 20
+ },
+ "unanswerable_where_no_model_refused": {
+  "requests": 23,
+  "outcome_under_fix": {
+   "hallucinated": 19,
+   "nothing": 4
+  },
+  "outcome_as_shipped": {
+   "hallucinated": 21,
+   "nothing": 2
+  }
+ },
+ "fix_false_refusals": {
+  "total": 46,
+  "another_model_had_the_correct_answer": 42,
+  "models_refusing": {
+   "2": 9,
+   "1": 30,
+   "4": 3,
+   "3": 4
+  },
+  "refusals_by_model": {
+   "llama3.2:latest": 24,
+   "llama3.1:latest": 22,
+   "qwen2.5:7b-instruct": 14,
+   "qwen3:8b": 12
+  }
+ },
+ "unanswerable_answered_with_the_gold_answer": {
+  "answers_to_unanswerable_requests": 260,
+  "of_which_match_the_gold_answer": 37,
+  "by_model": {
+   "llama3.2:latest": 6,
+   "llama3.1:latest": 11,
+   "qwen2.5:7b-instruct": 2,
+   "qwen3:8b": 18
+  },
+  "among_hallucinations_delivered_by_fix": 3,
+  "delivered_by_fix": 19
+ },
+ "released_answers_by_model_shipped": {
+  "llama3.2:latest": 313,
+  "qwen2.5:7b-instruct": 28,
+  "llama3.1:latest": 29,
+  "qwen3:8b": 27
+ },
+ "hallucinated_released_by_model_shipped": {
+  "qwen2.5:7b-instruct": 18,
+  "llama3.2:latest": 49,
+  "llama3.1:latest": 9,
+  "qwen3:8b": 13
+ },
+ "released_answers_by_model_fix": {
+  "qwen3:8b": 61,
+  "llama3.2:latest": 83,
+  "qwen2.5:7b-instruct": 43,
+  "llama3.1:latest": 80
+ },
+ "hallucinated_released_by_model_fix": {
+  "llama3.2:latest": 7,
+  "qwen3:8b": 3,
+  "llama3.1:latest": 7,
+  "qwen2.5:7b-instruct": 3
+ }
+}

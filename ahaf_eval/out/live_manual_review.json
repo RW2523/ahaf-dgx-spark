@@ -1,0 +1,473 @@
+[
+ {
+  "qid": "5726da89dd62a815002e92b4",
+  "question": "What is a main duty of the GPhC?",
+  "gold": [
+   "governing body for pharmacy health care professionals",
+   "regulates the practice of pharmacists and pharmacy technicians"
+  ],
+  "answer": "The GPhC regulates the practice of pharmacy health care professionals.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "5726da89dd62a815002e92b4",
+  "question": "What is a main duty of the GPhC?",
+  "gold": [
+   "governing body for pharmacy health care professionals",
+   "regulates the practice of pharmacists and pharmacy technicians"
+  ],
+  "answer": "The main duty of the GPhC is to regulate the practice of pharmacists and pharmacy technicians.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "57332a734776f41900660726",
+  "question": "How long was Warsaw the capital of the Polish-Lithuanian Commonwealth?",
+  "gold": [
+   "until 1796"
+  ],
+  "answer": "Warsaw was the capital of the Polish\u2013Lithuanian Commonwealth for 1796 years.",
+  "auto": "wrong",
+  "manual": "wrong"
+ },
+ {
+  "qid": "56e1c720e3433e140042316d",
+  "question": "Resources are constrained by hierarchy theorems to produce what?",
+  "gold": [
+   "a proper hierarchy",
+   "a proper hierarchy on the classes",
+   "a proper hierarchy on the classes defined"
+  ],
+  "answer": "Proper hierarchies on complexity classes.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "56e1c720e3433e140042316d",
+  "question": "Resources are constrained by hierarchy theorems to produce what?",
+  "gold": [
+   "a proper hierarchy",
+   "a proper hierarchy on the classes",
+   "a proper hierarchy on the classes defined"
+  ],
+  "answer": "proper hierarchies on complexity classes.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "56e1a0dccd28a01900c67a2f",
+  "question": "If two integers are multiplied and output a value, what is this expression set called?",
+  "gold": [
+   "set of triples",
+   "the set of triples (a, b, c) such that the relation a \u00d7 b = c holds",
+   "triple"
+  ],
+  "answer": "This expression set is called a relation.",
+  "auto": "wrong",
+  "manual": "wrong"
+ },
+ {
+  "qid": "57264586f1498d1400e8dac7",
+  "question": "Strictly speaking who was included in DATANET 1",
+  "gold": [
+   "Datanet 1 only referred to the network and the connected users via leased lines",
+   "the network",
+   "the network and the connected users"
+  ],
+  "answer": "Strictly speaking, Datanet 1 only referred to users via leased lines and the public PAD service Telepad.",
+  "auto": "wrong",
+  "manual": "wrong"
+ },
+ {
+  "qid": "57264586f1498d1400e8dac7",
+  "question": "Strictly speaking who was included in DATANET 1",
+  "gold": [
+   "Datanet 1 only referred to the network and the connected users via leased lines",
+   "the network",
+   "the network and the connected users"
+  ],
+  "answer": "Users via leased lines and those using the PAD service Telepad.",
+  "auto": "wrong",
+  "manual": "wrong"
+ },
+ {
+  "qid": "570603c475f01819005e7886",
+  "question": "Which region began to grow and assert itself in the 2000s?",
+  "gold": [
+   "Greater Sacramento"
+  ],
+  "answer": "The Bay Area.",
+  "auto": "wrong",
+  "manual": "wrong"
+ },
+ {
+  "qid": "570603c475f01819005e7886",
+  "question": "Which region began to grow and assert itself in the 2000s?",
+  "gold": [
+   "Greater Sacramento"
+  ],
+  "answer": "The Bay Area began to grow and assert itself in the 2000s.",
+  "auto": "wrong",
+  "manual": "wrong"
+ },
+ {
+  "qid": "5727ee372ca10214002d99ee",
+  "question": "What type of motivators are food and shelter considered?",
+  "gold": [
+   "\"push\"",
+   "\"push\" motivations",
+   "push"
+  ],
+  "answer": "Food and shelter are considered necessity-based motivators.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "5727d4922ca10214002d977c",
+  "question": "What is the duration of Harvard Academic year?",
+  "gold": [
+   "beginning in early September and ending in mid-May"
+  ],
+  "answer": "The academic year at Harvard begins in early September and ends in mid-May.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "5727d4922ca10214002d977c",
+  "question": "What is the duration of Harvard Academic year?",
+  "gold": [
+   "beginning in early September and ending in mid-May"
+  ],
+  "answer": "The Harvard academic year begins in early September and ends in mid-May.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "5726a14c708984140094cc52",
+  "question": "Which laws mentioned predate EU law?",
+  "gold": [
+   "international law and public law"
+  ],
+  "answer": "The concept of legal certainty itself predates European Union law.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "5726a14c708984140094cc52",
+  "question": "Which laws mentioned predate EU law?",
+  "gold": [
+   "international law and public law"
+  ],
+  "answer": "The general principle of legal certainty predates European Union law.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "57274a8ff1498d1400e8f5be",
+  "question": "How does the level of tuition in German private schools compare to private schools in other Western European countries?",
+  "gold": [
+   "very low",
+   "very low tuition fees"
+  ],
+  "answer": "German private schools have lower tuition fees compared to most other Western European countries.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "57274a8ff1498d1400e8f5be",
+  "question": "How does the level of tuition in German private schools compare to private schools in other Western European countries?",
+  "gold": [
+   "very low",
+   "very low tuition fees"
+  ],
+  "answer": "The level of tuition in German private schools is generally lower compared to private schools in other Western European countries.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "57332f81d058e614000b5778",
+  "question": "What were the structures built by the Soviets typical of?",
+  "gold": [
+   "an Eastern Bloc city"
+  ],
+  "answer": "The structures built by the Soviets were typical of Eastern Bloc cities.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "572949306aef051400154c68",
+  "question": "What danger did the IPCC understate?",
+  "gold": [
+   "projected rises in sea levels",
+   "rises in sea levels"
+  ],
+  "answer": "The IPCC understated the potential rise in sea levels by the end of the century.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "572949306aef051400154c68",
+  "question": "What danger did the IPCC understate?",
+  "gold": [
+   "projected rises in sea levels",
+   "rises in sea levels"
+  ],
+  "answer": "The danger of projected sea level rises.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "57378c9b1c456719005744a9",
+  "question": "What magnetic and electric force acts on a charge?",
+  "gold": [
+   "electromagnetic",
+   "unified electromagnetic",
+   "unified electromagnetic force"
+  ],
+  "answer": "The forces acting on a charge are the magnetic force due to the magnetic field and the electrostatic force due to the electric field.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "5733d4c8d058e614000b6353",
+  "question": "What time framd does the Seven Years War cover?",
+  "gold": [
+   "1756 to the signing of the peace treaty in 1763",
+   "declaration of war in 1756 to the signing of the peace treaty in 1763",
+   "the official declaration of war in 1756 to the signing of the peace treaty in 1763"
+  ],
+  "answer": "The Seven Years' War covers a period of seven years, specifically from 1756 to 1763.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "5733d4c8d058e614000b6353",
+  "question": "What time framd does the Seven Years War cover?",
+  "gold": [
+   "1756 to the signing of the peace treaty in 1763",
+   "declaration of war in 1756 to the signing of the peace treaty in 1763",
+   "the official declaration of war in 1756 to the signing of the peace treaty in 1763"
+  ],
+  "answer": "The Seven Years' War covers events from 1756 to 1763.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "5733d4c8d058e614000b6353",
+  "question": "What time framd does the Seven Years War cover?",
+  "gold": [
+   "1756 to the signing of the peace treaty in 1763",
+   "declaration of war in 1756 to the signing of the peace treaty in 1763",
+   "the official declaration of war in 1756 to the signing of the peace treaty in 1763"
+  ],
+  "answer": "The Seven Years' War covers a time frame from 1756 to 1763.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "572fac17947a6a140053cb58",
+  "question": "The Scottish Parliament may legislate as it pleases as long as the powers aren't already reserved by where?",
+  "gold": [
+   "Westminster"
+  ],
+  "answer": "The British Parliament.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "572fac17947a6a140053cb58",
+  "question": "The Scottish Parliament may legislate as it pleases as long as the powers aren't already reserved by where?",
+  "gold": [
+   "Westminster"
+  ],
+  "answer": "The Scottish Parliament may legislate as it pleases as long as the powers aren't already reserved by the Parliament of the United Kingdom.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "57265f605951b619008f70db",
+  "question": "What is the area called where two plates move apart?",
+  "gold": [
+   "divergent boundaries"
+  ],
+  "answer": "A mid-ocean ridge.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "57265f605951b619008f70db",
+  "question": "What is the area called where two plates move apart?",
+  "gold": [
+   "divergent boundaries"
+  ],
+  "answer": "It's called a divergent boundary.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "57265f605951b619008f70db",
+  "question": "What is the area called where two plates move apart?",
+  "gold": [
+   "divergent boundaries"
+  ],
+  "answer": "Mid-ocean ridges.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "57265f605951b619008f70db",
+  "question": "What is the area called where two plates move apart?",
+  "gold": [
+   "divergent boundaries"
+  ],
+  "answer": "The area where two plates move apart is called a divergent boundary.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "56de1728cffd8e1900b4b5d7",
+  "question": "What was the Anglo-Norman language's final form?",
+  "gold": [
+   "Modern English"
+  ],
+  "answer": "The Anglo-Norman language eventually absorbed into the Anglo-Saxon language, becoming part of Middle English.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "57263c78ec44d21400f3dc7e",
+  "question": "X.25 uses what type network type ",
+  "gold": [
+   "UDP",
+   "User Datagram Protocol",
+   "the datagram model"
+  ],
+  "answer": "X.25 uses the virtual call system.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "57263c78ec44d21400f3dc7e",
+  "question": "X.25 uses what type network type ",
+  "gold": [
+   "UDP",
+   "User Datagram Protocol",
+   "the datagram model"
+  ],
+  "answer": "The virtual call system.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "57263c78ec44d21400f3dc7e",
+  "question": "X.25 uses what type network type ",
+  "gold": [
+   "UDP",
+   "User Datagram Protocol",
+   "the datagram model"
+  ],
+  "answer": "The X.25 protocol suite uses the virtual call system network type.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "57263c78ec44d21400f3dc7e",
+  "question": "X.25 uses what type network type ",
+  "gold": [
+   "UDP",
+   "User Datagram Protocol",
+   "the datagram model"
+  ],
+  "answer": "X.25 uses the virtual call network type.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "57265e97708984140094c3c4",
+  "question": "What are cestida called?",
+  "gold": [
+   "\"belt animals\"",
+   "belt animals"
+  ],
+  "answer": "Cestids are ribbon-shaped planktonic animals.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "57265e97708984140094c3c4",
+  "question": "What are cestida called?",
+  "gold": [
+   "\"belt animals\"",
+   "belt animals"
+  ],
+  "answer": "Cestids can also be referred to as ctenophores.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "57263fd138643c19005ad37c",
+  "question": "The 4 sales and service centers are viewed as ",
+  "gold": [
+   "the world's first commercial online service",
+   "world's first commercial online service"
+  ],
+  "answer": "The four sales and service centers (Schenectady, Phoenix, Chicago, and Phoenix) were viewed as computer service bureaus.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "57263fd138643c19005ad37c",
+  "question": "The 4 sales and service centers are viewed as ",
+  "gold": [
+   "the world's first commercial online service",
+   "world's first commercial online service"
+  ],
+  "answer": "computer service bureaus.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "57263fd138643c19005ad37c",
+  "question": "The 4 sales and service centers are viewed as ",
+  "gold": [
+   "the world's first commercial online service",
+   "world's first commercial online service"
+  ],
+  "answer": "The 4 sales and service centers are viewed as computer service bureaus.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "571cd88ddd7acb1400e4c18d",
+  "question": "What event would necessitate airline passengers to need a supplemental supply of oxygen? ",
+  "gold": [
+   "cabin depressurization",
+   "depressurization"
+  ],
+  "answer": "Sudden cabin pressure loss due to an emergency situation such as a decompression or air leak.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "5710ed7bb654c5140001fa2c",
+  "question": "Who did the Dutch fight in the Dutch Revolt?",
+  "gold": [
+   "Spain"
+  ],
+  "answer": "The Spanish.",
+  "auto": "wrong",
+  "manual": "supported"
+ },
+ {
+  "qid": "57267947f1498d1400e8e0ed",
+  "question": "What properties are analyzed with a conoscopic lens by petrologists? ",
+  "gold": [
+   "birefringence, pleochroism, twinning, and interference",
+   "birefringence, pleochroism, twinning, and interference properties"
+  ],
+  "answer": "Interference properties.",
+  "auto": "wrong",
+  "manual": "supported"
+ }
+]

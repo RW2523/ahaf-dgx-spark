@@ -1,0 +1,21 @@
+{
+ "llama3.1": {
+  "auroc_own": 0.888,
+  "auroc_others": 0.866,
+  "mean_risk_bad_own": 0.447,
+  "mean_risk_bad_others": 0.352
+ },
+ "qwen2.5": {
+  "auroc_own": 0.953,
+  "auroc_others": 0.95,
+  "mean_risk_bad_own": 0.555,
+  "mean_risk_bad_others": 0.649
+ },
+ "qwen3": {
+  "auroc_own": 0.805,
+  "auroc_others": 0.791,
+  "mean_risk_bad_own": 0.24,
+  "mean_risk_bad_others": 0.231
+ },
+ "fused score, answers of llama3.2 (never a judge)": 0.937
+}

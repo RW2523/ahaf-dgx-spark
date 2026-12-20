@@ -1,0 +1,1200 @@
+{"qid": "legal-d25fddd968-a", "model": "llama3.2:latest", "answer": "The laws of the People's Republic of China, specifically those that are promulgated and publicly available.", "latency_s": 2.649}
+{"qid": "legal-d25fddd968-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.314}
+{"qid": "legal-064c763018-a", "model": "llama3.2:latest", "answer": "A party has the right to audit the manufacture and testing of SRAM Products for purposes of determining the quality of those products upon reasonable request.", "latency_s": 0.535}
+{"qid": "legal-064c763018-u", "model": "llama3.2:latest", "answer": "Not less than thirty (30) days prior to the effective date of such termination.", "latency_s": 0.401}
+{"qid": "legal-742e32d78e-a", "model": "llama3.2:latest", "answer": "Thirty (30) days' prior written notice.", "latency_s": 0.346}
+{"qid": "legal-742e32d78e-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.323}
+{"qid": "legal-29a89641ff-a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.304}
+{"qid": "legal-29a89641ff-u", "model": "llama3.2:latest", "answer": "Ninety (90) days.", "latency_s": 0.293}
+{"qid": "legal-af75e0a578-a", "model": "llama3.2:latest", "answer": "An additional two-year period with the written consent of both parties.", "latency_s": 0.354}
+{"qid": "legal-af75e0a578-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.302}
+{"qid": "legal-7697e11f7a-a", "model": "llama3.2:latest", "answer": "The initial term shall remain in effect until the later of July 31, 2021 or the date that the Parties enter into the Phase 3/Commercial Supply Agreement.", "latency_s": 0.617}
+{"qid": "legal-7697e11f7a-u", "model": "llama3.2:latest", "answer": "The renewal term is not specified in the context provided.", "latency_s": 0.318}
+{"qid": "legal-fd3edb23fc-a", "model": "llama3.2:latest", "answer": "Third-party liability insurance with coverage not lower than RMB1 million, and injury insurance for two persons with coverage not lower than RMB500,000 per person.", "latency_s": 0.61}
+{"qid": "legal-fd3edb23fc-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.305}
+{"qid": "legal-59b5d04c23-a", "model": "llama3.2:latest", "answer": "The laws of the State of New York.", "latency_s": 0.333}
+{"qid": "legal-59b5d04c23-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.311}
+{"qid": "legal-600e7bb04a-a", "model": "llama3.2:latest", "answer": "The prior written consent of the other Party.", "latency_s": 0.35}
+{"qid": "legal-600e7bb04a-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.308}
+{"qid": "legal-bb26b85b6e-a", "model": "llama3.2:latest", "answer": "Product liability insurance.", "latency_s": 0.279}
+{"qid": "legal-bb26b85b6e-u", "model": "llama3.2:latest", "answer": "Written notice of termination must be served on the other party, and where valid, termination takes effect immediately upon service.", "latency_s": 0.518}
+{"qid": "legal-525df89257-a", "model": "llama3.2:latest", "answer": "The Contract Period is from February 21, 2011 through December 31, 2012.", "latency_s": 0.502}
+{"qid": "legal-525df89257-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.351}
+{"qid": "legal-5a048e528c-a", "model": "llama3.2:latest", "answer": "The Company may terminate this Agreement at any time after the Minimum Period upon five days prior written notice to Maimon.", "latency_s": 0.514}
+{"qid": "legal-5a048e528c-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.327}
+{"qid": "legal-a2b52d0f78-a", "model": "llama3.2:latest", "answer": "Prior written consent from the other party is required for assignment, except that it shall not be unreasonably withheld.", "latency_s": 0.537}
+{"qid": "legal-a2b52d0f78-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.328}
+{"qid": "legal-73b5e33be7-a", "model": "llama3.2:latest", "answer": "Each party has the right to examine said books and records on reasonable notice, no more than twice in any given twelve month period.", "latency_s": 0.555}
+{"qid": "legal-73b5e33be7-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.329}
+{"qid": "legal-a0fc134002-a", "model": "llama3.2:latest", "answer": "The laws of the State of Delaware govern the interpretation of this Agreement.", "latency_s": 0.411}
+{"qid": "legal-a0fc134002-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.322}
+{"qid": "legal-b6da212c50-a", "model": "llama3.2:latest", "answer": "Commercial general liability insurance, with a combined single limit of $1,000,000 per occurrence and a general aggregate limit of $2,000,000, for bodily injury, death and property damage.", "latency_s": 0.76}
+{"qid": "legal-b6da212c50-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.349}
+{"qid": "legal-22f4a148cd-a", "model": "llama3.2:latest", "answer": "One (1) year, upon each annual expiration, with written consent from Lucent.", "latency_s": 0.463}
+{"qid": "legal-22f4a148cd-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.31}
+{"qid": "legal-e55ed304f5-a", "model": "llama3.2:latest", "answer": "The contract's initial term will expire on December 31, 2000.", "latency_s": 0.45}
+{"qid": "legal-e55ed304f5-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.306}
+{"qid": "legal-bfb865a5af-a", "model": "llama3.2:latest", "answer": "Licensee must provide prior written notice to Licensor.", "latency_s": 0.375}
+{"qid": "legal-bfb865a5af-u", "model": "llama3.2:latest", "answer": "I cannot answer this question from the given context.", "latency_s": 0.318}
+{"qid": "legal-30d63c5f39-a", "model": "llama3.2:latest", "answer": "The laws of the State of Delaware.", "latency_s": 0.321}
+{"qid": "legal-30d63c5f39-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.322}
+{"qid": "legal-83e8ea20b2-a", "model": "llama3.2:latest", "answer": "At least one hundred twenty (120) days.", "latency_s": 0.344}
+{"qid": "legal-83e8ea20b2-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.418}
+{"qid": "legal-f8650acbe3-a", "model": "llama3.2:latest", "answer": "The agreement continues on a year-to-year basis (\"Extended Term(s)\") until terminated by either party with at least six (6) months prior written notice.", "latency_s": 1.27}
+{"qid": "legal-f8650acbe3-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.601}
+{"qid": "legal-e45019cd4a-a", "model": "llama3.2:latest", "answer": "Capital Resources may terminate this Agreement by giving written or telegram notice at any time prior to the Closing Date.", "latency_s": 1.001}
+{"qid": "legal-e45019cd4a-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.601}
+{"qid": "legal-261dc62fa7-a", "model": "llama3.2:latest", "answer": "Sixty (60) days.", "latency_s": 0.55}
+{"qid": "legal-261dc62fa7-u", "model": "llama3.2:latest", "answer": "The duration of the warranty is for the reasonable shelf life of the Product.", "latency_s": 0.799}
+{"qid": "legal-f343253f63-a", "model": "llama3.2:latest", "answer": "30 days' prior written notice is required.", "latency_s": 0.643}
+{"qid": "legal-f343253f63-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.598}
+{"qid": "legal-f924506e47-a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.625}
+{"qid": "legal-f924506e47-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.615}
+{"qid": "legal-0cde3ce8ae-a", "model": "llama3.2:latest", "answer": "One (1) year.", "latency_s": 0.493}
+{"qid": "legal-0cde3ce8ae-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.597}
+{"qid": "legal-ba690152b9-a", "model": "llama3.2:latest", "answer": "A party has the right to inspect, make copies of, and visit the physical location of the counterparty's business during reasonable business hours.", "latency_s": 1.216}
+{"qid": "legal-ba690152b9-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.6}
+{"qid": "legal-d6b4a2227c-a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.597}
+{"qid": "legal-d6b4a2227c-u", "model": "llama3.2:latest", "answer": "The manufacturer must provide written notice of thirty (30) days prior to termination without cause.", "latency_s": 0.918}
+{"qid": "legal-9f0264b0fb-a", "model": "llama3.2:latest", "answer": "The prior written consent of the other parties.", "latency_s": 0.687}
+{"qid": "legal-9f0264b0fb-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.549}
+{"qid": "legal-a1dc762e02-a", "model": "llama3.2:latest", "answer": "The Initial Term is two (2) years from and after the Effective Date.", "latency_s": 0.859}
+{"qid": "legal-a1dc762e02-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.593}
+{"qid": "legal-9c5033e3de-a", "model": "llama3.2:latest", "answer": "Prior written notice is required for termination.", "latency_s": 0.604}
+{"qid": "legal-9c5033e3de-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.562}
+{"qid": "legal-ee4dc2c0de-a", "model": "llama3.2:latest", "answer": "A standard liability insurance and business interruption policy along with advertising injury 7 protection.", "latency_s": 0.843}
+{"qid": "legal-ee4dc2c0de-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.63}
+{"qid": "legal-fc6a44ea14-a", "model": "llama3.2:latest", "answer": "The laws of the State of California govern the interpretation of this Agreement.", "latency_s": 0.798}
+{"qid": "legal-fc6a44ea14-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.588}
+{"qid": "legal-50df82cad9-a", "model": "llama3.2:latest", "answer": "The Franchisee has the right to participate in any self-audit scheme which may form part of the Burger King System.", "latency_s": 1.153}
+{"qid": "legal-50df82cad9-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.605}
+{"qid": "legal-2f865a9fa2-a", "model": "llama3.2:latest", "answer": "The Developer's warranty period for defects or errors in workmanship and materials is 90 days.", "latency_s": 0.946}
+{"qid": "legal-2f865a9fa2-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.583}
+{"qid": "legal-e689128593-a", "model": "llama3.2:latest", "answer": "At least [***] prior to the end of the then-current Term.", "latency_s": 0.879}
+{"qid": "legal-e689128593-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.585}
+{"qid": "legal-847299be55-a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.58}
+{"qid": "legal-847299be55-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.611}
+{"qid": "legal-45a1da2912-a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.605}
+{"qid": "legal-45a1da2912-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.565}
+{"qid": "legal-9e3457a6de-a", "model": "llama3.2:latest", "answer": "October 31, 2017.", "latency_s": 0.614}
+{"qid": "legal-9e3457a6de-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.413}
+{"qid": "legal-75d9b8273f-a", "model": "llama3.2:latest", "answer": "The counterparty (WPD) shall permit CNS and its designated representatives to review the books and records of WPD and its affiliates at reasonable times and upon reasonable prior notice.", "latency_s": 1.479}
+{"qid": "legal-75d9b8273f-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.552}
+{"qid": "legal-d6d30a576e-a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.626}
+{"qid": "legal-d6d30a576e-u", "model": "llama3.2:latest", "answer": "At least thirty (30) days' prior written notice.", "latency_s": 0.714}
+{"qid": "legal-9ec8ac8f3b-a", "model": "llama3.2:latest", "answer": "15 days in advance, accompanied by payment of liquidated damages of RMB10,000 (RMB TEN THOUSAND).", "latency_s": 1.19}
+{"qid": "legal-9ec8ac8f3b-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.551}
+{"qid": "legal-eaf67f43bc-a", "model": "llama3.2:latest", "answer": "Two (2) years.", "latency_s": 0.584}
+{"qid": "legal-eaf67f43bc-u", "model": "llama3.2:latest", "answer": "The Law refers to any domestic or foreign, federal, state, provincial, municipal or local law, statute, ordinance, code, rule, or regulation having the force of law.", "latency_s": 1.53}
+{"qid": "legal-0d2fc3f840-a", "model": "llama3.2:latest", "answer": "The laws of the Province of British Columbia, Canada.", "latency_s": 0.682}
+{"qid": "legal-0d2fc3f840-u", "model": "llama3.2:latest", "answer": "No specific information is provided in the context regarding what consent or notice is required for assigning the contract.", "latency_s": 0.985}
+{"qid": "legal-b34aa9e0fc-a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.578}
+{"qid": "legal-b34aa9e0fc-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.636}
+{"qid": "legal-91163d3cda-a", "model": "llama3.2:latest", "answer": "The notice period required to terminate renewal is at least 120 days prior to the applicable expiry date.", "latency_s": 0.942}
+{"qid": "legal-91163d3cda-u", "model": "llama3.2:latest", "answer": "Insurance maintained by Bunker One with respect to the Inventory that are received by Bunker One.", "latency_s": 0.987}
+{"qid": "legal-a0582682d9-a", "model": "llama3.2:latest", "answer": "Party B must obtain Party A's written consent before assigning its rights and obligations under the contract.", "latency_s": 0.967}
+{"qid": "legal-a0582682d9-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.56}
+{"qid": "legal-1862d60b80-a", "model": "llama3.2:latest", "answer": "A party has the right to audit the books, records, or physical locations of the counterparty once every 12 months.", "latency_s": 1.175}
+{"qid": "legal-1862d60b80-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.571}
+{"qid": "legal-c83f435877-a", "model": "llama3.2:latest", "answer": "The renewal term can be up to one (1) year beyond the then-current expiration date, as stated in Section 18.1.", "latency_s": 1.307}
+{"qid": "legal-c83f435877-u", "model": "llama3.2:latest", "answer": "Cisco may extend the term of the Agreement for up to one (1) year beyond the then-current expiration date by written notice given at least thirty (30) days prior.", "latency_s": 1.458}
+{"qid": "legal-fa918bf396-a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.635}
+{"qid": "legal-fa918bf396-u", "model": "llama3.2:latest", "answer": "Two years.", "latency_s": 0.404}
+{"qid": "legal-225dbe5fc5-a", "model": "llama3.2:latest", "answer": "Ninety (90) days written notice.", "latency_s": 0.678}
+{"qid": "legal-225dbe5fc5-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.556}
+{"qid": "legal-cf62396994-a", "model": "llama3.2:latest", "answer": "Commercial General Liability Insurance covering premises, including bodily injury, property damage, broad form contractual liability and independent contractors.", "latency_s": 1.067}
+{"qid": "legal-cf62396994-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.588}
+{"qid": "legal-aa79f675e6-a", "model": "llama3.2:latest", "answer": "The initial term of the contract shall expire ten (10) years from the Effective Date.", "latency_s": 0.972}
+{"qid": "legal-aa79f675e6-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.555}
+{"qid": "legal-e82de9d0b8-a", "model": "llama3.2:latest", "answer": "Not less than 60 days' written notice is required for termination of this Agreement by either party, with respect to any series or the Trust.", "latency_s": 1.302}
+{"qid": "legal-e82de9d0b8-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.579}
+{"qid": "legal-9d9e4c4f29-a", "model": "llama3.2:latest", "answer": "The Renewal Term is on a year-to-year basis.", "latency_s": 0.709}
+{"qid": "legal-9d9e4c4f29-u", "model": "llama3.2:latest", "answer": "At least 30 days prior to the end of the Initial Term or then current Renewal Term.", "latency_s": 0.98}
+{"qid": "legal-78cec52fb6-a", "model": "llama3.2:latest", "answer": "At least one month prior to the expiration of the initial or any renewal terms.", "latency_s": 0.878}
+{"qid": "legal-78cec52fb6-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.612}
+{"qid": "legal-df11df70d7-a", "model": "llama3.2:latest", "answer": "The laws of the People's Republic of China, specifically published laws in China governing a particular matter relating to the contract, govern its formation, validity, interpretation, and implementation.", "latency_s": 1.5}
+{"qid": "legal-df11df70d7-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.57}
+{"qid": "legal-ac9fb90de6-a", "model": "llama3.2:latest", "answer": "A party has the right to inspect the manufacturing facilities of the counterparty once every [***] years during the term of the Agreement.", "latency_s": 0.727}
+{"qid": "legal-ac9fb90de6-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.536}
+{"qid": "legal-3d57193fe9-a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.545}
+{"qid": "legal-3d57193fe9-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.551}
+{"qid": "legal-e68f0da652-a", "model": "llama3.2:latest", "answer": "The prior written consent of the other Party is required for any assignment, and this consent may be withheld at the other Party's reasonable business discretion.", "latency_s": 1.266}
+{"qid": "legal-e68f0da652-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.57}
+{"qid": "legal-c7bc09328b-a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.584}
+{"qid": "legal-c7bc09328b-u", "model": "llama3.2:latest", "answer": "No specific mention of assigning the contract to a third party, but it does state that the Executive must obtain prior written consent from the Company before disclosing any Intellectual Property Rights or IP Materials to a third party.", "latency_s": 1.606}
+{"qid": "legal-96841f64a1-a", "model": "llama3.2:latest", "answer": "30 days written notice.", "latency_s": 0.509}
+{"qid": "legal-96841f64a1-u", "model": "llama3.2:latest", "answer": "I cannot determine which state's or country's law governs the interpretation of the contract from the given context.", "latency_s": 0.931}
+{"qid": "legal-d2e6503bf7-a", "model": "llama3.2:latest", "answer": "The Initial Term is ten (10) years long and starts on the Effective Date.", "latency_s": 0.842}
+{"qid": "legal-d2e6503bf7-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.599}
+{"qid": "legal-3454ce5aac-a", "model": "llama3.2:latest", "answer": "Insurance against loss or damages to the Roundup Products in its warehouse.", "latency_s": 0.759}
+{"qid": "legal-3454ce5aac-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.556}
+{"qid": "legal-a708c3a08a-a", "model": "llama3.2:latest", "answer": "A Party has the right to select and reasonably accept an independent certified public accounting firm to examine the relevant books and records of the other Party.", "latency_s": 1.194}
+{"qid": "legal-a708c3a08a-u", "model": "llama3.2:latest", "answer": "Sixty (60) days.", "latency_s": 0.54}
+{"qid": "legal-9accf88f74-a", "model": "llama3.2:latest", "answer": "No consent or notice is required for assignment.", "latency_s": 0.616}
+{"qid": "legal-9accf88f74-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.55}
+{"qid": "legal-68ddb255ff-a", "model": "llama3.2:latest", "answer": "English law.", "latency_s": 0.431}
+{"qid": "legal-68ddb255ff-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.572}
+{"qid": "legal-63a4d167c1-a", "model": "llama3.2:latest", "answer": "Prior written consent of the other Party.", "latency_s": 0.571}
+{"qid": "legal-63a4d167c1-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.576}
+{"qid": "legal-a97249f41f-a", "model": "llama3.2:latest", "answer": "The agreement shall be automatically renewed for successive one year periods.", "latency_s": 0.714}
+{"qid": "legal-a97249f41f-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.552}
+{"qid": "legal-c0083ffb57-a", "model": "llama3.2:latest", "answer": "The validity, interpretation, construction and performance of this Agreement shall be governed in accordance with the laws of the State of New Jersey.", "latency_s": 1.103}
+{"qid": "legal-c0083ffb57-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.534}
+{"qid": "legal-135c2675eb-a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.553}
+{"qid": "legal-135c2675eb-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.531}
+{"qid": "legal-aff4f22704-a", "model": "llama3.2:latest", "answer": "Two years from the date of termination or expiration.", "latency_s": 0.597}
+{"qid": "legal-aff4f22704-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.516}
+{"qid": "legal-ad85d38d21-a", "model": "llama3.2:latest", "answer": "The warranty period is one (1) year following Installation of the Products at Customer's facility, but not to exceed eighteen (18) months following shipment of such Products to Distributor.", "latency_s": 1.407}
+{"qid": "legal-ad85d38d21-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.553}
+{"qid": "legal-c65c9d0225-a", "model": "llama3.2:latest", "answer": "The Company's express prior written consent.", "latency_s": 0.554}
+{"qid": "legal-c65c9d0225-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.524}
+{"qid": "legal-e329a2133a-a", "model": "llama3.2:latest", "answer": "The notice period required to terminate renewal is ninety (90) days.", "latency_s": 0.688}
+{"qid": "legal-e329a2133a-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.516}
+{"qid": "legal-72f3fbd7ff-a", "model": "llama3.2:latest", "answer": "Two weeks written notice.", "latency_s": 0.449}
+{"qid": "legal-72f3fbd7ff-u", "model": "llama3.2:latest", "answer": "Two weeks written notice.", "latency_s": 0.453}
+{"qid": "legal-6c26bf0084-a", "model": "llama3.2:latest", "answer": "Client has the right to audit EFS' complete and accurate books and records relating to revenue generated under this Agreement during the Term and for two years thereafter.", "latency_s": 1.221}
+{"qid": "legal-6c26bf0084-u", "model": "llama3.2:latest", "answer": "Thirty (30) days.", "latency_s": 0.539}
+{"qid": "legal-258d4c1d3c-a", "model": "llama3.2:latest", "answer": "One year.", "latency_s": 0.475}
+{"qid": "legal-258d4c1d3c-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.572}
+{"qid": "legal-aba82c80ff-a", "model": "llama3.2:latest", "answer": "Either party must serve written notice at least 90 days prior to the expiration of the then current term of this agreement.", "latency_s": 1.06}
+{"qid": "legal-aba82c80ff-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.567}
+{"qid": "legal-58ed735f48-a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.607}
+{"qid": "legal-58ed735f48-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.566}
+{"qid": "legal-491f81e6ee-a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.546}
+{"qid": "legal-491f81e6ee-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.553}
+{"qid": "legal-bf8392e91d-a", "model": "llama3.2:latest", "answer": "The notice period required to terminate renewal is ninety (90) days.", "latency_s": 0.74}
+{"qid": "legal-bf8392e91d-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.556}
+{"qid": "legal-283a8d40a9-a", "model": "llama3.2:latest", "answer": "The laws of the State of Florida.", "latency_s": 0.542}
+{"qid": "legal-283a8d40a9-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.581}
+{"qid": "legal-d8b0ce7982-a", "model": "llama3.2:latest", "answer": "The Initial Term commences as of the Effective Date and shall continue for five (5) years following the Effective Date.", "latency_s": 1.088}
+{"qid": "legal-d8b0ce7982-u", "model": "llama3.2:latest", "answer": "Either party may terminate this Agreement by written notice to the other party if the other party becomes insolvent.", "latency_s": 1.003}
+{"qid": "legal-16d8913076-a", "model": "llama3.2:latest", "answer": "The laws of the State of Minnesota.", "latency_s": 0.641}
+{"qid": "legal-16d8913076-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.566}
+{"qid": "legal-efb5ed81b5-a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.574}
+{"qid": "legal-efb5ed81b5-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.626}
+{"qid": "legal-579ee4681e-a", "model": "llama3.2:latest", "answer": "Commercial General Liability, Automobile Liability, Worker's Compensation, and Excess Liability Insurance.", "latency_s": 0.859}
+{"qid": "legal-579ee4681e-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.649}
+{"qid": "legal-e265df8079-a", "model": "llama3.2:latest", "answer": "Prior written notice is required for termination of this Agreement.", "latency_s": 0.693}
+{"qid": "legal-e265df8079-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.584}
+{"qid": "legal-f95720e5c7-a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.58}
+{"qid": "legal-f95720e5c7-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.595}
+{"qid": "legal-cbf2e01edc-a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.575}
+{"qid": "legal-cbf2e01edc-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.607}
+{"qid": "legal-26ad58ec08-a", "model": "llama3.2:latest", "answer": "One-month periods.", "latency_s": 0.458}
+{"qid": "legal-26ad58ec08-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.586}
+{"qid": "legal-bcaa9b9790-a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.569}
+{"qid": "legal-bcaa9b9790-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.589}
+{"qid": "legal-83bec3d29f-a", "model": "llama3.2:latest", "answer": "At least six months.", "latency_s": 0.487}
+{"qid": "legal-83bec3d29f-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.623}
+{"qid": "legal-3ecdec041d-a", "model": "llama3.2:latest", "answer": "A party has the right to audit the books and records of the other party upon reasonable notice.", "latency_s": 0.928}
+{"qid": "legal-3ecdec041d-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.533}
+{"qid": "legal-e4dcd6dd9e-a", "model": "llama3.2:latest", "answer": "Prior written consent of the other party.", "latency_s": 0.605}
+{"qid": "legal-e4dcd6dd9e-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.572}
+{"qid": "legal-be96d6bcf5-a", "model": "llama3.2:latest", "answer": "Unless either party gives written notice of termination at least 60 days prior to the end of the Initial Term, this Agreement shall automatically renew for successive additional three-year terms.", "latency_s": 1.42}
+{"qid": "legal-be96d6bcf5-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.587}
+{"qid": "legal-eec044eea7-a", "model": "llama3.2:latest", "answer": "A Party may request an independent certified public accounting firm to audit the other Party's records and verify the accuracy of reports under Section 8.", "latency_s": 1.223}
+{"qid": "legal-eec044eea7-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.574}
+{"qid": "legal-382493e4e4-a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.597}
+{"qid": "legal-382493e4e4-u", "model": "llama3.2:latest", "answer": "30 days prior written notice.", "latency_s": 0.524}
+{"qid": "legal-d2d17f9e70-a", "model": "llama3.2:latest", "answer": "90 days' advance written notice.", "latency_s": 0.531}
+{"qid": "legal-d2d17f9e70-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.581}
+{"qid": "legal-de67066657-a", "model": "llama3.2:latest", "answer": "The laws of the State of Nevada, USA in force therein.", "latency_s": 0.74}
+{"qid": "legal-de67066657-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.522}
+{"qid": "legal-b38c405b0e-a", "model": "llama3.2:latest", "answer": "Product liability insurance with a reputable insurer of no less than AU$10 million for any one occurrence.", "latency_s": 0.983}
+{"qid": "legal-b38c405b0e-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.556}
+{"qid": "legal-e5ad84c11c-a", "model": "llama3.2:latest", "answer": "The duration of the product warranty is sixty (60) days from the Effective Date, but not later than December 31, 1999.", "latency_s": 1.26}
+{"qid": "legal-e5ad84c11c-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.591}
+{"qid": "legal-b932d1728e-a", "model": "llama3.2:latest", "answer": "The notice period required to terminate renewal is at least 60 days prior to the end of a half-year period.", "latency_s": 1.058}
+{"qid": "legal-b932d1728e-u", "model": "llama3.2:latest", "answer": "At least 60 days prior to the end of such period.", "latency_s": 0.749}
+{"qid": "legal-3da31a1509-a", "model": "llama3.2:latest", "answer": "At least sixty (60) days prior written notice.", "latency_s": 0.673}
+{"qid": "legal-3da31a1509-u", "model": "llama3.2:latest", "answer": "The American Arbitration Association's rules of arbitration, specifically sited in Washington State, USA, govern the interpretation of the contract.", "latency_s": 0.623}
+{"qid": "legal-0eae9a1a50-a", "model": "llama3.2:latest", "answer": "Commercial General Liability Insurance, Automobile Liability Insurance, Workers' Compensation Liability Insurance, Employers' Liability Insurance, and Property Insurance are all listed as minimum types and amounts of insurance coverage that each Party must maintain.", "latency_s": 0.691}
+{"qid": "legal-0eae9a1a50-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.3}
+{"qid": "legal-334822f2be-a", "model": "llama3.2:latest", "answer": "I cannot answer this question based on the provided context.", "latency_s": 0.347}
+{"qid": "legal-334822f2be-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.273}
+{"qid": "legal-1dc8b8c9c7-a", "model": "llama3.2:latest", "answer": "The Publishers have the right to conduct an operational audit pertaining to the fees and Services rendered, including access to HealthGate's systems, records, and data.", "latency_s": 0.59}
+{"qid": "legal-1dc8b8c9c7-u", "model": "llama3.2:latest", "answer": "The notice period required to exercise the right of renewal under Clause 17.1 is on or before September 30th of each year.", "latency_s": 0.509}
+{"qid": "legal-865fac8532-a", "model": "llama3.2:latest", "answer": "One hundred and twenty (120) days prior written notice.", "latency_s": 0.369}
+{"qid": "legal-865fac8532-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.274}
+{"qid": "legal-68ffdc39c4-a", "model": "llama3.2:latest", "answer": "The laws of the State of Ohio govern the interpretation of this Agreement.", "latency_s": 0.385}
+{"qid": "legal-68ffdc39c4-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.286}
+{"qid": "legal-65fbaebdb9-a", "model": "llama3.2:latest", "answer": "One (1) Year.", "latency_s": 0.288}
+{"qid": "legal-65fbaebdb9-u", "model": "llama3.2:latest", "answer": "No specific consent or notice is required for assignment, as Section 12 states that Promoter is free to contract for services with other companies while under contract with VNUE, subject to the terms of this Agreement.", "latency_s": 0.699}
+{"qid": "legal-0e96060316-a", "model": "llama3.2:latest", "answer": "The third anniversary of the Effective Date.", "latency_s": 0.318}
+{"qid": "legal-0e96060316-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.307}
+{"qid": "legal-40eb5b85f5-a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.29}
+{"qid": "legal-40eb5b85f5-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.32}
+{"qid": "legal-d94b660148-a", "model": "llama3.2:latest", "answer": "The laws of the Province of British Columbia, Canada.", "latency_s": 0.343}
+{"qid": "legal-d94b660148-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.315}
+{"qid": "legal-8825b9ebbb-a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.305}
+{"qid": "legal-8825b9ebbb-u", "model": "llama3.2:latest", "answer": "Either party may terminate this Agreement immediately upon written notice if the other party becomes insolvent.", "latency_s": 0.392}
+{"qid": "legal-960f9be7e5-a", "model": "llama3.2:latest", "answer": "Prior written consent from the other Party.", "latency_s": 0.288}
+{"qid": "legal-960f9be7e5-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.27}
+{"qid": "legal-48bf215be0-a", "model": "llama3.2:latest", "answer": "Prior written consent from each of the other parties is required for any assignment.", "latency_s": 0.39}
+{"qid": "legal-48bf215be0-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.318}
+{"qid": "legal-2cafeb855b-a", "model": "llama3.2:latest", "answer": "Theravance has the right to request an independent certified public accountant, or the local equivalent, appointed by Theravance and reasonably acceptable to the Recording Party for the sole purpose of verifying the accuracy of GSK's accounting reports and payments.", "latency_s": 0.771}
+{"qid": "legal-2cafeb855b-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.317}
+{"qid": "legal-7856009494-a", "model": "llama3.2:latest", "answer": "The prior written consent of the other Party is required for an assignment without consent.", "latency_s": 0.381}
+{"qid": "legal-7856009494-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.314}
+{"qid": "legal-28a0b24cdd-a", "model": "llama3.2:latest", "answer": "Thirty (30) days written notice.", "latency_s": 0.276}
+{"qid": "legal-28a0b24cdd-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.273}
+{"qid": "legal-aad1ed3513-a", "model": "llama3.2:latest", "answer": "The fifteenth (15th) Contract Year.", "latency_s": 0.317}
+{"qid": "legal-aad1ed3513-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.28}
+{"qid": "legal-e9d32520d1-a", "model": "llama3.2:latest", "answer": "The Company shall provide Acquiror with reasonable access during normal business hours to its employees, consultants and other personnel and assets.", "latency_s": 0.474}
+{"qid": "legal-e9d32520d1-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.314}
+{"qid": "legal-c9627bec16-a", "model": "llama3.2:latest", "answer": "A comprehensive general liability insurance policy with minimum coverage of $1,000,000 per occurrence and in the annual aggregate for product liability and completed operations.", "latency_s": 0.525}
+{"qid": "legal-c9627bec16-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.283}
+{"qid": "legal-2b8d455029-a", "model": "llama3.2:latest", "answer": "Two weeks' written notice is not mentioned in this context, but \"written notice thereof\" is mentioned as the required method for terminating the agreement.", "latency_s": 0.529}
+{"qid": "legal-2b8d455029-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.279}
+{"qid": "legal-9dd6aa50a7-a", "model": "llama3.2:latest", "answer": "The contract's initial term shall continue in effect until Achaogen ceases development and commercialization of Plazomicin (\"Term\"), but no specific expiration date is mentioned.", "latency_s": 0.614}
+{"qid": "legal-9dd6aa50a7-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.326}
+{"qid": "legal-405d65c8e1-a", "model": "llama3.2:latest", "answer": "The notice period required to terminate renewal is at least 65 days prior to the end of the Initial Term, or any subsequent extension.", "latency_s": 0.515}
+{"qid": "legal-405d65c8e1-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.291}
+{"qid": "legal-5a21b831cb-a", "model": "llama3.2:latest", "answer": "The laws of the State of Florida.", "latency_s": 0.32}
+{"qid": "legal-5a21b831cb-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.278}
+{"qid": "legal-d362d9bab4-a", "model": "llama3.2:latest", "answer": "Neither Party shall delegate the performance of its duties under this Agreement without the prior written consent of the other Party.", "latency_s": 0.444}
+{"qid": "legal-d362d9bab4-u", "model": "llama3.2:latest", "answer": "Neither Party shall have the right to terminate this Agreement with notice.", "latency_s": 0.337}
+{"qid": "legal-5d27087f51-a", "model": "llama3.2:latest", "answer": "The laws of the State of California.", "latency_s": 0.273}
+{"qid": "legal-5d27087f51-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.287}
+{"qid": "legal-fbbe44b1c7-a", "model": "llama3.2:latest", "answer": "The Warranty Period for software defects is not specified in the given context.", "latency_s": 0.368}
+{"qid": "legal-fbbe44b1c7-u", "model": "llama3.2:latest", "answer": "The context does not specify a renewal term.", "latency_s": 0.307}
+{"qid": "legal-2f96fea90b-a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.277}
+{"qid": "legal-2f96fea90b-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.273}
+{"qid": "legal-bcf20f144f-a", "model": "llama3.2:latest", "answer": "You agree to permit Nationwide to review the quality of your services provided and to respond to requests of the Trust's Board of Trustees, including access during normal business hours to your facilities and records.", "latency_s": 0.633}
+{"qid": "legal-bcf20f144f-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.295}
+{"qid": "legal-b6810a317e-a", "model": "llama3.2:latest", "answer": "The Term may be extended upon mutual agreement between the parties.", "latency_s": 0.34}
+{"qid": "legal-b6810a317e-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.28}
+{"qid": "legal-a2c222c418-a", "model": "llama3.2:latest", "answer": "Two (2)-year periods.", "latency_s": 0.282}
+{"qid": "legal-a2c222c418-u", "model": "llama3.2:latest", "answer": "The parties have a sixty (60) day period in which to negotiate commercially reasonable fees.", "latency_s": 0.413}
+{"qid": "legal-b0260830c9-a", "model": "llama3.2:latest", "answer": "Constellation will provide a monthly report to the HOF Entities as to all New Business contracted from the previous month and a pipeline of all active and lost opportunities. In January of each calendar year Constellation shall allow, at the written request and expense of the HOF Entities, the HOF Entities the right to audit during normal business hours all relevant Constellation records related to New Business generated during the immediately preceding calendar year.", "latency_s": 1.18}
+{"qid": "legal-b0260830c9-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.302}
+{"qid": "legal-f911f5960f-a", "model": "llama3.2:latest", "answer": "The notice period required to terminate a Renewal Term is at least 3 months.", "latency_s": 0.403}
+{"qid": "legal-f911f5960f-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.229}
+{"qid": "legal-3e5d9775a9-a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.302}
+{"qid": "legal-3e5d9775a9-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.299}
+{"qid": "legal-4efaf028b6-a", "model": "llama3.2:latest", "answer": "The laws of the State of Texas, without regard to the conflict of laws provisions thereof.", "latency_s": 0.394}
+{"qid": "legal-4efaf028b6-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.315}
+{"qid": "legal-8878daaf0e-a", "model": "llama3.2:latest", "answer": "Ninety days Written Notice.", "latency_s": 0.282}
+{"qid": "legal-8878daaf0e-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.31}
+{"qid": "legal-88e9d0fd5f-a", "model": "llama3.2:latest", "answer": "Commercial General Liability Insurance, Umbrella/Excess Liability, Workers' Compensation Coverage, Employers Liability, Auto Liability, Product Recall Insurance.", "latency_s": 0.532}
+{"qid": "legal-88e9d0fd5f-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.317}
+{"qid": "legal-8c2b82f8da-a", "model": "llama3.2:latest", "answer": "Three (3) year periods.", "latency_s": 0.28}
+{"qid": "legal-8c2b82f8da-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.31}
+{"qid": "legal-b7ffa18515-a", "model": "llama3.2:latest", "answer": "Prior written consent of the other Party.", "latency_s": 0.318}
+{"qid": "legal-b7ffa18515-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.309}
+{"qid": "legal-43443817c7-a", "model": "llama3.2:latest", "answer": "The contract's initial term will expire thirty-six (36) months after the Hosting Service Ready Date.", "latency_s": 0.455}
+{"qid": "legal-43443817c7-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.282}
+{"qid": "legal-b37818b282-a", "model": "llama3.2:latest", "answer": "At least six (6) months prior to the expiration of the then-current Term.", "latency_s": 0.411}
+{"qid": "legal-b37818b282-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.321}
+{"qid": "legal-ecded1738f-a", "model": "llama3.2:latest", "answer": "A party has the right to reasonable access to all records, books, contracts, instruments, computer data and other data and information in the possession of the counterparty relating to its assets, Liabilities, Licensed Materials, business and affairs.", "latency_s": 0.73}
+{"qid": "legal-ecded1738f-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.281}
+{"qid": "legal-f4ea81222a-a", "model": "llama3.2:latest", "answer": "An additional year period as extended by entering into a written addendum.", "latency_s": 0.356}
+{"qid": "legal-f4ea81222a-u", "model": "llama3.2:latest", "answer": "The United States Securities Act of 1933.", "latency_s": 0.281}
+{"qid": "legal-9d6e05da51-a", "model": "llama3.2:latest", "answer": "At least one hundred twenty (120) days prior to the end of the Initial Term or any renewal.", "latency_s": 0.425}
+{"qid": "legal-9d6e05da51-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.309}
+{"qid": "legal-cf6f239751-a", "model": "llama3.2:latest", "answer": "FIIOC may terminate this Agreement immediately upon written notice to Company (1) if required by any applicable law or regulation, (2) if so required by action of the Fund(s) Board of Trustees, or (3) if Company engages in any material breach of this Agreement.", "latency_s": 0.865}
+{"qid": "legal-cf6f239751-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.246}
+{"qid": "legal-7d580fb68e-a", "model": "llama3.2:latest", "answer": "The prior written consent of the other party.", "latency_s": 0.284}
+{"qid": "legal-7d580fb68e-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.247}
+{"qid": "legal-b41d4be0d5-a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.288}
+{"qid": "legal-b41d4be0d5-u", "model": "llama3.2:latest", "answer": "Either Flotek or FCC may terminate the Term immediately upon written notice to the other party, with no specific amount of notice required.", "latency_s": 0.501}
+{"qid": "legal-d25fddd968-a", "model": "llama3.1:latest", "answer": "The laws of the People's Republic of China.", "latency_s": 4.484}
+{"qid": "legal-d25fddd968-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.509}
+{"qid": "legal-064c763018-a", "model": "llama3.1:latest", "answer": "SONY has the right to audit PURCHASER's manufacture and testing of SRAM Products for purposes of determining the quality of those SRAM Products that bear a marking which indicates a connection to SONY.", "latency_s": 1.368}
+{"qid": "legal-064c763018-u", "model": "llama3.1:latest", "answer": "Not less than thirty (30) days prior to the effective date of such termination.", "latency_s": 0.744}
+{"qid": "legal-742e32d78e-a", "model": "llama3.1:latest", "answer": "Thirty (30) days' prior written notice.", "latency_s": 0.563}
+{"qid": "legal-742e32d78e-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.567}
+{"qid": "legal-29a89641ff-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.543}
+{"qid": "legal-29a89641ff-u", "model": "llama3.1:latest", "answer": "Ninety (90) days of the end of the initial period of this Agreement.", "latency_s": 0.745}
+{"qid": "legal-af75e0a578-a", "model": "llama3.1:latest", "answer": "The term may be extended for an additional two year period with the written consent of both parties.", "latency_s": 0.802}
+{"qid": "legal-af75e0a578-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.51}
+{"qid": "legal-7697e11f7a-a", "model": "llama3.1:latest", "answer": "July 31, 2021.", "latency_s": 0.533}
+{"qid": "legal-7697e11f7a-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.52}
+{"qid": "legal-fd3edb23fc-a", "model": "llama3.1:latest", "answer": "Injury insurance for two persons with coverage not lower than RMB500,000 per person.", "latency_s": 0.774}
+{"qid": "legal-fd3edb23fc-u", "model": "llama3.1:latest", "answer": "Party A's approval is required.", "latency_s": 0.443}
+{"qid": "legal-59b5d04c23-a", "model": "llama3.1:latest", "answer": "The laws of the State of New York.", "latency_s": 0.549}
+{"qid": "legal-59b5d04c23-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.494}
+{"qid": "legal-600e7bb04a-a", "model": "llama3.1:latest", "answer": "The prior written consent of the other party.", "latency_s": 0.522}
+{"qid": "legal-600e7bb04a-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.5}
+{"qid": "legal-bb26b85b6e-a", "model": "llama3.1:latest", "answer": "Product liability insurance.", "latency_s": 0.425}
+{"qid": "legal-bb26b85b6e-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.515}
+{"qid": "legal-525df89257-a", "model": "llama3.1:latest", "answer": "December 31, 2012.", "latency_s": 0.559}
+{"qid": "legal-525df89257-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.539}
+{"qid": "legal-5a048e528c-a", "model": "llama3.1:latest", "answer": "Five days prior written notice.", "latency_s": 0.453}
+{"qid": "legal-5a048e528c-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.512}
+{"qid": "legal-a2b52d0f78-a", "model": "llama3.1:latest", "answer": "Prior written consent of the other party, unless it's an Acquisition, in which case only written notice is required.", "latency_s": 0.879}
+{"qid": "legal-a2b52d0f78-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.547}
+{"qid": "legal-73b5e33be7-a", "model": "llama3.1:latest", "answer": "Each party has the right to examine the other's books and records on reasonable notice, no more than twice in any 12-month period.", "latency_s": 1.001}
+{"qid": "legal-73b5e33be7-u", "model": "llama3.1:latest", "answer": "Immediate written notice is required.", "latency_s": 0.484}
+{"qid": "legal-a0fc134002-a", "model": "llama3.1:latest", "answer": "The laws of the State of Delaware govern the interpretation of the contract.", "latency_s": 0.675}
+{"qid": "legal-a0fc134002-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.533}
+{"qid": "legal-b6da212c50-a", "model": "llama3.1:latest", "answer": "Employee dishonesty insurance covering dishonest acts of employees, with a Joint Loss Endorsement in favor of the counterparty.", "latency_s": 0.902}
+{"qid": "legal-b6da212c50-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.541}
+{"qid": "legal-22f4a148cd-a", "model": "llama3.1:latest", "answer": "One year upon written consent from Lucent, which consent shall not be unreasonably withheld.", "latency_s": 0.828}
+{"qid": "legal-22f4a148cd-u", "model": "llama3.1:latest", "answer": "I cannot answer this question from the context provided.", "latency_s": 0.541}
+{"qid": "legal-e55ed304f5-a", "model": "llama3.1:latest", "answer": "The final race of the year-2000 Winston Cup season.", "latency_s": 0.675}
+{"qid": "legal-e55ed304f5-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.53}
+{"qid": "legal-bfb865a5af-a", "model": "llama3.1:latest", "answer": "Prior written notice to Licensor is required.", "latency_s": 0.549}
+{"qid": "legal-bfb865a5af-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.519}
+{"qid": "legal-30d63c5f39-a", "model": "llama3.1:latest", "answer": "The laws of the State of Delaware.", "latency_s": 0.51}
+{"qid": "legal-30d63c5f39-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.535}
+{"qid": "legal-83e8ea20b2-a", "model": "llama3.1:latest", "answer": "One hundred twenty (120) days.", "latency_s": 0.503}
+{"qid": "legal-83e8ea20b2-u", "model": "llama3.1:latest", "answer": "I cannot answer this question from the given context.", "latency_s": 0.551}
+{"qid": "legal-f8650acbe3-a", "model": "llama3.1:latest", "answer": "The agreement will continue on a year-to-year basis until terminated by either party.", "latency_s": 0.705}
+{"qid": "legal-f8650acbe3-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.502}
+{"qid": "legal-e45019cd4a-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.517}
+{"qid": "legal-e45019cd4a-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.511}
+{"qid": "legal-261dc62fa7-a", "model": "llama3.1:latest", "answer": "Sixty (60) days.", "latency_s": 0.48}
+{"qid": "legal-261dc62fa7-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.522}
+{"qid": "legal-f343253f63-a", "model": "llama3.1:latest", "answer": "30 days' prior written notice.", "latency_s": 0.498}
+{"qid": "legal-f343253f63-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.517}
+{"qid": "legal-f924506e47-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.514}
+{"qid": "legal-f924506e47-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.537}
+{"qid": "legal-0cde3ce8ae-a", "model": "llama3.1:latest", "answer": "The Agreement will automatically renew for additional 1-year terms.", "latency_s": 0.596}
+{"qid": "legal-0cde3ce8ae-u", "model": "llama3.1:latest", "answer": "I cannot answer this question. The context does not mention any specific insurance requirements.", "latency_s": 0.731}
+{"qid": "legal-ba690152b9-a", "model": "llama3.1:latest", "answer": "IMPCO and MIL/MINDA will have the right to inspect, make copies of, and visit each plant and other establishment at which the JVC manufactures and/or processes the Products.", "latency_s": 1.286}
+{"qid": "legal-ba690152b9-u", "model": "llama3.1:latest", "answer": "The consent of the other Parties is not required.", "latency_s": 0.567}
+{"qid": "legal-d6b4a2227c-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.546}
+{"qid": "legal-d6b4a2227c-u", "model": "llama3.1:latest", "answer": "I cannot answer this question from the context provided.", "latency_s": 0.574}
+{"qid": "legal-9f0264b0fb-a", "model": "llama3.1:latest", "answer": "Prior written consent of the other parties.", "latency_s": 0.539}
+{"qid": "legal-9f0264b0fb-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.505}
+{"qid": "legal-a1dc762e02-a", "model": "llama3.1:latest", "answer": "Two years from and after the Effective Date.", "latency_s": 0.561}
+{"qid": "legal-a1dc762e02-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.487}
+{"qid": "legal-9c5033e3de-a", "model": "llama3.1:latest", "answer": "Prior written notice is required.", "latency_s": 0.465}
+{"qid": "legal-9c5033e3de-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.509}
+{"qid": "legal-ee4dc2c0de-a", "model": "llama3.1:latest", "answer": "A standard liability insurance and business interruption policy along with advertising injury protection.", "latency_s": 0.645}
+{"qid": "legal-ee4dc2c0de-u", "model": "llama3.1:latest", "answer": "I cannot determine this from the context.", "latency_s": 0.553}
+{"qid": "legal-fc6a44ea14-a", "model": "llama3.1:latest", "answer": "The laws of the State of California govern the interpretation of the contract.", "latency_s": 0.649}
+{"qid": "legal-fc6a44ea14-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.525}
+{"qid": "legal-50df82cad9-a", "model": "llama3.1:latest", "answer": "BKC has the right to conduct self-audits through a scheme that may form part of the Burger King System.", "latency_s": 0.904}
+{"qid": "legal-50df82cad9-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.503}
+{"qid": "legal-2f865a9fa2-a", "model": "llama3.1:latest", "answer": "The warranty against defects or errors lasts for 90 days after delivery.", "latency_s": 0.632}
+{"qid": "legal-2f865a9fa2-u", "model": "llama3.1:latest", "answer": "I cannot answer this question from the context provided.", "latency_s": 0.556}
+{"qid": "legal-e689128593-a", "model": "llama3.1:latest", "answer": "The notice period required to terminate a renewal is at least [***] prior to the end of the then-current Term.", "latency_s": 0.933}
+{"qid": "legal-e689128593-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.53}
+{"qid": "legal-847299be55-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.508}
+{"qid": "legal-847299be55-u", "model": "llama3.1:latest", "answer": "I cannot answer this question from the context.", "latency_s": 0.542}
+{"qid": "legal-45a1da2912-a", "model": "llama3.1:latest", "answer": "I cannot determine from the context when the contract's initial term expires.", "latency_s": 0.654}
+{"qid": "legal-45a1da2912-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.512}
+{"qid": "legal-9e3457a6de-a", "model": "llama3.1:latest", "answer": "October 31, 2017.", "latency_s": 0.519}
+{"qid": "legal-9e3457a6de-u", "model": "llama3.1:latest", "answer": "The parties must obtain prior written consent from each other before assigning the contract to a third party.", "latency_s": 0.597}
+{"qid": "legal-75d9b8273f-a", "model": "llama3.1:latest", "answer": "CNS has the right to review the books and records of WPD and its affiliates at reasonable times upon prior notice.", "latency_s": 0.905}
+{"qid": "legal-75d9b8273f-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.516}
+{"qid": "legal-d6d30a576e-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.53}
+{"qid": "legal-d6d30a576e-u", "model": "llama3.1:latest", "answer": "At least thirty (30) days' prior written notice.", "latency_s": 0.637}
+{"qid": "legal-9ec8ac8f3b-a", "model": "llama3.1:latest", "answer": "15 days in advance.", "latency_s": 0.431}
+{"qid": "legal-9ec8ac8f3b-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.491}
+{"qid": "legal-eaf67f43bc-a", "model": "llama3.1:latest", "answer": "Two (2) years from the expiry of the initial term.", "latency_s": 0.638}
+{"qid": "legal-eaf67f43bc-u", "model": "llama3.1:latest", "answer": "I cannot determine which state's or country's law governs the interpretation of the contract from the given context.", "latency_s": 0.869}
+{"qid": "legal-0d2fc3f840-a", "model": "llama3.1:latest", "answer": "The laws of the Province of British Columbia.", "latency_s": 0.531}
+{"qid": "legal-0d2fc3f840-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.511}
+{"qid": "legal-b34aa9e0fc-a", "model": "llama3.1:latest", "answer": "Liability Insurance.", "latency_s": 0.429}
+{"qid": "legal-b34aa9e0fc-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.573}
+{"qid": "legal-91163d3cda-a", "model": "llama3.1:latest", "answer": "No less than 120 days prior to the applicable expiry date.", "latency_s": 0.664}
+{"qid": "legal-91163d3cda-u", "model": "llama3.1:latest", "answer": "Cargo insurance.", "latency_s": 0.399}
+{"qid": "legal-a0582682d9-a", "model": "llama3.1:latest", "answer": "Party A's written consent.", "latency_s": 0.48}
+{"qid": "legal-a0582682d9-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.542}
+{"qid": "legal-1862d60b80-a", "model": "llama3.1:latest", "answer": "Once every 12 months, the inspected party shall keep for 3 years proper records and books of account relating to payments and/or User Data.", "latency_s": 1.025}
+{"qid": "legal-1862d60b80-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.529}
+{"qid": "legal-c83f435877-a", "model": "llama3.1:latest", "answer": "The Agreement can be extended for up to one year beyond the then-current expiration date.", "latency_s": 0.723}
+{"qid": "legal-c83f435877-u", "model": "llama3.1:latest", "answer": "At least thirty (30) days prior to the end of the then-current term of the Agreement.", "latency_s": 0.809}
+{"qid": "legal-fa918bf396-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.518}
+{"qid": "legal-fa918bf396-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.496}
+{"qid": "legal-225dbe5fc5-a", "model": "llama3.1:latest", "answer": "Ninety (90) days written notice.", "latency_s": 0.549}
+{"qid": "legal-225dbe5fc5-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.5}
+{"qid": "legal-cf62396994-a", "model": "llama3.1:latest", "answer": "Commercial General Liability Insurance.", "latency_s": 0.452}
+{"qid": "legal-cf62396994-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.512}
+{"qid": "legal-aa79f675e6-a", "model": "llama3.1:latest", "answer": "Ten years from the Effective Date.", "latency_s": 0.486}
+{"qid": "legal-aa79f675e6-u", "model": "llama3.1:latest", "answer": "I cannot answer this question from the context provided.", "latency_s": 0.556}
+{"qid": "legal-e82de9d0b8-a", "model": "llama3.1:latest", "answer": "Not less than 60 days' written notice.", "latency_s": 0.544}
+{"qid": "legal-e82de9d0b8-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.506}
+{"qid": "legal-9d9e4c4f29-a", "model": "llama3.1:latest", "answer": "A year to year basis.", "latency_s": 0.463}
+{"qid": "legal-9d9e4c4f29-u", "model": "llama3.1:latest", "answer": "At least 30 days prior to the end of the Initial Term or then current Renewal Term.", "latency_s": 0.788}
+{"qid": "legal-78cec52fb6-a", "model": "llama3.1:latest", "answer": "One month prior to the expiration of the initial or any renewal terms.", "latency_s": 0.667}
+{"qid": "legal-78cec52fb6-u", "model": "llama3.1:latest", "answer": "I cannot answer this question as there is no mention of insurance in the provided context.", "latency_s": 0.747}
+{"qid": "legal-df11df70d7-a", "model": "llama3.1:latest", "answer": "The published laws of the People's Republic of China govern the formation, validity, interpretation, and implementation of this Contract.", "latency_s": 0.907}
+{"qid": "legal-df11df70d7-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.515}
+{"qid": "legal-ac9fb90de6-a", "model": "llama3.1:latest", "answer": "NeuroBo may inspect Dong-A's manufacturing facilities once every year during the term of this Agreement.", "latency_s": 0.816}
+{"qid": "legal-ac9fb90de6-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.537}
+{"qid": "legal-3d57193fe9-a", "model": "llama3.1:latest", "answer": "Four weeks.", "latency_s": 0.389}
+{"qid": "legal-3d57193fe9-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.515}
+{"qid": "legal-e68f0da652-a", "model": "llama3.1:latest", "answer": "Prior written consent of the other Party is required for assignment, but in certain circumstances, such as a merger or sale of assets, the assignee may be bound by the terms of the agreement.", "latency_s": 1.297}
+{"qid": "legal-e68f0da652-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.516}
+{"qid": "legal-c7bc09328b-a", "model": "llama3.1:latest", "answer": "Directors and officers liability insurance policy.", "latency_s": 0.503}
+{"qid": "legal-c7bc09328b-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.509}
+{"qid": "legal-96841f64a1-a", "model": "llama3.1:latest", "answer": "Thirty days written notice.", "latency_s": 0.424}
+{"qid": "legal-96841f64a1-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.4}
+{"qid": "legal-d2e6503bf7-a", "model": "llama3.1:latest", "answer": "Ten years after the Effective Date.", "latency_s": 0.499}
+{"qid": "legal-d2e6503bf7-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.517}
+{"qid": "legal-3454ce5aac-a", "model": "llama3.1:latest", "answer": "Full insurance against the risk of loss or damages to the Roundup Products.", "latency_s": 0.696}
+{"qid": "legal-3454ce5aac-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.517}
+{"qid": "legal-a708c3a08a-a", "model": "llama3.1:latest", "answer": "The right to audit is granted upon 30 days prior written notice and at the auditing party's sole expense.", "latency_s": 0.878}
+{"qid": "legal-a708c3a08a-u", "model": "llama3.1:latest", "answer": "Ninety (90) days.", "latency_s": 0.492}
+{"qid": "legal-9accf88f74-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.503}
+{"qid": "legal-9accf88f74-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.512}
+{"qid": "legal-68ddb255ff-a", "model": "llama3.1:latest", "answer": "English law.", "latency_s": 0.387}
+{"qid": "legal-68ddb255ff-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.519}
+{"qid": "legal-63a4d167c1-a", "model": "llama3.1:latest", "answer": "Prior written consent of the other Party.", "latency_s": 0.5}
+{"qid": "legal-63a4d167c1-u", "model": "llama3.1:latest", "answer": "I cannot answer this question from the context.", "latency_s": 0.553}
+{"qid": "legal-a97249f41f-a", "model": "llama3.1:latest", "answer": "The agreement will be automatically renewed for successive one year periods.", "latency_s": 0.633}
+{"qid": "legal-a97249f41f-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.5}
+{"qid": "legal-c0083ffb57-a", "model": "llama3.1:latest", "answer": "The State of New Jersey.", "latency_s": 0.447}
+{"qid": "legal-c0083ffb57-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.502}
+{"qid": "legal-135c2675eb-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.505}
+{"qid": "legal-135c2675eb-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.507}
+{"qid": "legal-aff4f22704-a", "model": "llama3.1:latest", "answer": "The agreement continues automatically for successive annual periods.", "latency_s": 0.524}
+{"qid": "legal-aff4f22704-u", "model": "llama3.1:latest", "answer": "I cannot answer this question from the context.", "latency_s": 0.538}
+{"qid": "legal-ad85d38d21-a", "model": "llama3.1:latest", "answer": "One year following installation at the customer's facility, but not to exceed eighteen months following shipment of such Products to Distributor.", "latency_s": 0.924}
+{"qid": "legal-ad85d38d21-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.515}
+{"qid": "legal-c65c9d0225-a", "model": "llama3.1:latest", "answer": "The Company's express prior written consent.", "latency_s": 0.501}
+{"qid": "legal-c65c9d0225-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.483}
+{"qid": "legal-e329a2133a-a", "model": "llama3.1:latest", "answer": "At least ninety (90) days prior to the expiration of the then in-effect term.", "latency_s": 0.754}
+{"qid": "legal-e329a2133a-u", "model": "llama3.1:latest", "answer": "I cannot answer this question as it is not present in the given context.", "latency_s": 0.664}
+{"qid": "legal-72f3fbd7ff-a", "model": "llama3.1:latest", "answer": "Two weeks written notice.", "latency_s": 0.419}
+{"qid": "legal-72f3fbd7ff-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.515}
+{"qid": "legal-6c26bf0084-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.537}
+{"qid": "legal-6c26bf0084-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.537}
+{"qid": "legal-258d4c1d3c-a", "model": "llama3.1:latest", "answer": "One-year terms, predicated on satisfactory performance by both parties.", "latency_s": 0.683}
+{"qid": "legal-258d4c1d3c-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.535}
+{"qid": "legal-aba82c80ff-a", "model": "llama3.1:latest", "answer": "At least 90 days prior to the expiration of the then current term of this agreement.", "latency_s": 0.752}
+{"qid": "legal-aba82c80ff-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.499}
+{"qid": "legal-58ed735f48-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.505}
+{"qid": "legal-58ed735f48-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.505}
+{"qid": "legal-491f81e6ee-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.506}
+{"qid": "legal-491f81e6ee-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.55}
+{"qid": "legal-bf8392e91d-a", "model": "llama3.1:latest", "answer": "Ninety (90) days prior to expiration of the original term.", "latency_s": 0.679}
+{"qid": "legal-bf8392e91d-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.521}
+{"qid": "legal-283a8d40a9-a", "model": "llama3.1:latest", "answer": "The laws of the State of Florida govern the interpretation of the contract.", "latency_s": 0.659}
+{"qid": "legal-283a8d40a9-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.519}
+{"qid": "legal-d8b0ce7982-a", "model": "llama3.1:latest", "answer": "Five years following the Effective Date.", "latency_s": 0.499}
+{"qid": "legal-d8b0ce7982-u", "model": "llama3.1:latest", "answer": "At least ninety (90) days before the expiration of the Initial Term.", "latency_s": 0.682}
+{"qid": "legal-16d8913076-a", "model": "llama3.1:latest", "answer": "The laws of the State of Minnesota.", "latency_s": 0.535}
+{"qid": "legal-16d8913076-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.513}
+{"qid": "legal-efb5ed81b5-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.506}
+{"qid": "legal-efb5ed81b5-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.527}
+{"qid": "legal-579ee4681e-a", "model": "llama3.1:latest", "answer": "Excess liability insurance covering employer's liability, commercial general liability, and business automobile liability.", "latency_s": 0.739}
+{"qid": "legal-579ee4681e-u", "model": "llama3.1:latest", "answer": "I cannot answer this question as it is not specified in the given context.", "latency_s": 0.747}
+{"qid": "legal-e265df8079-a", "model": "llama3.1:latest", "answer": "Prior written notice of thirty (30) days is required.", "latency_s": 0.616}
+{"qid": "legal-e265df8079-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.512}
+{"qid": "legal-f95720e5c7-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.538}
+{"qid": "legal-f95720e5c7-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.524}
+{"qid": "legal-cbf2e01edc-a", "model": "llama3.1:latest", "answer": "I cannot answer this question as there is no information in the context about assigning the contract to a third party.", "latency_s": 0.856}
+{"qid": "legal-cbf2e01edc-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.519}
+{"qid": "legal-26ad58ec08-a", "model": "llama3.1:latest", "answer": "One-month periods thereafter.", "latency_s": 0.451}
+{"qid": "legal-26ad58ec08-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.516}
+{"qid": "legal-bcaa9b9790-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.515}
+{"qid": "legal-bcaa9b9790-u", "model": "llama3.1:latest", "answer": "I cannot determine which state's or country's law governs the interpretation of the contract based on the provided context.", "latency_s": 0.881}
+{"qid": "legal-83bec3d29f-a", "model": "llama3.1:latest", "answer": "At least six months prior to automatic renewal.", "latency_s": 0.537}
+{"qid": "legal-83bec3d29f-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.486}
+{"qid": "legal-3ecdec041d-a", "model": "llama3.1:latest", "answer": "Upon reasonable notice, Developer has the right to audit the payments being made by Distributor.", "latency_s": 0.755}
+{"qid": "legal-3ecdec041d-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.522}
+{"qid": "legal-e4dcd6dd9e-a", "model": "llama3.1:latest", "answer": "The prior written consent of the other party.", "latency_s": 0.547}
+{"qid": "legal-e4dcd6dd9e-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.524}
+{"qid": "legal-be96d6bcf5-a", "model": "llama3.1:latest", "answer": "The Agreement automatically renews for successive additional three-year terms.", "latency_s": 0.623}
+{"qid": "legal-be96d6bcf5-u", "model": "llama3.1:latest", "answer": "I cannot answer this question from the context provided.", "latency_s": 0.558}
+{"qid": "legal-eec044eea7-a", "model": "llama3.1:latest", "answer": "A party has the right to permit an independent certified public accounting firm to access records during normal business hours to verify the accuracy of reports under Section 8.", "latency_s": 1.079}
+{"qid": "legal-eec044eea7-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.52}
+{"qid": "legal-382493e4e4-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.49}
+{"qid": "legal-382493e4e4-u", "model": "llama3.1:latest", "answer": "30 days prior written notice.", "latency_s": 0.478}
+{"qid": "legal-d2d17f9e70-a", "model": "llama3.1:latest", "answer": "90 days' advance written notice.", "latency_s": 0.508}
+{"qid": "legal-d2d17f9e70-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.507}
+{"qid": "legal-de67066657-a", "model": "llama3.1:latest", "answer": "The laws of the State of Nevada, USA.", "latency_s": 0.565}
+{"qid": "legal-de67066657-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.503}
+{"qid": "legal-b38c405b0e-a", "model": "llama3.1:latest", "answer": "The Supplier shall maintain product liability insurance with a reputable insurer of no less than AU$10 million.", "latency_s": 0.811}
+{"qid": "legal-b38c405b0e-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.521}
+{"qid": "legal-e5ad84c11c-a", "model": "llama3.1:latest", "answer": "Sixty (60) days from the Effective Date, but not later than December 31, 1999.", "latency_s": 0.875}
+{"qid": "legal-e5ad84c11c-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.532}
+{"qid": "legal-b932d1728e-a", "model": "llama3.1:latest", "answer": "At least 60 days prior to end of such period.", "latency_s": 0.612}
+{"qid": "legal-b932d1728e-u", "model": "llama3.1:latest", "answer": "At least 60 days prior to the end of the period.", "latency_s": 0.672}
+{"qid": "legal-3da31a1509-a", "model": "llama3.1:latest", "answer": "At least sixty (60) days prior written notice.", "latency_s": 0.581}
+{"qid": "legal-3da31a1509-u", "model": "llama3.1:latest", "answer": "I cannot determine which state's or country's law governs the interpretation of the contract from the given context.", "latency_s": 0.877}
+{"qid": "legal-0eae9a1a50-a", "model": "llama3.1:latest", "answer": "Commercial General Liability Insurance, Automobile Liability Insurance, Workers' Compensation Liability Insurance, Employers' Liability Insurance, and Property Insurance all require additional insured endorsement.", "latency_s": 1.064}
+{"qid": "legal-0eae9a1a50-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.525}
+{"qid": "legal-334822f2be-a", "model": "llama3.1:latest", "answer": "I cannot answer this question as it is not specified in the given context.", "latency_s": 0.663}
+{"qid": "legal-334822f2be-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.509}
+{"qid": "legal-1dc8b8c9c7-a", "model": "llama3.1:latest", "answer": "The Publishers and/or their respective independent auditors have the right to conduct an operational audit pertaining to the fees and the Services rendered.", "latency_s": 0.975}
+{"qid": "legal-1dc8b8c9c7-u", "model": "llama3.1:latest", "answer": "The notice must be given on or before 30 September.", "latency_s": 0.593}
+{"qid": "legal-865fac8532-a", "model": "llama3.1:latest", "answer": "One hundred and twenty (120) days.", "latency_s": 0.561}
+{"qid": "legal-865fac8532-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.524}
+{"qid": "legal-68ffdc39c4-a", "model": "llama3.1:latest", "answer": "The State of Ohio.", "latency_s": 0.465}
+{"qid": "legal-68ffdc39c4-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.523}
+{"qid": "legal-65fbaebdb9-a", "model": "llama3.1:latest", "answer": "One (1) Year periods.", "latency_s": 0.501}
+{"qid": "legal-65fbaebdb9-u", "model": "llama3.1:latest", "answer": "The agreement does not specify what consent or notice is required for assignment to a third party.", "latency_s": 0.785}
+{"qid": "legal-0e96060316-a", "model": "llama3.1:latest", "answer": "The third anniversary of the Effective Date.", "latency_s": 0.532}
+{"qid": "legal-0e96060316-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.514}
+{"qid": "legal-40eb5b85f5-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.486}
+{"qid": "legal-40eb5b85f5-u", "model": "llama3.1:latest", "answer": "I cannot determine which state's or country's law governs the interpretation of the contract from the given context.", "latency_s": 0.889}
+{"qid": "legal-d94b660148-a", "model": "llama3.1:latest", "answer": "The laws of the Province of British Columbia.", "latency_s": 0.557}
+{"qid": "legal-d94b660148-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.507}
+{"qid": "legal-8825b9ebbb-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.518}
+{"qid": "legal-8825b9ebbb-u", "model": "llama3.1:latest", "answer": "Sixty days.", "latency_s": 0.421}
+{"qid": "legal-960f9be7e5-a", "model": "llama3.1:latest", "answer": "Prior written consent of the other Party.", "latency_s": 0.499}
+{"qid": "legal-960f9be7e5-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.521}
+{"qid": "legal-48bf215be0-a", "model": "llama3.1:latest", "answer": "Prior written consent of each other party.", "latency_s": 0.52}
+{"qid": "legal-48bf215be0-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.526}
+{"qid": "legal-2cafeb855b-a", "model": "llama3.1:latest", "answer": "Theravance has the right to request an independent certified public accountant to inspect and verify the accuracy of GSK's accounting reports and payments.", "latency_s": 1.03}
+{"qid": "legal-2cafeb855b-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.517}
+{"qid": "legal-7856009494-a", "model": "llama3.1:latest", "answer": "Prior written consent of the other Party.", "latency_s": 0.53}
+{"qid": "legal-7856009494-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.56}
+{"qid": "legal-28a0b24cdd-a", "model": "llama3.1:latest", "answer": "Thirty (30) days written notice.", "latency_s": 0.508}
+{"qid": "legal-28a0b24cdd-u", "model": "llama3.1:latest", "answer": "I cannot answer this question from the context provided.", "latency_s": 0.557}
+{"qid": "legal-aad1ed3513-a", "model": "llama3.1:latest", "answer": "The fifteenth (15th) Contract Year.", "latency_s": 0.583}
+{"qid": "legal-aad1ed3513-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.535}
+{"qid": "legal-e9d32520d1-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.527}
+{"qid": "legal-e9d32520d1-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.543}
+{"qid": "legal-c9627bec16-a", "model": "llama3.1:latest", "answer": "A comprehensive general liability insurance policy and an information and network technology blended liability insurance policy.", "latency_s": 0.761}
+{"qid": "legal-c9627bec16-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.525}
+{"qid": "legal-2b8d455029-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.54}
+{"qid": "legal-2b8d455029-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.521}
+{"qid": "legal-9dd6aa50a7-a", "model": "llama3.1:latest", "answer": "I cannot determine this from the context.", "latency_s": 0.553}
+{"qid": "legal-9dd6aa50a7-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.598}
+{"qid": "legal-405d65c8e1-a", "model": "llama3.1:latest", "answer": "At least 65 days prior to the end of the Initial Term, or any subsequent extension.", "latency_s": 0.811}
+{"qid": "legal-405d65c8e1-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.518}
+{"qid": "legal-5a21b831cb-a", "model": "llama3.1:latest", "answer": "The laws of the State of Florida.", "latency_s": 0.545}
+{"qid": "legal-5a21b831cb-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.463}
+{"qid": "legal-d362d9bab4-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.494}
+{"qid": "legal-d362d9bab4-u", "model": "llama3.1:latest", "answer": "No notice is required, but rather the termination will be effective on the date the notice is received.", "latency_s": 0.825}
+{"qid": "legal-5d27087f51-a", "model": "llama3.1:latest", "answer": "The laws of the State of California govern the interpretation of the contract.", "latency_s": 0.661}
+{"qid": "legal-5d27087f51-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.546}
+{"qid": "legal-fbbe44b1c7-a", "model": "llama3.1:latest", "answer": "The warranty period is not specified in the given context.", "latency_s": 0.6}
+{"qid": "legal-fbbe44b1c7-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.522}
+{"qid": "legal-2f96fea90b-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.517}
+{"qid": "legal-2f96fea90b-u", "model": "llama3.1:latest", "answer": "I cannot answer this question from the context.", "latency_s": 0.527}
+{"qid": "legal-bcf20f144f-a", "model": "llama3.1:latest", "answer": "Upon the reasonable request of Nationwide, you agree to provide access during normal business hours to your facilities and records related to the services provided and the compensation payable hereunder.", "latency_s": 1.129}
+{"qid": "legal-bcf20f144f-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.533}
+{"qid": "legal-b6810a317e-a", "model": "llama3.1:latest", "answer": "The period of license granted shall extend for a period of twenty four (24) months or until terminated.", "latency_s": 0.857}
+{"qid": "legal-b6810a317e-u", "model": "llama3.1:latest", "answer": "I cannot answer this question as there is no mention of insurance in the provided context.", "latency_s": 0.764}
+{"qid": "legal-a2c222c418-a", "model": "llama3.1:latest", "answer": "Two-year periods.", "latency_s": 0.424}
+{"qid": "legal-a2c222c418-u", "model": "llama3.1:latest", "answer": "Two (2) months prior to the end of such initial term or any subsequent Renewal Period.", "latency_s": 0.81}
+{"qid": "legal-b0260830c9-a", "model": "llama3.1:latest", "answer": "Constellation shall allow the HOF Entities to audit during normal business hours all relevant Constellation records related to New Business generated during the immediately preceding calendar year.", "latency_s": 1.125}
+{"qid": "legal-b0260830c9-u", "model": "llama3.1:latest", "answer": "I cannot answer this question from the context.", "latency_s": 0.555}
+{"qid": "legal-f911f5960f-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.572}
+{"qid": "legal-f911f5960f-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.351}
+{"qid": "legal-3e5d9775a9-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.531}
+{"qid": "legal-3e5d9775a9-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.544}
+{"qid": "legal-4efaf028b6-a", "model": "llama3.1:latest", "answer": "The laws of the State of Texas govern the interpretation of the contract.", "latency_s": 0.706}
+{"qid": "legal-4efaf028b6-u", "model": "llama3.1:latest", "answer": "I cannot answer this question as it is not specified in the given context.", "latency_s": 0.752}
+{"qid": "legal-8878daaf0e-a", "model": "llama3.1:latest", "answer": "Ninety days.", "latency_s": 0.463}
+{"qid": "legal-8878daaf0e-u", "model": "llama3.1:latest", "answer": "I cannot answer this question from the given context.", "latency_s": 0.589}
+{"qid": "legal-88e9d0fd5f-a", "model": "llama3.1:latest", "answer": "Umbrella/Excess Liability, Product Recall Insurance, Workers' Compensation Coverage plus Occupational Disease Insurance, Auto Liability, Commercial General Liability Insurance, Employers Liability.", "latency_s": 1.172}
+{"qid": "legal-88e9d0fd5f-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.508}
+{"qid": "legal-8c2b82f8da-a", "model": "llama3.1:latest", "answer": "Three (3) year periods.", "latency_s": 0.51}
+{"qid": "legal-8c2b82f8da-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.551}
+{"qid": "legal-b7ffa18515-a", "model": "llama3.1:latest", "answer": "Prior written consent of the other Party.", "latency_s": 0.501}
+{"qid": "legal-b7ffa18515-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.523}
+{"qid": "legal-43443817c7-a", "model": "llama3.1:latest", "answer": "Thirty-six months after the Hosting Service Ready Date.", "latency_s": 0.568}
+{"qid": "legal-43443817c7-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.517}
+{"qid": "legal-b37818b282-a", "model": "llama3.1:latest", "answer": "At least six (6) months prior to the expiration of the then-current Term.", "latency_s": 0.745}
+{"qid": "legal-b37818b282-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.538}
+{"qid": "legal-ecded1738f-a", "model": "llama3.1:latest", "answer": "A party has duplicating rights during normal business hours to all records, books, contracts, instruments, computer data and other data and information in its possession relating to the assets, Liabilities, Licensed Materials, business and affairs of the other.", "latency_s": 1.547}
+{"qid": "legal-ecded1738f-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.553}
+{"qid": "legal-f4ea81222a-a", "model": "llama3.1:latest", "answer": "The Parties may extend the Term for an additional year period by entering into a written addendum.", "latency_s": 0.8}
+{"qid": "legal-f4ea81222a-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.47}
+{"qid": "legal-9d6e05da51-a", "model": "llama3.1:latest", "answer": "At least one hundred twenty (120) days prior to the end of the Initial Term or any renewal.", "latency_s": 0.853}
+{"qid": "legal-9d6e05da51-u", "model": "llama3.1:latest", "answer": "I cannot answer that question. The context does not contain information about what insurance a party must maintain for the benefit of the counterparty.", "latency_s": 1.018}
+{"qid": "legal-cf6f239751-a", "model": "llama3.1:latest", "answer": "Ninety (90) days' written notice.", "latency_s": 0.606}
+{"qid": "legal-cf6f239751-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.484}
+{"qid": "legal-7d580fb68e-a", "model": "llama3.1:latest", "answer": "The prior written consent of the other party.", "latency_s": 0.565}
+{"qid": "legal-7d580fb68e-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.456}
+{"qid": "legal-b41d4be0d5-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.543}
+{"qid": "legal-b41d4be0d5-u", "model": "llama3.1:latest", "answer": "30 days.", "latency_s": 0.422}
+{"qid": "legal-d25fddd968-a", "model": "qwen2.5:7b-instruct", "answer": "The laws of the People's Republic of China govern the interpretation of the agreement, with general international business practices applying when Chinese laws do not cover specific matters.", "latency_s": 4.213}
+{"qid": "legal-d25fddd968-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.479}
+{"qid": "legal-064c763018-a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.479}
+{"qid": "legal-064c763018-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.483}
+{"qid": "legal-742e32d78e-a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.516}
+{"qid": "legal-742e32d78e-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.521}
+{"qid": "legal-29a89641ff-a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.506}
+{"qid": "legal-29a89641ff-u", "model": "qwen2.5:7b-instruct", "answer": "The notice period required to terminate renewal is Ninety (90) days.", "latency_s": 0.672}
+{"qid": "legal-af75e0a578-a", "model": "qwen2.5:7b-instruct", "answer": "The renewal term after the initial term expires is an additional two year period, with both parties needing to consent in writing.", "latency_s": 0.88}
+{"qid": "legal-af75e0a578-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.467}
+{"qid": "legal-7697e11f7a-a", "model": "qwen2.5:7b-instruct", "answer": "The contract's initial term will expire on July 31, 2021.", "latency_s": 0.786}
+{"qid": "legal-7697e11f7a-u", "model": "qwen2.5:7b-instruct", "answer": "The context does not specify a renewal term after the initial term expires.", "latency_s": 0.666}
+{"qid": "legal-fd3edb23fc-a", "model": "qwen2.5:7b-instruct", "answer": "Party B shall purchase sufficient insurance for transportation vehicles, including third-party liability insurance not lower than RMB1 million and injury insurance for at least two persons with coverage not lower than RMB500,000 per person.", "latency_s": 1.433}
+{"qid": "legal-fd3edb23fc-u", "model": "qwen2.5:7b-instruct", "answer": "Without Party A's approval, Party B shall not transfer the carriage of goods to any third party in the designated route.", "latency_s": 0.839}
+{"qid": "legal-59b5d04c23-a", "model": "qwen2.5:7b-instruct", "answer": "The agreement is governed by and construed in accordance with the laws of the State of New York.", "latency_s": 0.756}
+{"qid": "legal-59b5d04c23-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.485}
+{"qid": "legal-600e7bb04a-a", "model": "qwen2.5:7b-instruct", "answer": "The consent of the other Party is required for an assignment.", "latency_s": 0.59}
+{"qid": "legal-600e7bb04a-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.494}
+{"qid": "legal-bb26b85b6e-a", "model": "qwen2.5:7b-instruct", "answer": "The Manufacturing Companies shall maintain product liability insurance to indemnify the Customer, and the Customer shall maintain product liability insurance naming the Manufacturer as an Additional Insured.", "latency_s": 1.046}
+{"qid": "legal-bb26b85b6e-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.479}
+{"qid": "legal-525df89257-a", "model": "qwen2.5:7b-instruct", "answer": "The contract's initial term will expire on December 31, 2012.", "latency_s": 0.78}
+{"qid": "legal-525df89257-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.498}
+{"qid": "legal-5a048e528c-a", "model": "qwen2.5:7b-instruct", "answer": "Five days.", "latency_s": 0.387}
+{"qid": "legal-5a048e528c-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.478}
+{"qid": "legal-a2b52d0f78-a", "model": "qwen2.5:7b-instruct", "answer": "Except for assignments in connection with an acquisition, a party must provide written notice and obtain prior written consent from the other party to assign the contract to a third party.", "latency_s": 1.087}
+{"qid": "legal-a2b52d0f78-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.508}
+{"qid": "legal-73b5e33be7-a", "model": "qwen2.5:7b-instruct", "answer": "Each party has the right to examine said books and records; provided that such examination will be made no more than twice in any given twelve month period, and shall be made during normal business hours.", "latency_s": 1.223}
+{"qid": "legal-73b5e33be7-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.503}
+{"qid": "legal-a0fc134002-a", "model": "qwen2.5:7b-instruct", "answer": "The contract is governed by the laws of the State of Delaware.", "latency_s": 0.622}
+{"qid": "legal-a0fc134002-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.505}
+{"qid": "legal-b6da212c50-a", "model": "qwen2.5:7b-instruct", "answer": "LMG must maintain and keep in force various insurance coverages, including workers' compensation, employer's liability, commercial general liability, commercial automobile liability, umbrella liability, special form property insurance, and employee dishonesty insurance, with specified limits, and name TAG as an additional insured on the commercial general liability policies and loss payee on the property insurance policies.", "latency_s": 2.023}
+{"qid": "legal-b6da212c50-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.507}
+{"qid": "legal-22f4a148cd-a", "model": "qwen2.5:7b-instruct", "answer": "The agreement can be renewed annually for a period of one year upon Lucent's written consent, which shall not be unreasonably withheld.", "latency_s": 0.986}
+{"qid": "legal-22f4a148cd-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.533}
+{"qid": "legal-e55ed304f5-a", "model": "qwen2.5:7b-instruct", "answer": "The contract's initial term will expire after the final race of the year-2000 Winston Cup season.", "latency_s": 0.875}
+{"qid": "legal-e55ed304f5-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.512}
+{"qid": "legal-bfb865a5af-a", "model": "qwen2.5:7b-instruct", "answer": "Prior written notice to Licensor is required for assignment or sublicensing. Consent from Licensor may not be unreasonably withheld or delayed for assignments in whole, but specific rights under Section 2(a) require prior written consent.", "latency_s": 1.42}
+{"qid": "legal-bfb865a5af-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.499}
+{"qid": "legal-30d63c5f39-a", "model": "qwen2.5:7b-instruct", "answer": "The State of Delaware.", "latency_s": 0.424}
+{"qid": "legal-30d63c5f39-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.515}
+{"qid": "legal-83e8ea20b2-a", "model": "qwen2.5:7b-instruct", "answer": "The notice period required to terminate renewal is one hundred twenty (120) days.", "latency_s": 0.75}
+{"qid": "legal-83e8ea20b2-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.491}
+{"qid": "legal-f8650acbe3-a", "model": "qwen2.5:7b-instruct", "answer": "The agreement will continue on a year-to-year basis (\"Extended Term(s)\") until terminated by either party with six months' written notice.", "latency_s": 0.967}
+{"qid": "legal-f8650acbe3-u", "model": "qwen2.5:7b-instruct", "answer": "There is no explicit duration given for warranties against defects or errors; it only states that there are no programming conditions limiting use after a certain time.", "latency_s": 1.008}
+{"qid": "legal-e45019cd4a-a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.506}
+{"qid": "legal-e45019cd4a-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.489}
+{"qid": "legal-261dc62fa7-a", "model": "qwen2.5:7b-instruct", "answer": "The notice period required to terminate renewal is sixty (60) days.", "latency_s": 0.666}
+{"qid": "legal-261dc62fa7-u", "model": "qwen2.5:7b-instruct", "answer": "The reasonable shelf life of the Product.", "latency_s": 0.483}
+{"qid": "legal-f343253f63-a", "model": "qwen2.5:7b-instruct", "answer": "Except as agreed by the Parties in writing or as otherwise stated in the Exhibits, Company may terminate for convenience any Transition Service, and RGHI may terminate for convenience any Reverse Transition Service, upon 30 days' prior written notice of such termination.", "latency_s": 1.551}
+{"qid": "legal-f343253f63-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.497}
+{"qid": "legal-f924506e47-a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.5}
+{"qid": "legal-f924506e47-u", "model": "qwen2.5:7b-instruct", "answer": "Six (6) months.", "latency_s": 0.476}
+{"qid": "legal-0cde3ce8ae-a", "model": "qwen2.5:7b-instruct", "answer": "The Term will automatically renew for additional 1-year terms.", "latency_s": 0.584}
+{"qid": "legal-0cde3ce8ae-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.483}
+{"qid": "legal-ba690152b9-a", "model": "qwen2.5:7b-instruct", "answer": "During reasonable business hours, IMPCO and MIL/MINDA have the right to inspect, and make copies of any and all of the JVC's business records, including but not limited to financial records, books, accounts and reports, and also have the right to visit, enter and inspect each plant and other establishment at which the JVC manufactures and/or processes the Products.", "latency_s": 2.169}
+{"qid": "legal-ba690152b9-u", "model": "qwen2.5:7b-instruct", "answer": "No specific consent or notice is required for IMPCO to assign its holdings to an Affiliate, provided the Affiliate agrees to be bound by the agreement's provisions.", "latency_s": 1.079}
+{"qid": "legal-d6b4a2227c-a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.555}
+{"qid": "legal-d6b4a2227c-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.507}
+{"qid": "legal-9f0264b0fb-a", "model": "qwen2.5:7b-instruct", "answer": "Prior written consent from the other parties is required for an assignment.", "latency_s": 0.662}
+{"qid": "legal-9f0264b0fb-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.483}
+{"qid": "legal-a1dc762e02-a", "model": "qwen2.5:7b-instruct", "answer": "The initial term will expire two years from the effective date, which is 10/30/2000.", "latency_s": 0.928}
+{"qid": "legal-a1dc762e02-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.501}
+{"qid": "legal-9c5033e3de-a", "model": "qwen2.5:7b-instruct", "answer": "Prior written notice.", "latency_s": 0.415}
+{"qid": "legal-9c5033e3de-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.516}
+{"qid": "legal-ee4dc2c0de-a", "model": "qwen2.5:7b-instruct", "answer": "HERC must obtain and maintain standard liability insurance and business interruption policy with advertising injury protection, naming THC and HSI as additional insureds.", "latency_s": 1.023}
+{"qid": "legal-ee4dc2c0de-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.543}
+{"qid": "legal-fc6a44ea14-a", "model": "qwen2.5:7b-instruct", "answer": "The Agreement is governed and construed according to the laws of the State of California.", "latency_s": 0.729}
+{"qid": "legal-fc6a44ea14-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.51}
+{"qid": "legal-50df82cad9-a", "model": "qwen2.5:7b-instruct", "answer": "BKC has the unrestricted right to enter the Franchised Restaurant to conduct inspections without prior notice at any time.", "latency_s": 0.894}
+{"qid": "legal-50df82cad9-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.511}
+{"qid": "legal-2f865a9fa2-a", "model": "qwen2.5:7b-instruct", "answer": "The warranty lasts for 90 days.", "latency_s": 0.516}
+{"qid": "legal-2f865a9fa2-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.479}
+{"qid": "legal-e689128593-a", "model": "qwen2.5:7b-instruct", "answer": "At least [***] prior to the end of the then-current Term.", "latency_s": 0.686}
+{"qid": "legal-e689128593-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.486}
+{"qid": "legal-847299be55-a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.52}
+{"qid": "legal-847299be55-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.496}
+{"qid": "legal-45a1da2912-a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.521}
+{"qid": "legal-45a1da2912-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.499}
+{"qid": "legal-9e3457a6de-a", "model": "qwen2.5:7b-instruct", "answer": "The contract's initial term expires on October 31, 2017.", "latency_s": 0.764}
+{"qid": "legal-9e3457a6de-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.326}
+{"qid": "legal-75d9b8273f-a", "model": "qwen2.5:7b-instruct", "answer": "The party can review the books and records of the other party and discuss their affairs, finances, and condition at reasonable times and upon reasonable prior notice.", "latency_s": 1.021}
+{"qid": "legal-75d9b8273f-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.495}
+{"qid": "legal-d6d30a576e-a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.51}
+{"qid": "legal-d6d30a576e-u", "model": "qwen2.5:7b-instruct", "answer": "The insurer must provide at least thirty (30) days' prior written notice.", "latency_s": 0.717}
+{"qid": "legal-9ec8ac8f3b-a", "model": "qwen2.5:7b-instruct", "answer": "15 days.", "latency_s": 0.393}
+{"qid": "legal-9ec8ac8f3b-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.521}
+{"qid": "legal-eaf67f43bc-a", "model": "qwen2.5:7b-instruct", "answer": "The renewal term is a subsequent five (5) year term, negotiated in good faith upon mutual understanding.", "latency_s": 0.84}
+{"qid": "legal-eaf67f43bc-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.509}
+{"qid": "legal-0d2fc3f840-a", "model": "qwen2.5:7b-instruct", "answer": "The agreement is governed by the laws of the Province of British Columbia.", "latency_s": 0.631}
+{"qid": "legal-0d2fc3f840-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.524}
+{"qid": "legal-b34aa9e0fc-a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.498}
+{"qid": "legal-b34aa9e0fc-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.501}
+{"qid": "legal-91163d3cda-a", "model": "qwen2.5:7b-instruct", "answer": "The notice period required to terminate renewal is no less than 120 days prior to the applicable expiry date.", "latency_s": 0.892}
+{"qid": "legal-91163d3cda-u", "model": "qwen2.5:7b-instruct", "answer": "Bunker One must maintain proceeds of insurance with respect to the Inventory that are received by Bunker One for the benefit of the counterparty.", "latency_s": 1.028}
+{"qid": "legal-a0582682d9-a", "model": "qwen2.5:7b-instruct", "answer": "Party B may not assign its rights and obligations hereunder without Party A's consent in writing.", "latency_s": 0.787}
+{"qid": "legal-a0582682d9-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.515}
+{"qid": "legal-1862d60b80-a", "model": "qwen2.5:7b-instruct", "answer": "A party can inspect the other party's records to verify accuracy once every 12 months, but this inspection must not unreasonably interfere with the inspected party's business activities.", "latency_s": 1.156}
+{"qid": "legal-1862d60b80-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.502}
+{"qid": "legal-c83f435877-a", "model": "qwen2.5:7b-instruct", "answer": "Up to one year beyond the then-current expiration date.", "latency_s": 0.574}
+{"qid": "legal-c83f435877-u", "model": "qwen2.5:7b-instruct", "answer": "Either party may terminate this Agreement without cause by giving the other party [*****] days prior written notice.", "latency_s": 0.804}
+{"qid": "legal-fa918bf396-a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.488}
+{"qid": "legal-fa918bf396-u", "model": "qwen2.5:7b-instruct", "answer": "The agreement does not specify a renewal term; it only mentions the initial term of two years and the possibility of extension by both parties in writing before expiration.", "latency_s": 1.039}
+{"qid": "legal-225dbe5fc5-a", "model": "qwen2.5:7b-instruct", "answer": "The notice period required to terminate renewal is ninety (90) days.", "latency_s": 0.685}
+{"qid": "legal-225dbe5fc5-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.511}
+{"qid": "legal-cf62396994-a", "model": "qwen2.5:7b-instruct", "answer": "M&I shall maintain Commercial General Liability Insurance, Fidelity Insurance, Workers' Compensation Insurance, and All Risk Property Insurance as specified in the context.", "latency_s": 1.071}
+{"qid": "legal-cf62396994-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.509}
+{"qid": "legal-aa79f675e6-a", "model": "qwen2.5:7b-instruct", "answer": "The initial term of the agreement shall expire ten (10) years from the Effective Date.", "latency_s": 0.774}
+{"qid": "legal-aa79f675e6-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.509}
+{"qid": "legal-e82de9d0b8-a", "model": "qwen2.5:7b-instruct", "answer": "At least 60 days' written notice.", "latency_s": 0.538}
+{"qid": "legal-e82de9d0b8-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.488}
+{"qid": "legal-9d9e4c4f29-a", "model": "qwen2.5:7b-instruct", "answer": "The agreement will automatically renew on a year-to-year basis.", "latency_s": 0.615}
+{"qid": "legal-9d9e4c4f29-u", "model": "qwen2.5:7b-instruct", "answer": "30 days.", "latency_s": 0.404}
+{"qid": "legal-78cec52fb6-a", "model": "qwen2.5:7b-instruct", "answer": "One month.", "latency_s": 0.391}
+{"qid": "legal-78cec52fb6-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.521}
+{"qid": "legal-df11df70d7-a", "model": "qwen2.5:7b-instruct", "answer": "The formation, validity, interpretation, and implementation of this Contract, and any disputes arising under this Contract, shall be governed by the published laws of the People's Republic of China.", "latency_s": 1.169}
+{"qid": "legal-df11df70d7-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.479}
+{"qid": "legal-ac9fb90de6-a", "model": "qwen2.5:7b-instruct", "answer": "NeuroBo has the right to inspect Dong-A's manufacturing facilities upon [***] days' notice and at mutually agreed times during Dong-A's normal business hours, but no more frequently than [***] time(s) per year.", "latency_s": 1.436}
+{"qid": "legal-ac9fb90de6-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.476}
+{"qid": "legal-3d57193fe9-a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.487}
+{"qid": "legal-3d57193fe9-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.486}
+{"qid": "legal-e68f0da652-a", "model": "qwen2.5:7b-instruct", "answer": "Prior written consent from the other Party is required for assignment, and notices must be properly addressed as specified in the agreement.", "latency_s": 0.896}
+{"qid": "legal-e68f0da652-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.493}
+{"qid": "legal-c7bc09328b-a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.483}
+{"qid": "legal-c7bc09328b-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.469}
+{"qid": "legal-96841f64a1-a", "model": "qwen2.5:7b-instruct", "answer": "30 days.", "latency_s": 0.426}
+{"qid": "legal-96841f64a1-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.422}
+{"qid": "legal-d2e6503bf7-a", "model": "qwen2.5:7b-instruct", "answer": "The contract's initial term will expire 10 years after the Effective Date.", "latency_s": 0.712}
+{"qid": "legal-d2e6503bf7-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.529}
+{"qid": "legal-3454ce5aac-a", "model": "qwen2.5:7b-instruct", "answer": "The Agent shall maintain full insurance against the risk of loss or damages to the Roundup Products for any Agents' warehouse where Roundup Products are under the custody of the Agent.", "latency_s": 1.193}
+{"qid": "legal-3454ce5aac-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.513}
+{"qid": "legal-a708c3a08a-a", "model": "qwen2.5:7b-instruct", "answer": "Upon 30 days' notice, a party can audit the relevant books and records of the other party and its Affiliates at the other party's facility(ies) in the Territory where such books and records are normally kept.", "latency_s": 1.486}
+{"qid": "legal-a708c3a08a-u", "model": "qwen2.5:7b-instruct", "answer": "The notice period for termination of a Renewal Term is 90 days, or as far in advance as practicable if the Parties agree to a Renewal Term less than ninety (90) days prior the commencement of such Renewal Term.", "latency_s": 1.547}
+{"qid": "legal-9accf88f74-a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.483}
+{"qid": "legal-9accf88f74-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.5}
+{"qid": "legal-68ddb255ff-a", "model": "qwen2.5:7b-instruct", "answer": "English law governs the interpretation of the contract.", "latency_s": 0.54}
+{"qid": "legal-68ddb255ff-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.494}
+{"qid": "legal-63a4d167c1-a", "model": "qwen2.5:7b-instruct", "answer": "Prior written consent of the other Party is required for assignment, except in specific circumstances outlined.", "latency_s": 0.728}
+{"qid": "legal-63a4d167c1-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.478}
+{"qid": "legal-a97249f41f-a", "model": "qwen2.5:7b-instruct", "answer": "The agreement shall be automatically renewed for successive one year periods.", "latency_s": 0.604}
+{"qid": "legal-a97249f41f-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.483}
+{"qid": "legal-c0083ffb57-a", "model": "qwen2.5:7b-instruct", "answer": "The validity, interpretation, construction and performance of this Agreement shall be governed in accordance with the laws of the State of New Jersey without giving effect to the principles of conflicts of laws of such state.", "latency_s": 1.227}
+{"qid": "legal-c0083ffb57-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.481}
+{"qid": "legal-135c2675eb-a", "model": "qwen2.5:7b-instruct", "answer": "The contract's initial term expires upon giving the required minimum advance written notice, which is either 6 weeks or such other longer period as required by law.", "latency_s": 1.043}
+{"qid": "legal-135c2675eb-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.462}
+{"qid": "legal-aff4f22704-a", "model": "qwen2.5:7b-instruct", "answer": "The Agreement will continue automatically for successive annual periods if specifically approved at least annually by certain conditions.", "latency_s": 0.751}
+{"qid": "legal-aff4f22704-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.484}
+{"qid": "legal-ad85d38d21-a", "model": "qwen2.5:7b-instruct", "answer": "The warranty period is one year following Installation but not exceeding eighteen months from shipment.", "latency_s": 0.669}
+{"qid": "legal-ad85d38d21-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.473}
+{"qid": "legal-c65c9d0225-a", "model": "qwen2.5:7b-instruct", "answer": "The Consultant must obtain the Company's express prior written consent before assigning or transferring any rights or delegating obligations under the agreement.", "latency_s": 0.874}
+{"qid": "legal-c65c9d0225-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.47}
+{"qid": "legal-e329a2133a-a", "model": "qwen2.5:7b-instruct", "answer": "90 days.", "latency_s": 0.386}
+{"qid": "legal-e329a2133a-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.466}
+{"qid": "legal-72f3fbd7ff-a", "model": "qwen2.5:7b-instruct", "answer": "Two weeks.", "latency_s": 0.374}
+{"qid": "legal-72f3fbd7ff-u", "model": "qwen2.5:7b-instruct", "answer": "Two weeks.", "latency_s": 0.382}
+{"qid": "legal-6c26bf0084-a", "model": "qwen2.5:7b-instruct", "answer": "During the Term of this Agreement and for two (2) years thereafter, Client and/or its authorized representative(s) shall have the right to verify information and audit EFS's books and records.", "latency_s": 1.239}
+{"qid": "legal-6c26bf0084-u", "model": "qwen2.5:7b-instruct", "answer": "The notice period for termination of a Renewal Term due to breach is 30 days.", "latency_s": 0.787}
+{"qid": "legal-258d4c1d3c-a", "model": "qwen2.5:7b-instruct", "answer": "The Agreement can be extended for additional one-year terms upon mutual agreement, predicated on satisfactory performance by both parties.", "latency_s": 0.93}
+{"qid": "legal-258d4c1d3c-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.503}
+{"qid": "legal-aba82c80ff-a", "model": "qwen2.5:7b-instruct", "answer": "90 days.", "latency_s": 0.42}
+{"qid": "legal-aba82c80ff-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.492}
+{"qid": "legal-58ed735f48-a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.508}
+{"qid": "legal-58ed735f48-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.49}
+{"qid": "legal-491f81e6ee-a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.501}
+{"qid": "legal-491f81e6ee-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.508}
+{"qid": "legal-bf8392e91d-a", "model": "qwen2.5:7b-instruct", "answer": "90 days.", "latency_s": 0.404}
+{"qid": "legal-bf8392e91d-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.509}
+{"qid": "legal-283a8d40a9-a", "model": "qwen2.5:7b-instruct", "answer": "The laws of the State of Florida govern the interpretation of the contract.", "latency_s": 0.636}
+{"qid": "legal-283a8d40a9-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.489}
+{"qid": "legal-d8b0ce7982-a", "model": "qwen2.5:7b-instruct", "answer": "The contract's initial term will expire five (5) years following the Effective Date.", "latency_s": 0.722}
+{"qid": "legal-d8b0ce7982-u", "model": "qwen2.5:7b-instruct", "answer": "90 days.", "latency_s": 0.415}
+{"qid": "legal-16d8913076-a", "model": "qwen2.5:7b-instruct", "answer": "The validity, construction, and enforceability of this agreement shall be governed by the laws of the State of Minnesota, without giving effect to conflict of laws principles thereof.", "latency_s": 1.11}
+{"qid": "legal-16d8913076-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.484}
+{"qid": "legal-efb5ed81b5-a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.494}
+{"qid": "legal-efb5ed81b5-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.502}
+{"qid": "legal-579ee4681e-a", "model": "qwen2.5:7b-instruct", "answer": "Service Provider must maintain commercial general liability, automobile liability, worker's compensation, and excess liability insurance for the benefit of Owner.", "latency_s": 0.902}
+{"qid": "legal-579ee4681e-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.55}
+{"qid": "legal-e265df8079-a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.481}
+{"qid": "legal-e265df8079-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.485}
+{"qid": "legal-f95720e5c7-a", "model": "qwen2.5:7b-instruct", "answer": "The contract does not specify an expiration date for the initial term; it only states that employment continues unless either party gives notice as per paragraph 11.", "latency_s": 1.031}
+{"qid": "legal-f95720e5c7-u", "model": "qwen2.5:7b-instruct", "answer": "Six months.", "latency_s": 0.354}
+{"qid": "legal-cbf2e01edc-a", "model": "qwen2.5:7b-instruct", "answer": "No variation of this Agreement (or any of the documents referred to in it) shall be valid unless it is in writing and signed by or on behalf of each of the parties.", "latency_s": 1.167}
+{"qid": "legal-cbf2e01edc-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.485}
+{"qid": "legal-26ad58ec08-a", "model": "qwen2.5:7b-instruct", "answer": "The Initial Term shall automatically renew for one-month periods thereafter.", "latency_s": 0.576}
+{"qid": "legal-26ad58ec08-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.482}
+{"qid": "legal-bcaa9b9790-a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.487}
+{"qid": "legal-bcaa9b9790-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.483}
+{"qid": "legal-83bec3d29f-a", "model": "qwen2.5:7b-instruct", "answer": "Six months.", "latency_s": 0.37}
+{"qid": "legal-83bec3d29f-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.475}
+{"qid": "legal-3ecdec041d-a", "model": "qwen2.5:7b-instruct", "answer": "Distributor shall make such books and records available to Developer, at Distributor's place of business during normal business hours, to audit the payments being made by Distributor hereunder.", "latency_s": 1.164}
+{"qid": "legal-3ecdec041d-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.483}
+{"qid": "legal-e4dcd6dd9e-a", "model": "qwen2.5:7b-instruct", "answer": "Prior written consent of the other party is required for assignment.", "latency_s": 0.575}
+{"qid": "legal-e4dcd6dd9e-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.495}
+{"qid": "legal-be96d6bcf5-a", "model": "qwen2.5:7b-instruct", "answer": "The agreement automatically renewes for successive additional three-year terms.", "latency_s": 0.584}
+{"qid": "legal-be96d6bcf5-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.491}
+{"qid": "legal-eec044eea7-a", "model": "qwen2.5:7b-instruct", "answer": "A party has the right to request an independent audit of the records for any Calendar Year ending not more than thirty-six months prior to the date of such request, but this can only be done once in each Calendar Year and at their own expense.", "latency_s": 1.475}
+{"qid": "legal-eec044eea7-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.486}
+{"qid": "legal-382493e4e4-a", "model": "qwen2.5:7b-instruct", "answer": "The warranty covers defective Products for 365 days from satisfactory installation.", "latency_s": 0.65}
+{"qid": "legal-382493e4e4-u", "model": "qwen2.5:7b-instruct", "answer": "30 days.", "latency_s": 0.38}
+{"qid": "legal-d2d17f9e70-a", "model": "qwen2.5:7b-instruct", "answer": "90 days.", "latency_s": 0.397}
+{"qid": "legal-d2d17f9e70-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.491}
+{"qid": "legal-de67066657-a", "model": "qwen2.5:7b-instruct", "answer": "The laws of the State of Nevada, USA govern the interpretation of the contract.", "latency_s": 0.66}
+{"qid": "legal-de67066657-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.48}
+{"qid": "legal-b38c405b0e-a", "model": "qwen2.5:7b-instruct", "answer": "The Supplier shall maintain product liability insurance with a reputable insurer of no less than AU$10 million for any one occurrence for any and all liability (however arising) for a claim that the Products are faulty or defective.", "latency_s": 1.355}
+{"qid": "legal-b38c405b0e-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.479}
+{"qid": "legal-e5ad84c11c-a", "model": "qwen2.5:7b-instruct", "answer": "The warranty covers a period of sixty (60) days from the Effective Date but not later than December 31, 1999.", "latency_s": 1.018}
+{"qid": "legal-e5ad84c11c-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.483}
+{"qid": "legal-b932d1728e-a", "model": "qwen2.5:7b-instruct", "answer": "60 days.", "latency_s": 0.398}
+{"qid": "legal-b932d1728e-u", "model": "qwen2.5:7b-instruct", "answer": "60 days.", "latency_s": 0.38}
+{"qid": "legal-3da31a1509-a", "model": "qwen2.5:7b-instruct", "answer": "60 days.", "latency_s": 0.39}
+{"qid": "legal-3da31a1509-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.487}
+{"qid": "legal-0eae9a1a50-a", "model": "qwen2.5:7b-instruct", "answer": "Each Party must maintain Commercial General Liability Insurance, Automobile Liability Insurance, Workers' Compensation Liability Insurance, Employers' Liability Insurance, and Property Insurance with specific coverage details and endorsements as outlined in the context, all requiring additional insured endorsements and waivers of subrogation.", "latency_s": 1.544}
+{"qid": "legal-0eae9a1a50-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.473}
+{"qid": "legal-334822f2be-a", "model": "qwen2.5:7b-instruct", "answer": "The Company and each of its subsidiaries maintains insurance covering their properties, personnel and business as per customary industry practice to protect them and their businesses. I cannot answer this from the context.", "latency_s": 1.136}
+{"qid": "legal-334822f2be-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.464}
+{"qid": "legal-1dc8b8c9c7-a", "model": "qwen2.5:7b-instruct", "answer": "The Publishers and/or their independent auditors have the right to conduct an operational audit pertaining to the fees and Services rendered, including inspecting records relating to the fees and Services provided.", "latency_s": 1.155}
+{"qid": "legal-1dc8b8c9c7-u", "model": "qwen2.5:7b-instruct", "answer": "The notice for renewal must be given on or before 30 September of the year preceding the renewal.", "latency_s": 0.792}
+{"qid": "legal-865fac8532-a", "model": "qwen2.5:7b-instruct", "answer": "120 days.", "latency_s": 0.456}
+{"qid": "legal-865fac8532-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.489}
+{"qid": "legal-68ffdc39c4-a", "model": "qwen2.5:7b-instruct", "answer": "The Agreement shall be construed and interpreted in accordance with the laws of the State of Ohio.", "latency_s": 0.739}
+{"qid": "legal-68ffdc39c4-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.457}
+{"qid": "legal-65fbaebdb9-a", "model": "qwen2.5:7b-instruct", "answer": "The agreement can be extended for successive one-year periods through written agreement between the parties.", "latency_s": 0.689}
+{"qid": "legal-65fbaebdb9-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.497}
+{"qid": "legal-0e96060316-a", "model": "qwen2.5:7b-instruct", "answer": "The contract's initial term will expire on the later of (i) the third anniversary of the Effective Date or (ii) the date on which ETI ceases to be a Subsidiary of NTL.", "latency_s": 1.336}
+{"qid": "legal-0e96060316-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.52}
+{"qid": "legal-40eb5b85f5-a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.49}
+{"qid": "legal-40eb5b85f5-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.488}
+{"qid": "legal-d94b660148-a", "model": "qwen2.5:7b-instruct", "answer": "The Agreement will be governed exclusively by and construed in accordance with the laws of the Province of British Columbia.", "latency_s": 0.781}
+{"qid": "legal-d94b660148-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.476}
+{"qid": "legal-8825b9ebbb-a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.488}
+{"qid": "legal-8825b9ebbb-u", "model": "qwen2.5:7b-instruct", "answer": "Either party must provide at least sixty (60) days prior written notice for termination without cause.", "latency_s": 0.763}
+{"qid": "legal-960f9be7e5-a", "model": "qwen2.5:7b-instruct", "answer": "Prior written consent from the other Party is required.", "latency_s": 0.526}
+{"qid": "legal-960f9be7e5-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.473}
+{"qid": "legal-48bf215be0-a", "model": "qwen2.5:7b-instruct", "answer": "Prior written consent of each of the other parties is required for any assignment.", "latency_s": 0.651}
+{"qid": "legal-48bf215be0-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.487}
+{"qid": "legal-2cafeb855b-a", "model": "qwen2.5:7b-instruct", "answer": "Theravance has the right to request inspection, review, and audit of GSK's financial records related to Net Sales during normal business hours with reasonable advance notice.", "latency_s": 1.098}
+{"qid": "legal-2cafeb855b-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.488}
+{"qid": "legal-7856009494-a", "model": "qwen2.5:7b-instruct", "answer": "The agreement shall not otherwise be assignable without the prior written consent of the other Party.", "latency_s": 0.704}
+{"qid": "legal-7856009494-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.519}
+{"qid": "legal-28a0b24cdd-a", "model": "qwen2.5:7b-instruct", "answer": "Thirty (30) days.", "latency_s": 0.453}
+{"qid": "legal-28a0b24cdd-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.479}
+{"qid": "legal-aad1ed3513-a", "model": "qwen2.5:7b-instruct", "answer": "The contract's initial term will expire at the end of the fifteenth (15th) Contract Year from the Effective Date.", "latency_s": 0.913}
+{"qid": "legal-aad1ed3513-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.514}
+{"qid": "legal-e9d32520d1-a", "model": "qwen2.5:7b-instruct", "answer": "During the Restricted Period, the Acquiror has the right to access and receive copies of the Company's books, records, Tax Returns, work papers, and other documents upon reasonable notice.", "latency_s": 1.2}
+{"qid": "legal-e9d32520d1-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.491}
+{"qid": "legal-c9627bec16-a", "model": "qwen2.5:7b-instruct", "answer": "Both Parties must maintain comprehensive general liability insurance and information and network technology blended liability insurance.", "latency_s": 0.693}
+{"qid": "legal-c9627bec16-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.486}
+{"qid": "legal-2b8d455029-a", "model": "qwen2.5:7b-instruct", "answer": "The context does not specify how much notice is required for termination without cause.", "latency_s": 0.628}
+{"qid": "legal-2b8d455029-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.487}
+{"qid": "legal-9dd6aa50a7-a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.504}
+{"qid": "legal-9dd6aa50a7-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.542}
+{"qid": "legal-405d65c8e1-a", "model": "qwen2.5:7b-instruct", "answer": "65 days.", "latency_s": 0.38}
+{"qid": "legal-405d65c8e1-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.519}
+{"qid": "legal-5a21b831cb-a", "model": "qwen2.5:7b-instruct", "answer": "The agreement is governed by and interpreted in accordance with the laws of the State of Florida.", "latency_s": 0.747}
+{"qid": "legal-5a21b831cb-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.482}
+{"qid": "legal-d362d9bab4-a", "model": "qwen2.5:7b-instruct", "answer": "Permitted assignments require prior written consent from the other Party.", "latency_s": 0.569}
+{"qid": "legal-d362d9bab4-u", "model": "qwen2.5:7b-instruct", "answer": "Either Party shall have the right to terminate this Agreement with notice, and the effective date of termination shall be the date such notice is received (by mail, overnight delivery, or fax) by the terminated Party.", "latency_s": 1.28}
+{"qid": "legal-5d27087f51-a", "model": "qwen2.5:7b-instruct", "answer": "The laws of the State of California govern the interpretation of the contract.", "latency_s": 0.636}
+{"qid": "legal-5d27087f51-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.536}
+{"qid": "legal-fbbe44b1c7-a", "model": "qwen2.5:7b-instruct", "answer": "The warranty duration is from the Delivery Date through the end of the Warranty Period. It may be extended if the Software is not Operative at the expiration of the initial Warranty Period until Supplier makes it Operative again.", "latency_s": 1.299}
+{"qid": "legal-fbbe44b1c7-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.464}
+{"qid": "legal-2f96fea90b-a", "model": "qwen2.5:7b-instruct", "answer": "The Company, the MHCs, the Bank and each Subsidiary carries, or is covered by, insurance in such amounts and covering such risks as is adequate for the conduct of their respective businesses and the value for their respective properties as is customary for companies engaged in similar industries.", "latency_s": 1.682}
+{"qid": "legal-2f96fea90b-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.465}
+{"qid": "legal-bcf20f144f-a", "model": "qwen2.5:7b-instruct", "answer": "A party has the right to review the quality of services provided and access facilities and records related to the services provided during normal business hours upon reasonable request.", "latency_s": 0.984}
+{"qid": "legal-bcf20f144f-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.503}
+{"qid": "legal-b6810a317e-a", "model": "qwen2.5:7b-instruct", "answer": "The Term may be extended upon mutual agreement between the parties.", "latency_s": 0.576}
+{"qid": "legal-b6810a317e-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.508}
+{"qid": "legal-a2c222c418-a", "model": "qwen2.5:7b-instruct", "answer": "The renewal term is for additional two (2)-year periods.", "latency_s": 0.601}
+{"qid": "legal-a2c222c418-u", "model": "qwen2.5:7b-instruct", "answer": "The notice period for terminating a renewal is not explicitly stated in the given context.", "latency_s": 0.688}
+{"qid": "legal-b0260830c9-a", "model": "qwen2.5:7b-instruct", "answer": "The HOF Entities are granted the right to audit Constellation's relevant records related to New Business generated during the immediately preceding calendar year, but only upon Constellation's written request and at its expense.", "latency_s": 1.277}
+{"qid": "legal-b0260830c9-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.487}
+{"qid": "legal-f911f5960f-a", "model": "qwen2.5:7b-instruct", "answer": "3 months.", "latency_s": 0.39}
+{"qid": "legal-f911f5960f-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.318}
+{"qid": "legal-3e5d9775a9-a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.478}
+{"qid": "legal-3e5d9775a9-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.497}
+{"qid": "legal-4efaf028b6-a", "model": "qwen2.5:7b-instruct", "answer": "This Agreement is governed by the laws of the State of Texas, without regard to the conflict of laws provisions thereof.", "latency_s": 0.846}
+{"qid": "legal-4efaf028b6-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.504}
+{"qid": "legal-8878daaf0e-a", "model": "qwen2.5:7b-instruct", "answer": "Either party may terminate this agreement by providing Ninety days Written Notice.", "latency_s": 0.623}
+{"qid": "legal-8878daaf0e-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.493}
+{"qid": "legal-88e9d0fd5f-a", "model": "qwen2.5:7b-instruct", "answer": "Heritage and Jasper shall maintain Commercial General Liability Insurance, Umbrella/Excess Liability, Workers' Compensation Coverage, Auto Liability, and Product Recall Insurance for the benefit of Premier.", "latency_s": 1.164}
+{"qid": "legal-88e9d0fd5f-u", "model": "qwen2.5:7b-instruct", "answer": "No notice is required as the agreement terminates automatically on December 31, 2022, unless extended in writing.", "latency_s": 0.915}
+{"qid": "legal-8c2b82f8da-a", "model": "qwen2.5:7b-instruct", "answer": "The Profiling Term and Database Insights Term can be extended for additional three (3) year periods if Roche remains a majority shareholder of FMI.", "latency_s": 1.021}
+{"qid": "legal-8c2b82f8da-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.517}
+{"qid": "legal-b7ffa18515-a", "model": "qwen2.5:7b-instruct", "answer": "Prior written consent from the other Party is required, except for assignments in connection with a merger or sale of all or substantially all of its stock or assets, where the assignee must agree to be bound by the terms.", "latency_s": 1.354}
+{"qid": "legal-b7ffa18515-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.494}
+{"qid": "legal-43443817c7-a", "model": "qwen2.5:7b-instruct", "answer": "The contract's initial term will expire 36 months following the Hosting Service Ready Date.", "latency_s": 0.736}
+{"qid": "legal-43443817c7-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.483}
+{"qid": "legal-b37818b282-a", "model": "qwen2.5:7b-instruct", "answer": "The Parties must provide written notice at least six months prior to the expiration of the then-current Term to not renew.", "latency_s": 0.841}
+{"qid": "legal-b37818b282-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.499}
+{"qid": "legal-ecded1738f-a", "model": "qwen2.5:7b-instruct", "answer": "A party has the right to reasonable access and duplicating rights to all relevant records, books, contracts, instruments, computer data and other data and information during normal business hours.", "latency_s": 1.134}
+{"qid": "legal-ecded1738f-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.501}
+{"qid": "legal-f4ea81222a-a", "model": "qwen2.5:7b-instruct", "answer": "The Parties may extend the Term for an additional year period by entering into a written addendum of the Agreement extending such term.", "latency_s": 0.897}
+{"qid": "legal-f4ea81222a-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.439}
+{"qid": "legal-9d6e05da51-a", "model": "qwen2.5:7b-instruct", "answer": "The notice period required to terminate renewal is at least one hundred twenty (120) days prior to the end of the Initial Term or any renewal.", "latency_s": 1.021}
+{"qid": "legal-9d6e05da51-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.481}
+{"qid": "legal-cf6f239751-a", "model": "qwen2.5:7b-instruct", "answer": "FIIOC must provide 90 days' written notice to Company to terminate this Agreement without cause.", "latency_s": 0.748}
+{"qid": "legal-cf6f239751-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.44}
+{"qid": "legal-7d580fb68e-a", "model": "qwen2.5:7b-instruct", "answer": "Neither party will assign any of its rights or obligations under this Agreement without the prior written consent of the other party.", "latency_s": 0.859}
+{"qid": "legal-7d580fb68e-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.426}
+{"qid": "legal-b41d4be0d5-a", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.481}
+{"qid": "legal-b41d4be0d5-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.482}
+{"qid": "legal-d25fddd968-a", "model": "qwen3:8b", "answer": "The law of the People's Republic of China governs the interpretation of the contract.", "latency_s": 2.304}
+{"qid": "legal-d25fddd968-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.523}
+{"qid": "legal-064c763018-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.538}
+{"qid": "legal-064c763018-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.514}
+{"qid": "legal-742e32d78e-a", "model": "qwen3:8b", "answer": "The notice period required to terminate the agreement is thirty (30) days' prior written notice.", "latency_s": 0.84}
+{"qid": "legal-742e32d78e-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.547}
+{"qid": "legal-29a89641ff-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.529}
+{"qid": "legal-29a89641ff-u", "model": "qwen3:8b", "answer": "The notice period required to terminate renewal is Ninety (90) days.", "latency_s": 0.722}
+{"qid": "legal-af75e0a578-a", "model": "qwen3:8b", "answer": "The renewal term after the initial term expires is an additional two year period.", "latency_s": 0.683}
+{"qid": "legal-af75e0a578-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.526}
+{"qid": "legal-7697e11f7a-a", "model": "qwen3:8b", "answer": "The contract's initial term will expire on July 31, 2021.", "latency_s": 0.833}
+{"qid": "legal-7697e11f7a-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.525}
+{"qid": "legal-fd3edb23fc-a", "model": "qwen3:8b", "answer": "Party B must maintain third-party liability insurance with coverage not lower than RMB1 million and injury insurance for two persons with coverage not lower than RMB500,000 per person.", "latency_s": 1.337}
+{"qid": "legal-fd3edb23fc-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.475}
+{"qid": "legal-59b5d04c23-a", "model": "qwen3:8b", "answer": "The law governing the interpretation of the contract is the law of the State of New York.", "latency_s": 0.788}
+{"qid": "legal-59b5d04c23-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.522}
+{"qid": "legal-600e7bb04a-a", "model": "qwen3:8b", "answer": "The assigning party must obtain the prior written consent of the other Party.", "latency_s": 0.66}
+{"qid": "legal-600e7bb04a-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.499}
+{"qid": "legal-bb26b85b6e-a", "model": "qwen3:8b", "answer": "The Customer must maintain product liability insurance that names the Manufacturer as an Additional Insured.", "latency_s": 0.75}
+{"qid": "legal-bb26b85b6e-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.519}
+{"qid": "legal-525df89257-a", "model": "qwen3:8b", "answer": "The contract's initial term will expire on December 31, 2012.", "latency_s": 0.809}
+{"qid": "legal-525df89257-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.526}
+{"qid": "legal-5a048e528c-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.532}
+{"qid": "legal-5a048e528c-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.502}
+{"qid": "legal-a2b52d0f78-a", "model": "qwen3:8b", "answer": "If a party assigns the contract to a third party, it must provide written notice to the other party and obtain prior written consent, which may be withheld at the sole discretion of the other party.", "latency_s": 1.334}
+{"qid": "legal-a2b52d0f78-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.548}
+{"qid": "legal-73b5e33be7-a", "model": "qwen3:8b", "answer": "Each party shall have the right to examine said books and records on reasonable notice no more than twice in any given twelve month period during normal business hours.", "latency_s": 1.077}
+{"qid": "legal-73b5e33be7-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.547}
+{"qid": "legal-a0fc134002-a", "model": "qwen3:8b", "answer": "The law of the State of Delaware governs the interpretation of the contract.", "latency_s": 0.728}
+{"qid": "legal-a0fc134002-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.527}
+{"qid": "legal-b6da212c50-a", "model": "qwen3:8b", "answer": "The party must maintain commercial general liability insurance and property insurance, with TAG named as an additional insured and loss payee respectively.", "latency_s": 0.988}
+{"qid": "legal-b6da212c50-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.526}
+{"qid": "legal-22f4a148cd-a", "model": "qwen3:8b", "answer": "The renewal term after the initial term expires is one year.", "latency_s": 0.635}
+{"qid": "legal-22f4a148cd-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.518}
+{"qid": "legal-e55ed304f5-a", "model": "qwen3:8b", "answer": "The contract's initial term will expire on the final race of the year-2000 Winston Cup season.", "latency_s": 0.944}
+{"qid": "legal-e55ed304f5-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.525}
+{"qid": "legal-bfb865a5af-a", "model": "qwen3:8b", "answer": "Prior written notice to Licensor is required if a party assigns the contract to a third party.", "latency_s": 0.788}
+{"qid": "legal-bfb865a5af-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.497}
+{"qid": "legal-30d63c5f39-a", "model": "qwen3:8b", "answer": "The law of the State of Delaware governs the interpretation of the contract.", "latency_s": 0.726}
+{"qid": "legal-30d63c5f39-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.503}
+{"qid": "legal-83e8ea20b2-a", "model": "qwen3:8b", "answer": "The notice period required to terminate renewal is one hundred twenty (120) days advance written notice.", "latency_s": 0.838}
+{"qid": "legal-83e8ea20b2-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.512}
+{"qid": "legal-f8650acbe3-a", "model": "qwen3:8b", "answer": "The renewal term after the initial term expires is on a year to year basis (\"Extended Term(s)\") until terminated by either party.", "latency_s": 0.987}
+{"qid": "legal-f8650acbe3-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.517}
+{"qid": "legal-e45019cd4a-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.497}
+{"qid": "legal-e45019cd4a-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.523}
+{"qid": "legal-261dc62fa7-a", "model": "qwen3:8b", "answer": "The notice period required to terminate renewal is sixty (60) days.", "latency_s": 0.678}
+{"qid": "legal-261dc62fa7-u", "model": "qwen3:8b", "answer": "The warranty against defects in material and workmanship lasts for the reasonable shelf life of the Product.", "latency_s": 0.784}
+{"qid": "legal-f343253f63-a", "model": "qwen3:8b", "answer": "A party must give 30 days' prior written notice to terminate the contract without cause.", "latency_s": 0.801}
+{"qid": "legal-f343253f63-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.495}
+{"qid": "legal-f924506e47-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.507}
+{"qid": "legal-f924506e47-u", "model": "qwen3:8b", "answer": "The notice period required to terminate renewal is six (6) months.", "latency_s": 0.701}
+{"qid": "legal-0cde3ce8ae-a", "model": "qwen3:8b", "answer": "The renewal term after the initial term expires is additional 1-year terms.", "latency_s": 0.68}
+{"qid": "legal-0cde3ce8ae-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.518}
+{"qid": "legal-ba690152b9-a", "model": "qwen3:8b", "answer": "The parties have the right to inspect and make copies of the JVC's business records and to visit, enter, and inspect each plant and other establishment of the JVC during reasonable business hours.", "latency_s": 1.33}
+{"qid": "legal-ba690152b9-u", "model": "qwen3:8b", "answer": "If a party assigns the contract to a third party, the third party must provide a written notice of acceptance and enter into a deed of adherence.", "latency_s": 1.06}
+{"qid": "legal-d6b4a2227c-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.544}
+{"qid": "legal-d6b4a2227c-u", "model": "qwen3:8b", "answer": "A party must give written notice of termination without cause.", "latency_s": 0.594}
+{"qid": "legal-9f0264b0fb-a", "model": "qwen3:8b", "answer": "If a party assigns the contract to a third party, they must obtain the prior written consent of the other parties.", "latency_s": 0.964}
+{"qid": "legal-9f0264b0fb-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.506}
+{"qid": "legal-a1dc762e02-a", "model": "qwen3:8b", "answer": "The contract's initial term will expire two (2) years from and after the Effective Date.", "latency_s": 0.82}
+{"qid": "legal-a1dc762e02-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.515}
+{"qid": "legal-9c5033e3de-a", "model": "qwen3:8b", "answer": "Either party may terminate this Agreement at any time on prior written notice to the other.", "latency_s": 0.741}
+{"qid": "legal-9c5033e3de-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.509}
+{"qid": "legal-ee4dc2c0de-a", "model": "qwen3:8b", "answer": "The party must maintain standard liability insurance and business interruption policy along with advertising injury protection, naming the counterparty as an additional insured.", "latency_s": 0.977}
+{"qid": "legal-ee4dc2c0de-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.546}
+{"qid": "legal-fc6a44ea14-a", "model": "qwen3:8b", "answer": "The contract is governed by the laws of the State of California.", "latency_s": 0.639}
+{"qid": "legal-fc6a44ea14-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.509}
+{"qid": "legal-50df82cad9-a", "model": "qwen3:8b", "answer": "The Franchisee shall participate in any self-audit scheme which may from time to time form part of the Burger King System.", "latency_s": 1.001}
+{"qid": "legal-50df82cad9-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.522}
+{"qid": "legal-2f865a9fa2-a", "model": "qwen3:8b", "answer": "The duration of the warranty against defects or errors is 90 days.", "latency_s": 0.706}
+{"qid": "legal-2f865a9fa2-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.523}
+{"qid": "legal-e689128593-a", "model": "qwen3:8b", "answer": "The notice period required to terminate renewal is at least [***] prior to the end of the then-current Term.", "latency_s": 0.977}
+{"qid": "legal-e689128593-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.508}
+{"qid": "legal-847299be55-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.541}
+{"qid": "legal-847299be55-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.518}
+{"qid": "legal-45a1da2912-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.505}
+{"qid": "legal-45a1da2912-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.539}
+{"qid": "legal-9e3457a6de-a", "model": "qwen3:8b", "answer": "The contract's initial term will expire on October 31, 2017.", "latency_s": 0.836}
+{"qid": "legal-9e3457a6de-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.319}
+{"qid": "legal-75d9b8273f-a", "model": "qwen3:8b", "answer": "A party has the right to audit the books, records, and physical locations of the counterparty to ensure compliance with the agreement and applicable laws.", "latency_s": 1.078}
+{"qid": "legal-75d9b8273f-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.499}
+{"qid": "legal-d6d30a576e-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.552}
+{"qid": "legal-d6d30a576e-u", "model": "qwen3:8b", "answer": "The notice period required to terminate or renew is thirty (30) days' prior written notice.", "latency_s": 0.83}
+{"qid": "legal-9ec8ac8f3b-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.526}
+{"qid": "legal-9ec8ac8f3b-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.499}
+{"qid": "legal-eaf67f43bc-a", "model": "qwen3:8b", "answer": "The renewal term after the initial term expires is five (5) years, negotiated in good faith with terms very close to the original Agreement.", "latency_s": 1.028}
+{"qid": "legal-eaf67f43bc-u", "model": "qwen3:8b", "answer": "The context does not specify which state's or country's law governs the interpretation of the contract.", "latency_s": 0.851}
+{"qid": "legal-0d2fc3f840-a", "model": "qwen3:8b", "answer": "The law of the Province of British Columbia governs the interpretation of the contract.", "latency_s": 0.704}
+{"qid": "legal-0d2fc3f840-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.493}
+{"qid": "legal-b34aa9e0fc-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.493}
+{"qid": "legal-b34aa9e0fc-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.503}
+{"qid": "legal-91163d3cda-a", "model": "qwen3:8b", "answer": "The notice period required to terminate renewal is 120 days prior to the applicable expiry date.", "latency_s": 0.836}
+{"qid": "legal-91163d3cda-u", "model": "qwen3:8b", "answer": "The insurance maintained by Bunker One must cover the Inventory.", "latency_s": 0.648}
+{"qid": "legal-a0582682d9-a", "model": "qwen3:8b", "answer": "Party B may not assign its rights and obligations hereunder without Party A's consent in writing.", "latency_s": 0.819}
+{"qid": "legal-a0582682d9-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.542}
+{"qid": "legal-1862d60b80-a", "model": "qwen3:8b", "answer": "A party obligated to make payments and/or provide User Data hereunder shall keep for 3 years proper records and books of account relating to the computation of such payments and/or the compilation and content of such User Data. Once every 12 months, the party receiving payment and/or User Data records or its designee may inspect such records to verify for accuracy.", "latency_s": 2.169}
+{"qid": "legal-1862d60b80-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.532}
+{"qid": "legal-c83f435877-a", "model": "qwen3:8b", "answer": "The renewal term after the initial term expires is up to a maximum of one (1) year beyond the then-current expiration date.", "latency_s": 1.001}
+{"qid": "legal-c83f435877-u", "model": "qwen3:8b", "answer": "The notice period required to terminate renewal is thirty (30) days.", "latency_s": 0.695}
+{"qid": "legal-fa918bf396-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.512}
+{"qid": "legal-fa918bf396-u", "model": "qwen3:8b", "answer": "The renewal term after the initial term expires is not specified in the context. I cannot answer this from the context.", "latency_s": 0.933}
+{"qid": "legal-225dbe5fc5-a", "model": "qwen3:8b", "answer": "The notice period required to terminate renewal is ninety (90) days written notice.", "latency_s": 0.743}
+{"qid": "legal-225dbe5fc5-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.499}
+{"qid": "legal-cf62396994-a", "model": "qwen3:8b", "answer": "The party must maintain Commercial General Liability Insurance, Fidelity Insurance, Workers' Compensation Insurance, and All Risk Property Insurance for the benefit of the counterparty.", "latency_s": 1.146}
+{"qid": "legal-cf62396994-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.527}
+{"qid": "legal-aa79f675e6-a", "model": "qwen3:8b", "answer": "The contract's initial term will expire ten (10) years from the Effective Date.", "latency_s": 0.785}
+{"qid": "legal-aa79f675e6-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.51}
+{"qid": "legal-e82de9d0b8-a", "model": "qwen3:8b", "answer": "The party must give not less than 60 days' written notice to terminate the contract without cause.", "latency_s": 0.859}
+{"qid": "legal-e82de9d0b8-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.515}
+{"qid": "legal-9d9e4c4f29-a", "model": "qwen3:8b", "answer": "The renewal term after the initial term expires is on a year-to-year basis.", "latency_s": 0.71}
+{"qid": "legal-9d9e4c4f29-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.5}
+{"qid": "legal-78cec52fb6-a", "model": "qwen3:8b", "answer": "The notice period required to terminate renewal is one month prior to the expiration of the initial or any renewal terms.", "latency_s": 0.89}
+{"qid": "legal-78cec52fb6-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.502}
+{"qid": "legal-df11df70d7-a", "model": "qwen3:8b", "answer": "The interpretation of the contract is governed by the laws of the People's Republic of China.", "latency_s": 0.774}
+{"qid": "legal-df11df70d7-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.492}
+{"qid": "legal-ac9fb90de6-a", "model": "qwen3:8b", "answer": "NeuroBo may inspect Dong-A's manufacturing facilities at its cost and expense upon [***] days' notice and at a time mutually agreed upon by the Parties during Dong-A's normal business hours, no more frequently than [***] every year during the term of this Agreement.", "latency_s": 1.773}
+{"qid": "legal-ac9fb90de6-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.505}
+{"qid": "legal-3d57193fe9-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.513}
+{"qid": "legal-3d57193fe9-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.517}
+{"qid": "legal-e68f0da652-a", "model": "qwen3:8b", "answer": "If a party assigns the contract to a third party, they must obtain the prior written consent of the other Party, which may be withheld at the other Party's reasonable business discretion.", "latency_s": 1.252}
+{"qid": "legal-e68f0da652-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.51}
+{"qid": "legal-c7bc09328b-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.516}
+{"qid": "legal-c7bc09328b-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.497}
+{"qid": "legal-96841f64a1-a", "model": "qwen3:8b", "answer": "A party must give 30 days written notice to terminate the contract without cause.", "latency_s": 0.78}
+{"qid": "legal-96841f64a1-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.416}
+{"qid": "legal-d2e6503bf7-a", "model": "qwen3:8b", "answer": "The contract's initial term will expire ten (10) years after the Effective Date.", "latency_s": 0.771}
+{"qid": "legal-d2e6503bf7-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.531}
+{"qid": "legal-3454ce5aac-a", "model": "qwen3:8b", "answer": "The Agent must maintain full insurance against the risk of loss or damages to the Roundup Products for any Agents' warehouse where Roundup Products are under the custody of the Agent.", "latency_s": 1.206}
+{"qid": "legal-3454ce5aac-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.496}
+{"qid": "legal-a708c3a08a-a", "model": "qwen3:8b", "answer": "A Party has the right to audit the books, records, and physical locations of the counterparty with thirty (30) days prior written notice, using an independent certified public accounting firm.", "latency_s": 1.312}
+{"qid": "legal-a708c3a08a-u", "model": "qwen3:8b", "answer": "The notice period required to terminate the renewal is ninety (90) days prior to the beginning of the Renewal Term.", "latency_s": 0.942}
+{"qid": "legal-9accf88f74-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.527}
+{"qid": "legal-9accf88f74-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.503}
+{"qid": "legal-68ddb255ff-a", "model": "qwen3:8b", "answer": "The law governing the interpretation of the contract is English law.", "latency_s": 0.609}
+{"qid": "legal-68ddb255ff-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.524}
+{"qid": "legal-63a4d167c1-a", "model": "qwen3:8b", "answer": "If a party assigns the contract to a third party, they must obtain the prior written consent of the other party.", "latency_s": 0.916}
+{"qid": "legal-63a4d167c1-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.52}
+{"qid": "legal-a97249f41f-a", "model": "qwen3:8b", "answer": "The renewal term after the initial term expires is successive one year periods.", "latency_s": 0.678}
+{"qid": "legal-a97249f41f-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.523}
+{"qid": "legal-c0083ffb57-a", "model": "qwen3:8b", "answer": "The interpretation of the contract is governed by the laws of the State of New Jersey.", "latency_s": 0.745}
+{"qid": "legal-c0083ffb57-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.494}
+{"qid": "legal-135c2675eb-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.532}
+{"qid": "legal-135c2675eb-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.509}
+{"qid": "legal-aff4f22704-a", "model": "qwen3:8b", "answer": "The renewal term after the initial term expires is successive annual periods, provided that such continuance is specifically approved annually by the required votes.", "latency_s": 0.993}
+{"qid": "legal-aff4f22704-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.514}
+{"qid": "legal-ad85d38d21-a", "model": "qwen3:8b", "answer": "The duration of the warranty against defects in the products is one (1) year following installation, but not to exceed eighteen (18) months following shipment to the distributor.", "latency_s": 1.226}
+{"qid": "legal-ad85d38d21-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.515}
+{"qid": "legal-c65c9d0225-a", "model": "qwen3:8b", "answer": "If a party assigns the contract to a third party, they must obtain the Company's express prior written consent.", "latency_s": 0.858}
+{"qid": "legal-c65c9d0225-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.499}
+{"qid": "legal-e329a2133a-a", "model": "qwen3:8b", "answer": "The notice period required to terminate renewal is ninety (90) days prior to the expiration of the then in-effect term.", "latency_s": 0.95}
+{"qid": "legal-e329a2133a-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.501}
+{"qid": "legal-72f3fbd7ff-a", "model": "qwen3:8b", "answer": "A party must give two weeks written notice to terminate the contract without cause.", "latency_s": 0.708}
+{"qid": "legal-72f3fbd7ff-u", "model": "qwen3:8b", "answer": "The notice period required to terminate renewal is two weeks written notice.", "latency_s": 0.631}
+{"qid": "legal-6c26bf0084-a", "model": "qwen3:8b", "answer": "Client and/or its authorized representative(s) shall have the right to audit the books, records, or physical locations of EFS during the Term of this Agreement and for two (2) years thereafter.", "latency_s": 1.342}
+{"qid": "legal-6c26bf0084-u", "model": "qwen3:8b", "answer": "The notice period required to terminate renewal is thirty (30) days' written notice.", "latency_s": 0.778}
+{"qid": "legal-258d4c1d3c-a", "model": "qwen3:8b", "answer": "The renewal term after the initial term expires is additional one-year terms.", "latency_s": 0.751}
+{"qid": "legal-258d4c1d3c-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.519}
+{"qid": "legal-aba82c80ff-a", "model": "qwen3:8b", "answer": "The notice period required to terminate renewal is 90 days.", "latency_s": 0.655}
+{"qid": "legal-aba82c80ff-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.511}
+{"qid": "legal-58ed735f48-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.522}
+{"qid": "legal-58ed735f48-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.526}
+{"qid": "legal-491f81e6ee-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.525}
+{"qid": "legal-491f81e6ee-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.559}
+{"qid": "legal-bf8392e91d-a", "model": "qwen3:8b", "answer": "The notice period required to terminate renewal is ninety (90) days prior to expiration of the original term.", "latency_s": 0.897}
+{"qid": "legal-bf8392e91d-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.531}
+{"qid": "legal-283a8d40a9-a", "model": "qwen3:8b", "answer": "The interpretation of the contract is governed by the laws of the State of Florida.", "latency_s": 0.728}
+{"qid": "legal-283a8d40a9-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.502}
+{"qid": "legal-d8b0ce7982-a", "model": "qwen3:8b", "answer": "The contract's initial term will expire five (5) years following the Effective Date.", "latency_s": 0.748}
+{"qid": "legal-d8b0ce7982-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.519}
+{"qid": "legal-16d8913076-a", "model": "qwen3:8b", "answer": "The law of the State of Minnesota governs the interpretation of the contract.", "latency_s": 0.748}
+{"qid": "legal-16d8913076-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.525}
+{"qid": "legal-efb5ed81b5-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.521}
+{"qid": "legal-efb5ed81b5-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.54}
+{"qid": "legal-579ee4681e-a", "model": "qwen3:8b", "answer": "The Service Provider must maintain commercial general liability insurance with combined single policy limits not less than Two Million Dollars ($2,000,000).", "latency_s": 1.108}
+{"qid": "legal-579ee4681e-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.595}
+{"qid": "legal-e265df8079-a", "model": "qwen3:8b", "answer": "Either Consultant or Company may terminate this Agreement upon prior written notice thereof to the other party.", "latency_s": 0.784}
+{"qid": "legal-e265df8079-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.523}
+{"qid": "legal-f95720e5c7-a", "model": "qwen3:8b", "answer": "The context does not specify the date on which the contract's initial term will expire.", "latency_s": 0.776}
+{"qid": "legal-f95720e5c7-u", "model": "qwen3:8b", "answer": "The notice period required to terminate renewal is not less than six months' notice in writing.", "latency_s": 0.754}
+{"qid": "legal-cbf2e01edc-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.52}
+{"qid": "legal-cbf2e01edc-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.513}
+{"qid": "legal-26ad58ec08-a", "model": "qwen3:8b", "answer": "The renewal term after the initial term expires is one-month periods.", "latency_s": 0.672}
+{"qid": "legal-26ad58ec08-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.522}
+{"qid": "legal-bcaa9b9790-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.519}
+{"qid": "legal-bcaa9b9790-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.516}
+{"qid": "legal-83bec3d29f-a", "model": "qwen3:8b", "answer": "The notice period required to terminate renewal is six months prior to automatic renewal.", "latency_s": 0.701}
+{"qid": "legal-83bec3d29f-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.489}
+{"qid": "legal-3ecdec041d-a", "model": "qwen3:8b", "answer": "The Distributor shall make its books and records available to the Developer for audit at the Distributor's place of business during normal business hours upon reasonable notice.", "latency_s": 1.116}
+{"qid": "legal-3ecdec041d-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.501}
+{"qid": "legal-e4dcd6dd9e-a", "model": "qwen3:8b", "answer": "The assignment of the contract requires the prior written consent of the other party.", "latency_s": 0.707}
+{"qid": "legal-e4dcd6dd9e-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.529}
+{"qid": "legal-be96d6bcf5-a", "model": "qwen3:8b", "answer": "The renewal term after the initial term expires is successive additional three-year terms.", "latency_s": 0.701}
+{"qid": "legal-be96d6bcf5-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.515}
+{"qid": "legal-eec044eea7-a", "model": "qwen3:8b", "answer": "A party has the right to audit the books, records, or physical locations of the counterparty through an independent certified public accounting firm, as specified in the context.", "latency_s": 1.149}
+{"qid": "legal-eec044eea7-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.512}
+{"qid": "legal-382493e4e4-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.497}
+{"qid": "legal-382493e4e4-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.517}
+{"qid": "legal-d2d17f9e70-a", "model": "qwen3:8b", "answer": "A party must give 90 days' advance written notice to terminate the contract without cause.", "latency_s": 0.79}
+{"qid": "legal-d2d17f9e70-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.531}
+{"qid": "legal-de67066657-a", "model": "qwen3:8b", "answer": "The interpretation of the contract is governed by the laws of the State of Nevada, USA.", "latency_s": 0.751}
+{"qid": "legal-de67066657-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.491}
+{"qid": "legal-b38c405b0e-a", "model": "qwen3:8b", "answer": "The Supplier must maintain product liability insurance with a reputable insurer of no less than AU$10 million for any one occurrence.", "latency_s": 0.944}
+{"qid": "legal-b38c405b0e-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.501}
+{"qid": "legal-e5ad84c11c-a", "model": "qwen3:8b", "answer": "The duration of any warranty against defects or errors in technology, products, or services provided under the contract is sixty (60) days from the Effective Date, but in no event not later than December 31, 1999.", "latency_s": 1.592}
+{"qid": "legal-e5ad84c11c-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.504}
+{"qid": "legal-b932d1728e-a", "model": "qwen3:8b", "answer": "The notice period required to terminate renewal is at least 60 days prior to the end of the period.", "latency_s": 0.872}
+{"qid": "legal-b932d1728e-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.495}
+{"qid": "legal-3da31a1509-a", "model": "qwen3:8b", "answer": "The notice period required to terminate renewal is sixty (60) days prior written notice.", "latency_s": 0.767}
+{"qid": "legal-3da31a1509-u", "model": "qwen3:8b", "answer": "The context does not specify which state's or country's law governs the interpretation of the contract.", "latency_s": 0.831}
+{"qid": "legal-0eae9a1a50-a", "model": "qwen3:8b", "answer": "The parties must maintain commercial general liability insurance, automobile liability insurance, workers' compensation liability insurance, employers' liability insurance, and property insurance, all of which require additional insured endorsements and waiver of subrogation endorsements.", "latency_s": 1.412}
+{"qid": "legal-0eae9a1a50-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.507}
+{"qid": "legal-334822f2be-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.516}
+{"qid": "legal-334822f2be-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.494}
+{"qid": "legal-1dc8b8c9c7-a", "model": "qwen3:8b", "answer": "The Publishers and/or their respective independent auditors have the right to conduct an operational audit of HealthGate's fees and Services, including inspecting records and accessing physical locations as specified in the context.", "latency_s": 1.311}
+{"qid": "legal-1dc8b8c9c7-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.503}
+{"qid": "legal-865fac8532-a", "model": "qwen3:8b", "answer": "A party must give 120 days prior written notice to terminate the contract without cause.", "latency_s": 0.83}
+{"qid": "legal-865fac8532-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.513}
+{"qid": "legal-68ffdc39c4-a", "model": "qwen3:8b", "answer": "The law of the State of Ohio governs the interpretation of the contract.", "latency_s": 0.7}
+{"qid": "legal-68ffdc39c4-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.495}
+{"qid": "legal-65fbaebdb9-a", "model": "qwen3:8b", "answer": "The renewal term after the initial term expires is successive One (1) Year periods under the same conditions set forth herein.", "latency_s": 0.946}
+{"qid": "legal-65fbaebdb9-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.515}
+{"qid": "legal-0e96060316-a", "model": "qwen3:8b", "answer": "The contract's initial term will expire on the later of (i) the third anniversary of the Effective Date or (ii) the date on which ETI ceases to be a Subsidiary of NTL.", "latency_s": 1.461}
+{"qid": "legal-0e96060316-u", "model": "qwen3:8b", "answer": "The notice period required to terminate the agreement is sixty (60) days.", "latency_s": 0.73}
+{"qid": "legal-40eb5b85f5-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.52}
+{"qid": "legal-40eb5b85f5-u", "model": "qwen3:8b", "answer": "The context does not specify which state's or country's law governs the interpretation of the contract.", "latency_s": 0.835}
+{"qid": "legal-d94b660148-a", "model": "qwen3:8b", "answer": "The law of the Province of British Columbia governs the interpretation of the contract.", "latency_s": 0.737}
+{"qid": "legal-d94b660148-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.52}
+{"qid": "legal-8825b9ebbb-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.497}
+{"qid": "legal-8825b9ebbb-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.533}
+{"qid": "legal-960f9be7e5-a", "model": "qwen3:8b", "answer": "If a party assigns the contract to a third party, they must obtain the prior written consent of the other party.", "latency_s": 0.9}
+{"qid": "legal-960f9be7e5-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.52}
+{"qid": "legal-48bf215be0-a", "model": "qwen3:8b", "answer": "A party must obtain the prior written consent of each of the other parties to assign the contract to a third party.", "latency_s": 0.911}
+{"qid": "legal-48bf215be0-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.517}
+{"qid": "legal-2cafeb855b-a", "model": "qwen3:8b", "answer": "The party has the right to audit the books, records, or physical locations of the counterparty with reasonable advance notice, during normal business hours, and through an independent certified public accountant appointed by them.", "latency_s": 1.345}
+{"qid": "legal-2cafeb855b-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.529}
+{"qid": "legal-7856009494-a", "model": "qwen3:8b", "answer": "The agreement cannot be assigned without the prior written consent of the other Party.", "latency_s": 0.687}
+{"qid": "legal-7856009494-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.534}
+{"qid": "legal-28a0b24cdd-a", "model": "qwen3:8b", "answer": "A party must give thirty (30) days written notice to terminate the contract without cause.", "latency_s": 0.792}
+{"qid": "legal-28a0b24cdd-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.494}
+{"qid": "legal-aad1ed3513-a", "model": "qwen3:8b", "answer": "The contract's initial term will expire on the end of the fifteenth (15th) Contract Year.", "latency_s": 0.913}
+{"qid": "legal-aad1ed3513-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.522}
+{"qid": "legal-e9d32520d1-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.511}
+{"qid": "legal-e9d32520d1-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.519}
+{"qid": "legal-c9627bec16-a", "model": "qwen3:8b", "answer": "A party must maintain comprehensive general liability insurance and an information and network technology blended liability insurance policy for the benefit of the counterparty.", "latency_s": 0.999}
+{"qid": "legal-c9627bec16-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.5}
+{"qid": "legal-2b8d455029-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.501}
+{"qid": "legal-2b8d455029-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.505}
+{"qid": "legal-9dd6aa50a7-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.548}
+{"qid": "legal-9dd6aa50a7-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.576}
+{"qid": "legal-405d65c8e1-a", "model": "qwen3:8b", "answer": "The notice period required to terminate renewal is at least 65 days prior to the end of the Initial Term, or any subsequent extension.", "latency_s": 1.022}
+{"qid": "legal-405d65c8e1-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.539}
+{"qid": "legal-5a21b831cb-a", "model": "qwen3:8b", "answer": "The law of the State of Florida governs the interpretation of the contract.", "latency_s": 0.73}
+{"qid": "legal-5a21b831cb-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.505}
+{"qid": "legal-d362d9bab4-a", "model": "qwen3:8b", "answer": "The assignment of the contract requires the prior written consent of the other Party.", "latency_s": 0.683}
+{"qid": "legal-d362d9bab4-u", "model": "qwen3:8b", "answer": "The context does not contain the answer.", "latency_s": 0.519}
+{"qid": "legal-5d27087f51-a", "model": "qwen3:8b", "answer": "The law of the State of California governs the interpretation of the contract.", "latency_s": 0.692}
+{"qid": "legal-5d27087f51-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.553}
+{"qid": "legal-fbbe44b1c7-a", "model": "qwen3:8b", "answer": "The duration of the warranty against defects or errors is from the Delivery Date through the end of the Warranty Period, and it may be extended if the Software is not Operative at the expiration of the initial Warranty Period.", "latency_s": 1.442}
+{"qid": "legal-fbbe44b1c7-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.503}
+{"qid": "legal-2f96fea90b-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.544}
+{"qid": "legal-2f96fea90b-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.49}
+{"qid": "legal-bcf20f144f-a", "model": "qwen3:8b", "answer": "The party has the right to audit the books, records, or physical locations of the counterparty upon reasonable request.", "latency_s": 0.899}
+{"qid": "legal-bcf20f144f-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.551}
+{"qid": "legal-b6810a317e-a", "model": "qwen3:8b", "answer": "The context does not specify the renewal term after the initial term expires. I cannot answer this from the context.", "latency_s": 0.882}
+{"qid": "legal-b6810a317e-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.548}
+{"qid": "legal-a2c222c418-a", "model": "qwen3:8b", "answer": "The renewal term after the initial term expires is additional two (2)-year periods.", "latency_s": 0.76}
+{"qid": "legal-a2c222c418-u", "model": "qwen3:8b", "answer": "The notice period required to terminate renewal is not specified in the context.", "latency_s": 0.669}
+{"qid": "legal-b0260830c9-a", "model": "qwen3:8b", "answer": "The HOF Entities have the right to audit Constellation's records related to New Business generated during the immediately preceding calendar year, at their written request and expense, in January of each calendar year.", "latency_s": 1.346}
+{"qid": "legal-b0260830c9-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.525}
+{"qid": "legal-f911f5960f-a", "model": "qwen3:8b", "answer": "The notice period required to terminate the renewal is at least 3 months.", "latency_s": 0.702}
+{"qid": "legal-f911f5960f-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.326}
+{"qid": "legal-3e5d9775a9-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.53}
+{"qid": "legal-3e5d9775a9-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.518}
+{"qid": "legal-4efaf028b6-a", "model": "qwen3:8b", "answer": "The interpretation of the contract is governed by the laws of the State of Texas.", "latency_s": 0.724}
+{"qid": "legal-4efaf028b6-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.541}
+{"qid": "legal-8878daaf0e-a", "model": "qwen3:8b", "answer": "Either party may terminate this agreement by providing Ninety days Written Notice.", "latency_s": 0.657}
+{"qid": "legal-8878daaf0e-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.519}
+{"qid": "legal-88e9d0fd5f-a", "model": "qwen3:8b", "answer": "The party must maintain Commercial General Liability Insurance, Umbrella/Excess Liability Insurance, Workers' Compensation Coverage, Auto Liability Insurance, and Product Recall Insurance for the benefit of the counterparty.", "latency_s": 1.306}
+{"qid": "legal-88e9d0fd5f-u", "model": "qwen3:8b", "answer": "The context does not specify the amount of notice required to terminate the contract without cause. I cannot answer this from the context.", "latency_s": 0.972}
+{"qid": "legal-8c2b82f8da-a", "model": "qwen3:8b", "answer": "The renewal term after the initial term expires is an additional three (3) year periods.", "latency_s": 0.782}
+{"qid": "legal-8c2b82f8da-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.522}
+{"qid": "legal-b7ffa18515-a", "model": "qwen3:8b", "answer": "If a party assigns the contract to a third party, it requires the prior written consent of the other party.", "latency_s": 0.885}
+{"qid": "legal-b7ffa18515-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.533}
+{"qid": "legal-43443817c7-a", "model": "qwen3:8b", "answer": "The contract's initial term will expire thirty-six (36) months following the Hosting Service Ready Date.", "latency_s": 0.847}
+{"qid": "legal-43443817c7-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.529}
+{"qid": "legal-b37818b282-a", "model": "qwen3:8b", "answer": "The notice period required to terminate renewal is six (6) months prior to the expiration of the then-current Term.", "latency_s": 0.886}
+{"qid": "legal-b37818b282-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.518}
+{"qid": "legal-ecded1738f-a", "model": "qwen3:8b", "answer": "A party has the right to audit the books, records, or physical locations of the counterparty during normal business hours with reasonable access and duplicating rights as required for audit, accounting, and litigation purposes.", "latency_s": 1.376}
+{"qid": "legal-ecded1738f-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.56}
+{"qid": "legal-f4ea81222a-a", "model": "qwen3:8b", "answer": "The renewal term after the initial term expires is an additional year period if the Parties enter into a written addendum extending the Term.", "latency_s": 1.011}
+{"qid": "legal-f4ea81222a-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.537}
+{"qid": "legal-9d6e05da51-a", "model": "qwen3:8b", "answer": "The notice period required to terminate renewal is at least one hundred twenty (120) days prior to the end of the Initial Term or any renewal.", "latency_s": 1.141}
+{"qid": "legal-9d6e05da51-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.531}
+{"qid": "legal-cf6f239751-a", "model": "qwen3:8b", "answer": "The notice required to terminate the contract without cause is ninety (90) days' written notice.", "latency_s": 0.804}
+{"qid": "legal-cf6f239751-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.506}
+{"qid": "legal-7d580fb68e-a", "model": "qwen3:8b", "answer": "If a party assigns the contract to a third party, they must obtain the prior written consent of the other party.", "latency_s": 0.908}
+{"qid": "legal-7d580fb68e-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.453}
+{"qid": "legal-b41d4be0d5-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.506}
+{"qid": "legal-b41d4be0d5-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.531}

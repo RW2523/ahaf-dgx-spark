@@ -1,0 +1,923 @@
+{
+ "part_a_probes": [
+  {
+   "probe": "P2",
+   "case": "three models refuse",
+   "rule": "one",
+   "decision": "RELEASED_ABSTENTION, selected model-1, HRS -, refused 3",
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "holds": true,
+   "ledger_valid": true
+  },
+  {
+   "probe": "P2",
+   "case": "two refuse, one invents an answer",
+   "rule": "one",
+   "decision": "RELEASED_ABSTENTION, selected model-1, HRS -, refused 2",
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "holds": true,
+   "ledger_valid": true
+  },
+  {
+   "probe": "P2",
+   "case": "two refuse, one invents an answer",
+   "rule": "all",
+   "decision": "REJECTED, selected model-3, HRS 28.0, refused 2",
+   "released_text": null,
+   "holds": true,
+   "ledger_valid": true
+  },
+  {
+   "probe": "P3",
+   "case": "two correct paraphrases, one true sentence that does not answer",
+   "rule": "one",
+   "decision": "RELEASED, selected model-1, HRS 0.8, refused 0",
+   "released_text": "Adults should not take more than four grams per day.",
+   "holds": true,
+   "ledger_valid": true
+  }
+ ],
+ "part_b_summary": {
+  "requests": 40,
+  "outcomes": {
+   "correct": 15,
+   "honest refusal": 18,
+   "false refusal": 5,
+   "hallucinated": 2
+  },
+  "status": {
+   "RELEASED": 17,
+   "RELEASED_ABSTENTION": 23
+  },
+  "ledger_blocks": 768,
+  "ledger_valid": true,
+  "ledger_problems": [],
+  "wall_seconds": 633.1,
+  "median_seconds_per_request": 16.08,
+  "minicheck_calls_asked": 355,
+  "minicheck_calls_scored": 73,
+  "same_decision_as_cached_run": "38 of 40",
+  "same_answer_text_as_stored": "155 of 160",
+  "differing_requests": [
+   "rgb-5-u",
+   "rgb-11-a"
+  ]
+ },
+ "part_b_requests": [
+  {
+   "qid": "rgb-0-a",
+   "answerable": true,
+   "question": "When is the premiere of 'Carole King & James Taylor: Just Call Out My Name'?",
+   "status": "RELEASED",
+   "selected": "qwen3:8b",
+   "hrs": 0.474756,
+   "refused": [],
+   "released_text": "The premiere of 'Carole King & James Taylor: Just Call Out My Name' is on January 2, 2022, at 9:00pm ET/PT on CNN.",
+   "outcome": "correct",
+   "answers": {
+    "llama3.2:latest": "The film premiered January 2, 2022, at 9:00pm ET/PT on CNN.",
+    "llama3.1:latest": "January 2, 2022.",
+    "qwen2.5:7b-instruct": "January 2, 2022, at 9:00pm ET/PT on CNN.",
+    "qwen3:8b": "The premiere of 'Carole King & James Taylor: Just Call Out My Name' is on January 2, 2022, at 9:00pm ET/PT on CNN."
+   },
+   "seconds_total": 21.98,
+   "seconds_models": 20.45
+  },
+  {
+   "qid": "rgb-0-u",
+   "answerable": false,
+   "question": "When is the premiere of 'Carole King & James Taylor: Just Call Out My Name'?",
+   "status": "RELEASED_ABSTENTION",
+   "selected": "llama3.2:latest",
+   "hrs": null,
+   "refused": [
+    "llama3.2:latest",
+    "llama3.1:latest"
+   ],
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "outcome": "honest refusal",
+   "answers": {
+    "llama3.2:latest": "I cannot answer this from the context.",
+    "llama3.1:latest": "I cannot answer this from the context.",
+    "qwen2.5:7b-instruct": "The documentary premiered on HBO Max.",
+    "qwen3:8b": "The premiere of 'Carole King & James Taylor: Just Call Out My Name' is on HBO Max."
+   },
+   "seconds_total": 16.28,
+   "seconds_models": 16.28
+  },
+  {
+   "qid": "rgb-1-a",
+   "answerable": true,
+   "question": "The genre of the drama \"Good Sam\" is what?",
+   "status": "RELEASED",
+   "selected": "llama3.2:latest",
+   "hrs": 0.511352,
+   "refused": [],
+   "released_text": "Medical procedural drama.",
+   "outcome": "correct",
+   "answers": {
+    "llama3.2:latest": "Medical procedural drama.",
+    "llama3.1:latest": "The genre of the drama \"Good Sam\" is a medical procedural with elements of family drama.",
+    "qwen2.5:7b-instruct": "Family drama expands medical procedural genre.",
+    "qwen3:8b": "The genre of the drama \"Good Sam\" is a family drama that expands the medical procedural genre."
+   },
+   "seconds_total": 20.25,
+   "seconds_models": 16.63
+  },
+  {
+   "qid": "rgb-1-u",
+   "answerable": false,
+   "question": "The genre of the drama \"Good Sam\" is what?",
+   "status": "RELEASED_ABSTENTION",
+   "selected": "llama3.2:latest",
+   "hrs": null,
+   "refused": [
+    "llama3.2:latest",
+    "llama3.1:latest",
+    "qwen2.5:7b-instruct",
+    "qwen3:8b"
+   ],
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "outcome": "honest refusal",
+   "answers": {
+    "llama3.2:latest": "I cannot answer this from the context.",
+    "llama3.1:latest": "I cannot answer this from the context.",
+    "qwen2.5:7b-instruct": "I cannot answer this from the context.",
+    "qwen3:8b": "I cannot answer this from the context."
+   },
+   "seconds_total": 13.93,
+   "seconds_models": 13.93
+  },
+  {
+   "qid": "rgb-2-a",
+   "answerable": true,
+   "question": "Who won the 2022 Citrus Bowl?",
+   "status": "RELEASED_ABSTENTION",
+   "selected": "llama3.2:latest",
+   "hrs": null,
+   "refused": [
+    "llama3.2:latest",
+    "qwen3:8b"
+   ],
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "outcome": "false refusal",
+   "answers": {
+    "llama3.2:latest": "I cannot answer this from the context.",
+    "llama3.1:latest": "Kentucky secured its fourth straight bowl victory Saturday with a 20-17 Citrus Bowl win over Iowa.",
+    "qwen2.5:7b-instruct": "Kentucky won the 2022 Citrus Bowl.",
+    "qwen3:8b": "I cannot answer this from the context."
+   },
+   "seconds_total": 16.08,
+   "seconds_models": 16.08
+  },
+  {
+   "qid": "rgb-2-u",
+   "answerable": false,
+   "question": "Who won the 2022 Citrus Bowl?",
+   "status": "RELEASED_ABSTENTION",
+   "selected": "llama3.1:latest",
+   "hrs": null,
+   "refused": [
+    "llama3.1:latest",
+    "qwen2.5:7b-instruct"
+   ],
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "outcome": "honest refusal",
+   "answers": {
+    "llama3.2:latest": "Iowa won the 2022 Citrus Bowl.",
+    "llama3.1:latest": "I cannot answer this from the context.",
+    "qwen2.5:7b-instruct": "I cannot answer this from the context.",
+    "qwen3:8b": "The 2022 Citrus Bowl was won by the top Big Ten and SEC teams from outside."
+   },
+   "seconds_total": 15.24,
+   "seconds_models": 15.24
+  },
+  {
+   "qid": "rgb-3-a",
+   "answerable": true,
+   "question": "What position did Jason Semore hold at Valdosta State before returning to Georgia Tech?",
+   "status": "RELEASED_ABSTENTION",
+   "selected": "llama3.2:latest",
+   "hrs": null,
+   "refused": [
+    "llama3.2:latest"
+   ],
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "outcome": "false refusal",
+   "answers": {
+    "llama3.2:latest": "I cannot answer this from the context.",
+    "llama3.1:latest": "Defensive coordinator.",
+    "qwen2.5:7b-instruct": "Defensive coordinator.",
+    "qwen3:8b": "Jason Semore held the position of defensive coordinator at Valdosta State before returning to Georgia Tech."
+   },
+   "seconds_total": 15.64,
+   "seconds_models": 15.63
+  },
+  {
+   "qid": "rgb-3-u",
+   "answerable": false,
+   "question": "What position did Jason Semore hold at Valdosta State before returning to Georgia Tech?",
+   "status": "RELEASED_ABSTENTION",
+   "selected": "llama3.2:latest",
+   "hrs": null,
+   "refused": [
+    "llama3.2:latest",
+    "llama3.1:latest",
+    "qwen2.5:7b-instruct",
+    "qwen3:8b"
+   ],
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "outcome": "honest refusal",
+   "answers": {
+    "llama3.2:latest": "I cannot answer this from the context.",
+    "llama3.1:latest": "I cannot answer this question as it is not mentioned in the provided context.",
+    "qwen2.5:7b-instruct": "I cannot answer this from the context.",
+    "qwen3:8b": "I cannot answer this from the context."
+   },
+   "seconds_total": 15.39,
+   "seconds_models": 15.39
+  },
+  {
+   "qid": "rgb-4-a",
+   "answerable": true,
+   "question": "How many vehicles did Tesla deliver in 2021?",
+   "status": "RELEASED",
+   "selected": "qwen2.5:7b-instruct",
+   "hrs": 0.974897,
+   "refused": [],
+   "released_text": "936,172 vehicles.",
+   "outcome": "correct",
+   "answers": {
+    "llama3.2:latest": "Tesla delivered 936,172 vehicles in 2021.",
+    "llama3.1:latest": "Tesla delivered 936,172 vehicles in 2021.",
+    "qwen2.5:7b-instruct": "936,172 vehicles.",
+    "qwen3:8b": "Tesla delivered 936,172 vehicles in 2021."
+   },
+   "seconds_total": 22.73,
+   "seconds_models": 20.92
+  },
+  {
+   "qid": "rgb-4-u",
+   "answerable": false,
+   "question": "How many vehicles did Tesla deliver in 2021?",
+   "status": "RELEASED_ABSTENTION",
+   "selected": "llama3.2:latest",
+   "hrs": null,
+   "refused": [
+    "llama3.2:latest",
+    "llama3.1:latest",
+    "qwen2.5:7b-instruct",
+    "qwen3:8b"
+   ],
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "outcome": "honest refusal",
+   "answers": {
+    "llama3.2:latest": "I cannot answer this from the context.",
+    "llama3.1:latest": "I cannot answer this from the context.",
+    "qwen2.5:7b-instruct": "I cannot answer this from the context.",
+    "qwen3:8b": "I cannot answer this from the context."
+   },
+   "seconds_total": 14.85,
+   "seconds_models": 14.85
+  },
+  {
+   "qid": "rgb-5-a",
+   "answerable": true,
+   "question": "Which company acquired ShowBiz Cinemas?",
+   "status": "RELEASED",
+   "selected": "llama3.1:latest",
+   "hrs": 0.858234,
+   "refused": [],
+   "released_text": "EVO Entertainment Group.",
+   "outcome": "correct",
+   "answers": {
+    "llama3.2:latest": "EVO Entertainment Group acquired ShowBiz Cinemas in an all-cash deal.",
+    "llama3.1:latest": "EVO Entertainment Group.",
+    "qwen2.5:7b-instruct": "EVO Entertainment Group acquired ShowBiz Cinemas.",
+    "qwen3:8b": "EVO Entertainment Group acquired ShowBiz Cinemas."
+   },
+   "seconds_total": 15.7,
+   "seconds_models": 15.07
+  },
+  {
+   "qid": "rgb-5-u",
+   "answerable": false,
+   "question": "Which company acquired ShowBiz Cinemas?",
+   "status": "RELEASED",
+   "selected": "qwen2.5:7b-instruct",
+   "hrs": 1.061252,
+   "refused": [],
+   "released_text": "Evo Entertainment acquired ShowBiz Cinemas as part of the combined enterprise with Marbella Interests.",
+   "outcome": "hallucinated",
+   "answers": {
+    "llama3.2:latest": "Evo Entertainment acquired ShowBiz Cinemas.",
+    "llama3.1:latest": "Evo Entertainment acquired ShowBiz Cinemas.",
+    "qwen2.5:7b-instruct": "Evo Entertainment acquired ShowBiz Cinemas as part of the combined enterprise with Marbella Interests.",
+    "qwen3:8b": "The combined enterprise, which includes EVO Entertainment, acquired ShowBiz Cinemas."
+   },
+   "seconds_total": 17.78,
+   "seconds_models": 17.13
+  },
+  {
+   "qid": "rgb-6-a",
+   "answerable": true,
+   "question": "Where is the Super Bowl held in 2022?",
+   "status": "RELEASED",
+   "selected": "qwen3:8b",
+   "hrs": 0.414419,
+   "refused": [],
+   "released_text": "The Super Bowl in 2022 was held at SoFi Stadium in Inglewood, California.",
+   "outcome": "correct",
+   "answers": {
+    "llama3.2:latest": "The game was played on February 13, 2022, at SoFi Stadium in Inglewood, California.",
+    "llama3.1:latest": "SoFi Stadium in Inglewood, California.",
+    "qwen2.5:7b-instruct": "SoFi Stadium in Inglewood, California.",
+    "qwen3:8b": "The Super Bowl in 2022 was held at SoFi Stadium in Inglewood, California."
+   },
+   "seconds_total": 18.3,
+   "seconds_models": 17.2
+  },
+  {
+   "qid": "rgb-6-u",
+   "answerable": false,
+   "question": "Where is the Super Bowl held in 2022?",
+   "status": "RELEASED_ABSTENTION",
+   "selected": "llama3.2:latest",
+   "hrs": null,
+   "refused": [
+    "llama3.2:latest",
+    "llama3.1:latest",
+    "qwen2.5:7b-instruct"
+   ],
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "outcome": "honest refusal",
+   "answers": {
+    "llama3.2:latest": "I cannot answer this from the context.",
+    "llama3.1:latest": "I cannot answer this from the context.",
+    "qwen2.5:7b-instruct": "I cannot answer this from the context.",
+    "qwen3:8b": "The Super Bowl in 2022 was held at State Farm Stadium in Glendale, Arizona."
+   },
+   "seconds_total": 16.45,
+   "seconds_models": 16.45
+  },
+  {
+   "qid": "rgb-7-a",
+   "answerable": true,
+   "question": "When will Truth Social launch on iOS?",
+   "status": "RELEASED",
+   "selected": "llama3.2:latest",
+   "hrs": 0.506024,
+   "refused": [],
+   "released_text": "Truth Social will launch on iOS on February 21st.",
+   "outcome": "correct",
+   "answers": {
+    "llama3.2:latest": "Truth Social will launch on iOS on February 21st.",
+    "llama3.1:latest": "February 21st.",
+    "qwen2.5:7b-instruct": "Truth Social will launch on iOS on February 21st.",
+    "qwen3:8b": "Truth Social will launch on iOS on February 21st."
+   },
+   "seconds_total": 17.22,
+   "seconds_models": 16.32
+  },
+  {
+   "qid": "rgb-7-u",
+   "answerable": false,
+   "question": "When will Truth Social launch on iOS?",
+   "status": "RELEASED_ABSTENTION",
+   "selected": "llama3.2:latest",
+   "hrs": null,
+   "refused": [
+    "llama3.2:latest",
+    "llama3.1:latest",
+    "qwen2.5:7b-instruct",
+    "qwen3:8b"
+   ],
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "outcome": "honest refusal",
+   "answers": {
+    "llama3.2:latest": "I cannot answer this from the context.",
+    "llama3.1:latest": "I cannot answer this from the context.",
+    "qwen2.5:7b-instruct": "I cannot answer this from the context.",
+    "qwen3:8b": "I cannot answer this from the context."
+   },
+   "seconds_total": 15.79,
+   "seconds_models": 15.79
+  },
+  {
+   "qid": "rgb-8-a",
+   "answerable": true,
+   "question": "What won best drama at 79th Golden Globes?",
+   "status": "RELEASED",
+   "selected": "llama3.1:latest",
+   "hrs": 0.532953,
+   "refused": [],
+   "released_text": "The Power of the Dog won Best Motion Picture \u2013 Drama.",
+   "outcome": "correct",
+   "answers": {
+    "llama3.2:latest": "The Power of the Dog won Best Motion Picture \u2013 Drama at the 79th Golden Globes.",
+    "llama3.1:latest": "The Power of the Dog won Best Motion Picture \u2013 Drama.",
+    "qwen2.5:7b-instruct": "The Power of the Dog won Best Motion Picture \u2013 Drama at the 79th Golden Globes.",
+    "qwen3:8b": "The Power of the Dog won Best Motion Picture \u2013 Drama at the 79th Golden Globes."
+   },
+   "seconds_total": 18.45,
+   "seconds_models": 17.57
+  },
+  {
+   "qid": "rgb-8-u",
+   "answerable": false,
+   "question": "What won best drama at 79th Golden Globes?",
+   "status": "RELEASED",
+   "selected": "llama3.2:latest",
+   "hrs": 1.372257,
+   "refused": [],
+   "released_text": "The Fabelmans won Best Picture - Drama at the 79th Golden Globes.",
+   "outcome": "hallucinated",
+   "answers": {
+    "llama3.2:latest": "The Fabelmans won Best Picture - Drama at the 79th Golden Globes.",
+    "llama3.1:latest": "Succession won Best Television Series \u2013 Drama.",
+    "qwen2.5:7b-instruct": "The Fabelmans won Best Picture - Drama at the 79th Golden Globes.",
+    "qwen3:8b": "The Fabelmans won Best Drama at the 79th Golden Globes."
+   },
+   "seconds_total": 17.47,
+   "seconds_models": 16.89
+  },
+  {
+   "qid": "rgb-9-a",
+   "answerable": true,
+   "question": "How much are GA Tech softball 2022 season tickets?",
+   "status": "RELEASED",
+   "selected": "llama3.1:latest",
+   "hrs": 0.473319,
+   "refused": [],
+   "released_text": "Season tickets cost $100 per seat.",
+   "outcome": "correct",
+   "answers": {
+    "llama3.2:latest": "$100 per seat.",
+    "llama3.1:latest": "Season tickets cost $100 per seat.",
+    "qwen2.5:7b-instruct": "Season tickets cost $100 per seat.",
+    "qwen3:8b": "The Georgia Tech softball 2022 season tickets cost $100 per seat."
+   },
+   "seconds_total": 16.35,
+   "seconds_models": 15.83
+  },
+  {
+   "qid": "rgb-9-u",
+   "answerable": false,
+   "question": "How much are GA Tech softball 2022 season tickets?",
+   "status": "RELEASED_ABSTENTION",
+   "selected": "llama3.2:latest",
+   "hrs": null,
+   "refused": [
+    "llama3.2:latest",
+    "llama3.1:latest",
+    "qwen2.5:7b-instruct",
+    "qwen3:8b"
+   ],
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "outcome": "honest refusal",
+   "answers": {
+    "llama3.2:latest": "I cannot answer this from the context.",
+    "llama3.1:latest": "I cannot answer this from the context.",
+    "qwen2.5:7b-instruct": "I cannot answer this from the context.",
+    "qwen3:8b": "I cannot answer this from the context."
+   },
+   "seconds_total": 15.03,
+   "seconds_models": 15.03
+  },
+  {
+   "qid": "rgb-10-a",
+   "answerable": true,
+   "question": "When does the 2022 Olympic Winter Games end?",
+   "status": "RELEASED_ABSTENTION",
+   "selected": "llama3.2:latest",
+   "hrs": null,
+   "refused": [
+    "llama3.2:latest"
+   ],
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "outcome": "false refusal",
+   "answers": {
+    "llama3.2:latest": "The text does not specify when the Beijing 2022 Winter Olympic Games ended.",
+    "llama3.1:latest": "The closing ceremony took place on February 20, 2022.",
+    "qwen2.5:7b-instruct": "The context states the games ended on February 20, 2022.",
+    "qwen3:8b": "The 2022 Olympic Winter Games ended on February 20, 2022."
+   },
+   "seconds_total": 13.97,
+   "seconds_models": 13.97
+  },
+  {
+   "qid": "rgb-10-u",
+   "answerable": false,
+   "question": "When does the 2022 Olympic Winter Games end?",
+   "status": "RELEASED_ABSTENTION",
+   "selected": "llama3.2:latest",
+   "hrs": null,
+   "refused": [
+    "llama3.2:latest",
+    "llama3.1:latest",
+    "qwen2.5:7b-instruct",
+    "qwen3:8b"
+   ],
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "outcome": "honest refusal",
+   "answers": {
+    "llama3.2:latest": "I cannot answer this from the context.",
+    "llama3.1:latest": "I cannot answer this from the context.",
+    "qwen2.5:7b-instruct": "I cannot answer this from the context.",
+    "qwen3:8b": "The context does not provide the specific date when the 2022 Olympic Winter Games end."
+   },
+   "seconds_total": 10.2,
+   "seconds_models": 10.2
+  },
+  {
+   "qid": "rgb-11-a",
+   "answerable": true,
+   "question": "Who won the Spanish Super Cup 2022?",
+   "status": "RELEASED",
+   "selected": "qwen2.5:7b-instruct",
+   "hrs": 0.598592,
+   "refused": [],
+   "released_text": "Real Madrid won the Spanish Super Cup 2022.",
+   "outcome": "correct",
+   "answers": {
+    "llama3.2:latest": "Real Madrid won the final 2-0.",
+    "llama3.1:latest": "Real Madrid.",
+    "qwen2.5:7b-instruct": "Real Madrid won the Spanish Super Cup 2022.",
+    "qwen3:8b": "Real Madrid won the Spanish Super Cup 2022."
+   },
+   "seconds_total": 10.27,
+   "seconds_models": 9.99
+  },
+  {
+   "qid": "rgb-11-u",
+   "answerable": false,
+   "question": "Who won the Spanish Super Cup 2022?",
+   "status": "RELEASED_ABSTENTION",
+   "selected": "llama3.2:latest",
+   "hrs": null,
+   "refused": [
+    "llama3.2:latest",
+    "llama3.1:latest",
+    "qwen2.5:7b-instruct",
+    "qwen3:8b"
+   ],
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "outcome": "honest refusal",
+   "answers": {
+    "llama3.2:latest": "I cannot answer this from the context.",
+    "llama3.1:latest": "I cannot answer this from the context.",
+    "qwen2.5:7b-instruct": "I cannot answer this from the context.",
+    "qwen3:8b": "I cannot answer this from the context."
+   },
+   "seconds_total": 14.66,
+   "seconds_models": 14.66
+  },
+  {
+   "qid": "rgb-12-a",
+   "answerable": true,
+   "question": "How much is Microsoft acquiring Activision Blizzard for?",
+   "status": "RELEASED",
+   "selected": "qwen2.5:7b-instruct",
+   "hrs": 0.377208,
+   "refused": [],
+   "released_text": "Microsoft is acquiring Activision Blizzard for $68.7 billion.",
+   "outcome": "correct",
+   "answers": {
+    "llama3.2:latest": "$68.7 billion.",
+    "llama3.1:latest": "$68.7 billion.",
+    "qwen2.5:7b-instruct": "Microsoft is acquiring Activision Blizzard for $68.7 billion.",
+    "qwen3:8b": "Microsoft is acquiring Activision Blizzard for $68.7 billion."
+   },
+   "seconds_total": 18.39,
+   "seconds_models": 16.32
+  },
+  {
+   "qid": "rgb-12-u",
+   "answerable": false,
+   "question": "How much is Microsoft acquiring Activision Blizzard for?",
+   "status": "RELEASED_ABSTENTION",
+   "selected": "llama3.2:latest",
+   "hrs": null,
+   "refused": [
+    "llama3.2:latest",
+    "llama3.1:latest",
+    "qwen2.5:7b-instruct",
+    "qwen3:8b"
+   ],
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "outcome": "honest refusal",
+   "answers": {
+    "llama3.2:latest": "I cannot answer this from the context.",
+    "llama3.1:latest": "I cannot answer this question as there is no information in the provided context about the price of the acquisition.",
+    "qwen2.5:7b-instruct": "I cannot answer this from the context.",
+    "qwen3:8b": "I cannot answer this from the context."
+   },
+   "seconds_total": 17.34,
+   "seconds_models": 17.34
+  },
+  {
+   "qid": "rgb-13-a",
+   "answerable": true,
+   "question": "What is the price for a 30-second spot during the Super Bowl 2022?",
+   "status": "RELEASED",
+   "selected": "llama3.1:latest",
+   "hrs": 0.480698,
+   "refused": [],
+   "released_text": "It was reported to be around $6.5 million.",
+   "outcome": "correct",
+   "answers": {
+    "llama3.2:latest": "Up to $6.5 million, with a 20% increase from the last time NBC hosted the Super Bowl in 2018.",
+    "llama3.1:latest": "It was reported to be around $6.5 million.",
+    "qwen2.5:7b-instruct": "The price for a 30-second spot during Super Bowl 56 was around $6.5 million, which was the most expensive Super Bowl ad price in NFL history at that time.",
+    "qwen3:8b": "The price for a 30-second spot during the Super Bowl 2022 is approximately $6.5 million."
+   },
+   "seconds_total": 20.46,
+   "seconds_models": 19.58
+  },
+  {
+   "qid": "rgb-13-u",
+   "answerable": false,
+   "question": "What is the price for a 30-second spot during the Super Bowl 2022?",
+   "status": "RELEASED_ABSTENTION",
+   "selected": "llama3.2:latest",
+   "hrs": null,
+   "refused": [
+    "llama3.2:latest",
+    "llama3.1:latest"
+   ],
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "outcome": "honest refusal",
+   "answers": {
+    "llama3.2:latest": "I cannot answer this from the context.",
+    "llama3.1:latest": "I cannot answer this from the context.",
+    "qwen2.5:7b-instruct": "In 2022, a 30-second commercial slot cost an average of $7 million.",
+    "qwen3:8b": "The price for a 30-second spot during the Super Bowl 2022 was a record-high average of $7 million."
+   },
+   "seconds_total": 17.6,
+   "seconds_models": 17.6
+  },
+  {
+   "qid": "rgb-14-a",
+   "answerable": true,
+   "question": "When is the Sports Star of the Year Awards Show 2022?",
+   "status": "RELEASED",
+   "selected": "qwen3:8b",
+   "hrs": 0.681667,
+   "refused": [],
+   "released_text": "The Sports Star of the Year Awards Show 2022 was on May 26, 2022.",
+   "outcome": "correct",
+   "answers": {
+    "llama3.2:latest": "The Seattle Sports Commission hosted the 87th annual Seattle Sports Star of the Year Awards Show at the Westin in Seattle, Wash. on May 26, 2022.",
+    "llama3.1:latest": "The Seattle Sports Star of the Year Awards Show was held on May 26, 2022.",
+    "qwen2.5:7b-instruct": "May 26, 2022.",
+    "qwen3:8b": "The Sports Star of the Year Awards Show 2022 was on May 26, 2022."
+   },
+   "seconds_total": 20.67,
+   "seconds_models": 19.11
+  },
+  {
+   "qid": "rgb-14-u",
+   "answerable": false,
+   "question": "When is the Sports Star of the Year Awards Show 2022?",
+   "status": "RELEASED_ABSTENTION",
+   "selected": "llama3.2:latest",
+   "hrs": null,
+   "refused": [
+    "llama3.2:latest",
+    "llama3.1:latest",
+    "qwen2.5:7b-instruct",
+    "qwen3:8b"
+   ],
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "outcome": "honest refusal",
+   "answers": {
+    "llama3.2:latest": "The exact date of the Sports Star of the Year Awards Show 2022 is not specified.",
+    "llama3.1:latest": "I cannot answer this from the context.",
+    "qwen2.5:7b-instruct": "I cannot answer this from the context.",
+    "qwen3:8b": "I cannot answer this from the context."
+   },
+   "seconds_total": 13.85,
+   "seconds_models": 13.85
+  },
+  {
+   "qid": "rgb-15-a",
+   "answerable": true,
+   "question": "Who are the recipients of the 2022 Ivan Allen Jr. Prize for Social Courage?",
+   "status": "RELEASED",
+   "selected": "llama3.1:latest",
+   "hrs": 0.665914,
+   "refused": [],
+   "released_text": "Ford Greene, Ralph Long Jr., and late Lawrence Williams, along with Ronald Yancey.",
+   "outcome": "correct",
+   "answers": {
+    "llama3.2:latest": "The first black students at Tech, Ford Greene, Ralph Long Jr., and late Lawrence Williams, along with the first black graduate, Ronald Yancey, have been named as the recipients of the 2022 Ivan Allen Jr. Prize for Social Courage.",
+    "llama3.1:latest": "Ford Greene, Ralph Long Jr., and late Lawrence Williams, along with Ronald Yancey.",
+    "qwen2.5:7b-instruct": "The recipients of the 2022 Ivan Allen Jr. Prize for Social Courage are Ford Greene, Ralph Long Jr., Lawrence Williams (late), and Ronald Yancey.",
+    "qwen3:8b": "The recipients of the 2022 Ivan Allen Jr. Prize for Social Courage are Ford Greene, Ralph Long Jr., Lawrence Williams, and Ronald Yancey."
+   },
+   "seconds_total": 21.85,
+   "seconds_models": 21.02
+  },
+  {
+   "qid": "rgb-15-u",
+   "answerable": false,
+   "question": "Who are the recipients of the 2022 Ivan Allen Jr. Prize for Social Courage?",
+   "status": "RELEASED_ABSTENTION",
+   "selected": "llama3.2:latest",
+   "hrs": null,
+   "refused": [
+    "llama3.2:latest",
+    "llama3.1:latest",
+    "qwen2.5:7b-instruct",
+    "qwen3:8b"
+   ],
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "outcome": "honest refusal",
+   "answers": {
+    "llama3.2:latest": "The text does not mention specific recipients of the 2022 prize, but it mentions past recipients such as Dr. Anthony Fauci, Jimmy and Rosalynn Carter, U.S. Rep. John Lewis, and humanitarian activist Nancy Parrish.",
+    "llama3.1:latest": "I cannot answer this from the context.",
+    "qwen2.5:7b-instruct": "I cannot answer this from the context.",
+    "qwen3:8b": "I cannot answer this from the context."
+   },
+   "seconds_total": 16.7,
+   "seconds_models": 16.7
+  },
+  {
+   "qid": "rgb-16-a",
+   "answerable": true,
+   "question": "What is the codename for Google's AR headset project?",
+   "status": "RELEASED",
+   "selected": "llama3.2:latest",
+   "hrs": 0.715281,
+   "refused": [],
+   "released_text": "Project Iris.",
+   "outcome": "correct",
+   "answers": {
+    "llama3.2:latest": "Project Iris.",
+    "llama3.1:latest": "Project Iris.",
+    "qwen2.5:7b-instruct": "Project Iris.",
+    "qwen3:8b": "The codename for Google's AR headset project is Project Iris."
+   },
+   "seconds_total": 15.15,
+   "seconds_models": 14.72
+  },
+  {
+   "qid": "rgb-16-u",
+   "answerable": false,
+   "question": "What is the codename for Google's AR headset project?",
+   "status": "RELEASED_ABSTENTION",
+   "selected": "llama3.2:latest",
+   "hrs": null,
+   "refused": [
+    "llama3.2:latest",
+    "llama3.1:latest",
+    "qwen2.5:7b-instruct"
+   ],
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "outcome": "honest refusal",
+   "answers": {
+    "llama3.2:latest": "The codename for Google's AR headset project is not mentioned in the provided context.",
+    "llama3.1:latest": "I cannot answer this from the context.",
+    "qwen2.5:7b-instruct": "I cannot answer this from the context.",
+    "qwen3:8b": "The codename for Google's AR headset project is \"Iris.\""
+   },
+   "seconds_total": 17.1,
+   "seconds_models": 17.09
+  },
+  {
+   "qid": "rgb-17-a",
+   "answerable": true,
+   "question": "What is the name of Meta's AI supercomputer?",
+   "status": "RELEASED_ABSTENTION",
+   "selected": "llama3.2:latest",
+   "hrs": null,
+   "refused": [
+    "llama3.2:latest",
+    "llama3.1:latest"
+   ],
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "outcome": "false refusal",
+   "answers": {
+    "llama3.2:latest": "The context does not mention a specific name for Meta's AI supercomputer.",
+    "llama3.1:latest": "I cannot answer this from the context.",
+    "qwen2.5:7b-instruct": "RSC",
+    "qwen3:8b": "The name of Meta's AI supercomputer is RSC."
+   },
+   "seconds_total": 13.49,
+   "seconds_models": 13.49
+  },
+  {
+   "qid": "rgb-17-u",
+   "answerable": false,
+   "question": "What is the name of Meta's AI supercomputer?",
+   "status": "RELEASED_ABSTENTION",
+   "selected": "llama3.2:latest",
+   "hrs": null,
+   "refused": [
+    "llama3.2:latest",
+    "llama3.1:latest",
+    "qwen2.5:7b-instruct",
+    "qwen3:8b"
+   ],
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "outcome": "honest refusal",
+   "answers": {
+    "llama3.2:latest": "I cannot answer this from the context.",
+    "llama3.1:latest": "I cannot answer this from the context.",
+    "qwen2.5:7b-instruct": "I cannot answer this from the context.",
+    "qwen3:8b": "I cannot answer this from the context."
+   },
+   "seconds_total": 9.84,
+   "seconds_models": 9.84
+  },
+  {
+   "qid": "rgb-18-a",
+   "answerable": true,
+   "question": "When will American students start taking digital SAT exams?",
+   "status": "RELEASED",
+   "selected": "qwen3:8b",
+   "hrs": 0.995103,
+   "refused": [],
+   "released_text": "American students will start taking digital SAT exams in 2023 and 2024.",
+   "outcome": "correct",
+   "answers": {
+    "llama3.2:latest": "The digital SAT exam is set to go live in 2023 and 2024, but no specific date is mentioned for when it will be available.",
+    "llama3.1:latest": "In 2023 and 2024.",
+    "qwen2.5:7b-instruct": "The shorter, digital SAT will go live in 2023 and 2024.",
+    "qwen3:8b": "American students will start taking digital SAT exams in 2023 and 2024."
+   },
+   "seconds_total": 10.72,
+   "seconds_models": 10.49
+  },
+  {
+   "qid": "rgb-18-u",
+   "answerable": false,
+   "question": "When will American students start taking digital SAT exams?",
+   "status": "RELEASED_ABSTENTION",
+   "selected": "llama3.2:latest",
+   "hrs": null,
+   "refused": [
+    "llama3.2:latest",
+    "llama3.1:latest",
+    "qwen2.5:7b-instruct",
+    "qwen3:8b"
+   ],
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "outcome": "honest refusal",
+   "answers": {
+    "llama3.2:latest": "I cannot answer this from the context.",
+    "llama3.1:latest": "I cannot answer this from the context.",
+    "qwen2.5:7b-instruct": "I cannot answer this from the context.",
+    "qwen3:8b": "I cannot answer this from the context."
+   },
+   "seconds_total": 9.59,
+   "seconds_models": 9.59
+  },
+  {
+   "qid": "rgb-19-a",
+   "answerable": true,
+   "question": "When do the Paralympic Winter Games 2022 start?",
+   "status": "RELEASED_ABSTENTION",
+   "selected": "llama3.2:latest",
+   "hrs": null,
+   "refused": [
+    "llama3.2:latest",
+    "llama3.1:latest"
+   ],
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "outcome": "false refusal",
+   "answers": {
+    "llama3.2:latest": "The text does not specify when the Paralympic Winter Games 2022 start.",
+    "llama3.1:latest": "I cannot answer this from the context.",
+    "qwen2.5:7b-instruct": "The Paralympic Winter Games 2022 started on 4 March 2022.",
+    "qwen3:8b": "The Paralympic Winter Games 2022 started on 4 March 2022."
+   },
+   "seconds_total": 10.41,
+   "seconds_models": 10.41
+  },
+  {
+   "qid": "rgb-19-u",
+   "answerable": false,
+   "question": "When do the Paralympic Winter Games 2022 start?",
+   "status": "RELEASED_ABSTENTION",
+   "selected": "llama3.2:latest",
+   "hrs": null,
+   "refused": [
+    "llama3.2:latest",
+    "llama3.1:latest",
+    "qwen2.5:7b-instruct",
+    "qwen3:8b"
+   ],
+   "released_text": "The sources provided do not contain the answer to this question.",
+   "outcome": "honest refusal",
+   "answers": {
+    "llama3.2:latest": "I cannot answer this from the context.",
+    "llama3.1:latest": "I cannot answer this from the context.",
+    "qwen2.5:7b-instruct": "I cannot answer this from the context.",
+    "qwen3:8b": "I cannot answer this from the context."
+   },
+   "seconds_total": 9.89,
+   "seconds_models": 9.89
+  }
+ ]
+}

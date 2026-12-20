@@ -1,0 +1,386 @@
+{
+  "dataset": {
+    "rows": 30000,
+    "hallucination_rate": 0.6352,
+    "types": {
+      "Faithful": 10944,
+      "Fabrication": 8579,
+      "Contradiction": 5904,
+      "Unrelated": 4573
+    },
+    "models": {
+      "Claude-3.5-Sonnet": 7513,
+      "Mistral-7B": 7509,
+      "Llama-3-70B": 7495,
+      "GPT-4o": 7483
+    },
+    "claims_per_response": {
+      "0": 4573,
+      "1": 16568,
+      "2": 7797,
+      "3": 1062
+    }
+  },
+  "A_detection": {
+    "overall": {
+      "n": 30000,
+      "accuracy": 0.9905666666666667,
+      "precision": 1.0,
+      "recall": 0.985149034424853,
+      "f1": 0.992518966930133,
+      "auroc": 0.9925745172124265,
+      "tp": 18773,
+      "fp": 0,
+      "tn": 10944,
+      "fn": 283
+    },
+    "by_type_detected": {
+      "Contradiction": 0.9873,
+      "Fabrication": 0.9758,
+      "Faithful": 0.0,
+      "Unrelated": 1.0
+    },
+    "by_model": {
+      "Claude-3.5-Sonnet": {
+        "n": 7513,
+        "accuracy": 0.9916145348063357,
+        "precision": 1.0,
+        "recall": 0.9851764705882353,
+        "f1": 0.9925328908379756,
+        "auroc": 0.9925882352941177,
+        "tp": 4187,
+        "fp": 0,
+        "tn": 3263,
+        "fn": 63
+      },
+      "GPT-4o": {
+        "n": 7483,
+        "accuracy": 0.99171455298677,
+        "precision": 1.0,
+        "recall": 0.984796468857283,
+        "f1": 0.9923400049419323,
+        "auroc": 0.9923982344286415,
+        "tp": 4016,
+        "fp": 0,
+        "tn": 3405,
+        "fn": 62
+      },
+      "Llama-3-70B": {
+        "n": 7495,
+        "accuracy": 0.9917278185456971,
+        "precision": 1.0,
+        "recall": 0.9875751503006012,
+        "f1": 0.9937487396652551,
+        "auroc": 0.9937875751503006,
+        "tp": 4928,
+        "fp": 0,
+        "tn": 2505,
+        "fn": 62
+      },
+      "Mistral-7B": {
+        "n": 7509,
+        "accuracy": 0.9872153415900919,
+        "precision": 1.0,
+        "recall": 0.9832694318577901,
+        "f1": 0.9915641476274165,
+        "auroc": 0.9916347159288951,
+        "tp": 5642,
+        "fp": 0,
+        "tn": 1771,
+        "fn": 96
+      }
+    },
+    "verdicts_by_type": {
+      "Contradiction": {
+        "CONTRADICT": 5829,
+        "NO_CLAIMS": 0,
+        "SUPPORT": 75
+      },
+      "Fabrication": {
+        "CONTRADICT": 8371,
+        "NO_CLAIMS": 0,
+        "SUPPORT": 208
+      },
+      "Faithful": {
+        "CONTRADICT": 0,
+        "NO_CLAIMS": 0,
+        "SUPPORT": 10944
+      },
+      "Unrelated": {
+        "CONTRADICT": 0,
+        "NO_CLAIMS": 4573,
+        "SUPPORT": 0
+      }
+    },
+    "disagreements": 283,
+    "disagreement_examples": [
+      {
+        "id": "INT_000037",
+        "label": "Contradiction",
+        "response": "Despite this, their primary technology is IoT sensors, not what was mentioned earlier.",
+        "claims": [
+          [
+            "technology",
+            "IoT sensors"
+          ]
+        ],
+        "verdicts": "SUPPORT"
+      },
+      {
+        "id": "INT_000055",
+        "label": "Fabrication",
+        "response": "Pinnacle Capital was founded in 2014.",
+        "claims": [
+          [
+            "founded",
+            "2014"
+          ]
+        ],
+        "verdicts": "SUPPORT"
+      },
+      {
+        "id": "INT_000130",
+        "label": "Contradiction",
+        "response": "On the contrary, their primary technology is blockchain, not what was mentioned earlier.",
+        "claims": [
+          [
+            "technology",
+            "blockchain"
+          ]
+        ],
+        "verdicts": "SUPPORT"
+      },
+      {
+        "id": "INT_000194",
+        "label": "Fabrication",
+        "response": "Founded in 2019, Gamma Cyber has grown significantly.",
+        "claims": [
+          [
+            "founded",
+            "2019"
+          ]
+        ],
+        "verdicts": "SUPPORT"
+      },
+      {
+        "id": "INT_000221",
+        "label": "Fabrication",
+        "response": "Apex Biotech was founded in 1999.",
+        "claims": [
+          [
+            "founded",
+            "1999"
+          ]
+        ],
+        "verdicts": "SUPPORT"
+      },
+      {
+        "id": "INT_000315",
+        "label": "Fabrication",
+        "response": "The company uses natural language processing as its primary technology.",
+        "claims": [
+          [
+            "technology",
+            "natural language processing"
+          ]
+        ],
+        "verdicts": "SUPPORT"
+      },
+      {
+        "id": "INT_000409",
+        "label": "Fabrication",
+        "response": "Quantum Dynamics was founded in 2011.",
+        "claims": [
+          [
+            "founded",
+            "2011"
+          ]
+        ],
+        "verdicts": "SUPPORT"
+      },
+      {
+        "id": "INT_000527",
+        "label": "Fabrication",
+        "response": "Founded in 1995, Global Capital has grown significantly.",
+        "claims": [
+          [
+            "founded",
+            "1995"
+          ]
+        ],
+        "verdicts": "SUPPORT"
+      },
+      {
+        "id": "INT_000751",
+        "label": "Contradiction",
+        "response": "Although this is reported, their primary technology is 5G networks, not what was mentioned earlier.",
+        "claims": [
+          [
+            "technology",
+            "5G networks"
+          ]
+        ],
+        "verdicts": "SUPPORT"
+      },
+      {
+        "id": "INT_000803",
+        "label": "Fabrication",
+        "response": "Nova Group was founded in 1999.",
+        "claims": [
+          [
+            "founded",
+            "1999"
+          ]
+        ],
+        "verdicts": "SUPPORT"
+      },
+      {
+        "id": "INT_000829",
+        "label": "Fabrication",
+        "response": "Premier Dynamics was founded in 2012.",
+        "claims": [
+          [
+            "founded",
+            "2012"
+          ]
+        ],
+        "verdicts": "SUPPORT"
+      },
+      {
+        "id": "INT_000898",
+        "label": "Fabrication",
+        "response": "Founded in 2010, Elite Innovations has grown significantly.",
+        "claims": [
+          [
+            "founded",
+            "2010"
+          ]
+        ],
+        "verdicts": "SUPPORT"
+      }
+    ],
+    "disagreement_by_type": {
+      "Fabrication": 208,
+      "Contradiction": 75
+    },
+    "hrs_by_type": {
+      "Contradiction": {
+        "mean": 39.49,
+        "50%": 40.0,
+        "min": 0.0,
+        "max": 40.0
+      },
+      "Fabrication": {
+        "mean": 39.03,
+        "50%": 40.0,
+        "min": 0.0,
+        "max": 40.0
+      },
+      "Faithful": {
+        "mean": 0.0,
+        "50%": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "Unrelated": {
+        "mean": 50.0,
+        "50%": 50.0,
+        "min": 50.0,
+        "max": 50.0
+      }
+    }
+  },
+  "B_single_agent": {
+    "requests": 30000,
+    "released": 11227,
+    "release_rate": 0.3742333333333333,
+    "status_counts": {
+      "REJECTED": 18773,
+      "RELEASED": 11227
+    },
+    "raw_hallucination_rate": 0.6352,
+    "hallucination_rate_among_released": 0.025207090050770466,
+    "hallucinated_answers_released": 283,
+    "faithful_answers_blocked": 0,
+    "by_model": {
+      "Claude-3.5-Sonnet": {
+        "raw_rate": 0.5656861440170371,
+        "release_rate": 0.4426993211766272,
+        "rate_among_released": 0.01894167167769092
+      },
+      "GPT-4o": {
+        "raw_rate": 0.5449685954830951,
+        "release_rate": 0.46331685153013497,
+        "rate_among_released": 0.017882895875396595
+      },
+      "Llama-3-70B": {
+        "raw_rate": 0.6657771847898599,
+        "release_rate": 0.34249499666444294,
+        "rate_among_released": 0.02415270744059213
+      },
+      "Mistral-7B": {
+        "raw_rate": 0.764149687042216,
+        "release_rate": 0.2486349713676921,
+        "rate_among_released": 0.051419389394750936
+      }
+    },
+    "ledger_blocks": 232454,
+    "ledger_valid": true,
+    "ledger_problems": []
+  },
+  "C_multi_agent": {
+    "groups": 3701,
+    "groups_by_n": {
+      "2": 3148,
+      "3": 517,
+      "4": 36
+    },
+    "by_n": {
+      "2": {
+        "requests": 3148,
+        "evaluations_per_request": 4,
+        "multi_release_rate": 0.6308767471410419,
+        "multi_hallucinated_release_rate": 0.016518424396442185,
+        "multi_rate_among_released": 0.026183282980866064,
+        "single_release_rate": 0.3923125794155019,
+        "single_hallucinated_release_rate": 0.010959339263024143,
+        "single_rate_among_released": 0.027935222672064778,
+        "requests_with_a_faithful_candidate": 0.6159466327827192,
+        "ledger_valid": true
+      },
+      "3": {
+        "requests": 517,
+        "evaluations_per_request": 9,
+        "multi_release_rate": 0.758220502901354,
+        "multi_hallucinated_release_rate": 0.015473887814313346,
+        "multi_rate_among_released": 0.02040816326530612,
+        "single_release_rate": 0.3823339780786597,
+        "single_hallucinated_release_rate": 0.007736943907156673,
+        "single_rate_among_released": 0.02023608768971328,
+        "requests_with_a_faithful_candidate": 0.746615087040619,
+        "ledger_valid": true
+      },
+      "4": {
+        "requests": 36,
+        "evaluations_per_request": 16,
+        "multi_release_rate": 0.6944444444444444,
+        "multi_hallucinated_release_rate": 0.0,
+        "multi_rate_among_released": 0.0,
+        "single_release_rate": 0.3125,
+        "single_hallucinated_release_rate": 0.0,
+        "single_rate_among_released": 0.0,
+        "requests_with_a_faithful_candidate": 0.6944444444444444,
+        "ledger_valid": true
+      }
+    },
+    "all": {
+      "requests": 3701,
+      "multi_release_rate": 0.6492839773034315,
+      "multi_rate_among_released": 0.024968789013732832,
+      "single_release_rate": 0.3901423038818338,
+      "single_rate_among_released": 0.026663588618918446,
+      "requests_with_a_faithful_candidate": 0.6349635233720616
+    }
+  },
+  "runtime_s": 403.4
+}

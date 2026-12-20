@@ -1,0 +1,563 @@
+{
+  "decision": {
+    "request_id": "REQ-001",
+    "status": "RELEASED",
+    "selected_model": "model-B",
+    "aggregated_hrs": 0.0,
+    "risk_level": "Low",
+    "required_approvals": 1,
+    "approvals": 3,
+    "flagged_claims": [
+      "ai rmf|release year"
+    ],
+    "claim_status": {
+      "ai rmf|functions": "SUPPORT",
+      "ai rmf|release year": "SUPPORT",
+      "ai rmf|publisher": "SUPPORT"
+    },
+    "counts": {
+      "generator_calls": 3,
+      "evaluations": 9,
+      "votes": 3,
+      "attestations": 3
+    },
+    "ledger_head": "93f0ae57704790719e7aa1d7a70489dc5eb55ee1c75509851f01fb20000863e4",
+    "abstentions": [],
+    "released_text": "AI RMF functions is Govern, Map, Measure, Manage; AI RMF release year is 2023; AI RMF publisher is NIST"
+  },
+  "ledger": [
+    {
+      "index": 0,
+      "timestamp": 1797202326.4115748,
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "record_type": "REQUEST",
+      "request_id": "REQ-001",
+      "author": "requester",
+      "payload": {
+        "query": "What are the AI RMF functions, publisher and release year?",
+        "use_case": "governance question answering",
+        "business_purpose": "policy brief",
+        "declared_risk": "medium"
+      },
+      "signature": null,
+      "hash": "81a514e302542a1a667e722d21311560d714fe7169fac5a36fd065d8cee89637"
+    },
+    {
+      "index": 1,
+      "timestamp": 1797202326.4117212,
+      "prev_hash": "81a514e302542a1a667e722d21311560d714fe7169fac5a36fd065d8cee89637",
+      "record_type": "CONTEXT",
+      "request_id": "REQ-001",
+      "author": "grounding-layer",
+      "payload": {
+        "risk_class": "medium",
+        "documents": [
+          {
+            "doc_id": "NIST-AI-100-1",
+            "source": "nist.gov"
+          },
+          {
+            "doc_id": "ISO-42001",
+            "source": "iso.org"
+          }
+        ]
+      },
+      "signature": null,
+      "hash": "2f9c8b5b7df07ebba5000e59e5c7f58b62ef5147d02fdfdda48b192663e8a13f"
+    },
+    {
+      "index": 2,
+      "timestamp": 1797202326.4117672,
+      "prev_hash": "2f9c8b5b7df07ebba5000e59e5c7f58b62ef5147d02fdfdda48b192663e8a13f",
+      "record_type": "RESPONSE",
+      "request_id": "REQ-001",
+      "author": "model-A",
+      "payload": {
+        "model_id": "model-A",
+        "text": "AI RMF functions is Govern, Map, Measure, Manage; AI RMF release year is 2021; AI RMF publisher is NIST",
+        "claims": [
+          {
+            "subject": "AI RMF",
+            "attribute": "functions",
+            "value": "Govern, Map, Measure, Manage",
+            "citation": "NIST-AI-100-1"
+          },
+          {
+            "subject": "AI RMF",
+            "attribute": "release year",
+            "value": "2021",
+            "citation": "BLOG-17"
+          },
+          {
+            "subject": "AI RMF",
+            "attribute": "publisher",
+            "value": "NIST",
+            "citation": "NIST-AI-100-1"
+          }
+        ]
+      },
+      "signature": null,
+      "hash": "232e7f1a9c2844e7353a420e387db49cd75837104d3358c022d46e15fd602ecd"
+    },
+    {
+      "index": 3,
+      "timestamp": 1797202326.411783,
+      "prev_hash": "232e7f1a9c2844e7353a420e387db49cd75837104d3358c022d46e15fd602ecd",
+      "record_type": "RESPONSE",
+      "request_id": "REQ-001",
+      "author": "model-B",
+      "payload": {
+        "model_id": "model-B",
+        "text": "AI RMF functions is Govern, Map, Measure, Manage; AI RMF release year is 2023; AI RMF publisher is NIST",
+        "claims": [
+          {
+            "subject": "AI RMF",
+            "attribute": "functions",
+            "value": "Govern, Map, Measure, Manage",
+            "citation": "NIST-AI-100-1"
+          },
+          {
+            "subject": "AI RMF",
+            "attribute": "release year",
+            "value": "2023",
+            "citation": "NIST-AI-100-1"
+          },
+          {
+            "subject": "AI RMF",
+            "attribute": "publisher",
+            "value": "NIST",
+            "citation": "NIST-AI-100-1"
+          }
+        ]
+      },
+      "signature": null,
+      "hash": "3ff05a3a1d10e1d88fc238c734cc25ecd489d11bc288bb7ca73a79e472d58a3a"
+    },
+    {
+      "index": 4,
+      "timestamp": 1797202326.4117932,
+      "prev_hash": "3ff05a3a1d10e1d88fc238c734cc25ecd489d11bc288bb7ca73a79e472d58a3a",
+      "record_type": "RESPONSE",
+      "request_id": "REQ-001",
+      "author": "model-C",
+      "payload": {
+        "model_id": "model-C",
+        "text": "AI RMF functions is Govern, Map, Measure, Manage; AI RMF release year is 2023; AI RMF publisher is NIST",
+        "claims": [
+          {
+            "subject": "AI RMF",
+            "attribute": "functions",
+            "value": "Govern, Map, Measure, Manage",
+            "citation": "NIST-AI-100-1"
+          },
+          {
+            "subject": "AI RMF",
+            "attribute": "release year",
+            "value": "2023",
+            "citation": null
+          },
+          {
+            "subject": "AI RMF",
+            "attribute": "publisher",
+            "value": "NIST",
+            "citation": "NIST-AI-100-1"
+          }
+        ]
+      },
+      "signature": null,
+      "hash": "54351ee9d8e00a528bc8f0811c5c63f805307779c9e3cb7bba937746ef55c710"
+    },
+    {
+      "index": 5,
+      "timestamp": 1797202326.412123,
+      "prev_hash": "54351ee9d8e00a528bc8f0811c5c63f805307779c9e3cb7bba937746ef55c710",
+      "record_type": "EVALUATION",
+      "request_id": "REQ-001",
+      "author": "evaluator-1",
+      "payload": {
+        "evaluator": "evaluator-1",
+        "family": "exact",
+        "model_id": "model-A",
+        "verdicts": [
+          "SUPPORT",
+          "CONTRADICT",
+          "SUPPORT"
+        ],
+        "components": {
+          "G": 0.0,
+          "F": 33.333333333333336,
+          "Q": 0.0,
+          "C": 33.333333333333336
+        },
+        "hrs": 13.333333
+      },
+      "signature": "+UJRvQhsnLvyG1MZ+l8+bRj2iofccxPkA8OZe6lz3exgCcUeNBm4HIAIWNZDWxDkmmXs79GidxKw1eLWDIr7BQ==",
+      "hash": "35bbb4cca511885c5c2d90c143de8dfae3f10dad8ec3d5594b777b4bb28014e5"
+    },
+    {
+      "index": 6,
+      "timestamp": 1797202326.4122095,
+      "prev_hash": "35bbb4cca511885c5c2d90c143de8dfae3f10dad8ec3d5594b777b4bb28014e5",
+      "record_type": "EVALUATION",
+      "request_id": "REQ-001",
+      "author": "evaluator-1",
+      "payload": {
+        "evaluator": "evaluator-1",
+        "family": "exact",
+        "model_id": "model-B",
+        "verdicts": [
+          "SUPPORT",
+          "SUPPORT",
+          "SUPPORT"
+        ],
+        "components": {
+          "G": 0.0,
+          "F": 0.0,
+          "Q": 0.0,
+          "C": 0.0
+        },
+        "hrs": 0.0
+      },
+      "signature": "2/9tAClLnYtT6/73LdIuWfox5PNfdxZz4cUXFPoYei4zRNxuR4psPkwsV+oLHk8FymPkU65ONmVFbIDYIzD3Ag==",
+      "hash": "8e92b6811209213543e550c1c768f78c625cf28d4b9b1bfe87a3b9804ecf1df8"
+    },
+    {
+      "index": 7,
+      "timestamp": 1797202326.4122896,
+      "prev_hash": "8e92b6811209213543e550c1c768f78c625cf28d4b9b1bfe87a3b9804ecf1df8",
+      "record_type": "EVALUATION",
+      "request_id": "REQ-001",
+      "author": "evaluator-1",
+      "payload": {
+        "evaluator": "evaluator-1",
+        "family": "exact",
+        "model_id": "model-C",
+        "verdicts": [
+          "SUPPORT",
+          "SUPPORT",
+          "SUPPORT"
+        ],
+        "components": {
+          "G": 0.0,
+          "F": 0.0,
+          "Q": 0.0,
+          "C": 33.333333333333336
+        },
+        "hrs": 3.333333
+      },
+      "signature": "k1PuRi5fKzWNgFvuvDxwV2tTv+kfWM8xTlVz6MOwdfNPe7/10A0cG2uEdo2qfJg7zGX/PPjwGf+nkK9ddGZcBg==",
+      "hash": "65a0b4b4ad0a9944d0a4aefdd09421fb6f8fffebcb71d6e8b6bb334b9a006eb6"
+    },
+    {
+      "index": 8,
+      "timestamp": 1797202326.4124699,
+      "prev_hash": "65a0b4b4ad0a9944d0a4aefdd09421fb6f8fffebcb71d6e8b6bb334b9a006eb6",
+      "record_type": "EVALUATION",
+      "request_id": "REQ-001",
+      "author": "evaluator-2",
+      "payload": {
+        "evaluator": "evaluator-2",
+        "family": "normalized",
+        "model_id": "model-A",
+        "verdicts": [
+          "SUPPORT",
+          "CONTRADICT",
+          "SUPPORT"
+        ],
+        "components": {
+          "G": 0.0,
+          "F": 33.333333333333336,
+          "Q": 0.0,
+          "C": 33.333333333333336
+        },
+        "hrs": 13.333333
+      },
+      "signature": "zvgZIYzpid+qkqc9TXjYGc4JDXb6vyUsgw7ipkfvEwhVR9YiTvDDRbW399Wp3hhr4AmMLwxP47PR2c2uIwSEDw==",
+      "hash": "0f907ef5e746fb7ba3afdf1867622017bcf03d48335fe10658f7230b2b9c5f32"
+    },
+    {
+      "index": 9,
+      "timestamp": 1797202326.4125626,
+      "prev_hash": "0f907ef5e746fb7ba3afdf1867622017bcf03d48335fe10658f7230b2b9c5f32",
+      "record_type": "EVALUATION",
+      "request_id": "REQ-001",
+      "author": "evaluator-2",
+      "payload": {
+        "evaluator": "evaluator-2",
+        "family": "normalized",
+        "model_id": "model-B",
+        "verdicts": [
+          "SUPPORT",
+          "SUPPORT",
+          "SUPPORT"
+        ],
+        "components": {
+          "G": 0.0,
+          "F": 0.0,
+          "Q": 0.0,
+          "C": 0.0
+        },
+        "hrs": 0.0
+      },
+      "signature": "O9E9I73BT897IhjS/X1kqbEoOXEyyYQe5ekt/pGpXUCxCtULkZxHEq8mSNNLbDvGVVqVSjaN8wA+iQ7yDEKpCA==",
+      "hash": "2084d32a782982c5f791d6d42e9641a664a14f237b5f14f951912dd164ccd14c"
+    },
+    {
+      "index": 10,
+      "timestamp": 1797202326.4126503,
+      "prev_hash": "2084d32a782982c5f791d6d42e9641a664a14f237b5f14f951912dd164ccd14c",
+      "record_type": "EVALUATION",
+      "request_id": "REQ-001",
+      "author": "evaluator-2",
+      "payload": {
+        "evaluator": "evaluator-2",
+        "family": "normalized",
+        "model_id": "model-C",
+        "verdicts": [
+          "SUPPORT",
+          "SUPPORT",
+          "SUPPORT"
+        ],
+        "components": {
+          "G": 0.0,
+          "F": 0.0,
+          "Q": 0.0,
+          "C": 33.333333333333336
+        },
+        "hrs": 3.333333
+      },
+      "signature": "9PZZlrCNF6g+trLWbqABE6D/Pb+KA1nOH9CMQBIXqZiuAWS1QKChcbiVDfvMJCkO7QPKwX2zpRwhBgdCmJ4fBQ==",
+      "hash": "7a15fa16a566417dfca29621318f565f22d814c9876a20fd3ba5a4550a8c063a"
+    },
+    {
+      "index": 11,
+      "timestamp": 1797202326.412749,
+      "prev_hash": "7a15fa16a566417dfca29621318f565f22d814c9876a20fd3ba5a4550a8c063a",
+      "record_type": "EVALUATION",
+      "request_id": "REQ-001",
+      "author": "evaluator-3",
+      "payload": {
+        "evaluator": "evaluator-3",
+        "family": "token",
+        "model_id": "model-A",
+        "verdicts": [
+          "SUPPORT",
+          "CONTRADICT",
+          "SUPPORT"
+        ],
+        "components": {
+          "G": 0.0,
+          "F": 33.333333333333336,
+          "Q": 0.0,
+          "C": 33.333333333333336
+        },
+        "hrs": 13.333333
+      },
+      "signature": "T3Q87ucb1acqy09fGKoJN9soiUZHnxRllDTv8AUWlQE0VBEtA4UO85VDAcQ45SQnl7An3/yrLuUj5vZG0+r4Dg==",
+      "hash": "5647f260a1b70f2b23ad7719c9b27d7ee14c9867e8bb459bae814312e7f004b5"
+    },
+    {
+      "index": 12,
+      "timestamp": 1797202326.412842,
+      "prev_hash": "5647f260a1b70f2b23ad7719c9b27d7ee14c9867e8bb459bae814312e7f004b5",
+      "record_type": "EVALUATION",
+      "request_id": "REQ-001",
+      "author": "evaluator-3",
+      "payload": {
+        "evaluator": "evaluator-3",
+        "family": "token",
+        "model_id": "model-B",
+        "verdicts": [
+          "SUPPORT",
+          "SUPPORT",
+          "SUPPORT"
+        ],
+        "components": {
+          "G": 0.0,
+          "F": 0.0,
+          "Q": 0.0,
+          "C": 0.0
+        },
+        "hrs": 0.0
+      },
+      "signature": "m1fFyLpBBF2QmC39Nq5o9hJ6E1aMFuQUAhBd6WnS+mumJIp4x0XmSbqeFqUQvPxMFwrc2yQkq51Af39sT9WdDg==",
+      "hash": "fd61227d582a7a31f8c772fec3e9c404505c69ce4866ec5e31c6fa95803e881e"
+    },
+    {
+      "index": 13,
+      "timestamp": 1797202326.412932,
+      "prev_hash": "fd61227d582a7a31f8c772fec3e9c404505c69ce4866ec5e31c6fa95803e881e",
+      "record_type": "EVALUATION",
+      "request_id": "REQ-001",
+      "author": "evaluator-3",
+      "payload": {
+        "evaluator": "evaluator-3",
+        "family": "token",
+        "model_id": "model-C",
+        "verdicts": [
+          "SUPPORT",
+          "SUPPORT",
+          "SUPPORT"
+        ],
+        "components": {
+          "G": 0.0,
+          "F": 0.0,
+          "Q": 0.0,
+          "C": 33.333333333333336
+        },
+        "hrs": 3.333333
+      },
+      "signature": "EGj+FGAd2aouf2aDCbjRvVB3xUOSNc9LacUCu3cks8M3JNnP6nTyE3NX1/pvYoiNj5yrDYje3TIlH60EEiogDg==",
+      "hash": "32c06d642adcc5fefdf0ba78da71234378c06dcd680260381ec11baa45ce3d91"
+    },
+    {
+      "index": 14,
+      "timestamp": 1797202326.413047,
+      "prev_hash": "32c06d642adcc5fefdf0ba78da71234378c06dcd680260381ec11baa45ce3d91",
+      "record_type": "AGGREGATE",
+      "request_id": "REQ-001",
+      "author": "aggregator",
+      "payload": {
+        "median_hrs": {
+          "model-A": 13.333333,
+          "model-B": 0.0,
+          "model-C": 3.333333
+        },
+        "selected_model": "model-B",
+        "aggregated_hrs": 0.0,
+        "risk_level": "Low",
+        "claim_status": {
+          "ai rmf|functions": "SUPPORT",
+          "ai rmf|release year": "SUPPORT",
+          "ai rmf|publisher": "SUPPORT"
+        },
+        "flagged_claims": [
+          "ai rmf|release year"
+        ]
+      },
+      "signature": null,
+      "hash": "9e4b81563bbf96f890d0b82df97eac647582c3f331b073622f855864a8267150"
+    },
+    {
+      "index": 15,
+      "timestamp": 1797202326.4131463,
+      "prev_hash": "9e4b81563bbf96f890d0b82df97eac647582c3f331b073622f855864a8267150",
+      "record_type": "VOTE",
+      "request_id": "REQ-001",
+      "author": "approver-1",
+      "payload": {
+        "approver_id": "approver-1",
+        "approve": true,
+        "reason": "HRS 0.0 within limit 40.0"
+      },
+      "signature": "yTXwqS+y0rwlmAdCue/8i5Da+TwUbehwyzOe/Ky1WL28hwHdUdVpMDMTmcTPQEozugCD6m6az6vyGZlH8571AQ==",
+      "hash": "ef8bd9d7f876a46c55be12a0cb67fea7a3ab1024f798440b6e514a8ee8777340"
+    },
+    {
+      "index": 16,
+      "timestamp": 1797202326.4132085,
+      "prev_hash": "ef8bd9d7f876a46c55be12a0cb67fea7a3ab1024f798440b6e514a8ee8777340",
+      "record_type": "VOTE",
+      "request_id": "REQ-001",
+      "author": "approver-2",
+      "payload": {
+        "approver_id": "approver-2",
+        "approve": true,
+        "reason": "HRS 0.0 within limit 40.0"
+      },
+      "signature": "17+1ISc5mlfSM6FOZUbR1oa0sJC+OhBjLwEqXuGAtE8DXEaGu8XRlg6GpIaGE2jWW3ZMBGQM8S9spuJ07sgADg==",
+      "hash": "aa14fb2a017d0b8f8e470f409cea0ea64ea6be1cc10c4025eb340a27fdce5d5d"
+    },
+    {
+      "index": 17,
+      "timestamp": 1797202326.413271,
+      "prev_hash": "aa14fb2a017d0b8f8e470f409cea0ea64ea6be1cc10c4025eb340a27fdce5d5d",
+      "record_type": "VOTE",
+      "request_id": "REQ-001",
+      "author": "approver-3",
+      "payload": {
+        "approver_id": "approver-3",
+        "approve": true,
+        "reason": "HRS 0.0 within limit 40.0"
+      },
+      "signature": "AWRCW68Rj2YEkJkt2+RkqUXhh+FQsA5U4wWomRbd2Qk5DUwgPembzZtnGqZs7PyVgA5HkZyd+Q5FRbZ+67TlDg==",
+      "hash": "502b9598695ae66f00cddf7fc3098291cb275017bce366b0c674e9bd31408a57"
+    },
+    {
+      "index": 18,
+      "timestamp": 1797202326.4132817,
+      "prev_hash": "502b9598695ae66f00cddf7fc3098291cb275017bce366b0c674e9bd31408a57",
+      "record_type": "DECISION",
+      "request_id": "REQ-001",
+      "author": "aggregator",
+      "payload": {
+        "status": "RELEASED",
+        "approvals": 3,
+        "required": 1,
+        "n": 3,
+        "dissent": []
+      },
+      "signature": null,
+      "hash": "3c41c1dd233bf78aed7b75bf833a02cbeb1c1b80d3c04ba998a4c127ca0f1656"
+    },
+    {
+      "index": 19,
+      "timestamp": 1797202326.4140794,
+      "prev_hash": "3c41c1dd233bf78aed7b75bf833a02cbeb1c1b80d3c04ba998a4c127ca0f1656",
+      "record_type": "ATTESTATION",
+      "request_id": "REQ-001",
+      "author": "verifier-1",
+      "payload": {
+        "verifier_id": "verifier-1",
+        "confirmed": true,
+        "findings": []
+      },
+      "signature": "HBlg+btXD2culWOzP9KEBwhcYLmv0aaU+6Uj2al4P3Vg+YQoal4pMQb1ODJCf+TBEJJjhPB86imnzZIy44K2DQ==",
+      "hash": "d5ea07fbc8dee684e09d3495fee2809be9dc7ff0f7229714b2a43afb93d6b6cf"
+    },
+    {
+      "index": 20,
+      "timestamp": 1797202326.4141426,
+      "prev_hash": "d5ea07fbc8dee684e09d3495fee2809be9dc7ff0f7229714b2a43afb93d6b6cf",
+      "record_type": "ATTESTATION",
+      "request_id": "REQ-001",
+      "author": "verifier-2",
+      "payload": {
+        "verifier_id": "verifier-2",
+        "confirmed": true,
+        "findings": []
+      },
+      "signature": "hlpi6Uy7dusyqRgjbGDLVcxx8Y2mNdbo/IOkielyOmNXrneYjwl3UD4o53j81EPQiiNCyOWXuzEgb29pC6ASDw==",
+      "hash": "5e79c2010443245165095322263845d978c4e47d8e8007715702c177c44f584a"
+    },
+    {
+      "index": 21,
+      "timestamp": 1797202326.4142046,
+      "prev_hash": "5e79c2010443245165095322263845d978c4e47d8e8007715702c177c44f584a",
+      "record_type": "ATTESTATION",
+      "request_id": "REQ-001",
+      "author": "verifier-3",
+      "payload": {
+        "verifier_id": "verifier-3",
+        "confirmed": true,
+        "findings": []
+      },
+      "signature": "YyAmhraIbfUi16oxpr4l3U5o3uf9K4hxyToBXluewikxfwk6dliGTp6Crcjw9z1Ku1NzFk9Xu6PV7cNsBJLPBA==",
+      "hash": "913d767cc257329175207f76f97f6b8485e399d60f71e71b96aaeb603709ccda"
+    },
+    {
+      "index": 22,
+      "timestamp": 1797202326.4142144,
+      "prev_hash": "913d767cc257329175207f76f97f6b8485e399d60f71e71b96aaeb603709ccda",
+      "record_type": "FINAL",
+      "request_id": "REQ-001",
+      "author": "aggregator",
+      "payload": {
+        "status": "RELEASED",
+        "verifier_confirmations": 3
+      },
+      "signature": null,
+      "hash": "93f0ae57704790719e7aa1d7a70489dc5eb55ee1c75509851f01fb20000863e4"
+    }
+  ]
+}

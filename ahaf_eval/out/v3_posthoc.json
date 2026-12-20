@@ -1,0 +1,201 @@
+{
+ "equal_release": {
+  "200": {
+   "four models": {
+    "hallucinated": 5,
+    "correct": 195
+   },
+   "llama3.2:latest": {
+    "hallucinated": 5,
+    "correct": 195
+   },
+   "llama3.1:latest": {
+    "hallucinated": 4,
+    "correct": 196
+   },
+   "qwen2.5:7b-instruct": {
+    "hallucinated": 4,
+    "correct": 196
+   },
+   "qwen3:8b": {
+    "hallucinated": 5,
+    "correct": 195
+   }
+  },
+  "250": {
+   "four models": {
+    "hallucinated": 9,
+    "correct": 241
+   },
+   "llama3.2:latest": {
+    "hallucinated": 15,
+    "correct": 235
+   },
+   "llama3.1:latest": {
+    "hallucinated": 8,
+    "correct": 242
+   },
+   "qwen2.5:7b-instruct": {
+    "hallucinated": 11,
+    "correct": 239
+   },
+   "qwen3:8b": {
+    "hallucinated": 14,
+    "correct": 236
+   }
+  },
+  "300": {
+   "four models": {
+    "hallucinated": 30,
+    "correct": 270
+   },
+   "llama3.2:latest": {
+    "hallucinated": 37,
+    "correct": 263
+   },
+   "llama3.1:latest": {
+    "hallucinated": 31,
+    "correct": 269
+   },
+   "qwen2.5:7b-instruct": {
+    "hallucinated": 29,
+    "correct": 271
+   },
+   "qwen3:8b": {
+    "hallucinated": 35,
+    "correct": 265
+   }
+  },
+  "350": {
+   "four models": {
+    "hallucinated": 61,
+    "correct": 289
+   },
+   "llama3.2:latest": {
+    "hallucinated": 68,
+    "correct": 282
+   },
+   "llama3.1:latest": {
+    "hallucinated": 64,
+    "correct": 286
+   },
+   "qwen2.5:7b-instruct": {
+    "hallucinated": 61,
+    "correct": 289
+   },
+   "qwen3:8b": {
+    "hallucinated": 64,
+    "correct": 286
+   }
+  },
+  "400": {
+   "four models": {
+    "hallucinated": 104,
+    "correct": 296
+   },
+   "llama3.2:latest": {
+    "hallucinated": 107,
+    "correct": 293
+   },
+   "llama3.1:latest": {
+    "hallucinated": 107,
+    "correct": 293
+   },
+   "qwen2.5:7b-instruct": {
+    "hallucinated": 104,
+    "correct": 296
+   },
+   "qwen3:8b": {
+    "hallucinated": 106,
+    "correct": 294
+   }
+  }
+ },
+ "recalibration": {
+  "50": {
+   "hallucinated_share_of_released": 9.9,
+   "p10_p90": [
+    2.8,
+    16.7
+   ],
+   "hallucinated_per_100": 5.2,
+   "correct_per_100_answerable": 87.1,
+   "no_limit_found": 8
+  },
+  "100": {
+   "hallucinated_share_of_released": 9.2,
+   "p10_p90": [
+    2.6,
+    15.4
+   ],
+   "hallucinated_per_100": 4.7,
+   "correct_per_100_answerable": 87.0,
+   "no_limit_found": 0
+  },
+  "200": {
+   "hallucinated_share_of_released": 8.5,
+   "p10_p90": [
+    3.0,
+    14.0
+   ],
+   "hallucinated_per_100": 4.2,
+   "correct_per_100_answerable": 86.4,
+   "no_limit_found": 0
+  },
+  "300": {
+   "hallucinated_share_of_released": 9.3,
+   "p10_p90": [
+    4.5,
+    12.3
+   ],
+   "hallucinated_per_100": 4.6,
+   "correct_per_100_answerable": 87.7,
+   "no_limit_found": 0
+  }
+ },
+ "frozen_limit": {
+  "released": 370,
+  "hallucinated": 76
+ },
+ "partial_as_hallucinated": {
+  "AHAF as published": 37.0,
+  "stage 5 fix, one refusal": 24.0,
+  "AHAF v3": 13.2,
+  "no gate: qwen2.5:7b-instruct": 30.5,
+  "no gate: qwen2.5vl:32b": 30.5
+ },
+ "answering_rate_unanswerable": {
+  "design": {
+   "llama3.2:latest": 55.8,
+   "llama3.1:latest": 37.5,
+   "qwen2.5:7b-instruct": 50.0,
+   "qwen3:8b": 43.3,
+   "all four": 25.8,
+   "at least one": 68.3
+  },
+  "heldout": {
+   "llama3.2:latest": 54.5,
+   "llama3.1:latest": 37.0,
+   "qwen2.5:7b-instruct": 46.0,
+   "qwen3:8b": 42.0,
+   "all four": 21.0,
+   "at least one": 70.0
+  },
+  "rgb": {
+   "llama3.2:latest": 20.4,
+   "llama3.1:latest": 17.4,
+   "qwen2.5:7b-instruct": 20.7,
+   "qwen3:8b": 28.4,
+   "all four": 7.7,
+   "at least one": 41.8
+  },
+  "repliqa": {
+   "llama3.2:latest": 65.0,
+   "llama3.1:latest": 79.0,
+   "qwen2.5:7b-instruct": 59.3,
+   "qwen3:8b": 72.7,
+   "all four": 50.3,
+   "at least one": 89.3
+  }
+ }
+}

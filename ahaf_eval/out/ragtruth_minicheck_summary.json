@@ -1,0 +1,536 @@
+{
+ "test_answers": 2700,
+ "train_answers_for_calibration": 1201,
+ "configs": {
+  "lexical": {
+   "detection_auroc": {
+    "number": 0.7662294316145507,
+    "entity": 0.7679933198579715,
+    "overlap": 0.7675466894729822,
+    "AHAF ensemble (median HRS, consensus)": 0.7675466894729822
+   },
+   "detection_auroc_by_task": {
+    "QA": {
+     "number": 0.6999282094594594,
+     "entity": 0.7098564189189189,
+     "overlap": 0.7115371621621621,
+     "AHAF ensemble (median HRS, consensus)": 0.7115371621621621
+    },
+    "Summary": {
+     "number": 0.6362371816542709,
+     "entity": 0.6447064457967095,
+     "overlap": 0.636568204868154,
+     "AHAF ensemble (median HRS, consensus)": 0.636568204868154
+    },
+    "Data2txt": {
+     "number": 0.692530359035613,
+     "entity": 0.696398883024228,
+     "overlap": 0.6725636100484776,
+     "AHAF ensemble (median HRS, consensus)": 0.6725636100484776
+    }
+   },
+   "fitted_weights": {
+    "G": 0.2792123906316728,
+    "F": 0.22078760936832648,
+    "Q": 0.0,
+    "C": 0.5000000000000008
+   },
+   "bands": [
+    [
+     -1e-09,
+     "Low"
+    ],
+    [
+     -1e-09,
+     "Moderate"
+    ],
+    [
+     33.333333,
+     "High"
+    ],
+    [
+     61.223831,
+     "Critical"
+    ],
+    [
+     100.0,
+     "Unacceptable"
+    ]
+   ],
+   "calibrated_band_report_test": [
+    {
+     "band": "Low",
+     "upper": -1e-09,
+     "n": 0,
+     "unacceptable_rate": null
+    },
+    {
+     "band": "Moderate",
+     "upper": -1e-09,
+     "n": 0,
+     "unacceptable_rate": null
+    },
+    {
+     "band": "High",
+     "upper": 33.333333,
+     "n": 1301,
+     "unacceptable_rate": 0.15757109915449655
+    },
+    {
+     "band": "Critical",
+     "upper": 61.223831,
+     "n": 752,
+     "unacceptable_rate": 0.4002659574468085
+    },
+    {
+     "band": "Unacceptable",
+     "upper": 100.0,
+     "n": 647,
+     "unacceptable_rate": 0.6754250386398764
+    }
+   ],
+   "gate_limit": -1e-09,
+   "multi": {
+    "release_rate": 0.58,
+    "rate_among_released": 0.022988505747126436,
+    "selected_models": {
+     "gpt-4-0613": 82,
+     "llama-2-7b-chat": 2,
+     "gpt-3.5-turbo-0613": 163,
+     "llama-2-70b-chat": 3,
+     "mistral-7B-instruct": 8,
+     "llama-2-13b-chat": 3
+    }
+   },
+   "single": {
+    "gpt-3.5-turbo-0613": {
+     "raw_rate": 0.10222222222222223,
+     "release_rate": 0.38222222222222224,
+     "rate_among_released": 0.011627906976744186
+    },
+    "gpt-4-0613": {
+     "raw_rate": 0.09333333333333334,
+     "release_rate": 0.4711111111111111,
+     "rate_among_released": 0.02358490566037736
+    },
+    "llama-2-13b-chat": {
+     "raw_rate": 0.46,
+     "release_rate": 0.12,
+     "rate_among_released": 0.12962962962962962
+    },
+    "llama-2-70b-chat": {
+     "raw_rate": 0.38,
+     "release_rate": 0.20444444444444446,
+     "rate_among_released": 0.13043478260869565
+    },
+    "llama-2-7b-chat": {
+     "raw_rate": 0.5022222222222222,
+     "release_rate": 0.14222222222222222,
+     "rate_among_released": 0.28125
+    },
+    "mistral-7B-instruct": {
+     "raw_rate": 0.5577777777777778,
+     "release_rate": 0.23333333333333334,
+     "rate_among_released": 0.23809523809523808
+    }
+   }
+  },
+  "lexical+minicheck": {
+   "detection_auroc": {
+    "number": 0.7662294316145507,
+    "entity": 0.7679933198579715,
+    "overlap": 0.7675466894729822,
+    "minicheck": 0.7426838623388585,
+    "AHAF ensemble (median HRS, consensus)": 0.7736821234981299
+   },
+   "detection_auroc_by_task": {
+    "QA": {
+     "number": 0.6999282094594594,
+     "entity": 0.7098564189189189,
+     "overlap": 0.7115371621621621,
+     "minicheck": 0.6376266891891891,
+     "AHAF ensemble (median HRS, consensus)": 0.7189780405405405
+    },
+    "Summary": {
+     "number": 0.6362371816542709,
+     "entity": 0.6447064457967095,
+     "overlap": 0.636568204868154,
+     "minicheck": 0.717221658778454,
+     "AHAF ensemble (median HRS, consensus)": 0.6480589362181655
+    },
+    "Data2txt": {
+     "number": 0.692530359035613,
+     "entity": 0.696398883024228,
+     "overlap": 0.6725636100484776,
+     "minicheck": 0.4761889389268209,
+     "AHAF ensemble (median HRS, consensus)": 0.6926433479142791
+    }
+   },
+   "fitted_weights": {
+    "G": 0.3042128597570146,
+    "F": 0.19578714024298569,
+    "Q": 0.0,
+    "C": 0.4999999999999997
+   },
+   "bands": [
+    [
+     -1e-09,
+     "Low"
+    ],
+    [
+     -1e-09,
+     "Moderate"
+    ],
+    [
+     30.070214,
+     "High"
+    ],
+    [
+     60.19444,
+     "Critical"
+    ],
+    [
+     100.0,
+     "Unacceptable"
+    ]
+   ],
+   "calibrated_band_report_test": [
+    {
+     "band": "Low",
+     "upper": -1e-09,
+     "n": 0,
+     "unacceptable_rate": null
+    },
+    {
+     "band": "Moderate",
+     "upper": -1e-09,
+     "n": 0,
+     "unacceptable_rate": null
+    },
+    {
+     "band": "High",
+     "upper": 30.070214,
+     "n": 1295,
+     "unacceptable_rate": 0.15057915057915058
+    },
+    {
+     "band": "Critical",
+     "upper": 60.19444,
+     "n": 775,
+     "unacceptable_rate": 0.4206451612903226
+    },
+    {
+     "band": "Unacceptable",
+     "upper": 100.0,
+     "n": 630,
+     "unacceptable_rate": 0.6698412698412698
+    }
+   ],
+   "gate_limit": -1e-09,
+   "multi": {
+    "release_rate": 0.5533333333333333,
+    "rate_among_released": 0.020080321285140562,
+    "selected_models": {
+     "gpt-4-0613": 77,
+     "llama-2-7b-chat": 1,
+     "gpt-3.5-turbo-0613": 157,
+     "llama-2-70b-chat": 6,
+     "mistral-7B-instruct": 7,
+     "llama-2-13b-chat": 1
+    }
+   },
+   "single": {
+    "gpt-3.5-turbo-0613": {
+     "raw_rate": 0.10222222222222223,
+     "release_rate": 0.38222222222222224,
+     "rate_among_released": 0.011627906976744186
+    },
+    "gpt-4-0613": {
+     "raw_rate": 0.09333333333333334,
+     "release_rate": 0.4711111111111111,
+     "rate_among_released": 0.02358490566037736
+    },
+    "llama-2-13b-chat": {
+     "raw_rate": 0.46,
+     "release_rate": 0.12,
+     "rate_among_released": 0.12962962962962962
+    },
+    "llama-2-70b-chat": {
+     "raw_rate": 0.38,
+     "release_rate": 0.20444444444444446,
+     "rate_among_released": 0.13043478260869565
+    },
+    "llama-2-7b-chat": {
+     "raw_rate": 0.5022222222222222,
+     "release_rate": 0.14222222222222222,
+     "rate_among_released": 0.28125
+    },
+    "mistral-7B-instruct": {
+     "raw_rate": 0.5577777777777778,
+     "release_rate": 0.23333333333333334,
+     "rate_among_released": 0.23809523809523808
+    }
+   }
+  },
+  "minicheck": {
+   "detection_auroc": {
+    "minicheck": 0.7426838623388585,
+    "AHAF ensemble (median HRS, consensus)": 0.7426838623388585
+   },
+   "detection_auroc_by_task": {
+    "QA": {
+     "minicheck": 0.6376266891891891,
+     "AHAF ensemble (median HRS, consensus)": 0.6376266891891891
+    },
+    "Summary": {
+     "minicheck": 0.717221658778454,
+     "AHAF ensemble (median HRS, consensus)": 0.717221658778454
+    },
+    "Data2txt": {
+     "minicheck": 0.4761889389268209,
+     "AHAF ensemble (median HRS, consensus)": 0.4761889389268209
+    }
+   },
+   "fitted_weights": {
+    "G": 0.0,
+    "F": 1.0,
+    "Q": 0.0,
+    "C": 0.0
+   },
+   "bands": [
+    [
+     -1e-09,
+     "Low"
+    ],
+    [
+     2.708179,
+     "Moderate"
+    ],
+    [
+     10.96738,
+     "High"
+    ],
+    [
+     97.720138,
+     "Critical"
+    ],
+    [
+     100.0,
+     "Unacceptable"
+    ]
+   ],
+   "calibrated_band_report_test": [
+    {
+     "band": "Low",
+     "upper": -1e-09,
+     "n": 0,
+     "unacceptable_rate": null
+    },
+    {
+     "band": "Moderate",
+     "upper": 2.708179,
+     "n": 60,
+     "unacceptable_rate": 0.1
+    },
+    {
+     "band": "High",
+     "upper": 10.96738,
+     "n": 743,
+     "unacceptable_rate": 0.10767160161507403
+    },
+    {
+     "band": "Critical",
+     "upper": 97.720138,
+     "n": 1859,
+     "unacceptable_rate": 0.44862829478214095
+    },
+    {
+     "band": "Unacceptable",
+     "upper": 100.0,
+     "n": 38,
+     "unacceptable_rate": 0.6052631578947368
+    }
+   ],
+   "gate_limit": 2.708179,
+   "multi": {
+    "release_rate": 0.08222222222222222,
+    "rate_among_released": 0.10810810810810811,
+    "selected_models": {
+     "gpt-3.5-turbo-0613": 15,
+     "llama-2-70b-chat": 7,
+     "mistral-7B-instruct": 4,
+     "gpt-4-0613": 7,
+     "llama-2-13b-chat": 2,
+     "llama-2-7b-chat": 2
+    }
+   },
+   "single": {
+    "gpt-3.5-turbo-0613": {
+     "raw_rate": 0.10222222222222223,
+     "release_rate": 0.04666666666666667,
+     "rate_among_released": 0.047619047619047616
+    },
+    "gpt-4-0613": {
+     "raw_rate": 0.09333333333333334,
+     "release_rate": 0.022222222222222223,
+     "rate_among_released": 0.1
+    },
+    "llama-2-13b-chat": {
+     "raw_rate": 0.46,
+     "release_rate": 0.0044444444444444444,
+     "rate_among_released": 0.0
+    },
+    "llama-2-70b-chat": {
+     "raw_rate": 0.38,
+     "release_rate": 0.028888888888888888,
+     "rate_among_released": 0.0
+    },
+    "llama-2-7b-chat": {
+     "raw_rate": 0.5022222222222222,
+     "release_rate": 0.008888888888888889,
+     "rate_among_released": 0.0
+    },
+    "mistral-7B-instruct": {
+     "raw_rate": 0.5577777777777778,
+     "release_rate": 0.017777777777777778,
+     "rate_among_released": 0.5
+    }
+   }
+  }
+ },
+ "test_auroc": {
+  "lexical median HRS": 0.7675466894729822,
+  "minicheck": 0.7426838623388585,
+  "rank average of lexical and minicheck": 0.7880506454714395
+ },
+ "test_auroc_by_task": {
+  "QA": {
+   "lexical median HRS": 0.7115371621621621,
+   "minicheck": 0.6376266891891891
+  },
+  "Summary": {
+   "lexical median HRS": 0.636568204868154,
+   "minicheck": 0.717221658778454
+  },
+  "Data2txt": {
+   "lexical median HRS": 0.6725636100484776,
+   "minicheck": 0.4761889389268209
+  }
+ },
+ "matched_coverage": {
+  "58%": {
+   "six models, lowest lexical HRS": {
+    "released": 261,
+    "hallucinated_among_released": 0.03065134099616858,
+    "released_by_task": {
+     "QA": 130,
+     "Summary": 131,
+     "Data2txt": 0
+    }
+   },
+   "six models, lowest MiniCheck risk": {
+    "released": 261,
+    "hallucinated_among_released": 0.0842911877394636,
+    "released_by_task": {
+     "QA": 125,
+     "Summary": 133,
+     "Data2txt": 3
+    }
+   },
+   "GPT-4 only, by MiniCheck risk": {
+    "released": 261,
+    "hallucinated_among_released": 0.01532567049808429,
+    "released_by_task": {
+     "QA": 127,
+     "Summary": 126,
+     "Data2txt": 8
+    }
+   },
+   "GPT-4 only, by lexical HRS": {
+    "released": 261,
+    "hallucinated_among_released": 0.022988505747126436,
+    "released_by_task": {
+     "QA": 133,
+     "Summary": 127,
+     "Data2txt": 1
+    }
+   }
+  },
+  "80%": {
+   "six models, lowest lexical HRS": {
+    "released": 360,
+    "hallucinated_among_released": 0.09166666666666666,
+    "released_by_task": {
+     "QA": 148,
+     "Summary": 150,
+     "Data2txt": 62
+    }
+   },
+   "six models, lowest MiniCheck risk": {
+    "released": 360,
+    "hallucinated_among_released": 0.20277777777777778,
+    "released_by_task": {
+     "QA": 147,
+     "Summary": 150,
+     "Data2txt": 63
+    }
+   },
+   "GPT-4 only, by MiniCheck risk": {
+    "released": 360,
+    "hallucinated_among_released": 0.06111111111111111,
+    "released_by_task": {
+     "QA": 146,
+     "Summary": 144,
+     "Data2txt": 70
+    }
+   },
+   "GPT-4 only, by lexical HRS": {
+    "released": 360,
+    "hallucinated_among_released": 0.05277777777777778,
+    "released_by_task": {
+     "QA": 148,
+     "Summary": 149,
+     "Data2txt": 63
+    }
+   }
+  },
+  "100%": {
+   "six models, lowest lexical HRS": {
+    "released": 450,
+    "hallucinated_among_released": 0.1622222222222222,
+    "released_by_task": {
+     "QA": 150,
+     "Summary": 150,
+     "Data2txt": 150
+    }
+   },
+   "six models, lowest MiniCheck risk": {
+    "released": 450,
+    "hallucinated_among_released": 0.29333333333333333,
+    "released_by_task": {
+     "QA": 150,
+     "Summary": 150,
+     "Data2txt": 150
+    }
+   },
+   "GPT-4 only, by MiniCheck risk": {
+    "released": 450,
+    "hallucinated_among_released": 0.09333333333333334,
+    "released_by_task": {
+     "QA": 150,
+     "Summary": 150,
+     "Data2txt": 150
+    }
+   },
+   "GPT-4 only, by lexical HRS": {
+    "released": 450,
+    "hallucinated_among_released": 0.09333333333333334,
+    "released_by_task": {
+     "QA": 150,
+     "Summary": 150,
+     "Data2txt": 150
+    }
+   }
+  }
+ }
+}

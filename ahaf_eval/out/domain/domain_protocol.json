@@ -1,0 +1,31 @@
+{
+ "written": "2026-12-20 17:22:57 EST",
+ "settings_frozen": "2026-12-19 23:55:30 EST",
+ "tuning_on_these_sets": "none",
+ "limits": {
+  "v4": [
+   2.0,
+   1.0
+  ],
+  "v4-fast": [
+   1.0,
+   0.5
+  ]
+ },
+ "primary_measure": "hallucinated share of released answers, per set, against the 10% target; then hallucinated per 100 requests and correct per 100 answerable",
+ "sets": {
+  "legal": {
+   "items_sha256": "78e1a42aa7bc7a6b1112a029b97fa560a753217c9081e425f4f131315c7c9b53",
+   "reserve_sha256": "ecf62bfbb487f8bbd2adc64f6d8aadb84799855546d95fd5921609640363c8b0"
+  },
+  "medical": {
+   "items_sha256": "0624ba4d2a8ec8cca1120bad1ec8ba83660397eded85a199bbf83877f94452e9",
+   "reserve_sha256": "6682c3840f1320dfabf65afb58e80a07e4a57fe6799ff4833a785e0357f22066"
+  },
+  "finance": {
+   "items_sha256": "599786cf3e91d1553872216d6fe86763425c4f9beb0cd27f3857ddff5f2758ab",
+   "reserve_sha256": "c580997e88d5954f2a18b8b3ae6ce93c3108df59ae89f1e0b0b31cf7a7b70802"
+  }
+ },
+ "prep_sha256": "b8dfed8a5646932106172557315757b7fb2e26d51d99f534d72a75cac772e730"
+}

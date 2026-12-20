@@ -1,0 +1,105 @@
+{
+ "P1 unsupported claims": {
+  "original": {
+   "medium": "10 of 14 released",
+   "high": "10 of 14 released"
+  },
+  "unsupported claims block high-risk requests": {
+   "medium": "10 of 14 released",
+   "high": "0 of 14 released"
+  },
+  "verdict floors": {
+   "medium": "0 of 14 released",
+   "high": "0 of 14 released"
+  },
+  "fully supported answer, both rules on": "RELEASED"
+ },
+ "P4 cross-model flag": {
+  "identical": [],
+  "same fact, reworded": [],
+  "different statement": [
+   "answer|model-2"
+  ],
+  "different number": [
+   "answer|model-2"
+  ]
+ },
+ "P5 quorum": {
+  "identical approvers": "0 of 400 outcomes change with the quorum rule",
+  "evidence approvers": "247 of 400 outcomes change with the quorum rule"
+ },
+ "P7 faulty evaluators": {
+  "median": [
+   "n=2, 1 faulty: RELEASE_REVOKED at HRS 25",
+   "n=4, 2 faulty: RELEASE_REVOKED at HRS 25"
+  ],
+  "median_high": [
+   "n=2, 1 faulty: REJECTED at HRS 50",
+   "n=4, 2 faulty: REJECTED at HRS 50"
+  ]
+ },
+ "P8 ledger attacks caught": {
+  "original": {
+   "edit a decision in place": true,
+   "edit an evaluation, recompute hashes": true,
+   "edit a decision, recompute hashes": false,
+   "edit an answer, recompute hashes": false,
+   "delete the last request": false,
+   "delete a middle request, recompute hashes": false,
+   "replay approval votes on another request": false,
+   "append a forged decision": false,
+   "backdate a record, recompute hashes": false
+  },
+  "signed headers + anchor": {
+   "edit a decision in place": true,
+   "edit an evaluation, recompute hashes": true,
+   "edit a decision, recompute hashes": true,
+   "edit an answer, recompute hashes": true,
+   "delete the last request": true,
+   "delete a middle request, recompute hashes": true,
+   "replay approval votes on another request": true,
+   "append a forged decision": true,
+   "backdate a record, recompute hashes": true
+  }
+ },
+ "Ledger cost": {
+  "original ledger": {
+   "ms_per_request_median": 2.69,
+   "blocks_per_request": 23.0,
+   "full_verify_ms_per_block": 0.038,
+   "valid": true
+  },
+  "signed headers": {
+   "ms_per_request_median": 3.88,
+   "blocks_per_request": 23.0,
+   "full_verify_ms_per_block": 0.06,
+   "valid": true
+  },
+  "signed headers + anchor": {
+   "ms_per_request_median": 3.96,
+   "blocks_per_request": 23.0,
+   "full_verify_ms_per_block": 0.059,
+   "valid": true
+  },
+  "signed headers + anchor + disk": {
+   "ms_per_request_median": 113.19,
+   "blocks_per_request": 23.0,
+   "full_verify_ms_per_block": 0.061,
+   "valid": true
+  }
+ },
+ "P10 score range": {
+  "original": {
+   "every claim contradicted": "HRS 40, Moderate, REJECTED",
+   "every claim invented": "HRS 50, High, REJECTED"
+  },
+  "rescaled to measured components": {
+   "every claim contradicted": "HRS 80, Critical, BLOCKED_REGENERATE",
+   "every claim invented": "HRS 100, Unacceptable, BLOCKED_ESCALATED"
+  },
+  "verdict floors": {
+   "every claim contradicted": "HRS 60, Critical, BLOCKED_REGENERATE",
+   "every claim invented": "HRS 50, High, REJECTED"
+  }
+ }
+}

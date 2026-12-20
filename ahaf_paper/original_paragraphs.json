@@ -1,0 +1,4146 @@
+[
+{
+"pg": 0,
+"col": 0,
+"kind": "big",
+"t": "Governed Retrieval and Verification for Reducing Large Language Model Hallucinations: An Empirical",
+"y": 77.92224884033203,
+"rel": 29.400001525878906
+},
+{
+"pg": 0,
+"col": 0,
+"kind": "big",
+"t": "Benchmark and the AI Hallucination Assurance",
+"y": 104.44129180908203,
+"rel": 40.20576477050781
+},
+{
+"pg": 0,
+"col": 0,
+"kind": "big",
+"t": "Framework",
+"y": 130.8451690673828,
+"rel": 207.96002197265625
+},
+{
+"pg": 0,
+"col": 0,
+"kind": "big",
+"t": "1Bharat S. Rawal and Dharmavir Agrawal",
+"y": 166.59841918945312,
+"rel": 167.16000366210938
+},
+{
+"pg": 0,
+"col": 0,
+"kind": "big",
+"t": "Computer Science and Digital Technologies Department",
+"y": 181.23745727539062,
+"rel": 136.08477783203125
+},
+{
+"pg": 0,
+"col": 0,
+"kind": "body",
+"t": "<i>1Grambling State University, Grambling, LA, USA : *rawalb@gram.edu</i>",
+"y": 195.20159912109375,
+"rel": 129.72000122070312
+},
+{
+"pg": 0,
+"col": 0,
+"kind": "small",
+"t": "<b>Abstract—Large language models (LLMs) produce fluent text that is not always supported by evidence, which limits their use where accuracy is required. This article treats hallucination control as a combined technical and governance problem. We review detection and mitigation methods and report a two-stage benchmark. In Stage A, twelve detector scores from four open-source packages are validated on 567 labeled answers (206 hallucinated) drawn from HaluEval, RAGTruth, and HaluBench. Only three reach an area under the ROC curve (AUROC) of at least 0.65: MiniCheck (0.798), SummaC (0.678), and UQLM non-contradiction (0.662); an LLM judge scores 0.544. In Stage B, five locally served models (3 to 21 billion parameters) answer 200 questions in four repeated runs under a context-grounded baseline and five alternative conditions, judged by the three validated detectors. Removing the context raises MiniCheck risk from 0.522 to 0.801 (+0.280, 95% CI +0.245 to +0.318), and all three detectors agree. Greedy decoding gives a small reduction (−0.015, 95% CI −0.026 to −0.003). An adapted Self-Refine loop shows no clear change. A factored Chain-of-Verification implementation raises risk under all three detectors (+0.030 by MiniCheck) at 4.5 times the baseline latency. We then present the AI Hallucination Assurance Framework (AHAF), an eight-stage control model that adds grounding, automated evaluation, a weighted Hallucination Risk Score with five risk bands and a protocol for measuring and calibrating it, a RACI accountability matrix, and a governance ledger to the Requester-Evaluator-Approver-Verifier pattern. AHAF is specified in a single-agent configuration and in a multi-agent configuration in which n models, evaluators, approvers, and verifiers work in parallel, release requires a k-of-n approver quorum, and all records are written to a single blockchain ledger. On the 450 test sources of RAGTruth, the multi-agent configuration with six models released an answer for 58.0% of requests, against 47.1% for the best single model, with 2.3% versus 2.4% of released answers labeled hallucinated; its median of three lexical evaluators did not detect hallucinations better than the best single evaluator. For non-critical requests, the single-agent configuration adds a fast path whose detector is re-selected and recalibrated in real time from audited outcomes and is suspended </b>",
+"y": 599.3399658203125,
+"rel": 10.080001831054688
+},
+{
+"pg": 0,
+"col": 0,
+"kind": "body",
+"t": "<b>when its live behavior shifts.</b>",
+"y": 608.8416137695312,
+"rel": -0.0269775390625
+},
+{
+"pg": 0,
+"col": 0,
+"kind": "small",
+"t": "<b>Index Terms—AI governance, chain-of-verification, hallucination detection, hallucination mitigation, large language </b>",
+"y": 634.2989501953125,
+"rel": 10.080001831054688
+},
+{
+"pg": 0,
+"col": 0,
+"kind": "body",
+"t": "<b>models, retrieval-augmented generation, risk scoring.</b>",
+"y": 643.881591796875,
+"rel": -1.52587890625e-05
+},
+{
+"pg": 0,
+"col": 0,
+"kind": "body",
+"t": "I. INTRODUCTION Large language models now draft clinical summaries, answer engineering questions, write code, and summarize legal and scientific documents. Their central weakness is well documented: a model can state something false with the same fluency and apparent confidence as something true [1]–[3]. Such outputs are called hallucinations. They include fabricated facts, unsupported inferences, incorrect attributions, and invented references; an audit of recent computational linguistics proceedings found hallucinated citations in published papers [4]. In low stakes use a hallucination is an inconvenience. In healthcare, law, finance, and engineering it is a safety and liability problem, and it is the main reason organizations hesitate to move LLM systems from pilot to production [5]. Research on the problem has grown along two largely separate lines. The first is technical. It includes detection methods based on lexical overlap, embedding similarity, sampling consistency, internal model states, and LLM judges [6]–[9], and mitigation methods that act at training time, at decoding time, or after generation [10]–[14]. The second line is organizational. Enterprises assign people to request, evaluate, approve, and verify AI outputs, and adopt management standards such as the NIST AI Risk Management Framework [15] and ISO/IEC 42001 [16]. Each line is incomplete without the other. Technical controls without accountability leave no record of who accepted a residual risk, and human review without automated controls does not scale and catches errors only after they have been generated. Two observations motivate this work. First, recent surveys agree that no single technique removes hallucination, and that the best reported results come from combining retrieval, decoding control, and verification [2], [3]. Theoretical results point the same way: under mild assumptions a calibrated language model must hallucinate at a nonzero rate [17], [18], and training objectives reward plausible continuation rather than epistemic accuracy [19], [20]. Second, combination is not free: each added stage costs latency and money, and a verification stage that is itself unreliable can introduce errors into answers that were correct. Practitioners therefore need to know which components earn their cost, and how to wrap the remaining uncertainty in a process that is auditable. This article addresses both needs. We compare four candidate mitigation methods under a common harness, with five models and three validated detectors, and we report where the methods help, where they do not, and what they cost. We then use the empirical findings to specify a governance framework in which the technical controls are placed where the evidence says they work. The contributions are as follows. 1) A stage-based organization of hallucination detection and mitigation methods, together with a statistical learning formulation that expresses the residual hallucination rate of a detect-and-repair pipeline in terms of detector recall, detector false-positive rate, repair success, and the probability that an unnecessary revision corrupts a correct claim (Sections II and III). 2) A reference pipeline that combines hybrid retrieval, evidence-conditioned generation, and retrieval-grounded chain-of-verification with an explicit verdict-to-action policy (Section IV). 3) The AI Hallucination Assurance Framework (AHAF): eight stages, a seven-layer architecture, a RACI accountability matrix, a weighted Hallucination Risk Score (HRS) with five risk bands, and a governance ledger, together with a protocol for measuring and calibrating the HRS (Section V). AHAF is specified in a single-agent configuration and in a multi-agent configuration in which <i>n</i> models, evaluators, approvers, and verifiers work in parallel and share one blockchain ledger. 4) A two-stage benchmark: validation of twelve detector scores on 567 labeled answers from ten dataset subsets, followed by a paired comparison of five conditions against a context-grounded baseline on five models in four repeated runs, with confidence intervals, latency, and run-to-run stability, and a supplementary comparison of token, semantic, LLM prompt-based, and BERT stochastic detectors on two further datasets (Sections VI and VII). The main empirical results are that supplying the context was by far the largest effect measured, that most detector scores were close to chance on labeled data, and that neither self-refinement nor chain-of-verification reduced measured risk; chain-of-verification increased it at 4.5 times the latency. Section VIII discusses these results and Section IX states the limitations of the study.",
+"y": 449.3039855957031,
+"rel": 91.556396484375
+},
+{
+"pg": 1,
+"col": 0,
+"kind": "body",
+"t": "A supplementary study of four widely used detector families and their ensemble, on RAGBench TechQA and on a templated synthetic set, shows that detectors which look near perfect on synthetic data can fall to chance or below on real RAG answers (Sections VI-E and VII-H).",
+"y": 509.31298828125,
+"rel": 10.019775390625
+},
+{
+"pg": 1,
+"col": 0,
+"kind": "body",
+"t": "II. BACKGROUND AND RELATED WORK <i>A. Mechanisms Behind Hallucination</i> LLMs are valued for fluent and coherent text, but they also produce factually incorrect or unsupported information. These errors do not have a single cause. Four interacting mechanisms are commonly described.",
+"y": 600.2035522460938,
+"rel": 47.688507080078125
+},
+{
+"pg": 1,
+"col": 0,
+"kind": "body",
+"t": "<i>1) Drift from the input: </i>A study that traces the origins of hallucination in transformers reports that as input information becomes more unstructured, the model becomes prone to activate coherent yet input-insensitive semantic features, which leads to hallucinated output, and that hallucinations can be predicted from concept patterns in layer activations [21]. The output then sounds plausible but is weakly linked to the prompt, which is why hallucinations often appear as confident answers and not as obvious mistakes. Spectral features of attention maps have likewise been used as inputs to hallucination detection probes [8].",
+"y": 65.2618408203125,
+"rel": 10.079277038574219
+},
+{
+"pg": 1,
+"col": 1,
+"kind": "body",
+"t": "<i>2) Over-generalization from poor data: </i>Knowledge conflicts, weak domain coverage, and noisy, contradictory, or incomplete data increase hallucination risk; the survey in [2] analyzes such causes across the LLM development lifecycle, from data collection to inference. The problem is severe in specialized fields where reliable examples are scarce. Fine-tuning on new knowledge has also been examined as a possible source of hallucination [22].",
+"y": 161.2764892578125,
+"rel": 8.06500244140625
+},
+{
+"pg": 1,
+"col": 1,
+"kind": "body",
+"t": "<i>3) Decoding that favors fluency: </i>Language models are optimized to predict the next token, an objective that favors smooth and coherent text over truth. In such cases a hallucination reflects an error in fact selection and not an error in grammar or style. It has further been argued that training and evaluation procedures reward guessing over acknowledging uncertainty [19], [20].",
+"y": 245.289306640625,
+"rel": 8.06500244140625
+},
+{
+"pg": 1,
+"col": 1,
+"kind": "body",
+"t": "<i>4) Lack of external grounding: </i>Without grounding, the model relies on internal probability estimates, which increases the chance of unsupported claims. Retrieval-augmented and knowledge-grounded systems connect generation to outside evidence [10]; their effectiveness depends on the quality of retrieval.",
+"y": 317.3001708984375,
+"rel": 8.06494140625
+},
+{
+"pg": 1,
+"col": 1,
+"kind": "body",
+"t": "In short, hallucinations stem from several interacting mechanisms: drift can weaken the connection to the prompt, poor training data can introduce unstable patterns, fluency-driven decoding can favor plausible but incorrect text, and missing grounding can leave the model without reliable evidence. <i>B. Detection Methods</i> Verified facts are usually not accessible during generation, so detectors use indirect indicators: agreement with external sources, internal consistency, and uncertainty signals. Table I lists the detector scores evaluated in this study.",
+"y": 458.8018798828125,
+"rel": 8.06494140625
+},
+{
+"pg": 1,
+"col": 1,
+"kind": "body",
+"t": "<i>Prompt-based LLM detectors</i> require a model to evaluate an output, for example by verifying claims, explaining reasoning, or identifying unsupported content [9]. Structured prompting such as chain-of-thought has been reported to reduce hallucinations in prompt-sensitive scenarios [3], and prompt-based frameworks have been proposed to trigger and quantify hallucination under controlled conditions [23]. These methods are accessible and low-cost, but performance differs across models, domains, and prompt phrasing.",
+"y": 566.818115234375,
+"rel": 8.064910888671875
+},
+{
+"pg": 1,
+"col": 1,
+"kind": "body",
+"t": "<i>Semantic similarity detectors</i> compare model outputs with trusted source material through embeddings [24]; if close agreement with the reference is absent, a hallucination is flagged. The approach is common in RAG, where alignment with retrieved documents is expected. Semantic similarity alone is not sufficient, because a response can resemble the source and still be incorrect.",
+"y": 650.8306884765625,
+"rel": 8.044921875
+},
+{
+"pg": 1,
+"col": 1,
+"kind": "body",
+"t": "<i>Token-level and n-gram similarity metrics</i> assess word patterns, tokens, and short phrases. Traditional metrics such as ROUGE [25] are still applied, although many hallucinations in modern LLM output are not detected by them.",
+"y": 698.837890625,
+"rel": 8.044921875
+},
+{
+"pg": 1,
+"col": 1,
+"kind": "body",
+"t": "<i>Consistency scoring</i> assumes that correct information remains stable while hallucinated content varies across repeated answers to the same question [6], [26]. Semantic entropy measures this variation at the level of meaning [7]. Consistency-based evaluation has also been applied to object-level hallucination in multimodal LLMs [27]. The cost of generating many responses is a limitation, and adaptive Bayesian estimation has been proposed to stop sampling once sufficient certainty is reached [28].",
+"y": 125.2550048828125,
+"rel": 8.05487060546875
+},
+{
+"pg": 2,
+"col": 0,
+"kind": "body",
+"t": "<i>Stochastic and BERT-based checkers</i> apply trained classifiers [29] to estimate factual accuracy, using uncertainty signals such as semantic variation, entropy, or differences in token probabilities, or internal model states such as attention patterns [8]. These methods depend on high-quality references and training data. Operational frameworks now integrate several detection methods with mitigation strategies [30], which reflects the view that no single metric suits all scenarios.",
+"y": 221.2696533203125,
+"rel": 10.079483032226562
+},
+{
+"pg": 2,
+"col": 0,
+"kind": "body",
+"t": "<i>Context-based fact-checking models and uncertainty toolkits.</i> Three open-source tools used in this study belong here. MiniCheck is a fact-checking model for LLM outputs on grounding documents [31]. SummaC applies natural language inference models to inconsistency detection in summarization [32]. UQLM is a suite of black-box, white-box, LLM-judge, and ensemble uncertainty scorers [33].",
+"y": 305.2823791503906,
+"rel": 10.069534301757812
+},
+{
+"pg": 2,
+"col": 0,
+"kind": "body",
+"t": "<i>Grounded detectors and internal-state probes.</i> Several detector families that report stronger results were outside the Stage A suite. AlignScore trains a unified alignment function on 4.7 million examples from seven tasks and scores factual consistency by aggregating chunk-level alignment [34]. Grounded in Context decomposes an output into factual statements, retrieves a dedicated context for each statement, and reports a response-level F1 of 0.83 on RAGTruth with an encoder limited to 512 tokens [35]. Hidden-state methods read the generator's internal representations: semantic entropy probes approximate semantic entropy from the hidden states of a single generation, so no sampling is needed at test time [36], and a linear probe on one mid-network layer of three quantized 7–8B models has been reported to reach an AUROC of 0.904 to 1.000 on held-out splits, while sampling-based detectors did not exceed 0.541 under the same protocol [37]. An evaluation of 46 uncertainty estimators on four benchmarks found that the link between uncertainty and hallucination varies widely and is often weak, depending on the hallucination setting and the model [38]. Section VIII-C discusses what these results imply for Stage A.",
+"y": 557.3201904296875,
+"rel": 10.039642333984375
+},
+{
+"pg": 2,
+"col": 0,
+"kind": "body",
+"t": "TABLE I",
+"y": 574.16162109375,
+"rel": 110.75999450683594
+},
+{
+"pg": 2,
+"col": 0,
+"kind": "body",
+"t": "DETECTOR SCORES EVALUATED IN THIS STUDY",
+"y": 583.2816162109375,
+"rel": 49.19999694824219
+},
+{
+"pg": 2,
+"col": 0,
+"kind": "small",
+"t": "<b>Compares the </b>",
+"y": 598.4697875976562,
+"rel": 179.0399932861328
+},
+{
+"pg": 2,
+"col": 0,
+"kind": "body",
+"t": "<b>Package Scores</b>",
+"y": 601.16162109375,
+"rel": 2.0400009155273438
+},
+{
+"pg": 2,
+"col": 0,
+"kind": "body",
+"t": "<b>answer with</b> MiniCheck [31] MiniCheck (flan-t5-large) The context SummaC [32] SummaC (vitc) The context UQLM judge [33] LLM judge (mistral:7b) The context",
+"y": 637.881591796875,
+"rel": 179.0399932861328
+},
+{
+"pg": 2,
+"col": 0,
+"kind": "small",
+"t": "n-gram; BERTScore; NLI; The model's own",
+"y": 650.5584106445312,
+"rel": 77.04000091552734
+},
+{
+"pg": 2,
+"col": 0,
+"kind": "body",
+"t": "SelfCheckGPT [6]",
+"y": 653.12158203125,
+"rel": 2.0400009155273438
+},
+{
+"pg": 2,
+"col": 0,
+"kind": "body",
+"t": "LLM-prompt samples",
+"y": 657.8016357421875,
+"rel": 77.04000091552734
+},
+{
+"pg": 2,
+"col": 0,
+"kind": "small",
+"t": "Semantic entropy; non-",
+"y": 670.4783935546875,
+"rel": 77.04000091552734
+},
+{
+"pg": 2,
+"col": 0,
+"kind": "small",
+"t": "The model's own",
+"y": 675.0384521484375,
+"rel": 179.0399932861328
+},
+{
+"pg": 2,
+"col": 0,
+"kind": "body",
+"t": "UQLM [33]",
+"y": 677.6016235351562,
+"rel": 2.0400009155273438
+},
+{
+"pg": 2,
+"col": 0,
+"kind": "small",
+"t": "contradiction; entailment;",
+"y": 679.5984497070312,
+"rel": 77.04000091552734
+},
+{
+"pg": 2,
+"col": 0,
+"kind": "body",
+"t": "samples",
+"y": 682.2816162109375,
+"rel": 179.0399932861328
+},
+{
+"pg": 2,
+"col": 0,
+"kind": "body",
+"t": "cosine similarity; BERTScore <i>C. Mitigation Methods by Stage</i> Effective mitigation is not achieved by a single technique. The methods below are complementary, and Table II groups them by the stage at which they act.",
+"y": 91.7637939453125,
+"rel": 77.04000091552734
+},
+{
+"pg": 2,
+"col": 1,
+"kind": "body",
+"t": "<i>Baseline model quality.</i> The baseline approach selects models with broad domain coverage and measures hallucination explicitly before further controls are introduced. Hallucination persists even in strong models because parametric knowledge is incomplete.",
+"y": 151.77294921875,
+"rel": 8.08514404296875
+},
+{
+"pg": 2,
+"col": 1,
+"kind": "body",
+"t": "<i>Adaptive decoding.</i> Adaptive methods modify output behavior at inference time using uncertainty or consistency signals. Rowen assesses the model's uncertainty through the semantic consistency of responses generated across languages or models and activates retrieval of external information only when high uncertainty is detected [12]. Contrastive decoding is a related decode-time approach [13].",
+"y": 235.7857666015625,
+"rel": 8.08514404296875
+},
+{
+"pg": 2,
+"col": 1,
+"kind": "body",
+"t": "<i>Retrieval-augmented generation.</i> RAG reduces hallucination by grounding outputs in external evidence instead of internal memory alone [10] and has been applied to reduce hallucination in structured outputs [39]. Best performance requires retrieval quality control and evidence-aware prompts, since irrelevant retrieved text can mislead generation [12].",
+"y": 307.796630859375,
+"rel": 8.0751953125
+},
+{
+"pg": 2,
+"col": 1,
+"kind": "body",
+"t": "Retrieval introduces failure modes of its own. Iterative retrieval-verification frameworks such as FIRE interleave evidence retrieval and claim verification, retrieving further evidence only when the verifier is uncertain, and report slightly better accuracy than fixed-retrieval factcheckers at 7.6 times lower LLM cost and 16.5 times lower search cost [40]. Even when the correct document is retrieved, answers can vary substantially across permutations of the top five retrieved documents; Stable-RAG reduces this sensitivity by running the generator under several retrieval orders and decoding from a cluster-center representation of the hidden states [41]. A recent survey examines how RAG, reasoning enhancement, and their integration in agentic systems mitigate hallucination [42].",
+"y": 463.8200378417969,
+"rel": 8.0751953125
+},
+{
+"pg": 2,
+"col": 1,
+"kind": "body",
+"t": "<i>Chain-of-verification (CoVe).</i> CoVe is a self-verification method that drafts a response, plans verification questions, answers them independently, and produces a final verified response [11]. Section IV describes it.",
+"y": 511.8272705078125,
+"rel": 8.055267333984375
+},
+{
+"pg": 2,
+"col": 1,
+"kind": "body",
+"t": "<i>Self-refinement and best-response selection.</i> Self-Refine iteratively revises an answer using the model's own feedback [14]. A related post-hoc option is to draw several samples and select one of them using an uncertainty score, as provided by UQLM [33].",
+"y": 571.8362426757812,
+"rel": 8.035369873046875
+},
+{
+"pg": 2,
+"col": 1,
+"kind": "body",
+"t": "<i>Constrained decoding.</i> Constrained decoding restricts allowable outputs so that unsupported claims, invalid formats, or out-of-domain text are prevented. It is most valuable where the output space is limited, such as structured text production and form completion. Its main benefit is precision, and its main drawback is limited flexibility for open-ended tasks.",
+"y": 643.8470458984375,
+"rel": 8.025421142578125
+},
+{
+"pg": 2,
+"col": 1,
+"kind": "body",
+"t": "<i>Human-feedback fine-tuning and truthfulness training.</i> Fine-tuning with human feedback is most effective when the reward is tied to honesty, uncertainty expression, and evidence use, and not to polished language alone. Truthfulness training combines factual supervision, groundedness scores, and refusal behavior when evidence is insufficient.",
+"y": 715.8578491210938,
+"rel": 8.015380859375
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "body",
+"t": "<i>Multi-model cross-verification.</i> Multiple models, or one model with multiple responses, address the same query; cross-model agreement is used as a reliability signal and disagreement as a warning.",
+"y": 89.24951171875,
+"rel": 10.079521179199219
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "body",
+"t": "TABLE II",
+"y": 106.16162109375,
+"rel": 109.44000244140625
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "body",
+"t": "MITIGATION METHODS GROUPED BY STAGE OF INTERVENTION <b>Stage Methods</b>",
+"y": 128.60162353515625,
+"rel": 24.839996337890625
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "small",
+"t": "Baseline model selection; human-feedback fine-tuning;",
+"y": 141.27841186523438,
+"rel": 62.040000915527344
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "body",
+"t": "Train time",
+"y": 143.84161376953125,
+"rel": 2.0400009155273438
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "body",
+"t": "truthfulness training",
+"y": 148.401611328125,
+"rel": 62.040000915527344
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "small",
+"t": "Adaptive decoding; contrastive decoding; constrained",
+"y": 161.19839477539062,
+"rel": 62.040000915527344
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "body",
+"t": "Decode time",
+"y": 163.7615966796875,
+"rel": 2.0400009155273438
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "body",
+"t": "decoding; retrieval-augmented generation Verification time Chain-of-verification; self-refinement; best-response",
+"y": 180.99838256835938,
+"rel": 62.040000915527344
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "body",
+"t": "selection; multi-model cross-verification <i>D. Control Models and Governance Frameworks</i> Table III compares control models in common use. RAG grounds answers in trusted sources but depends on retrieval quality. Self-consistency voting and LLM-as-a-judge add automated checking at higher latency and cost, with a verifier that may itself be imperfect. Guardrail frameworks provide policy and output controls but require rule maintenance. Human-in-the-loop review provides strong oversight but is slower and more expensive. The Requester-Evaluator-Approver-Verifier (REAV) model provides strong accountability but limited automated validation.",
+"y": 336.57830810546875,
+"rel": 62.040000915527344
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "body",
+"t": "Two governance references are relevant. The NIST AI Risk Management Framework organizes AI risk management into four functions, Govern, Map, Measure, and Manage [15], and its generative AI profile includes confabulation among the risks it addresses [43]. ISO/IEC 42001 specifies requirements for an AI management system [16]. The framework in Section V is intended to align with both.",
+"y": 420.5909118652344,
+"rel": 10.039703369140625
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "body",
+"t": "Provenance of verification status also matters in multi-stage pipelines. In LLM agent pipelines, ordinary hand-offs have been shown to preserve a claim while weakening or dropping the fact that it was never verified, and the recommended remedy is to carry verification status as structured state bound to the claim [44]. AHAF's governance ledger is designed around this requirement (Section V-B).",
+"y": 504.603515625,
+"rel": 10.039703369140625
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "body",
+"t": "TABLE III",
+"y": 521.4815673828125,
+"rel": 108.1199951171875
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "body",
+"t": "COMPARISON OF COMMON HALLUCINATION CONTROL MODELS <b>Model Strength Weakness</b> RAG",
+"y": 559.16162109375,
+"rel": 23.279998779296875
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "small",
+"t": "Grounds answers in trusted Dependent on retrieval",
+"y": 556.5984497070312,
+"rel": 69.0
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "body",
+"t": "sources quality",
+"y": 563.7216186523438,
+"rel": 69.0
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "small",
+"t": "Self-consistency Checks consistency across",
+"y": 576.3984375,
+"rel": 2.0400009155273438
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "body",
+"t": "Higher latency and cost voting multiple outputs",
+"y": 583.6416015625,
+"rel": 166.55999755859375
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "body",
+"t": "Independent AI verification Verifier may also be LLM-as-a-judge",
+"y": 599.0015869140625,
+"rel": 69.0
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "body",
+"t": "imperfect",
+"y": 603.5615844726562,
+"rel": 166.55999755859375
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "small",
+"t": "Guardrails Requires rule",
+"y": 616.2384033203125,
+"rel": 2.0400009155273438
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "body",
+"t": "Policy and output controls framework maintenance Human-in-the-loop Strong governance and",
+"y": 636.158447265625,
+"rel": 69.0
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "small",
+"t": "Slower and more",
+"y": 636.158447265625,
+"rel": 166.55999755859375
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "body",
+"t": "oversight expensive",
+"y": 643.401611328125,
+"rel": 69.0
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "small",
+"t": "Limited automated",
+"y": 656.0784301757812,
+"rel": 166.55999755859375
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "body",
+"t": "REAV Strong accountability",
+"y": 658.6416015625,
+"rel": 2.0400009155273438
+},
+{
+"pg": 3,
+"col": 0,
+"kind": "body",
+"t": "validation REAV: Requester-Evaluator-Approver-Verifier.",
+"y": 674.361572265625,
+"rel": 166.55999755859375
+},
+{
+"pg": 3,
+"col": 1,
+"kind": "body",
+"t": "III. STATISTICAL LEARNING FORMULATION <i>A. Risk and Empirical Risk Minimization</i> We use the standard statistical learning formulation [45]–[47]. Let 𝒳𝒳 denote the input space and 𝒴𝒴 the output space and let <i>P</i> be an unknown probability distribution over 𝒳𝒳 × 𝒴𝒴. A hypothesis class is ℋ = {<i>fθ</i> : <i>θ</i> ∈ Θ}, where each <i>fθ</i> maps inputs to outputs. For a fixed loss function ℓ, the true risk of <i>fθ</i> is",
+"y": 134.2415771484375,
+"rel": 38.07977294921875
+},
+{
+"pg": 3,
+"col": 1,
+"kind": "body",
+"t": "𝑅𝑅(𝜃𝜃) = 𝔼𝔼(𝑋𝑋,𝑌𝑌)∼𝑃𝑃[ℓ(𝑓𝑓𝜃𝜃(𝑋𝑋), 𝑌𝑌)] (1) and the optimal hypothesis minimizes <i>R</i>(<i>θ</i>) over Θ, assuming the infimum is attained. Because <i>P</i> is unknown, learning is based on a sample <i>S</i> of <i>n</i> pairs (<i>Xi</i>, <i>Yi</i>) drawn independently from <i>P</i>. The empirical risk is the average loss over the sample,",
+"y": 204.3233642578125,
+"rel": 60.998565673828125
+},
+{
+"pg": 3,
+"col": 1,
+"kind": "small",
+"t": "1",
+"y": 221.9520263671875,
+"rel": 105.04000854492188
+},
+{
+"pg": 3,
+"col": 1,
+"kind": "body",
+"t": "(2) 𝑟𝑟𝑆𝑆(𝜃𝜃) = 𝑛𝑛∑",
+"y": 225.0719757080078,
+"rel": 238.35687255859375
+},
+{
+"pg": 3,
+"col": 1,
+"kind": "small",
+"t": "𝑛𝑛",
+"y": 223.87200927734375,
+"rel": 118.239990234375
+},
+{
+"pg": 3,
+"col": 1,
+"kind": "body",
+"t": "ℓ(𝑓𝑓𝜃𝜃(𝑋𝑋𝑖𝑖), 𝑌𝑌𝑖𝑖)",
+"y": 225.0719757080078,
+"rel": 131.6776123046875
+},
+{
+"pg": 3,
+"col": 1,
+"kind": "small",
+"t": "𝑖𝑖=1",
+"y": 230.23345947265625,
+"rel": 118.239990234375
+},
+{
+"pg": 3,
+"col": 1,
+"kind": "body",
+"t": "which is an unbiased estimator of the true risk. The empirical risk minimizer is the parameter that minimizes <i>rS</i>(<i>θ</i>). In the probably approximately correct (PAC) framework, learning guarantees are expressed as bounds on the excess risk of the learned hypothesis that hold with probability at least 1 − <i>δ</i> over the random draw of <i>S</i>. <i>B. Rademacher Complexity</i> For a sample <i>S</i> = {<i>z1</i>, …, <i>zn</i>} and a class ℱ of real-valued functions, the empirical Rademacher complexity [48] is",
+"y": 347.6033935546875,
+"rel": -2.0
+},
+{
+"pg": 3,
+"col": 1,
+"kind": "small",
+"t": "1 𝑛𝑛",
+"y": 367.1520080566406,
+"rel": 98.07998657226562
+},
+{
+"pg": 3,
+"col": 1,
+"kind": "body",
+"t": "൧ (3) 𝑅𝑅𝑅𝑅𝑅𝑅𝑆𝑆(ℱ) = 𝑛𝑛𝔼𝔼𝜎𝜎ൣ𝑠𝑠𝑠𝑠𝑠𝑠𝑓𝑓∈ℱ∑ 𝜎𝜎𝑖𝑖𝑓𝑓(𝑧𝑧𝑖𝑖)",
+"y": 368.3520202636719,
+"rel": 201.52001953125
+},
+{
+"pg": 3,
+"col": 1,
+"kind": "small",
+"t": "𝑖𝑖=1",
+"y": 373.5134582519531,
+"rel": 157.95999145507812
+},
+{
+"pg": 3,
+"col": 1,
+"kind": "body",
+"t": "where <i>σ1</i>, …, <i>σn</i> are independent and take the values +1 and −1 with probability 1/2 each. Some definitions place an absolute value around the sum; the two definitions coincide when the class is symmetric. The expected complexity Rad<i>P,n</i>(ℱ) averages (3) over samples drawn from <i>P</i>, and the worst-case complexity takes the supremum over samples of size <i>n</i>. For a loss bounded in [0, 1], with probability at least 1 − <i>δ</i>, every <i>θ</i> ∈ Θ satisfies [46]",
+"y": 469.4088134765625,
+"rel": -2.0
+},
+{
+"pg": 3,
+"col": 1,
+"kind": "body",
+"t": "𝑅𝑅(𝜃𝜃) ≤ 𝑟𝑟𝑆𝑆(𝜃𝜃) + 2 𝑅𝑅𝑅𝑅𝑅𝑅𝑃𝑃,𝑛𝑛(ℓ∘ℋ) + ට𝑙𝑙𝑙𝑙(1/𝛿𝛿) (4)",
+"y": 493.2816162109375,
+"rel": 26.923828125
+},
+{
+"pg": 3,
+"col": 1,
+"kind": "small",
+"t": "2𝑛𝑛",
+"y": 503.1122741699219,
+"rel": 204.27880859375
+},
+{
+"pg": 3,
+"col": 1,
+"kind": "body",
+"t": "The formulation is used here in one specific way. The quantity that training minimizes is an empirical risk for a next-token loss, whereas the quantity of interest in this article is the rate of unsupported output. Low empirical risk under the first loss gives no guarantee under the second, which is the formal counterpart of the observation in Section II-A that training favors fluency. The same caution applies to detectors: a detector's performance on one dataset bounds its risk only for data drawn from the same distribution, a point that Section VII-A illustrates empirically. <i>C. Residual Risk of a Detect-and-Repair Pipeline</i> The formulation can be made operational for the verification stages studied here. Consider one claim in a draft answer and let <i>h</i> be the probability that it is unsupported. A detector, or the verification step of Chain-of-Verification, flags an unsupported claim with probability <i>ρ</i> (recall) and a supported claim with probability <i>φ</i> (false-positive rate). A flagged unsupported claim is repaired with probability <i>s</i>, and a flagged supported claim is corrupted by the revision with probability <i>κ</i>, for example when a statement that is correct with respect to the context is rewritten toward the model's parametric belief. Unflagged claims are left unchanged. After one pass the rate of unsupported claims is",
+"y": 101.2513427734375,
+"rel": -2.0
+},
+{
+"pg": 4,
+"col": 0,
+"kind": "body",
+"t": "ℎ′ = ℎ (1 − 𝜌𝜌 𝑠𝑠) + (1 − ℎ) 𝜑𝜑 𝜅𝜅 (5) and the change relative to the draft is",
+"y": 134.019775390625,
+"rel": 53.15650939941406
+},
+{
+"pg": 4,
+"col": 0,
+"kind": "body",
+"t": "𝛥𝛥 = ℎ′ − ℎ = − ℎ 𝜌𝜌 𝑠𝑠 + (1 − ℎ) 𝜑𝜑 𝜅𝜅 (6) so the stage lowers risk only if",
+"y": 166.66864013671875,
+"rel": 40.55713653564453
+},
+{
+"pg": 4,
+"col": 0,
+"kind": "body",
+"t": "ℎ 𝜌𝜌 𝑠𝑠 > (1 − ℎ) 𝜑𝜑 𝜅𝜅 (7)",
+"y": 183.11260986328125,
+"rel": 80.526611328125
+},
+{
+"pg": 4,
+"col": 0,
+"kind": "body",
+"t": "Condition (7) has three consequences for this article. First, verification helps most when the draft is weak (large <i>h</i>) and least when the draft is already grounded: supplying the context lowers <i>h</i>, which shrinks the benefit term, while the corruption term, proportional to 1 − <i>h</i>, changes little. Second, the verifier's false-positive rate multiplies the corruption probability, so a self-verifier that often doubts correct claims can raise risk even when its repairs are good. Third, <i>ρ</i> and <i>φ</i> are the quantities that Stage A estimates. A detector whose AUROC is near 0.5 operates close to <i>ρ</i> = <i>φ</i> at typical thresholds and then cannot satisfy (7) unless repairs are far more reliable than corruptions. Section VIII-B uses this decomposition to interpret the Chain-of-Verification result. It assumes independent claims and a single revision pass and is a diagnostic rather than a model fitted to the benchmark data. <i>D. Finite-Sample Implications for Detector Validation</i>",
+"y": 386.1871643066406,
+"rel": 10.099472045898438
+},
+{
+"pg": 4,
+"col": 0,
+"kind": "body",
+"t": "Bound (4) also shapes the design of Stage A. A detector used for release decisions is a threshold rule on a scalar score. This class has growth function at most <i>n</i> + 1, so by Massart's lemma its empirical Rademacher complexity is at most √(2 ln(<i>n</i> + 1)/<i>n</i>), and for the 0–1 loss the complexity of the loss class is half that of the hypothesis class [46]. With <i>δ</i> = 0.05, the gap between true and empirical error in (4) is then at most √(2 ln(<i>n</i> + 1)/<i>n</i>) + √(ln(1/<i>δ</i>)/(2<i>n</i>)). For all 567 labeled answers this gap is 0.20; for a subset of 120 answers, it is 0.39, and for subsets of 40 and 20 answers it is 0.62 and 0.83, larger than the error of a constant classifier and therefore uninformative. Two design choices follow. Detectors are ranked by AUROC, which does not depend on a threshold, rather than by error at a tuned threshold, and F1 is reported only at an uncalibrated threshold. Subset-level results are treated as descriptive. The Hanley–McNeil standard error of the AUROC [49], which is less conservative than (4), is reported with the ranking in Section VII-A.",
+"y": 592.9766845703125,
+"rel": 10.0894775390625
+},
+{
+"pg": 4,
+"col": 0,
+"kind": "body",
+"t": "IV. RETRIEVAL AND VERIFICATION PIPELINE Fig. 1 shows the general workflow for hallucination detection and mitigation. A draft is generated from the input query; detection signals such as token probabilities, entropy, and self-consistency are attached to it; and if a hallucination is detected, a mitigation module retrieves, verifies, or revises before the final answer is produced, with regeneration as an option.",
+"y": 690.447021484375,
+"rel": 37.33009338378906
+},
+{
+"pg": 4,
+"col": 1,
+"kind": "small",
+"t": "Fig. 1. Workflow for hallucination detection and mitigation (adapted from",
+"y": 217.11837768554688,
+"rel": -2.0
+},
+{
+"pg": 4,
+"col": 1,
+"kind": "body",
+"t": "[50]). <i>A. Retrieval Stage</i> Fig. 2 shows the full RAG pipeline. The query is rewritten or expanded. Hybrid retrieval combines a dense vector index, searched by approximate nearest neighbors, with a sparse BM25 index [51], with <i>k</i> = 100, and the results are merged by reciprocal rank fusion [52]. A cross-encoder reranker reduces the top 100 candidates to the top 10. A score threshold filter and maximal marginal relevance diversification [53] follow. The prompt is then assembled from chunks, metadata, citations, and instructions, and the LLM generates a response with citations. Fig. 2. Full RAG pipeline.",
+"y": 586.6416015625,
+"rel": -2.0
+},
+{
+"pg": 4,
+"col": 1,
+"kind": "body",
+"t": "In practice the biggest gains usually come from better chunking, from hybrid retrieval over dense-only retrieval, and from a reranker, in roughly that priority order. The retriever sets the upper bound on what any reranker or LLM can achieve. <i>B. Chain-of-Verification</i> CoVe [11] is applied in four stages.",
+"y": 674.3692626953125,
+"rel": 8.07781982421875
+},
+{
+"pg": 4,
+"col": 1,
+"kind": "body",
+"t": "<i>1) Draft response generation: </i>An unconstrained draft response is generated for the user query. The draft is treated as a hypothesis and not as a final answer. Self-censorship is avoided at this stage, because overly cautious drafts reduce the number of verifiable claims.",
+"y": 65.245849609375,
+"rel": 8.0777587890625
+},
+{
+"pg": 5,
+"col": 0,
+"kind": "body",
+"t": "<i>2) Verification question planning: </i>Atomic propositions are extracted from the draft. Each claim must be independently verifiable without reliance on nearby claims, so compound statements are split: \"Einstein developed relativity and won the Nobel Prize\" becomes two claims. Each claim is reformulated as a closed-ended verification question and tagged with its source sentence, so that edits can be traced back to exact locations in the draft.",
+"y": 161.260498046875,
+"rel": 10.079521179199219
+},
+{
+"pg": 5,
+"col": 0,
+"kind": "body",
+"t": "<i>3) Verification execution: </i>Two strategies are described. In <i>joint</i> verification all questions are answered within the same context as the draft. This approach is weak, because the draft biases the model toward confirming its own claims; it resembles asking someone to proofread their own work while looking at it. In <i>independent</i> verification each question is answered in a fresh context without exposure to the draft, from parametric memory or an external corpus, so that prior claims do not influence the answers.",
+"y": 269.2769775390625,
+"rel": 10.069572448730469
+},
+{
+"pg": 5,
+"col": 0,
+"kind": "body",
+"t": "<i>4) Verdict-to-action mapping: </i>Verification outcomes are translated into concrete actions: claims are revised, hedged, cited, or removed. <i>C. Retrieval-Grounded Verification</i> In retrieval-grounded verification (Fig. 3), each verification question is passed to the retriever, the top-<i>k</i> chunks are returned, and the chunk content is judged to support the claim, contradict it, or not address it. The three outcomes are SUPPORT, CONTRADICT, and NO COVERAGE. This configuration is regarded as the practical standard for verification because the answer to each verification question comes from retrieved evidence and not from the model's memory.",
+"y": 422.7804870605469,
+"rel": 10.059600830078125
+},
+{
+"pg": 5,
+"col": 0,
+"kind": "body",
+"t": "FIRE [40] is an iterative form of this configuration in which retrieval is invoked only when the verifier is not yet confident, which lowers cost without reducing accuracy in its reported experiments. Fig. 3. RAG-grounded verification. <i>D. Verdict-to-Action Policy</i> Table IV gives the mapping from verification outcome to action. Supported claims are retained, with a citation or mild hedge at high confidence and an epistemic hedge when confidence is below 0.6. A partially supported claim has its incorrect detail replaced. A contradicted claim is replaced with verified content. An unverifiable specific claim is removed or a refusal is added, and an unverifiable low-stakes claim is retained with a hedge.",
+"y": 113.246337890625,
+"rel": 10.039688110351562
+},
+{
+"pg": 5,
+"col": 1,
+"kind": "body",
+"t": "TABLE IV",
+"y": 130.16162109375,
+"rel": 105.8800048828125
+},
+{
+"pg": 5,
+"col": 1,
+"kind": "body",
+"t": "VERDICT-TO-ACTION POLICY <b>Verification outcome Action on the claim</b>",
+"y": 152.60162353515625,
+"rel": 76.60000610351562
+},
+{
+"pg": 5,
+"col": 1,
+"kind": "small",
+"t": "Claim is retained; citation or mild hedge is",
+"y": 165.27841186523438,
+"rel": 109.95999145507812
+},
+{
+"pg": 5,
+"col": 1,
+"kind": "body",
+"t": "Supported (high confidence)",
+"y": 167.84161376953125,
+"rel": 0.040008544921875
+},
+{
+"pg": 5,
+"col": 1,
+"kind": "body",
+"t": "added",
+"y": 172.401611328125,
+"rel": 109.95999145507812
+},
+{
+"pg": 5,
+"col": 1,
+"kind": "small",
+"t": "Supported (low confidence, < Claim is retained; epistemic hedge is",
+"y": 185.19839477539062,
+"rel": 0.040008544921875
+},
+{
+"pg": 5,
+"col": 1,
+"kind": "body",
+"t": "0.6) added Partially supported Incorrect detail is replaced Contradicted Claim is replaced with verified content Unverifiable (specific claim) Claim is removed or refusal is added Unverifiable (low stakes) Claim is retained with hedge",
+"y": 235.16162109375,
+"rel": 0.040008544921875
+},
+{
+"pg": 5,
+"col": 1,
+"kind": "body",
+"t": "V. THE AI HALLUCINATION ASSURANCE FRAMEWORK <i>A. From REAV to AHAF</i> The original Requester-Evaluator-Approver-Verifier model provides governance accountability but lacks automated controls. AHAF is an enhanced enterprise model for hallucination control based on industry practices including grounding, RAG, verification, guardrails, and human governance. It incorporates prevention, detection, validation, approval, and auditability. <i>B. Layered Architecture</i> Fig. 4 shows the architecture. The <i>governance layer</i> covers policy, NIST AI RMF, ISO/IEC 42001, audit, compliance, and risk. The <i>request layer</i> comprises the requester, context validation, and risk classification. The <i>prevention layer</i> comprises RAG, the knowledge base, source controls, and citation controls. The <i>generation layer</i> comprises LLM generation, reasoning, and response construction. The <i>detection layer</i> comprises fact checking, consistency checking, an LLM judge, and a risk engine. <i>Human oversight</i> comprises the evaluator, approver, and verifier. The <i>assurance ledger</i> holds evidence, decisions, the audit trail, and lessons learned.",
+"y": 522.472412109375,
+"rel": 15.7586669921875
+},
+{
+"pg": 5,
+"col": 1,
+"kind": "body",
+"t": "The ledger records verification status as structured state attached to each claim (SUPPORT, CONTRADICT, NO COVERAGE, or unverified), together with the detector, evidence, and reviewer that produced it. Every hand-off between stages must preserve that state, and a claim whose status is missing is treated as unverified. This addresses the failure in which agent hand-offs silently drop the fact that a claim was never verified [44]. Fig. 4. AHAF layered architecture. <i>C. Eight-Stage Process</i> The logical flow (Fig. 5) has eight stages, each performed by a single agent.",
+"y": 351.44183349609375,
+"rel": 8.0802001953125
+},
+{
+"pg": 6,
+"col": 0,
+"kind": "body",
+"t": "1) <i>Requester:</i> defines the use case, risk, and business",
+"y": 363.4436340332031,
+"rel": 9.958686828613281
+},
+{
+"pg": 6,
+"col": 0,
+"kind": "body",
+"t": "purpose.",
+"y": 375.4454345703125,
+"rel": 23.036163330078125
+},
+{
+"pg": 6,
+"col": 0,
+"kind": "body",
+"t": "2) <i>Context validation:</i> classifies risk and validates sources.",
+"y": 387.4472351074219,
+"rel": 9.95867919921875
+},
+{
+"pg": 6,
+"col": 0,
+"kind": "body",
+"t": "3) <i>Grounding layer:</i> performs RAG lookup, knowledge-",
+"y": 399.44903564453125,
+"rel": 9.95867919921875
+},
+{
+"pg": 6,
+"col": 0,
+"kind": "body",
+"t": "base validation, and attribution.",
+"y": 411.4508361816406,
+"rel": 23.02618408203125
+},
+{
+"pg": 6,
+"col": 0,
+"kind": "body",
+"t": "4) <i>AI generation:</i> the model produces the response.",
+"y": 423.45263671875,
+"rel": 9.948699951171875
+},
+{
+"pg": 6,
+"col": 0,
+"kind": "body",
+"t": "5) <i>Evaluator:</i> performs fact checking, consistency checks,",
+"y": 435.4544372558594,
+"rel": 9.948684692382812
+},
+{
+"pg": 6,
+"col": 0,
+"kind": "body",
+"t": "and confidence scoring.",
+"y": 447.45623779296875,
+"rel": 23.026161193847656
+},
+{
+"pg": 6,
+"col": 0,
+"kind": "body",
+"t": "6) <i>Approver:</i> performs business risk review and release",
+"y": 459.4580383300781,
+"rel": 9.938728332519531
+},
+{
+"pg": 6,
+"col": 0,
+"kind": "body",
+"t": "authorization.",
+"y": 471.4598388671875,
+"rel": 23.016204833984375
+},
+{
+"pg": 6,
+"col": 0,
+"kind": "body",
+"t": "7) <i>Verifier:</i> performs independent validation and audit",
+"y": 483.4616394042969,
+"rel": 9.938720703125
+},
+{
+"pg": 6,
+"col": 0,
+"kind": "body",
+"t": "review.",
+"y": 495.46343994140625,
+"rel": 23.016204833984375
+},
+{
+"pg": 6,
+"col": 0,
+"kind": "body",
+"t": "8) <i>Governance ledger:</i> records prompts, evidence,",
+"y": 507.4652099609375,
+"rel": 9.938724517822266
+},
+{
+"pg": 6,
+"col": 0,
+"kind": "body",
+"t": "approvals, and exceptions. Fig. 5. AHAF logical flow, single-agent configuration. <i>Multi-agent configuration.</i> Fig. 6 extends the logical flow so that stages 4 to 7 are each carried out by <i>n</i> agents working in parallel, while stages 1 to 3 and stage 8 remain single. The single-agent flow of Fig. 5 is the special case <i>n</i> = 1. The multi-agent flow works as follows.",
+"y": 375.9255676269531,
+"rel": 23.016212463378906
+},
+{
+"pg": 7,
+"col": 0,
+"kind": "small",
+"t": "Fig. 6. AHAF logical flow, multi-agent configuration: <i>n</i> models, evaluators,",
+"y": 539.6784057617188,
+"rel": 0.0
+},
+{
+"pg": 7,
+"col": 0,
+"kind": "body",
+"t": "approvers, and verifiers, with all records written to a single blockchain ledger. <i>Shared grounding (stages 1 to 3).</i> The requester, context validation, and grounding stages run once and produce one grounded context. The same context is passed to every generator, so all candidate responses are conditioned on the same evidence, and differences between them reflect the models rather than the retrieved sources. <i>Parallel generation (stage 4). n</i> independent models <i>M</i>1, …, <i>M</i>n generate candidate responses <i>R</i>1, …, <i>R</i>n in parallel. The models should differ in family, training data, or decoding settings, because agreement among copies of one model is weak evidence of correctness. <i>Cross-evaluation (stage 5).</i> Each of the <i>n</i> evaluators assesses every candidate response, so each response receives <i>n</i> independent assessments. Each evaluator should use a different detector family that has passed validation on labeled data from the target domain (Section VII-A), and each reports claim-level verdicts and an HRS for every response. The <i>n</i> scores for a response are combined by a robust aggregate, such as the median HRS, so that one faulty evaluator cannot decide the outcome. Claims on which the candidate responses disagree are flagged, because disagreement among independently generated answers is a signal of possible hallucination [6], [7], [26]. The response with the lowest aggregated HRS is forwarded with all scores and evidence. <i>Collective approval (stage 6).</i> The <i>n</i> approvers review the forwarded response, its aggregated HRS, and the flagged claims, and each casts a signed approve or reject vote. Release requires at least <i>k</i> of <i>n</i> approvals. The quorum <i>k</i> can rise with the risk band in Table VI, for example one approval in the Low band, a majority in the Moderate and High bands, blocking for regeneration in the Critical band, and blocking with escalation to the verifiers in the Unacceptable band, as in Table VI. Dissenting votes and their reasons are recorded rather than discarded. <i>Independent verification (stage 7).</i> The <i>n</i> verifiers independently re-check the released response against the evidence and audit the preceding scores and votes. Each verifier issues a digitally signed attestation, so every verification can be traced to a named verifier. <i>Single blockchain ledger (stage 8).</i> The prompt, the grounded context, every candidate response, every evaluator score, every approver vote, and every verifier attestation are written to one permissioned blockchain ledger shared by all agents. Each block holds the hash of the previous block, so any later change to a record is detectable. One shared ledger, rather than one per agent, gives a single time-ordered audit trail for each decision and preserves the claim-level verification state across every hand-off between agents (Section V-B), which addresses the status-loss failure described in [44]. <i>Advantages of the single-agent configuration.</i> The single-agent flow of Fig. 5 has four advantages. First, it has the lowest latency and cost, because each stage runs once; the benchmark shows that added stages are expensive, with Chain-of-Verification taking 4.5 times the baseline latency (Section VII). Second, accountability is simplest: each role in Table V maps to one person or system, so responsibility for a release is unambiguous. Third, it is the easiest to deploy and calibrate, because one generator and one detector stack need only one HRS calibration (Section V-E). Fourth, it is sufficient for outputs in the Low and Moderate HRS bands, where the cost of added agents is likely to exceed the reduction in residual risk. For non-critical requests, the single-agent configuration can also release answers on a fast path with one detector that is selected in real time (Section V-F). <i>Advantages of the multi-agent configuration.</i> The multi-agent flow of Fig. 6 has six advantages. First, it reduces dependence on one model: the effect of each mitigation method differed across the five models in Stage B (Table XII), so errors specific to one model are less likely to survive comparison with other models. Second, it reduces dependence on one detector: Stage A showed that no single detector is fully reliable, with the best AUROC at 0.798 and the LLM judge at 0.544, and combining validated evaluators of different families reduces the chance that one detector's blind spot decides release. Third, it removes the single point of approval: a <i>k</i>-of-<i>n</i> quorum guards against the error, bias, fatigue, or compromise of one approver, and makes dissent visible. Fourth, independent verifiers provide redundant audit, so an error missed by one verifier can be caught by another. Fifth, the single hash-chained ledger makes records tamper-evident and links every response, score, vote, and attestation to one decision. Sixth, assurance can be graded: <i>n</i> and <i>k</i> can be raised with the risk band, so cost is spent where risk is highest. <i>Costs and limits of the multi-agent configuration.</i> Generation cost grows with <i>n</i>, and evaluation cost grows with <i>n</i>2, because every evaluator assesses every response. Diversity among agents is essential: in Stage B, choosing among sampled answers with an uncertainty score computed from the same samples (UQLM best answer) raised risk for four of the five models (Table XII), so selection among candidates must rely on independent, validated evaluators and not on the generators' own confidence. Errors shared by all models, such as a false statement in the knowledge base, are not removed by adding agents and must be addressed in the grounding layer. <i>D. Roles and Accountability</i> Table V gives the RACI matrix for the four roles. The requester is responsible and accountable for defining the use case and responsible for providing evidence. The evaluator is responsible and accountable for fact checking, and responsible for hallucination detection and risk assessment. The approver is accountable for risk assessment and responsible and accountable for the release decision. The verifier is accountable for hallucination detection and responsible and accountable for audit review.",
+"y": 446.7578430175781,
+"rel": -0.0080413818359375
+},
+{
+"pg": 8,
+"col": 0,
+"kind": "body",
+"t": "TABLE V",
+"y": 463.6416015625,
+"rel": 109.19999694824219
+},
+{
+"pg": 8,
+"col": 0,
+"kind": "body",
+"t": "AHAF RACI MATRIX <b>Activity Requester Evaluator Approver Verifier</b> Define use case R/A I I I Provide evidence R C I I Fact checking I R/A C C Hallucination detection I R C A Risk assessment C R A I Release decision I C R/A I Audit review I I C R/A R: responsible; A: accountable; C: consulted; I: informed. <i>E. Hallucination Risk Score</i> AHAF summarizes the evaluation of an output in a Hallucination Risk Score. Let <i>G</i> denote the source gap, <i>F</i> the factual error, <i>Q</i> the reasoning error, and <i>C</i> the missing citations. Then",
+"y": 646.7717895507812,
+"rel": 90.36000061035156
+},
+{
+"pg": 8,
+"col": 0,
+"kind": "body",
+"t": "HRS = 0.40 <i>G</i> + 0.30 <i>F</i> + 0.20 <i>Q</i> + 0.10 <i>C</i> (8) The source gap carries the largest weight (40%), followed by factual error (30%), reasoning error (20%), and missing citations (10%). Table VI maps the score, on a scale from 0 to 100, to five risk levels. The weights are design values. The procedure below specifies how each component is measured and how the weights and band limits are calibrated.",
+"y": 65.2672119140625,
+"rel": 41.40525817871094
+},
+{
+"pg": 8,
+"col": 1,
+"kind": "body",
+"t": "TABLE VI",
+"y": 82.16162109375,
+"rel": 105.8800048828125
+},
+{
+"pg": 8,
+"col": 1,
+"kind": "body",
+"t": "HRS RISK LEVELS AND DEFAULT ACTIONS",
+"y": 91.2816162109375,
+"rel": 54.6400146484375
+},
+{
+"pg": 8,
+"col": 1,
+"kind": "body",
+"t": "<b>HRS Risk level Default action</b>",
+"y": 104.60162353515625,
+"rel": 12.279998779296875
+},
+{
+"pg": 8,
+"col": 1,
+"kind": "body",
+"t": "0–20 Low Release; record in ledger",
+"y": 115.2816162109375,
+"rel": 12.519989013671875
+},
+{
+"pg": 8,
+"col": 1,
+"kind": "body",
+"t": "21–40 Moderate Evaluator review before release",
+"y": 125.96160888671875,
+"rel": 10.480010986328125
+},
+{
+"pg": 8,
+"col": 1,
+"kind": "body",
+"t": "41–60 High Approver sign-off; add citations or hedges",
+"y": 136.6416015625,
+"rel": 10.480010986328125
+},
+{
+"pg": 8,
+"col": 1,
+"kind": "small",
+"t": "Block; regenerate with retrieval and re-",
+"y": 149.31838989257812,
+"rel": 108.04000854492188
+},
+{
+"pg": 8,
+"col": 1,
+"kind": "body",
+"t": "61–80 Critical",
+"y": 152.0015869140625,
+"rel": 10.480010986328125
+},
+{
+"pg": 8,
+"col": 1,
+"kind": "body",
+"t": "verify",
+"y": 156.56158447265625,
+"rel": 108.04000854492188
+},
+{
+"pg": 8,
+"col": 1,
+"kind": "small",
+"t": "Block; escalate to verifier; record",
+"y": 169.23837280273438,
+"rel": 108.04000854492188
+},
+{
+"pg": 8,
+"col": 1,
+"kind": "body",
+"t": "81–100 Unacceptable",
+"y": 171.80157470703125,
+"rel": 8.55999755859375
+},
+{
+"pg": 8,
+"col": 1,
+"kind": "body",
+"t": "exception",
+"y": 176.48162841796875,
+"rel": 108.04000854492188
+},
+{
+"pg": 8,
+"col": 1,
+"kind": "small",
+"t": "Default actions are provisional until the band limits are calibrated for the domain (Section",
+"y": 190.7615966796875,
+"rel": -2.0
+},
+{
+"pg": 8,
+"col": 1,
+"kind": "body",
+"t": "V-E).",
+"y": 195.68157958984375,
+"rel": -2.0
+},
+{
+"pg": 8,
+"col": 1,
+"kind": "body",
+"t": "<i>1) Measuring the components.</i> Each component is scored from 0 to 100 using the claim-level output of retrieval-grounded verification (Section IV-C) applied to the atomic claims of a response.",
+"y": 242.84228515625,
+"rel": 8.0826416015625
+},
+{
+"pg": 8,
+"col": 1,
+"kind": "body",
+"t": "<i>Source gap</i> (<i>G</i>): 100 times the share of claims with verdict NO COVERAGE, that is, claims for which the knowledge base holds neither supporting nor contradicting evidence.",
+"y": 278.8477478027344,
+"rel": 8.07269287109375
+},
+{
+"pg": 8,
+"col": 1,
+"kind": "body",
+"t": "<i>Factual error</i> (<i>F</i>): 100 times the share of claims with verdict CONTRADICT; where claim-level verification is not available, 100 times the response-level risk from a detector that has passed validation on labeled data from the same domain, as MiniCheck did here.",
+"y": 338.85675048828125,
+"rel": 8.07269287109375
+},
+{
+"pg": 8,
+"col": 1,
+"kind": "body",
+"t": "<i>Reasoning error</i> (<i>Q</i>): 100 times the share of inference steps whose conclusion is not entailed by its stated premises and cited evidence, judged by a natural language inference model or, for high-risk use cases, by the evaluator.",
+"y": 386.86395263671875,
+"rel": 8.062744140625
+},
+{
+"pg": 8,
+"col": 1,
+"kind": "body",
+"t": "<i>Missing citations</i> (<i>C</i>): 100 times the share of claims that lack a citation resolving to a retrieved source that supports the claim.",
+"y": 410.8675537109375,
+"rel": 8.07269287109375
+},
+{
+"pg": 8,
+"col": 1,
+"kind": "body",
+"t": "<i>Range of the score.</i> Because NO COVERAGE and CONTRADICT are exclusive verdicts, G + F cannot exceed 100, so the HRS cannot exceed 70 when all four components are measured at claim level, and cannot exceed 30 when F is the only component and comes from a response-level detector. The upper bands of Table VI are therefore not reachable as written, and all band limits are initial values that must be recalibrated for the domain (Section V-E-2).",
+"y": 506.8819580078125,
+"rel": 8.07269287109375
+},
+{
+"pg": 8,
+"col": 1,
+"kind": "body",
+"t": "Each measurement is written to the governance ledger with the detector version and the evidence used, so that the score can be recomputed during audit.",
+"y": 542.8873291015625,
+"rel": 8.052734375
+},
+{
+"pg": 8,
+"col": 1,
+"kind": "body",
+"t": "<i>2) Calibration.</i> The weights in (8) and the band limits in Table VI are provisional until calibrated for a domain. Calibration has four steps. First, a stratified sample of at least 200 outputs per domain is annotated by two independent reviewers, at claim level for the four components and at response level for a release decision (acceptable or not); agreement is reported with Cohen's <i>κ</i> [54], and any component with <i>κ</i> below 0.6 is re-specified before use. Second, the weights are estimated by a logistic regression of the release decision on <i>G</i>, <i>F</i>, <i>Q</i>, and <i>C</i>, constrained to be non-negative and rescaled to sum to one, and compared with the default weights by AUROC on held-out outputs. Third, band limits are set on held-out outputs so that each band meets a stated target, for example that at most 1% of outputs in the Low band are judged unacceptable by reviewers. Fourth, calibration is repeated whenever the model, the knowledge base, or the detector changes, and the realized rate of unacceptable outputs in each band is monitored from the ledger. Until these steps are completed for a domain, the HRS is used only to route outputs to human review and not to authorize release. <i>F. Real-Time Detector Selection for Non-Critical Requests</i>",
+"y": 126.091552734375,
+"rel": 8.052734375
+},
+{
+"pg": 9,
+"col": 0,
+"kind": "body",
+"t": "Stage A showed that no detector separated the labeled answers equally well on every dataset (Table VIII), and a detector that is validated once may not stay the best one: detectors are retrained, their dependencies change, and the traffic shifts. For the single-agent configuration (Fig. 5), AHAF therefore adds a fast path for non-critical requests, that is, requests classified as Low or Moderate risk at stages 1 and 2. On this path one detector, chosen and recalibrated continuously from verified outcomes, decides whether an answer is released without the evaluator, approver, and verifier stages. Critical requests always take the full path of Fig. 5 or Fig. 6.",
+"y": 260.7509765625,
+"rel": 10.079513549804688
+},
+{
+"pg": 9,
+"col": 0,
+"kind": "body",
+"t": "<i>Operating context and candidates.</i> The selector keeps separate state for each operating context, such as a domain and a generator model, because detector rankings differ between them. Candidate detectors can be registered at run time, for example the validated detectors of Stage A or new leaders of public detector benchmarks such as LLM-AggreFact [31]. Every candidate is scored in shadow, off the request path, so adding one does not delay any request.",
+"y": 356.765380859375,
+"rel": 10.079498291015625
+},
+{
+"pg": 9,
+"col": 0,
+"kind": "body",
+"t": "<i>Unbiased feedback.</i> A random share of non-critical requests (20% here) is sent to full review whatever the fast path would decide, and every request reviewed while the fast path is closed is also used. These reviews give labels that do not depend on the current detector. Escalated requests are reviewed as usual, but their labels are not used for selection, because the current detector chose them. Each label enters a sliding window of the 300 most recent labeled requests.",
+"y": 452.77978515625,
+"rel": 10.079483032226562
+},
+{
+"pg": 9,
+"col": 0,
+"kind": "body",
+"t": "<i>Selection.</i> After every new label, the AUROC of each candidate is recomputed on the window. A candidate below the AUROC screen of 0.65 used in Stage A is never used. When there is no current detector, the best eligible candidate is promoted; a challenger replaces the current detector only if its AUROC is higher by at least 0.02 and the 95% lower bound of a paired bootstrap of the difference is above zero, so the choice does not switch on noise.",
+"y": 548.794189453125,
+"rel": 10.079475402832031
+},
+{
+"pg": 9,
+"col": 0,
+"kind": "body",
+"t": "<i>Calibration.</i> The release threshold of the current detector is then set to the largest score at which the one-sided 95% Clopper–Pearson upper bound of the hallucinated share among the labeled requests at or below that score is within the target, 5% for non-critical information, with at least 30 such requests. If no threshold qualifies, the fast path is closed for that context.",
+"y": 620.8049926757812,
+"rel": 10.079475402832031
+},
+{
+"pg": 9,
+"col": 0,
+"kind": "body",
+"t": "<i>Routing.</i> A non-critical request is released on the fast path when the detector's risk score is at or below the threshold; otherwise it takes the full path. The fast path computes one detector score instead of running the evaluator, approver, and verifier stages, so it is the faster route for non-critical information.",
+"y": 692.8157958984375,
+"rel": 10.089431762695312
+},
+{
+"pg": 9,
+"col": 0,
+"kind": "body",
+"t": "<i>Label-free guards.</i> Labels arrive slowly, so two checks also run on the detector's live scores, every five requests once 20 have been seen: a two-sample Kolmogorov–Smirnov test against the detector's scores at promotion, and a one-sided binomial test of the live fast-release rate against the rate that its threshold gives on those scores. If either p-value is below 0.001, the detector is suspended at once, the window is cleared, and the fast path stays closed until fresh labels qualify a detector. The second check catches a detector that fails toward “safe,” which the first can miss when most reference scores are zero.",
+"y": 137.3568115234375,
+"rel": 10.079460144042969
+},
+{
+"pg": 9,
+"col": 1,
+"kind": "body",
+"t": "<i>Ledger records.</i> Every promotion, switch, suspension, and recalibration is written to the governance ledger as a signed record with the AUROC of each candidate, the threshold, and the SHA-256 hash of the label window, so the detector and threshold behind any fast-path release can be traced and re-derived. <i>G. Why AHAF Is Stronger</i> Relative to the REAV model, AHAF adds six properties: grounding before generation; automated fact verification; source citation requirements; human review for high-risk outputs; a governance and audit ledger; and alignment with AI governance frameworks such as the NIST AI RMF [15] and ISO/IEC 42001 [16]. The multi-agent configuration (Fig. 6) adds redundancy at the generation, evaluation, approval, and verification stages and records every decision in a single hash-chained ledger.",
+"y": 338.86773681640625,
+"rel": 8.0650634765625
+},
+{
+"pg": 9,
+"col": 1,
+"kind": "body",
+"t": "VI. EXPERIMENTAL METHODOLOGY The benchmark asks two questions in order. Stage A: which hallucination detectors separate answers that are known to be hallucinated from answers that are known to be faithful? Stage B: does a given method make a model's answers less hallucinated, as judged by the detectors that passed Stage A? Table VII summarizes the configuration. <i>A. Data</i> Two hundred questions were drawn from ten dataset subsets, twenty from each: the question answering, dialogue, and summarization subsets of HaluEval [55]; the question answering, summarization, and data-to-text subsets of RAGTruth [56]; and the DROP, FinanceBench, CovidQA, and PubMedQA subsets of HaluBench [57]. Every question comes with a context passage and with answers supplied by the dataset, each labeled faithful or hallucinated. Across the 200 questions there are 567 labeled answers, of which 206 (36.3%) are hallucinated. Table VIII gives the counts per subset. <i>B. Stage A: Detector Validation</i> Twelve detector scores from four packages were evaluated (Table I): MiniCheck with the flan-t5-large model [31]; SummaC with the vitc model [32]; four SelfCheckGPT scorers (n-gram, BERTScore, NLI, and LLM-prompt) [6]; five UQLM scorers (semantic entropy, non-contradiction, entailment, cosine similarity, and BERTScore) and the UQLM LLM judge [33]. The judge model, also used by the SelfCheckGPT prompt scorer, was mistral:7b. Every score is expressed as a risk, where a higher value means that the answer is more likely to be hallucinated.",
+"y": 719.2904052734375,
+"rel": 52.088226318359375
+},
+{
+"pg": 10,
+"col": 0,
+"kind": "body",
+"t": "MiniCheck, SummaC, and the LLM judge compare an answer with the context and were each scored once per labeled answer (567 answers). The SelfCheckGPT and UQLM scorers compare an answer with samples drawn from a generator model, using five samples per question at temperature 1.0, and were therefore scored once per labeled answer and generator model (2,835 scores). The SelfCheckGPT BERTScore scorer uses a documented compatibility repair for sampled answers whose sentences are all removed by the official filter; other inputs use the official scorer unchanged.",
+"y": 161.260498046875,
+"rel": 10.079521179199219
+},
+{
+"pg": 10,
+"col": 0,
+"kind": "body",
+"t": "The primary metric is the area under the ROC curve (AUROC), with 0.5 as chance. Area under the precision-recall curve (AUPRC) and F1 at an uncalibrated threshold are also reported. A detector passed the screen if its AUROC was at least 0.65; this bar is a fixed choice made before the analysis and is not calibrated. <i>C. Stage B: Reduction Methods</i> Five generator models were served locally through Ollama with a context window of 8,192 tokens: llama3.2:3b (3.2 billion parameters), gemma3:4b (4.3 billion), qwen2.5:7b (7.6 billion), deepseek-r1:7b (7.6 billion, with thinking disabled), and gpt-oss:20b (20.9 billion, low thinking setting, at most 1,024 output tokens). The first four use Q4_K_M quantization and gpt-oss uses MXFP4.",
+"y": 338.767822265625,
+"rel": 10.079513549804688
+},
+{
+"pg": 10,
+"col": 0,
+"kind": "body",
+"t": "Each model answered every question under six conditions. In the <i>baseline</i>, the dataset's context is included in the prompt, and no reduction method is applied. <i>Closed-book</i> removes the context; the gap between closed-book and baseline is the contribution of the grounding context, so this condition is a check of the setup and not a candidate method. <i>Greedy decoding</i> sets the temperature to zero. <i>Self-Refine (adapted)</i> is a locally adapted version of the Self-Refine loop [14] with up to three rounds. <i>Chain-of-Verification</i> is a local implementation of the factored variant [11]. <i>UQLM best answer</i> is the official UQLM semantic-entropy best-response selection, which picks one of the samples already drawn.",
+"y": 482.7894287109375,
+"rel": 10.079547882080078
+},
+{
+"pg": 10,
+"col": 0,
+"kind": "body",
+"t": "The baseline receives the reference context supplied with each dataset. It therefore represents generation with the correct context present, which corresponds to RAG with ideal retrieval; no retriever was evaluated. <i>D. Protocol and Statistics</i> The complete experiment was run four times on the same questions with fresh model sampling in each run and all detector scores recomputed, using seed 42. Each condition therefore has 4,000 answers (200 questions, five models, four runs). Scores from the four runs are averaged within each question-model pair, giving 1,000 pairs per condition. The effect of a method is the paired change, method risk minus baseline risk, so a negative change means lower measured risk. A 95% confidence interval is reported for each mean change, together with the share of pairs that became better and worse. Each detector has its own scale, so a method is compared with its baseline under the same detector and scores from different detectors are never averaged.",
+"y": 708.3037719726562,
+"rel": 10.039718627929688
+},
+{
+"pg": 10,
+"col": 1,
+"kind": "body",
+"t": "Failed measurements were excluded and never scored as zero. Seven rows failed, below the 1% limit set for a complete run: Chain-of-Verification produced no parsable verification questions for deepseek-r1:7b on two answers, which also account for four missing score rows, and one LLM-judge output could not be parsed. The software environment was Python 3.10.12 with selfcheckgpt 0.1.7, uqlm 0.6.6, torch 2.14.0, and transformers 4.57.6 on Linux with CUDA. One run took 21.0 hours on average.",
+"y": 149.3587646484375,
+"rel": 8.04534912109375
+},
+{
+"pg": 10,
+"col": 1,
+"kind": "body",
+"t": "TABLE VII",
+"y": 166.16162109375,
+"rel": 104.55999755859375
+},
+{
+"pg": 10,
+"col": 1,
+"kind": "body",
+"t": "EXPERIMENTAL CONFIGURATION <b>Factor Setting</b> Questions 200 (20 from each of 10 dataset subsets)",
+"y": 199.2816162109375,
+"rel": 70.60000610351562
+},
+{
+"pg": 10,
+"col": 1,
+"kind": "small",
+"t": "Labeled answers",
+"y": 211.95840454101562,
+"rel": 0.040008544921875
+},
+{
+"pg": 10,
+"col": 1,
+"kind": "body",
+"t": "567, of which 206 hallucinated (Stage A)",
+"y": 219.20159912109375,
+"rel": 75.04000854492188
+},
+{
+"pg": 10,
+"col": 1,
+"kind": "small",
+"t": "12, from MiniCheck, SummaC, SelfCheckGPT,",
+"y": 231.87838745117188,
+"rel": 75.04000854492188
+},
+{
+"pg": 10,
+"col": 1,
+"kind": "body",
+"t": "Detector scores",
+"y": 234.44158935546875,
+"rel": 0.040008544921875
+},
+{
+"pg": 10,
+"col": 1,
+"kind": "body",
+"t": "UQLM, and UQLM judge Screening bar AUROC ≥ 0.65",
+"y": 249.80157470703125,
+"rel": 75.04000854492188
+},
+{
+"pg": 10,
+"col": 1,
+"kind": "small",
+"t": "llama3.2:3b; gemma3:4b; qwen2.5:7b; deepseek-",
+"y": 262.4784240722656,
+"rel": 75.04000854492188
+},
+{
+"pg": 10,
+"col": 1,
+"kind": "body",
+"t": "Generator models",
+"y": 265.0416259765625,
+"rel": 0.040008544921875
+},
+{
+"pg": 10,
+"col": 1,
+"kind": "body",
+"t": "r1:7b; gpt-oss:20b",
+"y": 269.60162353515625,
+"rel": 75.04000854492188
+},
+{
+"pg": 10,
+"col": 1,
+"kind": "small",
+"t": "Baseline with context; closed-book; greedy decoding;",
+"y": 282.3984069824219,
+"rel": 75.04000854492188
+},
+{
+"pg": 10,
+"col": 1,
+"kind": "body",
+"t": "Conditions (Stage B)",
+"y": 289.5216064453125,
+"rel": 0.040008544921875
+},
+{
+"pg": 10,
+"col": 1,
+"kind": "small",
+"t": "Self-Refine (adapted); Chain-of-Verification; UQLM",
+"y": 291.5184020996094,
+"rel": 75.04000854492188
+},
+{
+"pg": 10,
+"col": 1,
+"kind": "body",
+"t": "best answer Sampling detectors 5 samples per question, temperature 1.0 Judge model mistral:7b Runs 4 on the same questions; fresh sampling; seed 42 Unit of analysis 1,000 question-model pairs per condition",
+"y": 341.6015930175781,
+"rel": 75.04000854492188
+},
+{
+"pg": 10,
+"col": 1,
+"kind": "body",
+"t": "TABLE VIII DATASET SUBSETS, LABELED ANSWERS, AND DETECTOR AUROC BY SUBSET <b>Subset Labeled Halluc. MiniCheck SummaC</b> HaluEval QA 40 20 0.723 0.574 HaluEval dialogue 40 20 0.627 0.676 HaluEval summarization 40 20 0.815 0.752 RAGTruth QA 120 16 0.856 0.661 RAGTruth summary 120 22 0.867 0.632 RAGTruth data-to-text 120 74 0.726 0.603 HaluBench DROP 20 6 0.500 0.619 HaluBench FinanceBench 20 7 0.220 0.500 HaluBench CovidQA 27 10 0.882 0.818 HaluBench PubMedQA 20 11 0.768 0.909",
+"y": 494.6015930175781,
+"rel": 103.239990234375
+},
+{
+"pg": 10,
+"col": 1,
+"kind": "small",
+"t": "Each subset has 20 questions. Labeled: answers supplied by the dataset; Halluc.: of them",
+"y": 508.881591796875,
+"rel": -2.0
+},
+{
+"pg": 10,
+"col": 1,
+"kind": "body",
+"t": "labeled hallucinated. The last two columns are AUROC within the subset. <i>E. Supplementary Detector Study</i>",
+"y": 531.6798095703125,
+"rel": -2.0
+},
+{
+"pg": 10,
+"col": 1,
+"kind": "body",
+"t": "A separate experiment, run from April 15 to 18, 2026 with its own harness, evaluated the four detector families described in Section II-B as implemented in a published tutorial [58], together with their ensemble. The <i>token similarity</i> detector scores lexical overlap between the answer and the context (BLEU, ROUGE-L, and token intersection). The <i>semantic similarity</i> detector scores the cosine similarity of all-MiniLM-L6-v2 sentence embeddings [24] of the answer and the context. The <i>LLM prompt-based</i> detector asks a model to judge whether the answer is supported by the context. The <i>BERT stochastic</i> checker compares the answer with answers sampled from a model using BERTScore. The <i>ensemble</i> is the tool's combined score of the four. The token and semantic detectors use no language model and give identical scores for every model; the LLM prompt-based and BERT stochastic detectors used four models served through Ollama: llama3:latest, gemma4:e4b, qwen2.5:latest, and gpt-oss:latest.",
+"y": 65.245849609375,
+"rel": 8.09222412109375
+},
+{
+"pg": 11,
+"col": 0,
+"kind": "body",
+"t": "As in the main study, the answers and their hallucination labels were supplied by the datasets, and every score is expressed as a risk. RAGBench TechQA [59] contributed 314 labeled answers to 157 questions about IBM technical support documents, of which 183 (58.3%) are labeled hallucinated. A synthetic set contributed 400 labeled answers, of which 196 (49.0%) are hallucinated; it was generated from templates and contains only eight distinct questions and 16 distinct question– answer pairs, eight faithful and eight hallucinated, each repeated between 19 and 33 times. A third dataset, HaluEval QA, was configured but loaded no samples and is not reported. Each configuration was run once. AUROC is the primary metric; accuracy, precision, recall, and F1 were produced by the tool at fixed thresholds that were not calibrated.",
+"y": 233.271484375,
+"rel": 10.079513549804688
+},
+{
+"pg": 11,
+"col": 0,
+"kind": "body",
+"t": "VII. RESULTS <i>A. Stage A: Which Detectors Separate the Labeled Answers?</i> Table IX and Fig. 7 rank the twelve detector scores. MiniCheck had the highest AUROC (0.798), followed by SummaC (0.678) and UQLM non-contradiction (0.662). These three passed the 0.65 screen and are the detectors used in Stage B. SelfCheckGPT NLI (0.648) and SelfCheckGPT LLM-prompt (0.641) fell just below the bar. The remaining scores ranged from 0.630 down to 0.542, and the UQLM LLM judge (0.544) and UQLM semantic entropy (0.542) were close to chance.",
+"y": 378.2112121582031,
+"rel": 98.7733154296875
+},
+{
+"pg": 11,
+"col": 0,
+"kind": "body",
+"t": "TABLE IX STAGE A: DETECTOR SCORES RANKED BY AUROC ON LABELED ANSWERS <b>Detector AUROC Range AUPRC F1 MiniCheck</b> 0.798 — 0.697 0.628 <b>SummaC</b> 0.678 — 0.472 0.584",
+"y": 438.9216003417969,
+"rel": 107.8800048828125
+},
+{
+"pg": 11,
+"col": 0,
+"kind": "small",
+"t": "<b>UQLM non-</b>",
+"y": 451.4697570800781,
+"rel": 2.0400009155273438
+},
+{
+"pg": 11,
+"col": 0,
+"kind": "body",
+"t": "0.662 0.615–0.692 0.566 0.328 <b>contradiction</b> SelfCheckGPT NLI 0.648 0.617–0.700 0.569 0.485",
+"y": 469.5216064453125,
+"rel": 100.44000244140625
+},
+{
+"pg": 11,
+"col": 0,
+"kind": "small",
+"t": "SelfCheckGPT LLM-",
+"y": 482.1983947753906,
+"rel": 2.0400009155273438
+},
+{
+"pg": 11,
+"col": 0,
+"kind": "body",
+"t": "0.641 0.603–0.665 0.504 0.419 prompt UQLM BERTScore 0.630 0.579–0.688 0.451 0.000 UQLM entailment 0.625 0.597–0.652 0.529 0.543 SelfCheckGPT n-gram 0.594 0.592–0.597 0.481 0.527 UQLM cosine similarity 0.575 0.513–0.644 0.430 0.002",
+"y": 532.2816162109375,
+"rel": 100.44000244140625
+},
+{
+"pg": 11,
+"col": 0,
+"kind": "small",
+"t": "SelfCheckGPT",
+"y": 544.9584350585938,
+"rel": 2.0400009155273438
+},
+{
+"pg": 11,
+"col": 0,
+"kind": "body",
+"t": "0.572 0.518–0.648 0.416 0.548 BERTScore UQLM LLM judge 0.544 — 0.416 0.187 UQLM semantic entropy 0.542 0.528–0.565 0.377 0.345",
+"y": 573.5615844726562,
+"rel": 100.44000244140625
+},
+{
+"pg": 11,
+"col": 0,
+"kind": "small",
+"t": "Bold: passed the AUROC ≥ 0.65 screen. Range: lowest and highest AUROC across the five generator models whose samples the detector used (not a confidence interval); context-",
+"y": 595.88037109375,
+"rel": 0.0
+},
+{
+"pg": 11,
+"col": 0,
+"kind": "body",
+"t": "based detectors do not depend on a generator model. F1 uses an uncalibrated threshold.",
+"y": 600.8016357421875,
+"rel": 0.0
+},
+{
+"pg": 11,
+"col": 1,
+"kind": "small",
+"t": "Fig. 7. Stage A detector AUROC on 567 labeled answers. Dark bars passed the 0.65 screen. Whiskers span the five generator models for sampling-based",
+"y": 221.79574584960938,
+"rel": -2.0
+},
+{
+"pg": 11,
+"col": 1,
+"kind": "body",
+"t": "detectors.",
+"y": 229.0416259765625,
+"rel": -2.008056640625
+},
+{
+"pg": 11,
+"col": 1,
+"kind": "body",
+"t": "Three further observations qualify the ranking. First, the LLM judge gave the same verdict to 95% of the labeled answers and the same verdict to every answer in seven of the ten subsets, so in those subsets its AUROC of 0.5 reflects no signal at all. The judge model, the prompts, and the datasets may each contribute to this result, and the benchmark does not separate them. Second, the sampling-based detectors depend on which model supplies the samples: averaged over these detectors, samples from gemma3:4b made detection easiest (AUROC 0.63) and samples from llama3.2:3b hardest (0.58). Third, performance varies strongly by subset (Table VIII). MiniCheck reached 0.882 on CovidQA and 0.867 on RAGTruth summary but only 0.500 on DROP and 0.220 on FinanceBench, and SummaC ranged from 0.500 on FinanceBench to 0.909 on PubMedQA. The DROP, FinanceBench, and PubMedQA subsets have only 20 labeled answers each, so their values are imprecise; averaged over detectors, FinanceBench was the hardest subset (0.54) and HaluEval QA the easiest (0.78).",
+"y": 451.3089599609375,
+"rel": 8.083343505859375
+},
+{
+"pg": 11,
+"col": 1,
+"kind": "body",
+"t": "Across the four runs the largest standard deviation of any detector's AUROC was 0.010 (UQLM semantic entropy). The context-based detectors are deterministic and returned identical scores in every run.",
+"y": 499.316162109375,
+"rel": 8.08331298828125
+},
+{
+"pg": 11,
+"col": 1,
+"kind": "body",
+"t": "<i>Sampling uncertainty of the ranking.</i> Approximate 95% confidence intervals from the Hanley–McNeil standard error [49], computed from the 206 hallucinated and 361 faithful answers, are 0.758 to 0.838 for MiniCheck, 0.631 to 0.725 for SummaC, 0.614 to 0.710 for UQLM non-contradiction, 0.600 to 0.696 for SelfCheckGPT NLI, and 0.494 to 0.594 for the LLM judge. MiniCheck is therefore clearly ahead of every other score, but SummaC, UQLM non-contradiction, and the two SelfCheckGPT scores just below the bar cannot be separated statistically; the 0.65 screen admits the first two and excludes the others on point estimates alone. Within subsets the intervals are wide. For MiniCheck the half-width is 0.09 on RAGTruth data-to-text, 0.13 to 0.17 on the HaluEval subsets, and 0.20 to 0.28 on DROP, FinanceBench, and PubMedQA, which have 6, 7, and 11 hallucinated answers. The FinanceBench interval (0.02 to 0.42) lies below 0.5, so on that subset MiniCheck's scores were inverted rather than merely uninformative. Subset-level values in Tables VIII and XIII are therefore descriptive. For the sampling-based scores these intervals treat the 567 answers as the unit and do not include the variation across generator models shown in the Range column of Table IX. <i>B. Baseline Risk</i> Table X gives the baseline risk of each model under the three validated detectors. Under MiniCheck the mean baseline risk over all models was 0.522; gemma3:4b had the lowest (0.434) and deepseek-r1:7b the highest (0.592). Under all three detectors gemma3:4b had the lowest baseline risk and deepseek-r1:7b the highest. These values are detector risk scores and are not percentages of factually incorrect answers.",
+"y": 194.7459716796875,
+"rel": 8.08331298828125
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "body",
+"t": "TABLE X",
+"y": 211.6416015625,
+"rel": 109.19999694824219
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "small",
+"t": "BASELINE RISK BY MODEL UNDER THE THREE VALIDATED DETECTORS",
+"y": 222.87838745117188,
+"rel": 11.040000915527344
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "body",
+"t": "(LOWER IS BETTER)",
+"y": 230.0015869140625,
+"rel": 93.72000122070312
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "small",
+"t": "<b>UQLM non-</b>",
+"y": 245.06976318359375,
+"rel": 200.75999450683594
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "body",
+"t": "<b>Model MiniCheck SummaC</b>",
+"y": 247.881591796875,
+"rel": 2.0400009155273438
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "body",
+"t": "<b>contr.</b> llama3.2-3b 0.524 0.651 0.066 gemma3-4b 0.434 0.571 0.033 qwen2.5-7b 0.502 0.664 0.052 deepseek-r1-7b 0.592 0.684 0.073 gpt-oss-20b 0.555 0.673 0.058 All models 0.522 0.649 0.056 <i>C. Effect of Each Condition</i> Table XI and Fig. 8 report the paired change in risk for each condition under each validated detector.",
+"y": 369.3237609863281,
+"rel": 211.92001342773438
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "body",
+"t": "TABLE XI",
+"y": 386.2416076660156,
+"rel": 107.8800048828125
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "small",
+"t": "STAGE B: PAIRED CHANGE IN RISK VERSUS BASELINE (NEGATIVE = LOWER",
+"y": 397.3583984375,
+"rel": 3.8400001525878906
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "body",
+"t": "RISK) <b>Condition Det. Base Meth. Change [95% CI] B/W %</b> Closed book MC 0.522 0.801 +0.280 [+0.245, +0.318]* 21/79",
+"y": 427.401611328125,
+"rel": 116.75999450683594
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "body",
+"t": "SC 0.649 0.715 +0.066 [+0.048, +0.084]* 33/65",
+"y": 438.9216003417969,
+"rel": 54.36000061035156
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "body",
+"t": "NC 0.056 0.282 +0.225 [+0.197, +0.256]* 12/88",
+"y": 451.881591796875,
+"rel": 53.76000213623047
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "small",
+"t": "Greedy",
+"y": 466.2575988769531,
+"rel": 2.0400009155273438
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "body",
+"t": "MC 0.522 0.507 −0.015 [−0.026, −0.003]* 46/39 decoding",
+"y": 472.401611328125,
+"rel": 53.160003662109375
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "body",
+"t": "SC 0.649 0.646 −0.002 [−0.008, +0.003] 40/44",
+"y": 484.0415954589844,
+"rel": 54.36000061035156
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "body",
+"t": "NC 0.056 0.052 −0.005 [−0.008, −0.001]* 52/37",
+"y": 497.0015869140625,
+"rel": 53.76000213623047
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "small",
+"t": "Self-Refine",
+"y": 511.3775939941406,
+"rel": 2.0400009155273438
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "body",
+"t": "MC 0.522 0.515 −0.007 [−0.016, +0.002] 32/25 (adapted)",
+"y": 517.5216064453125,
+"rel": 53.160003662109375
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "body",
+"t": "SC 0.649 0.647 −0.002 [−0.008, +0.003] 32/27",
+"y": 529.16162109375,
+"rel": 54.36000061035156
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "body",
+"t": "NC 0.056 0.075 +0.019 [+0.013, +0.025]* 21/39",
+"y": 542.12158203125,
+"rel": 53.76000213623047
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "small",
+"t": "Chain-of-",
+"y": 556.49755859375,
+"rel": 2.0400009155273438
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "body",
+"t": "MC 0.521 0.551 +0.030 [+0.019, +0.041]* 38/51 Verif.",
+"y": 562.6416015625,
+"rel": 53.160003662109375
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "body",
+"t": "SC 0.649 0.661 +0.012 [+0.007, +0.018]* 42/46",
+"y": 574.16162109375,
+"rel": 54.36000061035156
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "body",
+"t": "NC 0.056 0.088 +0.032 [+0.023, +0.041]* 32/60",
+"y": 587.2415771484375,
+"rel": 53.76000213623047
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "small",
+"t": "UQLM best",
+"y": 601.6175537109375,
+"rel": 2.0400009155273438
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "body",
+"t": "MC 0.522 0.557 +0.036 [+0.027, +0.044]* 33/50 answer",
+"y": 607.7615966796875,
+"rel": 53.160003662109375
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "body",
+"t": "SC 0.649 0.647 −0.002 [−0.005, +0.002] 39/41",
+"y": 619.2816162109375,
+"rel": 54.36000061035156
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "body",
+"t": "NC 0.056 0.048 −0.008 [−0.010, −0.005]* 44/40",
+"y": 632.2415771484375,
+"rel": 53.76000213623047
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "small",
+"t": "MC : MiniCheck ; SC : SummaC ; NC : UQLM non-contradiction. B/W: share of the 1,000 question-model pairs that became better/worse. *95% CI excludes zero. Chain-of-",
+"y": 656.1204223632812,
+"rel": 0.0
+},
+{
+"pg": 12,
+"col": 0,
+"kind": "body",
+"t": "Verification has 3,998 completed observations; all other conditions have 4,000.",
+"y": 661.0416259765625,
+"rel": 0.006988525390625
+},
+{
+"pg": 12,
+"col": 1,
+"kind": "small",
+"t": "Fig. 8. Mean paired change in risk versus baseline for the four candidate methods under the three validated detectors, with 95% confidence intervals.",
+"y": 238.35635375976562,
+"rel": -2.0
+},
+{
+"pg": 12,
+"col": 1,
+"kind": "body",
+"t": "Filled markers: interval excludes zero.",
+"y": 245.60162353515625,
+"rel": -2.0
+},
+{
+"pg": 12,
+"col": 1,
+"kind": "body",
+"t": "<i>Closed book.</i> Removing the context raised MiniCheck risk from 0.522 to 0.801, a change of +0.280 (95% CI +0.245 to +0.318), with 78% of pairs worse and 21% better. SummaC (+0.066, CI +0.048 to +0.084) and UQLM non-contradiction (+0.225, CI +0.197 to +0.256) agree. Read in the other direction, supplying the context lowered MiniCheck risk by about 35% relative to the closed-book level. This was by far the largest effect in the benchmark, roughly eight times the size of the next largest change.",
+"y": 359.852783203125,
+"rel": 8.0830078125
+},
+{
+"pg": 12,
+"col": 1,
+"kind": "body",
+"t": "<i>Greedy decoding.</i> Greedy decoding gave the largest decrease among the candidate methods, but the decrease was small: −0.015 under MiniCheck (CI −0.026 to −0.003; 46% of pairs better, 39% worse). UQLM non-contradiction also showed a small decrease (−0.005, CI −0.008 to −0.001), while the SummaC interval included zero (−0.002, CI −0.008 to +0.003).",
+"y": 431.86358642578125,
+"rel": 8.07305908203125
+},
+{
+"pg": 12,
+"col": 1,
+"kind": "body",
+"t": "<i>Self-Refine (adapted).</i> No clear change was observed under MiniCheck (−0.007, CI −0.016 to +0.002) or SummaC (−0.002, CI −0.008 to +0.003). UQLM non-contradiction indicated higher risk (+0.019, CI +0.013 to +0.025).",
+"y": 479.87078857421875,
+"rel": 8.07305908203125
+},
+{
+"pg": 12,
+"col": 1,
+"kind": "body",
+"t": "<i>Chain-of-Verification.</i> Risk was higher under all three detectors: +0.030 under MiniCheck (CI +0.019 to +0.041; 38% of pairs better, 51% worse), +0.012 under SummaC (CI +0.007 to +0.018), and +0.032 under UQLM non-contradiction (CI +0.023 to +0.041).",
+"y": 539.8797607421875,
+"rel": 8.06304931640625
+},
+{
+"pg": 12,
+"col": 1,
+"kind": "body",
+"t": "<i>UQLM best answer.</i> The detectors disagreed. MiniCheck indicated higher risk (+0.036, CI +0.027 to +0.044), SummaC no clear change (−0.002, CI −0.005 to +0.002), and UQLM non-contradiction lower risk (−0.008, CI −0.010 to −0.005). Because this method selects an answer using a UQLM uncertainty score computed from the same samples, the agreement of a UQLM detector with it is not independent evidence. <i>D. Results by Model and by Dataset</i> Table XII and Fig. 9 give the MiniCheck change for each model. The closed-book increase was present in every model, from +0.240 for gpt-oss:20b to +0.299 for llama3.2:3b. Greedy decoding lowered the mean for all five models, but no single model's interval excluded zero. Self-Refine lowered risk clearly only for llama3.2:3b (−0.031); for qwen2.5:7b the refined answer scored identically to the baseline on every pair. Chain-of-Verification raised the mean for all five models and clearly for deepseek-r1:7b (+0.048) and gpt-oss:20b (+0.054). UQLM best answer raised risk clearly for four of the five models.",
+"y": 101.2513427734375,
+"rel": 8.05303955078125
+},
+{
+"pg": 13,
+"col": 0,
+"kind": "body",
+"t": "TABLE XII",
+"y": 118.16162109375,
+"rel": 106.55999755859375
+},
+{
+"pg": 13,
+"col": 0,
+"kind": "body",
+"t": "MINICHECK RISK CHANGE BY MODEL (NEGATIVE = LOWER RISK) <b>Condition llama3.2 gemma3 qwen2.5 deepseek gpt-oss</b> Closed book +0.299* +0.274* +0.290* +0.296* +0.240* Greedy −0.027 −0.005 −0.004 −0.024 −0.013 Self-Refine −0.031* +0.007 0.000 +0.000 −0.011 CoVe +0.028 +0.018 +0.002 +0.048* +0.054* UQLM best +0.049* +0.004 +0.021* +0.070* +0.034* 200 questions per model. *95% CI excludes zero. CoVe: Chain-of-Verification.",
+"y": 205.2816162109375,
+"rel": 19.44000244140625
+},
+{
+"pg": 13,
+"col": 0,
+"kind": "small",
+"t": "Fig. 9. MiniCheck risk change by condition and model. Asterisks mark cells",
+"y": 358.8384094238281,
+"rel": 0.0
+},
+{
+"pg": 13,
+"col": 0,
+"kind": "body",
+"t": "whose 95% confidence interval excludes zero.",
+"y": 366.08160400390625,
+"rel": 0.0
+},
+{
+"pg": 13,
+"col": 0,
+"kind": "body",
+"t": "Table XIII gives the same quantity by dataset subset. Removing the context raised risk clearly in nine subsets, most strongly in HaluEval QA (+0.490), RAGTruth QA (+0.479), RAGTruth summary (+0.458), and CovidQA (+0.440). The exception was RAGTruth data-to-text, where closed-book answers scored slightly lower risk (−0.050). Greedy decoding lowered risk clearly only on RAGTruth QA (−0.054) and RAGTruth summary (−0.039). Self-Refine produced no clear change on any subset. Chain-of-Verification raised risk clearly on CovidQA (+0.081), PubMedQA (+0.076), HaluEval QA (+0.053), and RAGTruth QA (+0.051). FinanceBench and DROP are the subsets on which MiniCheck itself did not separate the labeled answers (Table VIII), so changes measured on them carry little weight.",
+"y": 540.341796875,
+"rel": 10.07568359375
+},
+{
+"pg": 13,
+"col": 0,
+"kind": "body",
+"t": "TABLE XIII MINICHECK RISK CHANGE BY DATASET SUBSET (NEGATIVE = LOWER RISK) <b>Subset CB Greedy SR CoVe UQLM</b> HaluEval QA +0.490* −0.005 +0.015 +0.053* +0.004 HaluEval dialogue +0.250* −0.019 −0.018 +0.003 +0.018",
+"y": 601.0416259765625,
+"rel": 105.24000549316406
+},
+{
+"pg": 13,
+"col": 0,
+"kind": "small",
+"t": "HaluEval",
+"y": 613.7184448242188,
+"rel": 2.0400009155273438
+},
+{
+"pg": 13,
+"col": 0,
+"kind": "body",
+"t": "+0.126* +0.002 −0.033 +0.002 +0.065* summarization RAGTruth QA +0.479* −0.054* −0.018 +0.051* +0.049* RAGTruth summary +0.458* −0.039* −0.007 +0.034 +0.067* RAGTruth data-to-text −0.050* −0.001 −0.005 −0.001 +0.005 HaluBench DROP +0.161* −0.021 −0.019 −0.013 +0.030*",
+"y": 663.6815795898438,
+"rel": 85.67999267578125
+},
+{
+"pg": 13,
+"col": 0,
+"kind": "small",
+"t": "HaluBench",
+"y": 676.3583984375,
+"rel": 2.0400009155273438
+},
+{
+"pg": 13,
+"col": 0,
+"kind": "body",
+"t": "+0.080* −0.028 +0.005 +0.013 +0.006 FinanceBench HaluBench CovidQA +0.440* +0.004 +0.002 +0.081* +0.054* HaluBench PubMedQA +0.363* +0.016 +0.009 +0.076* +0.059*",
+"y": 704.9616088867188,
+"rel": 85.67999267578125
+},
+{
+"pg": 13,
+"col": 0,
+"kind": "small",
+"t": "CB: closed-book; SR: Self-Refine (adapted); CoVe: Chain-of-Verification; UQLM:",
+"y": 719.2415771484375,
+"rel": 0.0
+},
+{
+"pg": 13,
+"col": 0,
+"kind": "body",
+"t": "UQLM best answer. 100 question-model pairs per subset. *95% CI excludes zero. <i>E. Latency</i> Table XIV and Fig. 10 report the time to produce one answer. The baseline took 4.33 s on average, with a median of 2.16 s. Greedy decoding (3.99 s) and closed-book generation (3.57 s) were slightly faster. Self-Refine needed 2.98 model calls and 9.33 s per answer, 2.2 times the baseline. Chain-of-Verification needed 6.12 model calls and 19.62 s per answer, 4.5 times the baseline, and 10% of its answers took longer than 63.9 s. The cost was highest for gpt-oss:20b, where Chain-of-Verification took 67.0 s per answer against 13.0 s for the baseline. UQLM best answer only selects among samples that were already drawn for the sampling-based detectors, so its recorded time of 0.45 s excludes the cost of generating those samples.",
+"y": 212.7457275390625,
+"rel": 0.0139007568359375
+},
+{
+"pg": 13,
+"col": 1,
+"kind": "body",
+"t": "TABLE XIV",
+"y": 229.6416015625,
+"rel": 103.0
+},
+{
+"pg": 13,
+"col": 1,
+"kind": "body",
+"t": "TIME PER ANSWER, ALL MODELS <b>Condition Mean s Median s 90th pct. s Calls × base</b> Baseline 4.33 2.16 11.40 1.00 1.00 Greedy decoding 3.99 1.83 11.12 1.00 0.92 Closed book 3.57 1.31 10.46 1.00 0.82 Self-Refine (adapted) 9.33 4.60 22.11 2.98 2.16 Chain-of-Verification 19.62 7.72 63.87 6.12 4.53 UQLM best answer 0.45 0.31 0.89 0.00 0.10",
+"y": 316.2816162109375,
+"rel": 70.239990234375
+},
+{
+"pg": 13,
+"col": 1,
+"kind": "small",
+"t": "Calls: mean number of model calls per answer. UQLM best answer excludes the time to",
+"y": 330.56158447265625,
+"rel": -2.0
+},
+{
+"pg": 13,
+"col": 1,
+"kind": "body",
+"t": "draw the samples it selects from. Fig. 10. Mean and median seconds per answer by condition, all models.",
+"y": 503.6015625,
+"rel": -2.0
+},
+{
+"pg": 13,
+"col": 1,
+"kind": "body",
+"t": "Fig. 11 places the four candidate methods by latency and MiniCheck change. No method lies clearly below the baseline at meaningful distance: greedy decoding is marginally below zero at slightly lower latency, Self-Refine is indistinguishable from zero at twice the latency, and Chain-of-Verification is above zero at more than four times the latency.",
+"y": 581.8473510742188,
+"rel": 8.080963134765625
+},
+{
+"pg": 14,
+"col": 0,
+"kind": "small",
+"t": "Fig. 11. Latency versus MiniCheck risk change for the four candidate methods, with 95% confidence intervals. Filled markers: interval excludes zero. UQLM",
+"y": 205.35635375976562,
+"rel": 0.0
+},
+{
+"pg": 14,
+"col": 0,
+"kind": "body",
+"t": "best answer excludes sampling time. <i>F. Reliability and Repeatability</i> Table XV reports how similar each model's answers to the same question were across the four runs. Greedy decoding was the most repeatable condition, with a mean similarity of 0.913 and identical answers in every run for 53.0% of questions. Baseline answers had a similarity of 0.657 and were identical in every run for 12.5% of questions, and Chain-of-Verification was the least repeatable (0.559 and 6.6%).",
+"y": 317.3709716796875,
+"rel": 0.0
+},
+{
+"pg": 14,
+"col": 0,
+"kind": "body",
+"t": "TABLE XV",
+"y": 334.2816162109375,
+"rel": 106.32000732421875
+},
+{
+"pg": 14,
+"col": 0,
+"kind": "body",
+"t": "ANSWER CONSISTENCY ACROSS FOUR RUNS, AVERAGED OVER MODELS",
+"y": 343.401611328125,
+"rel": 8.880001068115234
+},
+{
+"pg": 14,
+"col": 0,
+"kind": "small",
+"t": "<b>Similarity across Identical in every </b>",
+"y": 358.4697570800781,
+"rel": 120.72000122070312
+},
+{
+"pg": 14,
+"col": 0,
+"kind": "body",
+"t": "<b>Condition</b>",
+"y": 361.2816162109375,
+"rel": 2.0400009155273438
+},
+{
+"pg": 14,
+"col": 0,
+"kind": "body",
+"t": "<b>runs run</b> Baseline (with context) 0.657 12.5% Closed book (no context) 0.598 5.7% Greedy decoding 0.913 53.0% Self-Refine (adapted) 0.604 8.5% Chain-of-Verification 0.559 6.6% UQLM best answer 0.644 16.5%",
+"y": 430.0415954589844,
+"rel": 141.72000122070312
+},
+{
+"pg": 14,
+"col": 0,
+"kind": "body",
+"t": "An earlier execution of the same protocol on the same questions, completed four days before the one reported here and with incomplete detector coverage, gave the same direction for every condition under MiniCheck: closed-book +0.270, greedy decoding −0.022, Self-Refine −0.002 with an interval including zero, Chain-of-Verification +0.021, and UQLM best answer +0.032. <i>G. Summary of Findings</i> Table XVI condenses the results.",
+"y": 559.2947998046875,
+"rel": 10.079521179199219
+},
+{
+"pg": 14,
+"col": 1,
+"kind": "body",
+"t": "TABLE XVI",
+"y": 51.20159912109375,
+"rel": 103.0
+},
+{
+"pg": 14,
+"col": 1,
+"kind": "body",
+"t": "SUMMARY OF EMPIRICAL FINDINGS <b>Question Finding</b>",
+"y": 73.5216064453125,
+"rel": 66.6400146484375
+},
+{
+"pg": 14,
+"col": 1,
+"kind": "small",
+"t": "3 of 12 scores reach AUROC 0.65: MiniCheck 0.798, Which detectors",
+"y": 90.87838745117188,
+"rel": 75.04000854492188
+},
+{
+"pg": 14,
+"col": 1,
+"kind": "small",
+"t": "SummaC 0.678, UQLM non-contradiction 0.662.",
+"y": 95.43838500976562,
+"rel": 75.04000854492188
+},
+{
+"pg": 14,
+"col": 1,
+"kind": "body",
+"t": "work?",
+"y": 98.0015869140625,
+"rel": 0.040008544921875
+},
+{
+"pg": 14,
+"col": 1,
+"kind": "body",
+"t": "LLM judge 0.544",
+"y": 102.68157958984375,
+"rel": 75.04000854492188
+},
+{
+"pg": 14,
+"col": 1,
+"kind": "small",
+"t": "Removing it raises MiniCheck risk by +0.280 (0.522",
+"y": 115.35836791992188,
+"rel": 75.04000854492188
+},
+{
+"pg": 14,
+"col": 1,
+"kind": "body",
+"t": "Grounding context",
+"y": 122.60162353515625,
+"rel": 0.040008544921875
+},
+{
+"pg": 14,
+"col": 1,
+"kind": "small",
+"t": "to 0.801); all three detectors agree; present in all five",
+"y": 124.59841918945312,
+"rel": 75.04000854492188
+},
+{
+"pg": 14,
+"col": 1,
+"kind": "body",
+"t": "models",
+"y": 131.72161865234375,
+"rel": 75.04000854492188
+},
+{
+"pg": 14,
+"col": 1,
+"kind": "small",
+"t": "Small decrease (−0.015 MiniCheck); two of three",
+"y": 144.39840698242188,
+"rel": 75.04000854492188
+},
+{
+"pg": 14,
+"col": 1,
+"kind": "body",
+"t": "Greedy decoding",
+"y": 147.08160400390625,
+"rel": 0.040008544921875
+},
+{
+"pg": 14,
+"col": 1,
+"kind": "body",
+"t": "detectors agree Self-Refine (adapted) No clear change under MiniCheck and SummaC;",
+"y": 164.31838989257812,
+"rel": 75.04000854492188
+},
+{
+"pg": 14,
+"col": 1,
+"kind": "body",
+"t": "2.2× latency Chain-of-Verification Higher risk under all three detectors (+0.030",
+"y": 184.23837280273438,
+"rel": 75.04000854492188
+},
+{
+"pg": 14,
+"col": 1,
+"kind": "body",
+"t": "MiniCheck); 4.5× latency",
+"y": 191.48162841796875,
+"rel": 75.04000854492188
+},
+{
+"pg": 14,
+"col": 1,
+"kind": "small",
+"t": "Detectors disagree; higher risk under MiniCheck",
+"y": 204.15841674804688,
+"rel": 75.04000854492188
+},
+{
+"pg": 14,
+"col": 1,
+"kind": "body",
+"t": "UQLM best answer",
+"y": 206.72161865234375,
+"rel": 0.040008544921875
+},
+{
+"pg": 14,
+"col": 1,
+"kind": "body",
+"t": "(+0.036) <i>H. Supplementary Study: Detector Families on TechQA and Synthetic Data</i>",
+"y": 248.364990234375,
+"rel": 75.04000854492188
+},
+{
+"pg": 14,
+"col": 1,
+"kind": "body",
+"t": "Table XVII and Fig. 12 report AUROC for the study described in Section VI-E. On RAGBench TechQA no detector separated the labeled answers better than chance. The LLM prompt-based detector, the BERT stochastic checker, and the ensemble ranged from 0.384 to 0.521 across the four models, with 95% confidence intervals of about ±0.065 [49] that include 0.5 or lie below it, and semantic similarity scored 0.453. Token similarity scored 0.228 (95% CI 0.174 to 0.282): it ranked hallucinated answers as less risky than faithful ones, and at its default threshold it flagged all 314 answers.",
+"y": 371.1419372558594,
+"rel": 8.07952880859375
+},
+{
+"pg": 14,
+"col": 1,
+"kind": "body",
+"t": "On the synthetic set the same detectors appeared strong. Token similarity reached 0.963, the LLM prompt-based detector reached 1.000 with llama3 and gpt-oss and 0.952 with gemma4, and the ensemble reached 1.000 with llama3 and gpt-oss. These values rest on only 16 distinct question–answer pairs and did not carry over to real answers: token similarity, the best model-free detector on the synthetic set, was the worst detector on TechQA, and the LLM judge built on gpt-oss fell from 1.000 to 0.423. The judge model also mattered on the synthetic set, where qwen2.5 reached only 0.835.",
+"y": 491.1599426269531,
+"rel": 8.0794677734375
+},
+{
+"pg": 14,
+"col": 1,
+"kind": "body",
+"t": "The thresholded results show the same pattern. On TechQA most detectors flagged nearly every answer: the LLM judge with gemma4 and qwen2.5 had recall of 0.94 and 0.99 but correctly cleared only 2 of the 131 faithful answers in each case, so its F1 of 0.71 to 0.73 reflects the 58% share of hallucinated answers rather than discrimination. On the synthetic set semantic similarity had precision 1.000 but recall 0.265, and the BERT stochastic checker flagged 97.5% and 98.0% of faithful answers with gemma4 and gpt-oss.",
+"y": 599.1761474609375,
+"rel": 8.07940673828125
+},
+{
+"pg": 14,
+"col": 1,
+"kind": "body",
+"t": "Cost differed widely across models. The mean time per answer for all detectors together, including sampling and judging, was 36.4 s with llama3, 45.0 s with qwen2.5, 103.8 s with gemma4, and 346.3 s with gpt-oss on TechQA, and from 4.0 s to 53.5 s on the synthetic set.",
+"y": 659.1851806640625,
+"rel": 8.07940673828125
+},
+{
+"pg": 15,
+"col": 0,
+"kind": "body",
+"t": "TABLE XVII",
+"y": 51.20159912109375,
+"rel": 103.67999267578125
+},
+{
+"pg": 15,
+"col": 0,
+"kind": "body",
+"t": "SUPPLEMENTARY STUDY: DETECTOR AUROC BY MODEL AND DATASET <b>Dataset Detector llama3 gemma4 qwen2.5 gpt-oss</b> TechQA Token similarity 0.228 0.228 0.228 0.228",
+"y": 84.20159912109375,
+"rel": 9.0
+},
+{
+"pg": 15,
+"col": 0,
+"kind": "body",
+"t": "Semantic similarity 0.453 0.453 0.453 0.453",
+"y": 96.08160400390625,
+"rel": 41.040000915527344
+},
+{
+"pg": 15,
+"col": 0,
+"kind": "body",
+"t": "LLM prompt-based 0.461 0.484 0.521 0.423",
+"y": 109.16162109375,
+"rel": 41.040000915527344
+},
+{
+"pg": 15,
+"col": 0,
+"kind": "body",
+"t": "BERT stochastic 0.517 0.449 0.384 0.496",
+"y": 122.12158203125,
+"rel": 41.040000915527344
+},
+{
+"pg": 15,
+"col": 0,
+"kind": "body",
+"t": "Ensemble 0.449 0.433 0.457 0.391 Synthetic Token similarity 0.963 0.963 0.963 0.963",
+"y": 147.32159423828125,
+"rel": 41.040000915527344
+},
+{
+"pg": 15,
+"col": 0,
+"kind": "body",
+"t": "Semantic similarity 0.786 0.786 0.786 0.786",
+"y": 159.20159912109375,
+"rel": 41.040000915527344
+},
+{
+"pg": 15,
+"col": 0,
+"kind": "body",
+"t": "LLM prompt-based 1.000 0.952 0.835 1.000",
+"y": 172.16162109375,
+"rel": 41.040000915527344
+},
+{
+"pg": 15,
+"col": 0,
+"kind": "body",
+"t": "BERT stochastic 0.710 0.813 0.690 0.850",
+"y": 185.12158203125,
+"rel": 41.040000915527344
+},
+{
+"pg": 15,
+"col": 0,
+"kind": "body",
+"t": "Ensemble 1.000 0.965 0.789 1.000",
+"y": 198.20159912109375,
+"rel": 41.040000915527344
+},
+{
+"pg": 15,
+"col": 0,
+"kind": "small",
+"t": "Token and semantic similarity use no language model, so their values are identical across models. TechQA: 314 answers (183 hallucinated); 95% confidence half-width about ±0.065 [49]. Synthetic: 400 answers built from 16 distinct question–answer pairs. Model",
+"y": 229.63922119140625,
+"rel": 0.0
+},
+{
+"pg": 15,
+"col": 0,
+"kind": "body",
+"t": "tags as served by Ollama.",
+"y": 234.56158447265625,
+"rel": 0.0069122314453125
+},
+{
+"pg": 15,
+"col": 0,
+"kind": "small",
+"t": "Fig. 12. Supplementary study: AUROC of each detector family on the synthetic set and on RAGBench TechQA. Large markers: mean over the four models; ticks and bars: individual models (token and semantic similarity use no model).",
+"y": 403.5937194824219,
+"rel": 0.0
+},
+{
+"pg": 15,
+"col": 0,
+"kind": "body",
+"t": "Dashed line: chance. <i>I. Performance of the AHAF Model</i>",
+"y": 428.8393249511719,
+"rel": 0.0
+},
+{
+"pg": 15,
+"col": 0,
+"kind": "body",
+"t": "The multi-agent implementation of Fig. 6 was tested offline on two public datasets: RAGTruth [56], which contains real LLM answers with human hallucination labels and is the main evidence, and a synthetic RAG dataset on Kaggle [60], which tests the control logic on templated data. In both, the evaluators were model-free lexical checks rather than the detectors validated in Stage A.",
+"y": 515.61083984375,
+"rel": 10.076034545898438
+},
+{
+"pg": 15,
+"col": 0,
+"kind": "body",
+"t": "RAGTruth contains answers from six LLMs to question answering, summarization, and data-to-text tasks, with hallucinated spans annotated by humans. Each answer was split into sentences, and each sentence was checked against its source by three evaluator families: number match, named-entity match, and content-word overlap. The HRS weights and band limits were calibrated on the 15,090 training answers with the procedure of Section V-E-2, and the gate was tested on the 450 test sources answered by all six models (2,700 answers, 34.9% labeled hallucinated). With <i>n</i> = 1, each model's answer passed through the gate alone. With <i>n</i> = 6, the six answers to a source were the candidates, each was assessed by six evaluators, the candidate with the lowest median HRS was forwarded, release required a majority of six approvals, and a release was kept only if a majority of six verifiers confirmed it. Approvers and verifiers accepted only an answer in which every sentence was supported.",
+"y": 719.6414794921875,
+"rel": 10.076042175292969
+},
+{
+"pg": 15,
+"col": 1,
+"kind": "body",
+"t": "TABLE XVIII",
+"y": 51.20159912109375,
+"rel": 100.3599853515625
+},
+{
+"pg": 15,
+"col": 1,
+"kind": "small",
+"t": "AHAF RELEASE GATE ON THE RAGTRUTH TEST SPLIT: SINGLE MODELS",
+"y": 62.31839370727539,
+"rel": 6.6400146484375
+},
+{
+"pg": 15,
+"col": 1,
+"kind": "body",
+"t": "VERSUS THE MULTI-AGENT CONFIGURATION",
+"y": 69.44158935546875,
+"rel": 51.160003662109375
+},
+{
+"pg": 15,
+"col": 1,
+"kind": "small",
+"t": "<b>Halluc. among </b>",
+"y": 84.62975311279297,
+"rel": 198.03997802734375
+},
+{
+"pg": 15,
+"col": 1,
+"kind": "body",
+"t": "<b>Configuration Raw halluc. Released</b>",
+"y": 87.32159423828125,
+"rel": 0.040008544921875
+},
+{
+"pg": 15,
+"col": 1,
+"kind": "body",
+"t": "<b>released</b> GPT-4 9.3% 47.1% 2.4% GPT-3.5 Turbo 10.2% 38.2% 1.2% Llama-2-70B-chat 38.0% 20.4% 13.0% Llama-2-13B-chat 46.0% 12.0% 13.0% Llama-2-7B-chat 50.2% 14.2% 28.1% Mistral-7B-Instruct 55.8% 23.3% 23.8% <b>AHAF multi-agent, n = 6 34.9% 58.0% 2.3%</b>",
+"y": 166.881591796875,
+"rel": 209.08001708984375
+},
+{
+"pg": 15,
+"col": 1,
+"kind": "small",
+"t": "450 test sources answered by all six models; labels from the RAGTruth human annotation [56]. Raw rate of the multi-agent row: all 2,700 answers. Released: share of sources for",
+"y": 189.200439453125,
+"rel": -2.0
+},
+{
+"pg": 15,
+"col": 1,
+"kind": "body",
+"t": "which an answer was released.",
+"y": 194.12158203125,
+"rel": -2.0
+},
+{
+"pg": 15,
+"col": 1,
+"kind": "body",
+"t": "Table XVIII gives the result. Each model alone was released for 12.0% to 47.1% of the sources. The multi-agent configuration released an answer for 58.0% of the sources, more than any single model, and 2.3% of its released answers were labeled hallucinated, against 2.4% for GPT-4 and 1.2% for GPT-3.5 Turbo, the two single models with the lowest residual rates. Of the 261 released answers, 163 came from GPT-3.5 Turbo, 82 from GPT-4, and 16 from the other four models. In a paired bootstrap over the 450 sources, the release rate of the multi-agent configuration exceeded that of GPT-4 by 8.0 to 13.8 percentage points (95% CI), while the difference in the residual rate, −1.9 to +1.8 points, was not distinguishable from zero; against GPT-3.5 Turbo the release rate rose by 16.0 to 23.6 points, with a residual-rate difference of −0.9 to +3.3 points. Against each Llama-2 and Mistral model, the release rate rose and the residual rate fell, with every interval excluding zero. All ledgers passed the hash-chain and signature checks. The demonstrated advantage of the multi-agent configuration is therefore availability at equal risk: it answers more requests than the best single model without a detectable increase in released hallucinations.",
+"y": 445.3128967285156,
+"rel": 8.0755615234375
+},
+{
+"pg": 15,
+"col": 1,
+"kind": "body",
+"t": "The ensemble did not detect hallucinations better. On the 2,700 test answers the three evaluator families reached an AUROC of 0.766 to 0.768 and their median HRS 0.768, so the median of correlated lexical evaluators added nothing, and all were below MiniCheck on the RAGTruth subsets of Stage A (0.726 to 0.867, Table VIII). Calibration on the training split gave weights of 0.30 for G, 0.20 for F, 0 for Q, and 0.50 for C, with no change in AUROC (0.767). With the default limits of Table VI, 15.6% of the test answers in the Low band were labeled hallucinated, far above what release without review implies. With these evaluators no band limit met the 1% and 5% targets for the Low and Moderate bands, so both calibrated bands were empty, and release was restricted to answers whose every sentence was supported. The second test used the public LLM RAG Hallucination Dataset on Kaggle [60]. The dataset is fully synthetic: 30,000 RAG interactions, each with a question, a retrieved context, an answer attributed to one of four models (GPT-4o, Claude-3.5-Sonnet, Llama-3-70B, and Mistral-7B), and a binary hallucination label; 63.5% of the answers are labeled hallucinated. Claims were extracted from each answer with a rule-based adapter written for the dataset's templates, and each claim was checked against the facts of its own context by three evaluator families (exact, normalized, and token match). An answer was predicted as hallucinated if any consensus verdict was not SUPPORT or if it made no checkable claim, and the median HRS (8) served as the score for the AUROC.",
+"y": 89.24951171875,
+"rel": 8.04541015625
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "body",
+"t": "TABLE XIX",
+"y": 106.16162109375,
+"rel": 105.0
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "small",
+"t": "HALLUCINATION DETECTION ON THE KAGGLE RAG DATASET: AHAF",
+"y": 117.39840698242188,
+"rel": 13.560001373291016
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "body",
+"t": "VERSUS PUBLIC NOTEBOOKS <b>Approach Inputs Result</b>",
+"y": 137.72161865234375,
+"rel": 79.19999694824219
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "small",
+"t": "F1 0.993, AUROC 0.993, AHAF, 3 evaluators, Question, context,",
+"y": 155.07839965820312,
+"rel": 149.52000427246094
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "small",
+"t": "precision 1.000, recall 0.985",
+"y": 159.63839721679688,
+"rel": 149.52000427246094
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "body",
+"t": "no training answer",
+"y": 162.20159912109375,
+"rel": 2.0400009155273438
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "body",
+"t": "(30,000 rows)",
+"y": 166.881591796875,
+"rel": 149.52000427246094
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "small",
+"t": "Gemma-4 LLM Question, context, Hallucination-type F1 0.716",
+"y": 179.55838012695312,
+"rel": 2.0400009155273438
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "body",
+"t": "judge answer (106 rows, 3 classes)",
+"y": 186.80157470703125,
+"rel": 2.0400009155273438
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "small",
+"t": "Engineered columns Logistic regression, Accuracy 1.00 (columns",
+"y": 204.03842163085938,
+"rel": 74.5199966430664
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "body",
+"t": "Random Forest",
+"y": 211.2816162109375,
+"rel": 2.0400009155273438
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "small",
+"t": "incl. faithfulness",
+"y": 208.59841918945312,
+"rel": 74.5199966430664
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "body",
+"t": "generated with the label)",
+"y": 211.2816162109375,
+"rel": 149.52000427246094
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "body",
+"t": "score",
+"y": 215.84161376953125,
+"rel": 74.5199966430664
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "small",
+"t": "Ensemble and Accuracy 1.00 (target is not",
+"y": 228.51840209960938,
+"rel": 2.0400009155273438
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "body",
+"t": "Engineered columns analytics notebooks the hallucination label)",
+"y": 235.7615966796875,
+"rel": 74.5199966430664
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "small",
+"t": "Notebook results as saved on the dataset's Kaggle page [60], read Nov. 25, 2026, and not",
+"y": 250.0416259765625,
+"rel": 0.0
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "body",
+"t": "re-run. Table XIX compares detection with the public notebooks on the dataset's Kaggle page. Without training, and using only the question, context, and answer, AHAF reached F1 0.993, AUROC 0.993, precision 1.000, and recall 0.985 on all 30,000 rows. All 283 missed answers state the value given in their context, so the misses are label disagreements rather than detector errors. The notebooks that report an accuracy of 1.00 use engineered columns produced together with the label or predict a different target; the only text-based notebook, a Gemma-4 LLM judge, classified the hallucination type with a weighted F1 of 0.716 on 106 rows, which is a different task. A generic number check alone, without the template adapter, reached F1 0.994 on the same rows, because most of the dataset's hallucinations are altered values; the dataset is therefore easy, and Table XIX is not evidence of accuracy on free-form output.",
+"y": 446.1438293457031,
+"rel": 0.0
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "body",
+"t": "TABLE XX",
+"y": 463.0415954589844,
+"rel": 106.32000732421875
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "body",
+"t": "AHAF RELEASE GATE ON THE KAGGLE RAG DATASET (N = 1)",
+"y": 472.1615905761719,
+"rel": 24.959999084472656
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "small",
+"t": "<b>Halluc. among </b>",
+"y": 487.3497619628906,
+"rel": 198.0
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "body",
+"t": "<b>Model Raw halluc. Released</b>",
+"y": 490.0415954589844,
+"rel": 2.0400009155273438
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "body",
+"t": "<b>released</b> GPT-4o 54.5% 46.3% 1.8% Claude-3.5-Sonnet 56.6% 44.3% 1.9% Llama-3-70B 66.6% 34.2% 2.4% Mistral-7B 76.4% 24.9% 5.1% <b>All models 63.5% 37.4% 2.5%</b>",
+"y": 548.12158203125,
+"rel": 208.9199981689453
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "small",
+"t": "Rates from the dataset's labels; 30,000 answers. No faithful answer was blocked. Every",
+"y": 562.401611328125,
+"rel": 0.0
+},
+{
+"pg": 16,
+"col": 0,
+"kind": "body",
+"t": "released answer labeled hallucinated states the value given in its context.",
+"y": 567.3215942382812,
+"rel": 0.0
+},
+{
+"pg": 16,
+"col": 1,
+"kind": "small",
+"t": "Fig. 13. AHAF release gate on the Kaggle RAG dataset (n = 1): raw hallucination rate, share of answers released, and share of released answers",
+"y": 236.79574584960938,
+"rel": -2.0
+},
+{
+"pg": 16,
+"col": 1,
+"kind": "body",
+"t": "labeled hallucinated, by model. Table XX and Fig. 13 show AHAF as a release gate with one agent per stage (<i>n</i> = 1). Of the 30,000 answers, 37.4% were released and no faithful answer was blocked; the share of released answers labeled hallucinated was 2.5%, against 63.5% for the raw answers, and all of these released answers belong to the disputed-label set. In the multi-agent configuration, 3,701 requests answered by two to four models over the same context and question raised the share of requests answered from 39.0% to 64.9%, with the hallucinated share of released answers at about 2.5% in both configurations. All 232,454 ledger records of the single-agent run passed the hash-chain and signature checks. For reference, the grounded hallucination rates of real 2026 models on the Vectara HHEM-2.3 leaderboard range from 1.8% to 24.2%, and from 1.8% to 5.4% for the top fifteen models [61]. The raw rates of the synthetic dataset (54.5% to 76.4% per model) are far above that range, and the rates among AHAF-released answers (1.8% to 5.1%) overlap the top band only because most answers are withheld. These results test the control logic on templated synthetic data with a claim extractor written for it; they are an upper bound and not evidence of performance on free-form LLM output.",
+"y": 514.316162109375,
+"rel": -2.0
+},
+{
+"pg": 16,
+"col": 1,
+"kind": "body",
+"t": "The real-time selector of Section V-F was tested in two ways (Table XXI). The first test was a controlled stream of 20,000 non-critical requests, 20% hallucinated, with four candidate detectors of known AUROC: A 0.92, B 0.85, C 0.75, and D 0.60. At request 8,000, detector A degraded to an AUROC of 0.70, and at request 14,000 a new detector E with an AUROC of 0.95 was registered. Over ten seeds, the selector ended 28 of the 30 phases on the truly best detector (A, then B, then E); in the other two the fast path was closed. It removed the degraded detector A after 350 requests on average (SD 261) and promoted E after 388 (SD 153). The hallucinated share among its fast-path releases was 2.8%, 4.2%, and 2.8% in the three phases, with a worst seed of 5.7% in the second. A detector fixed at the start released a similar share of requests but, after A degraded, 11.7% and 12.0% of its releases were hallucinated (Fig. 14). The adaptive fast path handled 39.8% of all requests without full review, below the 54% to 78% by phase of an oracle that knows the best detector and its true threshold; the gap is the price of the audit sample and of the confidence bound.",
+"y": 65.245849609375,
+"rel": 8.09185791015625
+},
+{
+"pg": 17,
+"col": 0,
+"kind": "body",
+"t": "TABLE XXI",
+"y": 82.16162109375,
+"rel": 105.0
+},
+{
+"pg": 17,
+"col": 0,
+"kind": "small",
+"t": "FAST PATH WITH REAL-TIME DETECTOR SELECTION: FIXED DETECTOR",
+"y": 93.39840698242188,
+"rel": 10.919998168945312
+},
+{
+"pg": 17,
+"col": 0,
+"kind": "body",
+"t": "VERSUS ADAPTIVE SELECTOR <b>Setting Fixed: fast</b>",
+"y": 118.401611328125,
+"rel": 77.63999938964844
+},
+{
+"pg": 17,
+"col": 0,
+"kind": "small",
+"t": "<b>Fixed: Adaptive: Adaptive: </b>",
+"y": 115.58977508544922,
+"rel": 134.75999450683594
+},
+{
+"pg": 17,
+"col": 0,
+"kind": "body",
+"t": "<b>halluc. fast halluc.</b>",
+"y": 122.96160888671875,
+"rel": 134.27999877929688
+},
+{
+"pg": 17,
+"col": 0,
+"kind": "small",
+"t": "Stream, A best (1–",
+"y": 135.63839721679688,
+"rel": 2.0400009155273438
+},
+{
+"pg": 17,
+"col": 0,
+"kind": "body",
+"t": "38.7% 2.3% 43.0% 2.8% 8,000)",
+"y": 142.881591796875,
+"rel": 92.8800048828125
+},
+{
+"pg": 17,
+"col": 0,
+"kind": "small",
+"t": "Stream, A degraded",
+"y": 155.55838012695312,
+"rel": 2.0400009155273438
+},
+{
+"pg": 17,
+"col": 0,
+"kind": "body",
+"t": "43.8% 11.7% 24.1% 4.2% (8,001–14,000)",
+"y": 162.80157470703125,
+"rel": 92.8800048828125
+},
+{
+"pg": 17,
+"col": 0,
+"kind": "small",
+"t": "Stream, E added",
+"y": 175.47842407226562,
+"rel": 2.0400009155273438
+},
+{
+"pg": 17,
+"col": 0,
+"kind": "body",
+"t": "44.2% 12.0% 51.3% 2.8% (14,001–20,000) RAGTruth replay 5.0% 5.5% 3.3% 5.6%",
+"y": 193.401611328125,
+"rel": 92.8800048828125
+},
+{
+"pg": 17,
+"col": 0,
+"kind": "small",
+"t": "RAGTruth replay,",
+"y": 206.07839965820312,
+"rel": 2.0400009155273438
+},
+{
+"pg": 17,
+"col": 0,
+"kind": "body",
+"t": "7.9% 7.6% 1.4% 7.2% detector fault",
+"y": 213.20159912109375,
+"rel": 94.91999816894531
+},
+{
+"pg": 17,
+"col": 0,
+"kind": "small",
+"t": "Fast: share of all requests released on the fast path. Halluc.: hallucinated share of fast-path releases; target 5%. Stream rows: means over ten seeds; oracle fast share 72.2%, 53.9%, and 78.2% by phase. Fault row: releases by the broken detector, 1,156 (fixed) and 58",
+"y": 243.677490234375,
+"rel": 0.0
+},
+{
+"pg": 17,
+"col": 0,
+"kind": "body",
+"t": "(adaptive).",
+"y": 248.60162353515625,
+"rel": 0.0
+},
+{
+"pg": 17,
+"col": 0,
+"kind": "small",
+"t": "Fig. 14. Real-time detector selection in the controlled stream (seed 0): share of the last 1,000 requests released on the fast path, hallucinated share of the last 300 fast-path releases, and the detector in use. Vertical lines: degradation of A",
+"y": 554.1943359375,
+"rel": 0.0
+},
+{
+"pg": 17,
+"col": 0,
+"kind": "body",
+"t": "and registration of E; dotted horizontal lines: oracle share by phase.",
+"y": 561.4415893554688,
+"rel": -0.0080413818359375
+},
+{
+"pg": 17,
+"col": 0,
+"kind": "body",
+"t": "The second test replayed all 17,790 RAGTruth answers (training and test splits) as one stream in random order, with 18 operating contexts (six models by three tasks), six model-free candidates (number, entity, and overlap checks; the shares of novel content words and of novel numbers; and answer length; test AUROC 0.565 to 0.785), and the RAGTruth labels standing in for full review. With detectors this weak, the 5% target could be met only for GPT-3.5 Turbo and GPT-4 answers to questions and summaries, where the selector used number, entity, overlap, novel-word, and length detectors at different times; the fast path stayed closed for Llama-2 and Mistral. It handled 3.3% of all requests, and 5.6% of its releases were hallucinated, close to the target. In a fault test, the detector in use in each context began to return a risk of zero halfway through the stream. The label-free guards suspended all three affected detectors after 22 to 39 requests of their context, and the broken detectors released 58 answers, against 1,156 when the detector was fixed. Computing one detector score took 0.14 to 0.20 ms per answer, against 2.0 ms for the automated single-agent path with three evaluators, one approver, one verifier, and signed ledger records; in deployment the larger saving is the human review that a fast-path release does not wait for. The fast path is therefore as fast as the best available detector allows: with detectors near an AUROC of 0.77 it rarely opens, and it handles a large share of traffic only with detectors of the quality of A, B, or E.",
+"y": 197.284423828125,
+"rel": 10.077468872070312
+},
+{
+"pg": 17,
+"col": 1,
+"kind": "body",
+"t": "VIII. DISCUSSION <i>A. Grounding Is the Dominant Effect</i> The presence of the context in the prompt changed measured risk roughly eight times as much as any decoding or post-generation method. The effect appeared in all five models, under all three validated detectors, and in nine of ten dataset subsets. Two qualifications apply. MiniCheck and SummaC score an answer against the context, so an answer written without the context is expected to agree with it less; the closed-book comparison measures groundedness in the supplied context and is a check of the setup. In addition, the context was the dataset's reference passage, so the result describes generation with correct context and does not measure the losses that a real retriever would introduce.",
+"y": 384.21795654296875,
+"rel": 88.81884765625
+},
+{
+"pg": 17,
+"col": 1,
+"kind": "body",
+"t": "The concern that this comparison is partly true by construction can be checked in part with the data already collected. UQLM non-contradiction does not compare the answer with the context; it measures agreement between the answer and the model's own sampled answers. It also rose sharply without the context (+0.225, 95% CI +0.197 to +0.256, with 88% of pairs worse), so closed-book answers were less self-consistent as well as less consistent with the reference passage. Self-consistency is not correctness, and a human-annotated subset remains the decisive check (Section IX). The RAGTruth data-to-text subset, where closed-book answers scored slightly lower risk, also shows that the context-based detectors did not penalize every answer written without the context.",
+"y": 552.2431640625,
+"rel": 8.076751708984375
+},
+{
+"pg": 17,
+"col": 1,
+"kind": "body",
+"t": "With a real retriever the grounding effect is expected to be smaller than measured here. The reference passage always contained the needed information, so the baseline corresponds to perfect retrieval. In a deployed pipeline, missed passages move answers toward the closed-book condition, irrelevant passages can mislead generation [12], and answers can change with the order of retrieved documents even when the correct document is present [41]. The +0.280 MiniCheck gap is therefore best read as an upper bound on the benefit of grounding for these models. An end-to-end evaluation should report retrieval recall, the risk changes as a function of recall, and the sensitivity of answers to document order. <i>B. Post-Generation Methods Did Not Help</i> Neither the adapted Self-Refine loop nor the factored Chain-of-Verification implementation reduced measured risk. Chain-of-Verification increased it under all three detectors while using six model calls per answer. This differs in direction from the reduction in hallucination reported for chain-of-verification by its authors [11]. The benchmark was not designed to determine the reason. Both methods are local implementations, no official code exists for chain-of-verification, the generator models have between 3 and 21 billion parameters, and the baseline already had the context. The result should therefore be read as a measurement of these implementations on these models in a context-grounded setting, and not as a general statement about verification. It does show that a verification stage cannot be assumed to help and should be measured before it is deployed. The retrieval-grounded verification described in Section IV-C was not evaluated.",
+"y": 247.7930908203125,
+"rel": 8.0567626953125
+},
+{
+"pg": 18,
+"col": 0,
+"kind": "body",
+"t": "Decomposition (6) indicates where to look. Because the baseline answers already had the correct context, the unsupported-claim rate <i>h</i> of the drafts was comparatively low, which limits the benefit term <i>hρs</i>. To the extent that factored verification questions are answered from parametric memory, as in the factored variant described in [11], a claim that is correct with respect to the context can be judged unsupported, which raises <i>φ</i>, and then revised toward the model's parametric belief, which raises <i>κ</i>; for models whose closed-book MiniCheck risk was 0.801, that belief is often wrong. The final rewriting step can also lower agreement with the context where no claim changed in substance. These mechanisms are hypotheses consistent with the data and were not isolated. Separating them requires four ablations: (i) the accuracy of claim extraction against human-marked claims; (ii) joint, factored, and retrieval-grounded verification with the same verification questions; (iii) the share of verdicts mapped to each action in Table IV and the error rate of each mapping; and (iv) the latency of each sub-stage. The result also contrasts with the complementary gains from combining retrieval and reasoning discussed in the literature [42], which suggests that such gains depend on design and model scale. In a retrieval setting, iterative retrieval-verification such as FIRE [40] is a stronger comparator than factored CoVe. <i>C. Most Detectors Were Close to Chance</i> Nine of twelve detector scores did not reach an AUROC of 0.65 on labeled data, and the best detector reached 0.798. Even the best detector failed on individual subsets, with an AUROC of 0.220 on FinanceBench. The LLM judge, a commonly recommended control (Table III), was close to chance with the judge model used here. Two practical consequences follow. A detector should be validated on labeled data from the target domain before its scores are used, and conclusions about a mitigation method should rest on detectors that have passed such a validation. In Stage B the three validated detectors were unanimous for only two of the five conditions, which is a reason to use more than one detection method and to treat disagreement as a signal for review.",
+"y": 713.3434448242188,
+"rel": 10.039710998535156
+},
+{
+"pg": 18,
+"col": 1,
+"kind": "body",
+"t": "The suite did not include the strongest detector families now reported. Proposition-level grounded detectors [34], [35] score each claim against its own evidence and are likely to be more informative than a single global score on long answers; they need no access to model internals and are the first candidates for an extended Stage A. Hidden-state probes [36], [37] could not be applied because the generators were served through Ollama, whose interface returns generated text but not intermediate activations; evaluating them requires serving the models through a framework that exposes hidden states and training a probe for each model on labeled data. Given the probe AUROCs reported on related benchmarks [37], adding them could change the Stage A ranking and, if they were used as Stage B judges, the strength of the Stage B conclusions. The LLM-judge result concerns one 7B judge with one prompt; stronger judges and prompt variants were not tested, so the failure cannot be attributed to the LLM-judge approach as such. Finally, discrimination is not the only relevant property. For release decisions, selective-prediction metrics such as the prediction-rejection ratio, which measure how much risk is removed when the highest-scoring answers are withheld, should be reported alongside AUROC.",
+"y": 305.3823547363281,
+"rel": 8.025421142578125
+},
+{
+"pg": 18,
+"col": 1,
+"kind": "body",
+"t": "The supplementary study (Section VII-H) agrees with Stage A and adds a caution about evaluation data. Lexical, embedding, and sampling detectors were at or below chance on real RAG answers, and the LLM judge depended on both the judge model and the dataset. The tutorial that describes these four detectors reports their accuracy, precision, and recall averaged over a Wikipedia dataset and two synthetic datasets [58]. Here, a templated synthetic set made the same detectors look near perfect while they failed on TechQA, and the direction of the token score reversed between the two datasets. Synthetic data should therefore not be used to select detectors, to set their thresholds, or to fix the direction of a score; validation on labeled answers from the target domain, as in Stage A, is required. <i>D. Implications for AHAF</i> The measurements are consistent with three design choices in AHAF. The framework places a grounding layer before generation, and grounding context was the largest effect measured. The framework keeps human evaluator, approver, and verifier roles after automated evaluation, and Stage A shows that automated detection is not reliable enough to decide release alone. The framework records evidence and decisions in a ledger, which provides an audit trail alongside the automated scores. The benchmark of Stages A and B did not evaluate AHAF itself; these are points of consistency, and the offline test of Section VII-I is a first measurement of the release gate, not a validation in deployment.",
+"y": 638.912841796875,
+"rel": 8.0054931640625
+},
+{
+"pg": 18,
+"col": 1,
+"kind": "body",
+"t": "In place of a qualitative maturity score, Section VII-I compares AHAF with single-model operation on measured release and residual hallucination rates (Table XVIII). <i>E. Practical Guidance</i> For practitioners, the results and the framework together suggest the following.",
+"y": 79.7674560546875,
+"rel": 8.0054931640625
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "1) Ground generation in evidence first; in the retrieval",
+"y": 91.769287109375,
+"rel": 9.960006713867188
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "pipeline give priority to chunking, hybrid retrieval, and",
+"y": 103.7711181640625,
+"rel": 23.03748321533203
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "reranking, in that order.",
+"y": 115.77294921875,
+"rel": 23.03748321533203
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "2) Validate every detector on labeled data from the target",
+"y": 127.7747802734375,
+"rel": 9.959999084472656
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "domain before relying on it, and do not assume that an",
+"y": 139.776611328125,
+"rel": 23.0374755859375
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "LLM judge works.",
+"y": 151.7784423828125,
+"rel": 23.0374755859375
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "3) Measure any self-refinement or verification stage before",
+"y": 163.7802734375,
+"rel": 9.959999084472656
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "adopting it; here such stages added latency without",
+"y": 175.7821044921875,
+"rel": 23.0374755859375
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "reducing measured risk.",
+"y": 187.783935546875,
+"rel": 23.0374755859375
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "4) Prefer low-temperature decoding where repeatability",
+"y": 199.7857666015625,
+"rel": 9.950019836425781
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "matters; greedy decoding gave the most repeatable",
+"y": 211.78759765625,
+"rel": 23.027496337890625
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "answers and a small reduction in risk.",
+"y": 223.7894287109375,
+"rel": 23.027496337890625
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "5) Use more than one validated detection method, require",
+"y": 235.791259765625,
+"rel": 9.950027465820312
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "source citations, and retain human review for high-risk",
+"y": 247.7930908203125,
+"rel": 23.027503967285156
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "outputs.",
+"y": 259.794921875,
+"rel": 23.027496337890625
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "6) Record prompts, evidence, approvals, and exceptions.",
+"y": 271.7967224121094,
+"rel": 9.95001220703125
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "7) Carry the verification status of each claim through every",
+"y": 283.79852294921875,
+"rel": 9.950027465820312
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "hand-off and treat a claim with missing status as",
+"y": 295.8003234863281,
+"rel": 23.027503967285156
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "unverified.",
+"y": 307.8021240234375,
+"rel": 23.027503967285156
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "IX. LIMITATIONS <i>Status of the evidence.</i> The benchmark's own report classifies these results as not yet reportable research evidence, for the reasons given in this section. They are presented here as a documented, repeatable measurement and should be read with these limits in mind.",
+"y": 393.2056884765625,
+"rel": 92.02041625976562
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "<i>Measurement.</i> Stage B relies on automated detectors whose best AUROC on labeled answers was 0.798. Risk scores are not percentages of factually incorrect answers, and a small change in a detector score is evidence of a change in hallucination and not proof of it. No answers were reviewed by humans. A human-annotated subset of at least 100 Stage B answers, stratified by condition and model and labeled by two annotators, would be needed to translate detector changes of 0.01 to 0.03 into changes in the true hallucination rate.",
+"y": 501.20159912109375,
+"rel": 10.080001831054688
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "<i>Calibration.</i> Detector thresholds were not calibrated on a held-out split, so the reported F1 values are uncalibrated. The 0.65 screening bar is a fixed choice.",
+"y": 537.2015991210938,
+"rel": 10.080001831054688
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "<i>Supplementary study.</i> The study in Sections VI-E and VII-H used a separate harness and was run once. Its synthetic set contains only 16 distinct question–answer pairs, a third dataset failed to load, thresholds were the tool's defaults, and the model tags were not pinned to specific versions or sizes.",
+"y": 597.2015991210938,
+"rel": 10.080001831054688
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "<i>Sample size.</i> Each dataset subset contributes 20 questions, and three subsets have only 20 labeled answers, so per-subset values are imprecise; DROP and FinanceBench have only 6 and 7 hallucinated answers, and the subset AUROC intervals in Section VII-A have half-widths of up to 0.28. The four runs describe repeatability on the same questions and do not describe uncertainty across new questions or datasets.",
+"y": 681.2015991210938,
+"rel": 10.080001831054688
+},
+{
+"pg": 19,
+"col": 0,
+"kind": "body",
+"t": "<i>Coverage.</i> Five locally served, quantized models of 3 to 21 billion parameters were tested, with one judge model. Results may differ for larger models and other judges. The baseline used the dataset's reference context and no retriever, constrained decoding was not tested, and the Self-Refine and Chain-of-Verification methods are local adaptations. The host hardware is not recorded in the run manifests. The detector suite omits proposition-level grounded detectors and hidden-state probes (Section VIII-C), only one 7B judge model with one prompt was tested, and selective-prediction metrics were not reported.",
+"y": 137.2415771484375,
+"rel": 10.080001831054688
+},
+{
+"pg": 19,
+"col": 1,
+"kind": "body",
+"t": "<i>Framework.</i> AHAF has not been evaluated in deployment. The HRS calibration procedure (Section V-E) was applied only in the offline RAGTruth test of Section VII-I, with model-free lexical evaluators; with them the calibrated Low and Moderate bands were empty, and the default Low band contained 15.6% hallucinated answers, so the default bands of Table VI must not authorize release before calibration. The multi-agent configuration (Fig. 6) was evaluated offline, on pre-generated answers, with one value of <i>n</i> and <i>k</i>. The stage-5 median of three correlated evaluators gave no gain over the best single evaluator, and the validated MiniCheck and SummaC detectors have not yet been run as AHAF evaluators. The Kaggle evaluation of Section VII-I uses a synthetic, templated dataset that a generic number check alone separates, and a claim extractor written for its templates. The real-time detector selection of Section V-F was tested on a simulated stream with detectors of known quality and on a replay of RAGTruth in which the labels stood in for full review; its window, audit rate, and test levels were not tuned, it assumes that stages 1 and 2 classify non-critical requests correctly, and with the model-free detectors available here its fast path rarely opened.",
+"y": 389.2416076660156,
+"rel": 8.079986572265625
+},
+{
+"pg": 19,
+"col": 1,
+"kind": "body",
+"t": "X. CONCLUSION This article examined hallucination control from a technical and a governance perspective. In a two-stage benchmark, twelve detector scores were first validated on 567 labeled answers; only MiniCheck (AUROC 0.798), SummaC (0.678), and UQLM non-contradiction (0.662) passed a 0.65 screen, and an LLM judge was close to chance. Five models then answered 200 questions in four repeated runs. Removing the grounding context raised MiniCheck risk from 0.522 to 0.801, the largest effect by a wide margin. Greedy decoding gave a small reduction, an adapted Self-Refine loop gave no clear change, and a factored Chain-of-Verification implementation raised risk under all three validated detectors at 4.5 times the baseline latency.",
+"y": 570.6815795898438,
+"rel": 91.72000122070312
+},
+{
+"pg": 19,
+"col": 1,
+"kind": "body",
+"t": "A supplementary study of token, semantic, LLM prompt-based, and BERT stochastic detectors found AUROC between 0.228 and 0.521 on RAGBench TechQA, although several of the same detectors reached 0.96 to 1.00 on a templated synthetic set, which shows that synthetic results do not substitute for validation on real labeled data.",
+"y": 642.6815795898438,
+"rel": 8.079986572265625
+},
+{
+"pg": 19,
+"col": 1,
+"kind": "body",
+"t": "The AI Hallucination Assurance Framework combines grounding before generation, automated fact verification, source citation requirements, human review, a risk score, and a governance ledger within an eight-stage process with defined accountability. The benchmark supports its emphasis on grounding and on human oversight of automated detection. On the 450 test sources of RAGTruth, the multi-agent configuration released an answer for 58.0% of requests, against 47.1% for the best single model (95% CI of the difference, +8.0 to +13.8 points), with 2.3% versus 2.4% of released answers labeled hallucinated. Its advantage is availability at equal risk, not better detection, since the median of three lexical evaluators was no better than the best one. On a synthetic Kaggle dataset, which a generic number check alone separates with F1 0.994, the gate reduced the hallucinated share of released answers from 63.5% to 2.5%. A real-time detector selector gives the single-agent configuration a fast path for non-critical requests: in a controlled stream it tracked the best detector through a degradation and a new detector while keeping hallucinated fast-path releases near the 5% target, and on RAGTruth it suspended detectors that failed toward “safe” within 22 to 39 requests.",
+"y": 221.2696533203125,
+"rel": 8.079986572265625
+},
+{
+"pg": 20,
+"col": 0,
+"kind": "body",
+"t": "Future work includes human annotation of model answers, calibration of detector thresholds on held-out data, larger samples per dataset, evaluation with a real retriever and of retrieval-grounded verification, larger generator and judge models, proposition-level grounded detectors and hidden-state probes in Stage A, selective-prediction metrics, component ablations of Chain-of-Verification, iterative retrieval-verification and document-order sensitivity in an end-to-end RAG setting, application of the HRS calibration protocol with validated detectors such as MiniCheck and SummaC as AHAF evaluators, and evaluation of AHAF in deployment.",
+"y": 353.2895812988281,
+"rel": 10.069549560546875
+},
+{
+"pg": 20,
+"col": 0,
+"kind": "body",
+"t": "ACKNOWLEDGMENT",
+"y": 374.96160888671875,
+"rel": 85.17794799804688
+},
+{
+"pg": 20,
+"col": 0,
+"kind": "body",
+"t": "The authors used Claude, an AI assistant developed by Anthropic, to support parts of program code and to improve the quality and readability of the figures and charts, including the AHAF logical flow diagrams in Figs. 5 and 6. All content produced with this assistance was reviewed, edited, and verified by the authors, who take full responsibility for the accuracy and integrity of this article.",
+"y": 462.6893005371094,
+"rel": 10.07891845703125
+},
+{
+"pg": 20,
+"col": 0,
+"kind": "body",
+"t": "REFERENCES",
+"y": 484.401611328125,
+"rel": 100.19699096679688
+},
+{
+"pg": 20,
+"col": 0,
+"kind": "small",
+"t": "[1] Z. Ji <i>et al.</i>, “Survey of hallucination in natural language generation,” <i>ACM </i>",
+"y": 500.1983947753906,
+"rel": 0.0
+},
+{
+"pg": 20,
+"col": 0,
+"kind": "body",
+"t": "<i>Comput. Surv.</i>, vol. 55, no. 12, pp. 1–38, 2023.",
+"y": 507.32159423828125,
+"rel": 17.99352264404297
+},
+{
+"pg": 20,
+"col": 0,
+"kind": "small",
+"t": "[2] A. Alansari and H. Luqman, “Large language models hallucination: A comprehensive survey,” <i>Comput. Sci. Rev.</i>, vol. 61, Art. no. 100970,",
+"y": 527.79638671875,
+"rel": 0.0
+},
+{
+"pg": 20,
+"col": 0,
+"kind": "body",
+"t": "2026.",
+"y": 534.921630859375,
+"rel": 18.001556396484375
+},
+{
+"pg": 20,
+"col": 0,
+"kind": "small",
+"t": "[3] D. Anh-Hoang, V. Tran, and L.-M. Nguyen, “Survey and analysis of hallucinations in large language models: Attribution to prompting strategies or model behavior,” <i>Front. Artif. Intell.</i>, vol. 8, Art. no.",
+"y": 564.5137329101562,
+"rel": 0.0
+},
+{
+"pg": 20,
+"col": 0,
+"kind": "body",
+"t": "1622292, 2025.",
+"y": 571.7615966796875,
+"rel": 17.993515014648438
+},
+{
+"pg": 20,
+"col": 0,
+"kind": "small",
+"t": "[4] Y. Sakai, H. Kamigaito, and T. Watanabe, “HalluCitation matters: Revealing the impact of hallucinated references with 300 hallucinated papers in ACL conferences,” in <i>Proc. 64th Annu. Meeting Assoc. Comput. </i>",
+"y": 601.353759765625,
+"rel": 0.0
+},
+{
+"pg": 20,
+"col": 0,
+"kind": "body",
+"t": "<i>Linguistics (ACL)</i>, 2026, pp. 47295–47376.",
+"y": 608.6016235351562,
+"rel": 18.001564025878906
+},
+{
+"pg": 20,
+"col": 0,
+"kind": "small",
+"t": "[5] Y. Huang <i>et al.</i>, “TrustLLM: Trustworthiness in large language models,”",
+"y": 619.7184448242188,
+"rel": 0.0
+},
+{
+"pg": 20,
+"col": 0,
+"kind": "body",
+"t": "arXiv:2401.05561, 2024.",
+"y": 626.9616088867188,
+"rel": 18.00156021118164
+},
+{
+"pg": 20,
+"col": 0,
+"kind": "small",
+"t": "[6] P. Manakul, A. Liusie, and M. J. F. Gales, “SelfCheckGPT: Zero-resource black-box hallucination detection for generative large language models,” in <i>Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP)</i>,",
+"y": 656.5537109375,
+"rel": 0.0
+},
+{
+"pg": 20,
+"col": 0,
+"kind": "body",
+"t": "2023, pp. 9004–9017.",
+"y": 663.8016357421875,
+"rel": 17.993515014648438
+},
+{
+"pg": 20,
+"col": 0,
+"kind": "small",
+"t": "[7] S. Farquhar, J. Kossen, L. Kuhn, and Y. Gal, “Detecting hallucinations in large language models using semantic entropy,” <i>Nature</i>, vol. 630, pp.",
+"y": 684.1563720703125,
+"rel": 0.0
+},
+{
+"pg": 20,
+"col": 0,
+"kind": "body",
+"t": "625–630, 2024.",
+"y": 691.401611328125,
+"rel": 18.001556396484375
+},
+{
+"pg": 20,
+"col": 0,
+"kind": "small",
+"t": "[8] J. Binkowski, D. Janiak, A. Sawczyn, B. Gabrys, and T. J. Kajdanowicz, “Hallucination detection in LLMs using spectral features of attention maps,” in <i>Proc. Conf. Empirical Methods Natural Lang. Process. </i>",
+"y": 53.19998550415039,
+"rel": 0.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "<i>(EMNLP)</i>, 2025, pp. 24354–24385.",
+"y": 60.32159423828125,
+"rel": 16.0008544921875
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[9] L. Zheng <i>et al.</i>, “Judging LLM-as-a-judge with MT-Bench and Chatbot Arena,” in <i>Adv. Neural Inf. Process. Syst. (NeurIPS)</i>, Datasets and",
+"y": 80.79635620117188,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "Benchmarks Track, vol. 36, 2023.",
+"y": 87.921630859375,
+"rel": 15.99359130859375
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[10] P. Lewis <i>et al.</i>, “Retrieval-augmented generation for knowledge-intensive NLP tasks,” in <i>Adv. Neural Inf. Process. Syst. (NeurIPS)</i>, vol. 33, 2020,",
+"y": 108.39639282226562,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "pp. 9459–9474.",
+"y": 115.5216064453125,
+"rel": 15.993560791015625
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[11] S. Dhuliawala <i>et al.</i>, “Chain-of-verification reduces hallucination in large language models,” in <i>Findings Assoc. Comput. Linguistics: ACL 2024</i>,",
+"y": 135.99636840820312,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "2024, pp. 3563–3578.",
+"y": 143.12158203125,
+"rel": 15.99346923828125
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[12] H. Ding, L. Pang, Z. Wei, H. Shen, and X. Cheng, “Rowen: Adaptive retrieval-augmented generation for hallucination mitigation in LLMs,” in <i>Proc. Annu. Int. ACM SIGIR Conf. Res. Develop. Inf. Retrieval Asia </i>",
+"y": 172.85040283203125,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "<i>Pacific Region (SIGIR-AP)</i>, 2025, pp. 12–21.",
+"y": 179.96160888671875,
+"rel": 15.993499755859375
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[13] X. L. Li <i>et al.</i>, “Contrastive decoding: Open-ended text generation as optimization,” in <i>Proc. 61st Annu. Meeting Assoc. Comput. Linguistics </i>",
+"y": 200.31576538085938,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "<i>(ACL)</i>, 2023, pp. 12286–12312.",
+"y": 207.56158447265625,
+"rel": 15.9935302734375
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[14] A. Madaan <i>et al.</i>, “Self-Refine: Iterative refinement with self-feedback,”",
+"y": 218.79837036132812,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "in <i>Adv. Neural Inf. Process. Syst. (NeurIPS)</i>, vol. 36, 2023.",
+"y": 225.921630859375,
+"rel": 15.9935302734375
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[15] National Institute of Standards and Technology, “Artificial intelligence risk management framework (AI RMF 1.0),” Nat. Inst. Standards",
+"y": 246.39639282226562,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "Technol., Gaithersburg, MD, USA, Rep. NIST AI 100-1, Jan. 2023.",
+"y": 253.5216064453125,
+"rel": 16.001556396484375
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[16] <i>Information Technology—Artificial Intelligence—Management System</i>, ISO/IEC 42001:2023, Int. Org. Standardization, Geneva, Switzerland,",
+"y": 273.9963684082031,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "2023.",
+"y": 281.1216125488281,
+"rel": 16.00958251953125
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[17] A. T. Kalai and S. S. Vempala, “Calibrated language models must hallucinate,” in <i>Proc. 56th Annu. ACM Symp. Theory Comput. (STOC)</i>,",
+"y": 301.47576904296875,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "2024, pp. 160–171.",
+"y": 308.7215881347656,
+"rel": 16.00152587890625
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[18] Z. Xu, S. Jain, and M. Kankanhalli, “Hallucination is inevitable: An innate",
+"y": 319.9584045410156,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "limitation of large language models,” arXiv:2401.11817, 2024.",
+"y": 327.08160400390625,
+"rel": 16.001556396484375
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[19] C. Zhao, “AI hallucinates because it’s trained to fake answers it doesn’t",
+"y": 338.3183898925781,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "know,” <i>Science</i>, vol. 390, no. 6773, pp. 558–559, 2025.",
+"y": 345.5616149902344,
+"rel": 16.001556396484375
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[20] A. T. Kalai, O. Nachum, S. S. Vempala, and E. Zhang, “Why language",
+"y": 356.67840576171875,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "models hallucinate,” arXiv:2509.04664, 2025.",
+"y": 363.9216003417969,
+"rel": 16.001556396484375
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[21] P. Suresh, J. Stanley, S. Joseph, L. Scimeca, and D. Bzdok, “From noise to narrative: Tracing the origins of hallucinations in transformers,” in <i>Adv. </i>",
+"y": 384.2757568359375,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "<i>Neural Inf. Process. Syst. (NeurIPS)</i>, vol. 38, 2025, pp. 25507–25544.",
+"y": 391.5216064453125,
+"rel": 16.0015869140625
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[22] Z. Gekhman <i>et al.</i>, “Does fine-tuning LLMs on new knowledge encourage hallucinations?” in <i>Proc. Conf. Empirical Methods Natural Lang. </i>",
+"y": 411.8757629394531,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "<i>Process. (EMNLP)</i>, 2024, pp. 7765–7784.",
+"y": 419.1216125488281,
+"rel": 15.9935302734375
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[23] M. Sato, “Triggering hallucinations in LLMs: A quantitative study of prompt-induced hallucination in large language models,”",
+"y": 439.47576904296875,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "arXiv:2505.00557, 2025.",
+"y": 446.7215881347656,
+"rel": 16.001556396484375
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[24] N. Reimers and I. Gurevych, “Sentence-BERT: Sentence embeddings using Siamese BERT-networks,” in <i>Proc. Conf. Empirical Methods </i>",
+"y": 467.0757751464844,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "<i>Natural Lang. Process. (EMNLP-IJCNLP)</i>, 2019, pp. 3982–3992.",
+"y": 474.32159423828125,
+"rel": 15.993499755859375
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[25] C.-Y. Lin, “ROUGE: A package for automatic evaluation of summaries,”",
+"y": 485.55841064453125,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "in <i>Proc. Workshop Text Summarization Branches Out</i>, 2004, pp. 74–81.",
+"y": 492.6816101074219,
+"rel": 15.9935302734375
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[26] X. Wang <i>et al.</i>, “Self-consistency improves chain of thought reasoning in",
+"y": 503.9184265136719,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "language models,” in <i>Proc. Int. Conf. Learn. Represent. (ICLR)</i>, 2023.",
+"y": 511.16162109375,
+"rel": 15.9935302734375
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[27] V. VS, N. Chang, J. Schmalfuss, V. M. Patel, Z. Yu, and J. M. Alvarez, “GHOST: Getting to the bottom of hallucinations with a multi-round consistency benchmark,” in <i>Proc. IEEE/CVF Winter Conf. Appl. Comput. </i>",
+"y": 540.75439453125,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "<i>Vis. (WACV)</i>, 2026.",
+"y": 547.881591796875,
+"rel": 16.00152587890625
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[28] Q. Sun <i>et al.</i>, “Efficient hallucination detection: Adaptive Bayesian estimation of semantic entropy with guided semantic exploration,” in",
+"y": 568.3563842773438,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "<i>Proc. AAAI Conf. Artif. Intell.</i>, vol. 40, no. 39, 2026, pp. 33117–33125.",
+"y": 575.4815673828125,
+"rel": 16.001556396484375
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[29] J. Devlin, M.-W. Chang, K. Lee, and K. Toutanova, “BERT: Pre-training of deep bidirectional transformers for language understanding,” in <i>Proc. Conf. North Amer. Chapter Assoc. Comput. Linguistics: Human Lang. </i>",
+"y": 605.2103881835938,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "<i>Technol. (NAACL-HLT)</i>, 2019, pp. 4171–4186.",
+"y": 612.3215942382812,
+"rel": 16.0015869140625
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[30] A. Pesaranghader and E. Li, “Hallucination detection and mitigation in",
+"y": 623.5584106445312,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "large language models,” arXiv:2601.09929, 2026.",
+"y": 630.6815795898438,
+"rel": 16.001556396484375
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[31] L. Tang, P. Laban, and G. Durrett, “MiniCheck: Efficient factchecking of LLMs on grounding documents,” in <i>Proc. Conf. Empirical Methods </i>",
+"y": 651.1563720703125,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "<i>Natural Lang. Process. (EMNLP)</i>, 2024, pp. 8818–8847.",
+"y": 658.2816162109375,
+"rel": 16.001556396484375
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[32] P. Laban, T. Schnabel, P. N. Bennett, and M. A. Hearst, “SummaC: Re-visiting NLI-based models for inconsistency detection in summarization,”",
+"y": 678.7564086914062,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "<i>Trans. Assoc. Comput. Linguistics</i>, vol. 10, pp. 163–177, 2022.",
+"y": 685.881591796875,
+"rel": 16.001556396484375
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "small",
+"t": "[33] D. Bouchard and M. S. Chauhan, “Uncertainty quantification for language models: A suite of black-box, white-box, LLM judge, and ensemble",
+"y": 706.3563842773438,
+"rel": -2.0
+},
+{
+"pg": 20,
+"col": 1,
+"kind": "body",
+"t": "scorers,” Trans. Mach. Learn. Res., Nov. 2025. arXiv:2504.19254.",
+"y": 713.4815673828125,
+"rel": 16.001556396484375
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[34] Y. Zha, Y. Yang, R. Li, and Z. Hu, “AlignScore: Evaluating factual consistency with a unified alignment function,” in <i>Proc. 61st Annu. </i>",
+"y": 62.31576919555664,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "body",
+"t": "<i>Meeting Assoc. Comput. Linguistics (ACL)</i>, 2023, pp. 11328–11348.",
+"y": 69.56158447265625,
+"rel": 18.001556396484375
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[35] A. Gerner <i>et al.</i>, “Grounded in Context: Retrieval-based method for",
+"y": 80.79837036132812,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "body",
+"t": "hallucination detection,” arXiv:2504.15771, 2025.",
+"y": 87.921630859375,
+"rel": 18.001556396484375
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[36] J. Kossen, J. Han, M. Razzak, L. Schut, S. Malik, and Y. Gal, “Semantic entropy probes: Robust and cheap hallucination detection in LLMs,”",
+"y": 108.39639282226562,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "body",
+"t": "arXiv:2406.15927, 2024.",
+"y": 115.5216064453125,
+"rel": 18.00156021118164
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[37] A. Aiersilan, “Hallucination is linearly decodable from mid-layer hidden",
+"y": 126.75839233398438,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "body",
+"t": "states in quantized LLMs,” arXiv:2606.02628, 2026.",
+"y": 134.0015869140625,
+"rel": 18.001556396484375
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[38] Y. Agnimo, A. Korba, A. Blangero, N. Chesneau, and K. Alahari, “Evaluating the relevance of uncertainty estimators for LLM",
+"y": 154.35635375976562,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "body",
+"t": "hallucination,” arXiv:2605.27016, 2026.",
+"y": 161.60162353515625,
+"rel": 18.00156021118164
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[39] P. Béchard and O. M. Ayala, “Reducing hallucination in structured",
+"y": 172.71841430664062,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "body",
+"t": "outputs via retrieval-augmented generation,” arXiv:2404.08189, 2024.",
+"y": 179.96160888671875,
+"rel": 18.00156021118164
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[40] Z. Xie <i>et al.</i>, “FIRE: Factchecking with iterative retrieval and verification,” in <i>Findings Assoc. Comput. Linguistics: NAACL 2025</i>,",
+"y": 200.31576538085938,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "body",
+"t": "2025, pp. 2901–2914.",
+"y": 207.56158447265625,
+"rel": 18.00152587890625
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[41] Q. Zhang, H. Zhang, L. Pang, H. Zheng, and Z. Zheng, “Stable-RAG: Mitigating retrieval-permutation-induced hallucinations in retrieval-augmented generation,” in <i>Proc. 64th Annu. Meeting Assoc. Comput. </i>",
+"y": 237.15371704101562,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "body",
+"t": "<i>Linguistics (ACL)</i>, 2026, pp. 25907–25926.",
+"y": 244.401611328125,
+"rel": 18.001556396484375
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[42] Y. Li, X. Fu, G. Verma, P. Buitelaar, and M. Liu, “Mitigating hallucination in large language models (LLMs): An application-oriented survey on RAG, reasoning, and agentic systems,” arXiv:2510.24476,",
+"y": 273.9943542480469,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "body",
+"t": "2025.",
+"y": 281.1216125488281,
+"rel": 17.993499755859375
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[43] National Institute of Standards and Technology, “Artificial intelligence risk management framework: Generative artificial intelligence profile,” Nat. Inst. Standards Technol., Gaithersburg, MD, USA, Rep. NIST AI",
+"y": 310.7137145996094,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "body",
+"t": "600-1, Jul. 2024.",
+"y": 317.96160888671875,
+"rel": 18.00156021118164
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[44] Y. Hu, “Silence is endorsement: Verification-status laundering in LLM",
+"y": 329.0783996582031,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "body",
+"t": "agent pipelines,” arXiv:2609.20211, 2026.",
+"y": 336.32159423828125,
+"rel": 17.993499755859375
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[45] L. G. Valiant, “A theory of the learnable,” <i>Commun. ACM</i>, vol. 27, no.",
+"y": 347.55841064453125,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "body",
+"t": "11, pp. 1134–1142, 1984.",
+"y": 354.6816101074219,
+"rel": 18.00958251953125
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[46] M. Mohri, A. Rostamizadeh, and A. Talwalkar, <i>Foundations of Machine </i>",
+"y": 365.91839599609375,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "body",
+"t": "<i>Learning</i>, 2nd ed. Cambridge, MA, USA: MIT Press, 2018.",
+"y": 373.1615905761719,
+"rel": 18.001556396484375
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[47] C. Wang and Y. Yang, “PAC-Bayes bounds for Gibbs posteriors via",
+"y": 384.2784118652344,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "body",
+"t": "singular learning theory,” arXiv:2604.17219, 2026.",
+"y": 391.5216064453125,
+"rel": 18.001548767089844
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[48] P. L. Bartlett and S. Mendelson, “Rademacher and Gaussian complexities: Risk bounds and structural results,” <i>J. Mach. Learn. Res.</i>, vol. 3, pp. 463–",
+"y": 411.8757629394531,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "body",
+"t": "482, 2002.",
+"y": 419.1216125488281,
+"rel": 18.001541137695312
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[49] J. A. Hanley and B. J. McNeil, “The meaning and use of the area under a receiver operating characteristic (ROC) curve,” <i>Radiology</i>, vol. 143, no.",
+"y": 439.47576904296875,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "body",
+"t": "1, pp. 29–36, 1982.",
+"y": 446.7215881347656,
+"rel": 18.001556396484375
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[50] M. Woloszyn, “Putting math behind the madness: A theoretical framework for LLM hallucinations,” EMSI, Aug. 2, 2025. Accessed: Nov. 25, 2026. [Online]. Available: https://www.emsi.me/emsi/article/putting-math-behind-the-madness-a-",
+"y": 485.5517272949219,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "body",
+"t": "theoretical-framework-for-llm-hallucinations/2025-08-02/133a15",
+"y": 492.6816101074219,
+"rel": 17.985488891601562
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[51] S. Robertson and H. Zaragoza, “The probabilistic relevance framework: BM25 and beyond,” <i>Found. Trends Inf. Retr.</i>, vol. 3, no. 4, pp. 333–389,",
+"y": 513.1563720703125,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "body",
+"t": "2009.",
+"y": 520.2816162109375,
+"rel": 18.001556396484375
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[52] G. V. Cormack, C. L. A. Clarke, and S. Büttcher, “Reciprocal rank fusion outperforms Condorcet and individual rank learning methods,” in <i>Proc. 32nd Int. ACM SIGIR Conf. Res. Develop. Inf. Retrieval</i>, 2009, pp. 758–",
+"y": 549.873779296875,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "body",
+"t": "759.",
+"y": 557.12158203125,
+"rel": 18.001541137695312
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[53] J. Carbonell and J. Goldstein, “The use of MMR, diversity-based reranking for reordering documents and producing summaries,” in <i>Proc. 21st Int. ACM SIGIR Conf. Res. Develop. Inf. Retrieval</i>, 1998, pp. 335–",
+"y": 586.7137451171875,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "body",
+"t": "336.",
+"y": 593.9616088867188,
+"rel": 17.993515014648438
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[54] J. Cohen, “A coefficient of agreement for nominal scales,” <i>Educ. Psychol. </i>",
+"y": 605.0784301757812,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "body",
+"t": "<i>Meas.</i>, vol. 20, no. 1, pp. 37–46, 1960.",
+"y": 612.3215942382812,
+"rel": 18.00156021118164
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[55] J. Li, X. Cheng, W. X. Zhao, J.-Y. Nie, and J.-R. Wen, “HaluEval: A large-scale hallucination evaluation benchmark for large language models,” in <i>Proc. Conf. Empirical Methods Natural Lang. Process. </i>",
+"y": 641.9137573242188,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "body",
+"t": "<i>(EMNLP)</i>, 2023, pp. 6449–6464.",
+"y": 649.16162109375,
+"rel": 18.001575469970703
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[56] C. Niu <i>et al.</i>, “RAGTruth: A hallucination corpus for developing trustworthy retrieval-augmented language models,” in <i>Proc. 62nd Annu. </i>",
+"y": 669.516357421875,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "body",
+"t": "<i>Meeting Assoc. Comput. Linguistics (ACL)</i>, 2024, pp. 10862–10878.",
+"y": 676.7615966796875,
+"rel": 18.001564025878906
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[57] S. S. Ravi, B. Mielczarek, A. Kannappan, D. Kiela, and R. Qian, “Lynx: An open-source hallucination evaluation model,” arXiv:2407.08488,",
+"y": 697.1163940429688,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "body",
+"t": "2024.",
+"y": 704.361572265625,
+"rel": 17.993518829345703
+},
+{
+"pg": 21,
+"col": 0,
+"kind": "small",
+"t": "[58] Z. Afolabi, A. Taleb, N. Kozodoi, and E. Zinovyeva, “Detect hallucinations for RAG-based systems,” <i>AWS Machine Learning Blog</i>, May 16, 2025. Accessed: Nov. 25, 2026. [Online]. Available: https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-",
+"y": 62.31680679321289,
+"rel": 0.0
+},
+{
+"pg": 21,
+"col": 1,
+"kind": "body",
+"t": "for-rag-based-systems",
+"y": 69.56158447265625,
+"rel": 15.976715087890625
+},
+{
+"pg": 21,
+"col": 1,
+"kind": "small",
+"t": "[59] R. Friel, M. Belyi, and A. Sanyal, “RAGBench: Explainable benchmark",
+"y": 80.79837036132812,
+"rel": -2.0
+},
+{
+"pg": 21,
+"col": 1,
+"kind": "body",
+"t": "for retrieval-augmented generation systems,” arXiv:2407.11005, 2024.",
+"y": 87.921630859375,
+"rel": 16.001556396484375
+},
+{
+"pg": 21,
+"col": 1,
+"kind": "small",
+"t": "[60] S. Khan, “LLM RAG hallucination dataset,” <i>Kaggle</i>, 2026. Accessed: Nov. 25, 2026. [Online]. Available: https://www.kaggle.com/datasets/datascikhan/llm-rag-hallucination-and-",
+"y": 117.51376342773438,
+"rel": -2.0
+},
+{
+"pg": 21,
+"col": 1,
+"kind": "body",
+"t": "faithfulness-benchmark",
+"y": 124.7615966796875,
+"rel": 16.0015869140625
+},
+{
+"pg": 21,
+"col": 1,
+"kind": "small",
+"t": "[61] Axis Intelligence Research and S. Mitchell, “AI hallucination statistics,” <i>Axis Intelligence</i>, Oct. 28, 2026. Accessed: Nov. 25, 2026. [Online].",
+"y": 145.11575317382812,
+"rel": -2.0
+},
+{
+"pg": 21,
+"col": 1,
+"kind": "body",
+"t": "Available: https://axis-intelligence.com/ai-hallucination-statistics/",
+"y": 152.361572265625,
+"rel": 16.001556396484375
+}
+]

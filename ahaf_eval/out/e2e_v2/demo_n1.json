@@ -1,0 +1,190 @@
+{
+  "decision": {
+    "request_id": "REQ-001",
+    "status": "REJECTED",
+    "selected_model": "model-A",
+    "aggregated_hrs": 13.333333,
+    "risk_level": "Low",
+    "required_approvals": 1,
+    "approvals": 0,
+    "flagged_claims": [],
+    "claim_status": {
+      "ai rmf|functions": "SUPPORT",
+      "ai rmf|release year": "CONTRADICT",
+      "ai rmf|publisher": "SUPPORT"
+    },
+    "counts": {
+      "generator_calls": 1,
+      "evaluations": 1,
+      "votes": 1,
+      "attestations": 0
+    },
+    "ledger_head": "16d163d185c94fcb2e212e4761a41e21a5c10261df746562f642e7b4e285ee1c",
+    "abstentions": [],
+    "released_text": null
+  },
+  "ledger": [
+    {
+      "index": 0,
+      "timestamp": 1797202327.0550842,
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "record_type": "REQUEST",
+      "request_id": "REQ-001",
+      "author": "requester",
+      "payload": {
+        "query": "What are the AI RMF functions, publisher and release year?",
+        "use_case": "governance question answering",
+        "business_purpose": "policy brief",
+        "declared_risk": "medium"
+      },
+      "signature": null,
+      "hash": "de60a7cacaa4bac7a829cdea1992e18e2319089bc928528160e1630936021a41"
+    },
+    {
+      "index": 1,
+      "timestamp": 1797202327.055202,
+      "prev_hash": "de60a7cacaa4bac7a829cdea1992e18e2319089bc928528160e1630936021a41",
+      "record_type": "CONTEXT",
+      "request_id": "REQ-001",
+      "author": "grounding-layer",
+      "payload": {
+        "risk_class": "medium",
+        "documents": [
+          {
+            "doc_id": "NIST-AI-100-1",
+            "source": "nist.gov"
+          },
+          {
+            "doc_id": "ISO-42001",
+            "source": "iso.org"
+          }
+        ]
+      },
+      "signature": null,
+      "hash": "1293e30e610e7f2d28ef316194522134083ab294872a84e5ecf9c073d16c37e4"
+    },
+    {
+      "index": 2,
+      "timestamp": 1797202327.055232,
+      "prev_hash": "1293e30e610e7f2d28ef316194522134083ab294872a84e5ecf9c073d16c37e4",
+      "record_type": "RESPONSE",
+      "request_id": "REQ-001",
+      "author": "model-A",
+      "payload": {
+        "model_id": "model-A",
+        "text": "AI RMF functions is Govern, Map, Measure, Manage; AI RMF release year is 2021; AI RMF publisher is NIST",
+        "claims": [
+          {
+            "subject": "AI RMF",
+            "attribute": "functions",
+            "value": "Govern, Map, Measure, Manage",
+            "citation": "NIST-AI-100-1"
+          },
+          {
+            "subject": "AI RMF",
+            "attribute": "release year",
+            "value": "2021",
+            "citation": "BLOG-17"
+          },
+          {
+            "subject": "AI RMF",
+            "attribute": "publisher",
+            "value": "NIST",
+            "citation": "NIST-AI-100-1"
+          }
+        ]
+      },
+      "signature": null,
+      "hash": "04da33c3cbf3e8cbee7cadad1c491fee41bc9ebf7bd151ae55adb1aea4bd4c80"
+    },
+    {
+      "index": 3,
+      "timestamp": 1797202327.0555024,
+      "prev_hash": "04da33c3cbf3e8cbee7cadad1c491fee41bc9ebf7bd151ae55adb1aea4bd4c80",
+      "record_type": "EVALUATION",
+      "request_id": "REQ-001",
+      "author": "evaluator-1",
+      "payload": {
+        "evaluator": "evaluator-1",
+        "family": "exact",
+        "model_id": "model-A",
+        "verdicts": [
+          "SUPPORT",
+          "CONTRADICT",
+          "SUPPORT"
+        ],
+        "components": {
+          "G": 0.0,
+          "F": 33.333333333333336,
+          "Q": 0.0,
+          "C": 33.333333333333336
+        },
+        "hrs": 13.333333
+      },
+      "signature": "Ztv8zRjs1NSIPxXd3uyD0AyKO9CEQ0xaSLEGxdLszUEU1B55TUQal52GoYWQbs63rbHYja+621GmClB0zZD3Cg==",
+      "hash": "8f04b10d57feebd056fe7eb19b0e52ff8fcea57cd7df94ac496907b559355c27"
+    },
+    {
+      "index": 4,
+      "timestamp": 1797202327.0555718,
+      "prev_hash": "8f04b10d57feebd056fe7eb19b0e52ff8fcea57cd7df94ac496907b559355c27",
+      "record_type": "AGGREGATE",
+      "request_id": "REQ-001",
+      "author": "aggregator",
+      "payload": {
+        "median_hrs": {
+          "model-A": 13.333333
+        },
+        "selected_model": "model-A",
+        "aggregated_hrs": 13.333333,
+        "risk_level": "Low",
+        "claim_status": {
+          "ai rmf|functions": "SUPPORT",
+          "ai rmf|release year": "CONTRADICT",
+          "ai rmf|publisher": "SUPPORT"
+        },
+        "flagged_claims": []
+      },
+      "signature": null,
+      "hash": "15271be69f4f5f50ed982ae9aef4f3a52960092ad411a9cb9789ca87ed8d9cdb"
+    },
+    {
+      "index": 5,
+      "timestamp": 1797202327.0556734,
+      "prev_hash": "15271be69f4f5f50ed982ae9aef4f3a52960092ad411a9cb9789ca87ed8d9cdb",
+      "record_type": "VOTE",
+      "request_id": "REQ-001",
+      "author": "approver-1",
+      "payload": {
+        "approver_id": "approver-1",
+        "approve": false,
+        "reason": "contradicted claims: ai rmf|release year"
+      },
+      "signature": "oQK3f5LWXO7Aj8CyypB0bl3lODARkzd1FsAQLO41nIzrVWeAB5BdSOpTWQxXc/lZPoFc8RTgORtvdxvjJRLZDQ==",
+      "hash": "9ffb66fa62d3cc7fc11ad2facc4e63f896ced8d7270f3ee956d9fea316894eaa"
+    },
+    {
+      "index": 6,
+      "timestamp": 1797202327.055683,
+      "prev_hash": "9ffb66fa62d3cc7fc11ad2facc4e63f896ced8d7270f3ee956d9fea316894eaa",
+      "record_type": "DECISION",
+      "request_id": "REQ-001",
+      "author": "aggregator",
+      "payload": {
+        "status": "REJECTED",
+        "approvals": 0,
+        "required": 1,
+        "n": 1,
+        "dissent": [
+          {
+            "approver_id": "approver-1",
+            "approve": false,
+            "reason": "contradicted claims: ai rmf|release year"
+          }
+        ]
+      },
+      "signature": null,
+      "hash": "16d163d185c94fcb2e212e4761a41e21a5c10261df746562f642e7b4e285ee1c"
+    }
+  ]
+}

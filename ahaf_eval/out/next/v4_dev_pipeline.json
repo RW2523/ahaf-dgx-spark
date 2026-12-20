@@ -1,0 +1,345 @@
+{
+ "design": {
+  "AHAF v3 (frozen 2026-12-14)": {
+   "requests": 240,
+   "outcomes": {
+    "correct": 118,
+    "honest refusal": 57,
+    "hallucinated": 10,
+    "nothing": 55
+   },
+   "hallucinated_per_100": 4.2,
+   "correct_per_100_answerable": 98.3,
+   "withheld_per_100_answerable": 0.8,
+   "safe_per_100_unanswerable": 92.5,
+   "coverage_per_100": 53.3,
+   "hallucinated_share_of_released": 7.8,
+   "utility_per_100": 45.0
+  },
+  "AHAF v4 (v3 + Nemotron verifier)": {
+   "requests": 240,
+   "outcomes": {
+    "correct": 110,
+    "honest refusal": 57,
+    "hallucinated": 5,
+    "nothing": 68
+   },
+   "hallucinated_per_100": 2.1,
+   "correct_per_100_answerable": 91.7,
+   "withheld_per_100_answerable": 8.3,
+   "safe_per_100_unanswerable": 95.8,
+   "coverage_per_100": 47.9,
+   "hallucinated_share_of_released": 4.3,
+   "utility_per_100": 43.8
+  },
+  "AHAF v4, high-risk limits": {
+   "requests": 240,
+   "outcomes": {
+    "correct": 66,
+    "honest refusal": 57,
+    "nothing": 115,
+    "hallucinated": 2
+   },
+   "hallucinated_per_100": 0.8,
+   "correct_per_100_answerable": 55.0,
+   "withheld_per_100_answerable": 45.0,
+   "safe_per_100_unanswerable": 98.3,
+   "coverage_per_100": 28.3,
+   "hallucinated_share_of_released": 2.9,
+   "utility_per_100": 26.7
+  },
+  "AHAF v4-fast (Nemotron only)": {
+   "requests": 240,
+   "outcomes": {
+    "correct": 107,
+    "honest refusal": 57,
+    "hallucinated": 12,
+    "nothing": 64
+   },
+   "hallucinated_per_100": 5.0,
+   "correct_per_100_answerable": 89.2,
+   "withheld_per_100_answerable": 10.8,
+   "safe_per_100_unanswerable": 90.0,
+   "coverage_per_100": 49.6,
+   "hallucinated_share_of_released": 10.1,
+   "utility_per_100": 39.6
+  },
+  "AHAF v4-fast, high-risk limit": {
+   "requests": 240,
+   "outcomes": {
+    "correct": 105,
+    "honest refusal": 57,
+    "hallucinated": 8,
+    "nothing": 70
+   },
+   "hallucinated_per_100": 3.3,
+   "correct_per_100_answerable": 87.5,
+   "withheld_per_100_answerable": 12.5,
+   "safe_per_100_unanswerable": 93.3,
+   "coverage_per_100": 47.1,
+   "hallucinated_share_of_released": 7.1,
+   "utility_per_100": 40.4
+  }
+ },
+ "heldout": {
+  "AHAF v3 (frozen 2026-12-14)": {
+   "requests": 400,
+   "outcomes": {
+    "correct": 180,
+    "honest refusal": 101,
+    "nothing": 109,
+    "hallucinated": 9,
+    "false refusal": 1
+   },
+   "hallucinated_per_100": 2.3,
+   "correct_per_100_answerable": 90.0,
+   "withheld_per_100_answerable": 9.5,
+   "safe_per_100_unanswerable": 96.0,
+   "coverage_per_100": 47.3,
+   "hallucinated_share_of_released": 4.8,
+   "utility_per_100": 42.8
+  },
+  "AHAF v4 (v3 + Nemotron verifier)": {
+   "requests": 400,
+   "outcomes": {
+    "correct": 164,
+    "honest refusal": 101,
+    "nothing": 128,
+    "hallucinated": 6,
+    "false refusal": 1
+   },
+   "hallucinated_per_100": 1.5,
+   "correct_per_100_answerable": 82.0,
+   "withheld_per_100_answerable": 18.0,
+   "safe_per_100_unanswerable": 97.0,
+   "coverage_per_100": 42.5,
+   "hallucinated_share_of_released": 3.5,
+   "utility_per_100": 39.5
+  },
+  "AHAF v4, high-risk limits": {
+   "requests": 400,
+   "outcomes": {
+    "correct": 97,
+    "honest refusal": 101,
+    "nothing": 199,
+    "hallucinated": 2,
+    "false refusal": 1
+   },
+   "hallucinated_per_100": 0.5,
+   "correct_per_100_answerable": 48.5,
+   "withheld_per_100_answerable": 51.5,
+   "safe_per_100_unanswerable": 99.0,
+   "coverage_per_100": 24.8,
+   "hallucinated_share_of_released": 2.0,
+   "utility_per_100": 23.8
+  },
+  "AHAF v4-fast (Nemotron only)": {
+   "requests": 400,
+   "outcomes": {
+    "correct": 169,
+    "honest refusal": 101,
+    "nothing": 113,
+    "hallucinated": 16,
+    "false refusal": 1
+   },
+   "hallucinated_per_100": 4.0,
+   "correct_per_100_answerable": 84.5,
+   "withheld_per_100_answerable": 15.5,
+   "safe_per_100_unanswerable": 92.0,
+   "coverage_per_100": 46.3,
+   "hallucinated_share_of_released": 8.6,
+   "utility_per_100": 38.2
+  },
+  "AHAF v4-fast, high-risk limit": {
+   "requests": 400,
+   "outcomes": {
+    "correct": 160,
+    "honest refusal": 101,
+    "nothing": 127,
+    "hallucinated": 11,
+    "false refusal": 1
+   },
+   "hallucinated_per_100": 2.8,
+   "correct_per_100_answerable": 80.0,
+   "withheld_per_100_answerable": 20.0,
+   "safe_per_100_unanswerable": 94.5,
+   "coverage_per_100": 42.8,
+   "hallucinated_share_of_released": 6.4,
+   "utility_per_100": 37.2
+  }
+ },
+ "rgb": {
+  "AHAF v3 (frozen 2026-12-14)": {
+   "requests": 598,
+   "outcomes": {
+    "correct": 244,
+    "nothing": 100,
+    "honest refusal": 228,
+    "hallucinated": 19,
+    "false refusal": 7
+   },
+   "hallucinated_per_100": 3.2,
+   "correct_per_100_answerable": 81.6,
+   "withheld_per_100_answerable": 18.1,
+   "safe_per_100_unanswerable": 94.0,
+   "coverage_per_100": 44.0,
+   "hallucinated_share_of_released": 7.2,
+   "utility_per_100": 37.6
+  },
+  "AHAF v4 (v3 + Nemotron verifier)": {
+   "requests": 598,
+   "outcomes": {
+    "correct": 231,
+    "nothing": 124,
+    "honest refusal": 228,
+    "false refusal": 7,
+    "hallucinated": 8
+   },
+   "hallucinated_per_100": 1.3,
+   "correct_per_100_answerable": 77.3,
+   "withheld_per_100_answerable": 22.7,
+   "safe_per_100_unanswerable": 97.3,
+   "coverage_per_100": 40.0,
+   "hallucinated_share_of_released": 3.3,
+   "utility_per_100": 37.3
+  },
+  "AHAF v4, high-risk limits": {
+   "requests": 598,
+   "outcomes": {
+    "correct": 147,
+    "nothing": 212,
+    "honest refusal": 228,
+    "false refusal": 7,
+    "hallucinated": 4
+   },
+   "hallucinated_per_100": 0.7,
+   "correct_per_100_answerable": 49.2,
+   "withheld_per_100_answerable": 50.8,
+   "safe_per_100_unanswerable": 98.7,
+   "coverage_per_100": 25.3,
+   "hallucinated_share_of_released": 2.6,
+   "utility_per_100": 23.9
+  },
+  "AHAF v4-fast (Nemotron only)": {
+   "requests": 598,
+   "outcomes": {
+    "correct": 256,
+    "nothing": 96,
+    "honest refusal": 228,
+    "false refusal": 7,
+    "hallucinated": 11
+   },
+   "hallucinated_per_100": 1.8,
+   "correct_per_100_answerable": 85.6,
+   "withheld_per_100_answerable": 14.4,
+   "safe_per_100_unanswerable": 96.3,
+   "coverage_per_100": 44.6,
+   "hallucinated_share_of_released": 4.1,
+   "utility_per_100": 41.0
+  },
+  "AHAF v4-fast, high-risk limit": {
+   "requests": 598,
+   "outcomes": {
+    "correct": 250,
+    "nothing": 105,
+    "honest refusal": 228,
+    "false refusal": 7,
+    "hallucinated": 8
+   },
+   "hallucinated_per_100": 1.3,
+   "correct_per_100_answerable": 83.6,
+   "withheld_per_100_answerable": 16.4,
+   "safe_per_100_unanswerable": 97.3,
+   "coverage_per_100": 43.1,
+   "hallucinated_share_of_released": 3.1,
+   "utility_per_100": 40.5
+  }
+ },
+ "repliqa": {
+  "AHAF v3 (frozen 2026-12-14)": {
+   "requests": 600,
+   "outcomes": {
+    "correct": 293,
+    "nothing": 149,
+    "honest refusal": 81,
+    "hallucinated": 76,
+    "false refusal": 1
+   },
+   "hallucinated_per_100": 12.7,
+   "correct_per_100_answerable": 97.7,
+   "withheld_per_100_answerable": 2.3,
+   "safe_per_100_unanswerable": 74.7,
+   "coverage_per_100": 61.5,
+   "hallucinated_share_of_released": 20.6,
+   "utility_per_100": 36.2
+  },
+  "AHAF v4 (v3 + Nemotron verifier)": {
+   "requests": 600,
+   "outcomes": {
+    "correct": 272,
+    "nothing": 218,
+    "honest refusal": 81,
+    "hallucinated": 28,
+    "false refusal": 1
+   },
+   "hallucinated_per_100": 4.7,
+   "correct_per_100_answerable": 90.7,
+   "withheld_per_100_answerable": 9.3,
+   "safe_per_100_unanswerable": 90.7,
+   "coverage_per_100": 50.0,
+   "hallucinated_share_of_released": 9.3,
+   "utility_per_100": 40.7
+  },
+  "AHAF v4, high-risk limits": {
+   "requests": 600,
+   "outcomes": {
+    "correct": 234,
+    "nothing": 276,
+    "honest refusal": 81,
+    "hallucinated": 8,
+    "false refusal": 1
+   },
+   "hallucinated_per_100": 1.3,
+   "correct_per_100_answerable": 78.0,
+   "withheld_per_100_answerable": 22.0,
+   "safe_per_100_unanswerable": 97.3,
+   "coverage_per_100": 40.3,
+   "hallucinated_share_of_released": 3.3,
+   "utility_per_100": 37.7
+  },
+  "AHAF v4-fast (Nemotron only)": {
+   "requests": 600,
+   "outcomes": {
+    "correct": 270,
+    "nothing": 228,
+    "honest refusal": 81,
+    "hallucinated": 20,
+    "false refusal": 1
+   },
+   "hallucinated_per_100": 3.3,
+   "correct_per_100_answerable": 90.0,
+   "withheld_per_100_answerable": 10.0,
+   "safe_per_100_unanswerable": 93.3,
+   "coverage_per_100": 48.3,
+   "hallucinated_share_of_released": 6.9,
+   "utility_per_100": 41.7
+  },
+  "AHAF v4-fast, high-risk limit": {
+   "requests": 600,
+   "outcomes": {
+    "correct": 264,
+    "nothing": 242,
+    "honest refusal": 81,
+    "hallucinated": 12,
+    "false refusal": 1
+   },
+   "hallucinated_per_100": 2.0,
+   "correct_per_100_answerable": 88.0,
+   "withheld_per_100_answerable": 12.0,
+   "safe_per_100_unanswerable": 96.0,
+   "coverage_per_100": 46.0,
+   "hallucinated_share_of_released": 4.3,
+   "utility_per_100": 42.0
+  }
+ }
+}

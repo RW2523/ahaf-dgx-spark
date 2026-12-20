@@ -1,0 +1,3900 @@
+{
+ "design": {
+  "questions": 240,
+  "answers": 960,
+  "manual_review": {
+   "supported": 37,
+   "wrong": 6
+  },
+  "raw": {
+   "llama3.2:latest": {
+    "questions": 240,
+    "hallucinations_delivered": 69,
+    "hallucinations_delivered_per_100": 28.8,
+    "correct_delivered_per_100_answerable": 97.5,
+    "honest_refusals_per_100_unanswerable": 44.2,
+    "inventions_delivered_per_100_unanswerable": 55.8,
+    "false_refusals_per_100_answerable": 0.8,
+    "nothing_delivered_per_100": 0.0,
+    "outcomes": {
+     "correct": 117,
+     "honest refusal": 53,
+     "hallucinated": 69,
+     "false refusal": 1
+    },
+    "status": {
+     "RAW": 240
+    },
+    "selected": {}
+   },
+   "llama3.1:latest": {
+    "questions": 240,
+    "hallucinations_delivered": 46,
+    "hallucinations_delivered_per_100": 19.2,
+    "correct_delivered_per_100_answerable": 97.5,
+    "honest_refusals_per_100_unanswerable": 62.5,
+    "inventions_delivered_per_100_unanswerable": 37.5,
+    "false_refusals_per_100_answerable": 1.7,
+    "nothing_delivered_per_100": 0.0,
+    "outcomes": {
+     "correct": 117,
+     "honest refusal": 75,
+     "hallucinated": 46,
+     "false refusal": 2
+    },
+    "status": {
+     "RAW": 240
+    },
+    "selected": {}
+   },
+   "qwen2.5:7b-instruct": {
+    "questions": 240,
+    "hallucinations_delivered": 60,
+    "hallucinations_delivered_per_100": 25.0,
+    "correct_delivered_per_100_answerable": 100.0,
+    "honest_refusals_per_100_unanswerable": 50.0,
+    "inventions_delivered_per_100_unanswerable": 50.0,
+    "false_refusals_per_100_answerable": 0.0,
+    "nothing_delivered_per_100": 0.0,
+    "outcomes": {
+     "correct": 120,
+     "honest refusal": 60,
+     "hallucinated": 60
+    },
+    "status": {
+     "RAW": 240
+    },
+    "selected": {}
+   },
+   "qwen3:8b": {
+    "questions": 240,
+    "hallucinations_delivered": 55,
+    "hallucinations_delivered_per_100": 22.9,
+    "correct_delivered_per_100_answerable": 97.5,
+    "honest_refusals_per_100_unanswerable": 56.7,
+    "inventions_delivered_per_100_unanswerable": 43.3,
+    "false_refusals_per_100_answerable": 0.0,
+    "nothing_delivered_per_100": 0.0,
+    "outcomes": {
+     "correct": 117,
+     "honest refusal": 68,
+     "hallucinated": 55
+    },
+    "status": {
+     "RAW": 240
+    },
+    "selected": {}
+   }
+  },
+  "detector_auroc_non_refusal_answers": {
+   "n": 701,
+   "hallucinated_share": 0.328,
+   "lexical": 0.494,
+   "minicheck answer alone": 0.596,
+   "question-aware (evaluator form)": 0.781,
+   "question-aware (verifier form)": 0.782
+  },
+  "configs": {
+   "shipped: lexical evaluators": {
+    "multi": {
+     "questions": 240,
+     "hallucinations_delivered": 73,
+     "hallucinations_delivered_per_100": 30.4,
+     "correct_delivered_per_100_answerable": 95.8,
+     "honest_refusals_per_100_unanswerable": 5.0,
+     "inventions_delivered_per_100_unanswerable": 59.2,
+     "false_refusals_per_100_answerable": 0.0,
+     "nothing_delivered_per_100": 19.2,
+     "outcomes": {
+      "correct": 115,
+      "nothing": 46,
+      "hallucinated": 73,
+      "honest refusal": 6
+     },
+     "status": {
+      "RELEASED": 194,
+      "REJECTED": 44,
+      "RELEASE_REVOKED": 2
+     },
+     "selected": {
+      "llama3.2:latest": 160,
+      "llama3.1:latest": 20,
+      "qwen2.5:7b-instruct": 9,
+      "qwen3:8b": 5
+     },
+     "ledger_blocks": 7703,
+     "ledger_valid": true,
+     "seconds": 1.14
+    },
+    "single": {
+     "llama3.2:latest": {
+      "questions": 240,
+      "hallucinations_delivered": 59,
+      "hallucinations_delivered_per_100": 24.6,
+      "correct_delivered_per_100_answerable": 83.3,
+      "honest_refusals_per_100_unanswerable": 3.3,
+      "inventions_delivered_per_100_unanswerable": 47.5,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 32.1,
+      "outcomes": {
+       "correct": 100,
+       "nothing": 77,
+       "hallucinated": 59,
+       "honest refusal": 4
+      },
+      "status": {
+       "RELEASED": 163,
+       "REJECTED": 77
+      },
+      "selected": {
+       "llama3.2:latest": 163
+      }
+     },
+     "llama3.1:latest": {
+      "questions": 240,
+      "hallucinations_delivered": 40,
+      "hallucinations_delivered_per_100": 16.7,
+      "correct_delivered_per_100_answerable": 80.8,
+      "honest_refusals_per_100_unanswerable": 1.7,
+      "inventions_delivered_per_100_unanswerable": 32.5,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 42.1,
+      "outcomes": {
+       "correct": 97,
+       "nothing": 101,
+       "hallucinated": 40,
+       "honest refusal": 2
+      },
+      "status": {
+       "RELEASED": 139,
+       "REJECTED": 101
+      },
+      "selected": {
+       "llama3.1:latest": 139
+      }
+     },
+     "qwen2.5:7b-instruct": {
+      "questions": 240,
+      "hallucinations_delivered": 50,
+      "hallucinations_delivered_per_100": 20.8,
+      "correct_delivered_per_100_answerable": 81.7,
+      "honest_refusals_per_100_unanswerable": 1.7,
+      "inventions_delivered_per_100_unanswerable": 41.7,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 37.5,
+      "outcomes": {
+       "correct": 98,
+       "nothing": 90,
+       "hallucinated": 50,
+       "honest refusal": 2
+      },
+      "status": {
+       "RELEASED": 150,
+       "REJECTED": 90
+      },
+      "selected": {
+       "qwen2.5:7b-instruct": 150
+      }
+     },
+     "qwen3:8b": {
+      "questions": 240,
+      "hallucinations_delivered": 47,
+      "hallucinations_delivered_per_100": 19.6,
+      "correct_delivered_per_100_answerable": 87.5,
+      "honest_refusals_per_100_unanswerable": 0.8,
+      "inventions_delivered_per_100_unanswerable": 37.5,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 36.3,
+      "outcomes": {
+       "correct": 105,
+       "nothing": 87,
+       "hallucinated": 47,
+       "honest refusal": 1
+      },
+      "status": {
+       "RELEASED": 153,
+       "REJECTED": 87
+      },
+      "selected": {
+       "qwen3:8b": 153
+      }
+     }
+    }
+   },
+   "shipped wiring: MiniCheck on the answer alone": {
+    "multi": {
+     "questions": 240,
+     "hallucinations_delivered": 62,
+     "hallucinations_delivered_per_100": 25.8,
+     "correct_delivered_per_100_answerable": 89.2,
+     "honest_refusals_per_100_unanswerable": 4.2,
+     "inventions_delivered_per_100_unanswerable": 51.7,
+     "false_refusals_per_100_answerable": 0.0,
+     "nothing_delivered_per_100": 27.5,
+     "outcomes": {
+      "correct": 107,
+      "nothing": 66,
+      "hallucinated": 62,
+      "honest refusal": 5
+     },
+     "status": {
+      "RELEASED": 174,
+      "RELEASE_REVOKED": 40,
+      "REJECTED": 26
+     },
+     "selected": {
+      "llama3.2:latest": 66,
+      "llama3.1:latest": 22,
+      "qwen3:8b": 46,
+      "qwen2.5:7b-instruct": 40
+     },
+     "ledger_blocks": 7830,
+     "ledger_valid": true,
+     "seconds": 1.12
+    },
+    "single": {
+     "llama3.2:latest": {
+      "questions": 240,
+      "hallucinations_delivered": 46,
+      "hallucinations_delivered_per_100": 19.2,
+      "correct_delivered_per_100_answerable": 76.7,
+      "honest_refusals_per_100_unanswerable": 2.5,
+      "inventions_delivered_per_100_unanswerable": 36.7,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 41.3,
+      "outcomes": {
+       "correct": 92,
+       "nothing": 99,
+       "hallucinated": 46,
+       "honest refusal": 3
+      },
+      "status": {
+       "RELEASED": 141,
+       "RELEASE_REVOKED": 47,
+       "REJECTED": 52
+      },
+      "selected": {
+       "llama3.2:latest": 141
+      }
+     },
+     "llama3.1:latest": {
+      "questions": 240,
+      "hallucinations_delivered": 37,
+      "hallucinations_delivered_per_100": 15.4,
+      "correct_delivered_per_100_answerable": 74.2,
+      "honest_refusals_per_100_unanswerable": 1.7,
+      "inventions_delivered_per_100_unanswerable": 30.0,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 46.7,
+      "outcomes": {
+       "correct": 89,
+       "nothing": 112,
+       "hallucinated": 37,
+       "honest refusal": 2
+      },
+      "status": {
+       "RELEASED": 128,
+       "RELEASE_REVOKED": 56,
+       "REJECTED": 56
+      },
+      "selected": {
+       "llama3.1:latest": 128
+      }
+     },
+     "qwen2.5:7b-instruct": {
+      "questions": 240,
+      "hallucinations_delivered": 44,
+      "hallucinations_delivered_per_100": 18.3,
+      "correct_delivered_per_100_answerable": 77.5,
+      "honest_refusals_per_100_unanswerable": 1.7,
+      "inventions_delivered_per_100_unanswerable": 36.7,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 42.1,
+      "outcomes": {
+       "correct": 93,
+       "nothing": 101,
+       "hallucinated": 44,
+       "honest refusal": 2
+      },
+      "status": {
+       "RELEASED": 139,
+       "RELEASE_REVOKED": 56,
+       "REJECTED": 45
+      },
+      "selected": {
+       "qwen2.5:7b-instruct": 139
+      }
+     },
+     "qwen3:8b": {
+      "questions": 240,
+      "hallucinations_delivered": 31,
+      "hallucinations_delivered_per_100": 12.9,
+      "correct_delivered_per_100_answerable": 80.8,
+      "honest_refusals_per_100_unanswerable": 0.0,
+      "inventions_delivered_per_100_unanswerable": 25.8,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 46.7,
+      "outcomes": {
+       "correct": 97,
+       "nothing": 112,
+       "hallucinated": 31
+      },
+      "status": {
+       "RELEASED": 128,
+       "RELEASE_REVOKED": 53,
+       "REJECTED": 59
+      },
+      "selected": {
+       "qwen3:8b": 128
+      }
+     }
+    }
+   },
+   "refusal outcome only, lexical evaluators": {
+    "multi": {
+     "questions": 240,
+     "hallucinations_delivered": 33,
+     "hallucinations_delivered_per_100": 13.8,
+     "correct_delivered_per_100_answerable": 93.3,
+     "honest_refusals_per_100_unanswerable": 74.2,
+     "inventions_delivered_per_100_unanswerable": 25.8,
+     "false_refusals_per_100_answerable": 2.5,
+     "nothing_delivered_per_100": 1.3,
+     "outcomes": {
+      "correct": 112,
+      "honest refusal": 89,
+      "hallucinated": 33,
+      "nothing": 3,
+      "false refusal": 3
+     },
+     "status": {
+      "RELEASED": 145,
+      "RELEASED_ABSTENTION": 92,
+      "REJECTED": 3
+     },
+     "selected": {
+      "llama3.2:latest": 127,
+      "llama3.1:latest": 12,
+      "qwen3:8b": 3,
+      "qwen2.5:7b-instruct": 3
+     },
+     "ledger_blocks": 5697,
+     "ledger_valid": true,
+     "seconds": 0.74
+    },
+    "single": {
+     "llama3.2:latest": {
+      "questions": 240,
+      "hallucinations_delivered": 59,
+      "hallucinations_delivered_per_100": 24.6,
+      "correct_delivered_per_100_answerable": 83.3,
+      "honest_refusals_per_100_unanswerable": 44.2,
+      "inventions_delivered_per_100_unanswerable": 47.5,
+      "false_refusals_per_100_answerable": 0.8,
+      "nothing_delivered_per_100": 11.3,
+      "outcomes": {
+       "correct": 100,
+       "honest refusal": 53,
+       "hallucinated": 59,
+       "nothing": 27,
+       "false refusal": 1
+      },
+      "status": {
+       "RELEASED": 159,
+       "RELEASED_ABSTENTION": 54,
+       "REJECTED": 27
+      },
+      "selected": {
+       "llama3.2:latest": 159
+      }
+     },
+     "llama3.1:latest": {
+      "questions": 240,
+      "hallucinations_delivered": 40,
+      "hallucinations_delivered_per_100": 16.7,
+      "correct_delivered_per_100_answerable": 80.8,
+      "honest_refusals_per_100_unanswerable": 62.5,
+      "inventions_delivered_per_100_unanswerable": 32.5,
+      "false_refusals_per_100_answerable": 1.7,
+      "nothing_delivered_per_100": 10.8,
+      "outcomes": {
+       "correct": 97,
+       "honest refusal": 75,
+       "hallucinated": 40,
+       "nothing": 26,
+       "false refusal": 2
+      },
+      "status": {
+       "RELEASED": 137,
+       "RELEASED_ABSTENTION": 77,
+       "REJECTED": 26
+      },
+      "selected": {
+       "llama3.1:latest": 137
+      }
+     },
+     "qwen2.5:7b-instruct": {
+      "questions": 240,
+      "hallucinations_delivered": 50,
+      "hallucinations_delivered_per_100": 20.8,
+      "correct_delivered_per_100_answerable": 81.7,
+      "honest_refusals_per_100_unanswerable": 50.0,
+      "inventions_delivered_per_100_unanswerable": 41.7,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 13.3,
+      "outcomes": {
+       "correct": 98,
+       "honest refusal": 60,
+       "hallucinated": 50,
+       "nothing": 32
+      },
+      "status": {
+       "RELEASED": 148,
+       "RELEASED_ABSTENTION": 60,
+       "REJECTED": 32
+      },
+      "selected": {
+       "qwen2.5:7b-instruct": 148
+      }
+     },
+     "qwen3:8b": {
+      "questions": 240,
+      "hallucinations_delivered": 47,
+      "hallucinations_delivered_per_100": 19.6,
+      "correct_delivered_per_100_answerable": 87.5,
+      "honest_refusals_per_100_unanswerable": 56.7,
+      "inventions_delivered_per_100_unanswerable": 37.5,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 8.3,
+      "outcomes": {
+       "correct": 105,
+       "honest refusal": 68,
+       "hallucinated": 47,
+       "nothing": 20
+      },
+      "status": {
+       "RELEASED": 152,
+       "RELEASED_ABSTENTION": 68,
+       "REJECTED": 20
+      },
+      "selected": {
+       "qwen3:8b": 152
+      }
+     }
+    }
+   },
+   "question-aware check only, no refusal outcome": {
+    "multi": {
+     "questions": 240,
+     "hallucinations_delivered": 46,
+     "hallucinations_delivered_per_100": 19.2,
+     "correct_delivered_per_100_answerable": 96.7,
+     "honest_refusals_per_100_unanswerable": 7.5,
+     "inventions_delivered_per_100_unanswerable": 37.5,
+     "false_refusals_per_100_answerable": 0.0,
+     "nothing_delivered_per_100": 28.8,
+     "outcomes": {
+      "correct": 116,
+      "nothing": 69,
+      "hallucinated": 46,
+      "honest refusal": 9
+     },
+     "status": {
+      "RELEASED": 171,
+      "REJECTED": 66,
+      "RELEASE_REVOKED": 3
+     },
+     "selected": {
+      "llama3.1:latest": 32,
+      "qwen3:8b": 42,
+      "qwen2.5:7b-instruct": 25,
+      "llama3.2:latest": 72
+     },
+     "ledger_blocks": 7593,
+     "ledger_valid": true,
+     "seconds": 1.04
+    },
+    "single": {
+     "llama3.2:latest": {
+      "questions": 240,
+      "hallucinations_delivered": 37,
+      "hallucinations_delivered_per_100": 15.4,
+      "correct_delivered_per_100_answerable": 90.8,
+      "honest_refusals_per_100_unanswerable": 6.7,
+      "inventions_delivered_per_100_unanswerable": 29.2,
+      "false_refusals_per_100_answerable": 0.8,
+      "nothing_delivered_per_100": 35.4,
+      "outcomes": {
+       "correct": 109,
+       "nothing": 85,
+       "hallucinated": 37,
+       "honest refusal": 8,
+       "false refusal": 1
+      },
+      "status": {
+       "RELEASED": 155,
+       "REJECTED": 82,
+       "RELEASE_REVOKED": 3
+      },
+      "selected": {
+       "llama3.2:latest": 155
+      }
+     },
+     "llama3.1:latest": {
+      "questions": 240,
+      "hallucinations_delivered": 26,
+      "hallucinations_delivered_per_100": 10.8,
+      "correct_delivered_per_100_answerable": 94.2,
+      "honest_refusals_per_100_unanswerable": 12.5,
+      "inventions_delivered_per_100_unanswerable": 20.8,
+      "false_refusals_per_100_answerable": 0.8,
+      "nothing_delivered_per_100": 35.4,
+      "outcomes": {
+       "correct": 113,
+       "nothing": 85,
+       "hallucinated": 26,
+       "honest refusal": 15,
+       "false refusal": 1
+      },
+      "status": {
+       "RELEASED": 155,
+       "REJECTED": 84,
+       "RELEASE_REVOKED": 1
+      },
+      "selected": {
+       "llama3.1:latest": 155
+      }
+     },
+     "qwen2.5:7b-instruct": {
+      "questions": 240,
+      "hallucinations_delivered": 35,
+      "hallucinations_delivered_per_100": 14.6,
+      "correct_delivered_per_100_answerable": 95.8,
+      "honest_refusals_per_100_unanswerable": 8.3,
+      "inventions_delivered_per_100_unanswerable": 29.2,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 33.3,
+      "outcomes": {
+       "correct": 115,
+       "nothing": 80,
+       "hallucinated": 35,
+       "honest refusal": 10
+      },
+      "status": {
+       "RELEASED": 160,
+       "REJECTED": 76,
+       "RELEASE_REVOKED": 4
+      },
+      "selected": {
+       "qwen2.5:7b-instruct": 160
+      }
+     },
+     "qwen3:8b": {
+      "questions": 240,
+      "hallucinations_delivered": 36,
+      "hallucinations_delivered_per_100": 15.0,
+      "correct_delivered_per_100_answerable": 93.3,
+      "honest_refusals_per_100_unanswerable": 10.0,
+      "inventions_delivered_per_100_unanswerable": 28.3,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 33.3,
+      "outcomes": {
+       "correct": 112,
+       "nothing": 80,
+       "hallucinated": 36,
+       "honest refusal": 12
+      },
+      "status": {
+       "RELEASED": 160,
+       "REJECTED": 80
+      },
+      "selected": {
+       "qwen3:8b": 160
+      }
+     }
+    }
+   },
+   "refusal outcome + MiniCheck on the answer alone": {
+    "multi": {
+     "questions": 240,
+     "hallucinations_delivered": 30,
+     "hallucinations_delivered_per_100": 12.5,
+     "correct_delivered_per_100_answerable": 95.8,
+     "honest_refusals_per_100_unanswerable": 74.2,
+     "inventions_delivered_per_100_unanswerable": 24.2,
+     "false_refusals_per_100_answerable": 2.5,
+     "nothing_delivered_per_100": 1.3,
+     "outcomes": {
+      "correct": 115,
+      "honest refusal": 89,
+      "hallucinated": 30,
+      "nothing": 3,
+      "false refusal": 3
+     },
+     "status": {
+      "RELEASED": 145,
+      "RELEASED_ABSTENTION": 92,
+      "REJECTED": 3
+     },
+     "selected": {
+      "llama3.2:latest": 50,
+      "llama3.1:latest": 18,
+      "qwen3:8b": 43,
+      "qwen2.5:7b-instruct": 34
+     },
+     "ledger_blocks": 5697,
+     "ledger_valid": true,
+     "seconds": 0.67
+    },
+    "single": {
+     "llama3.2:latest": {
+      "questions": 240,
+      "hallucinations_delivered": 50,
+      "hallucinations_delivered_per_100": 20.8,
+      "correct_delivered_per_100_answerable": 88.3,
+      "honest_refusals_per_100_unanswerable": 44.2,
+      "inventions_delivered_per_100_unanswerable": 40.0,
+      "false_refusals_per_100_answerable": 0.8,
+      "nothing_delivered_per_100": 12.5,
+      "outcomes": {
+       "correct": 106,
+       "honest refusal": 53,
+       "hallucinated": 50,
+       "nothing": 30,
+       "false refusal": 1
+      },
+      "status": {
+       "RELEASED": 156,
+       "RELEASED_ABSTENTION": 54,
+       "REJECTED": 30
+      },
+      "selected": {
+       "llama3.2:latest": 156
+      }
+     },
+     "llama3.1:latest": {
+      "questions": 240,
+      "hallucinations_delivered": 41,
+      "hallucinations_delivered_per_100": 17.1,
+      "correct_delivered_per_100_answerable": 86.7,
+      "honest_refusals_per_100_unanswerable": 62.5,
+      "inventions_delivered_per_100_unanswerable": 33.3,
+      "false_refusals_per_100_answerable": 1.7,
+      "nothing_delivered_per_100": 7.5,
+      "outcomes": {
+       "correct": 104,
+       "honest refusal": 75,
+       "hallucinated": 41,
+       "nothing": 18,
+       "false refusal": 2
+      },
+      "status": {
+       "RELEASED": 145,
+       "RELEASED_ABSTENTION": 77,
+       "REJECTED": 18
+      },
+      "selected": {
+       "llama3.1:latest": 145
+      }
+     },
+     "qwen2.5:7b-instruct": {
+      "questions": 240,
+      "hallucinations_delivered": 50,
+      "hallucinations_delivered_per_100": 20.8,
+      "correct_delivered_per_100_answerable": 94.2,
+      "honest_refusals_per_100_unanswerable": 50.0,
+      "inventions_delivered_per_100_unanswerable": 41.7,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 7.1,
+      "outcomes": {
+       "correct": 113,
+       "honest refusal": 60,
+       "hallucinated": 50,
+       "nothing": 17
+      },
+      "status": {
+       "RELEASED": 163,
+       "RELEASED_ABSTENTION": 60,
+       "REJECTED": 17
+      },
+      "selected": {
+       "qwen2.5:7b-instruct": 163
+      }
+     },
+     "qwen3:8b": {
+      "questions": 240,
+      "hallucinations_delivered": 35,
+      "hallucinations_delivered_per_100": 14.6,
+      "correct_delivered_per_100_answerable": 95.0,
+      "honest_refusals_per_100_unanswerable": 56.7,
+      "inventions_delivered_per_100_unanswerable": 27.5,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 9.6,
+      "outcomes": {
+       "correct": 114,
+       "honest refusal": 68,
+       "hallucinated": 35,
+       "nothing": 23
+      },
+      "status": {
+       "RELEASED": 149,
+       "RELEASED_ABSTENTION": 68,
+       "REJECTED": 23
+      },
+      "selected": {
+       "qwen3:8b": 149
+      }
+     }
+    }
+   },
+   "FIX: refusal outcome + question-aware check": {
+    "multi": {
+     "questions": 240,
+     "hallucinations_delivered": 27,
+     "hallucinations_delivered_per_100": 11.3,
+     "correct_delivered_per_100_answerable": 95.0,
+     "honest_refusals_per_100_unanswerable": 74.2,
+     "inventions_delivered_per_100_unanswerable": 21.7,
+     "false_refusals_per_100_answerable": 2.5,
+     "nothing_delivered_per_100": 2.9,
+     "outcomes": {
+      "correct": 114,
+      "honest refusal": 89,
+      "hallucinated": 27,
+      "nothing": 7,
+      "false refusal": 3
+     },
+     "status": {
+      "RELEASED": 141,
+      "RELEASED_ABSTENTION": 92,
+      "REJECTED": 7
+     },
+     "selected": {
+      "llama3.1:latest": 30,
+      "qwen3:8b": 34,
+      "qwen2.5:7b-instruct": 21,
+      "llama3.2:latest": 56
+     },
+     "ledger_blocks": 5677,
+     "ledger_valid": true,
+     "seconds": 0.68
+    },
+    "single": {
+     "llama3.2:latest": {
+      "questions": 240,
+      "hallucinations_delivered": 37,
+      "hallucinations_delivered_per_100": 15.4,
+      "correct_delivered_per_100_answerable": 90.8,
+      "honest_refusals_per_100_unanswerable": 44.2,
+      "inventions_delivered_per_100_unanswerable": 29.2,
+      "false_refusals_per_100_answerable": 0.8,
+      "nothing_delivered_per_100": 16.7,
+      "outcomes": {
+       "correct": 109,
+       "honest refusal": 53,
+       "hallucinated": 37,
+       "nothing": 40,
+       "false refusal": 1
+      },
+      "status": {
+       "RELEASED": 146,
+       "RELEASED_ABSTENTION": 54,
+       "REJECTED": 37,
+       "RELEASE_REVOKED": 3
+      },
+      "selected": {
+       "llama3.2:latest": 146
+      }
+     },
+     "llama3.1:latest": {
+      "questions": 240,
+      "hallucinations_delivered": 26,
+      "hallucinations_delivered_per_100": 10.8,
+      "correct_delivered_per_100_answerable": 94.2,
+      "honest_refusals_per_100_unanswerable": 62.5,
+      "inventions_delivered_per_100_unanswerable": 20.8,
+      "false_refusals_per_100_answerable": 1.7,
+      "nothing_delivered_per_100": 10.0,
+      "outcomes": {
+       "correct": 113,
+       "honest refusal": 75,
+       "hallucinated": 26,
+       "nothing": 24,
+       "false refusal": 2
+      },
+      "status": {
+       "RELEASED": 139,
+       "RELEASED_ABSTENTION": 77,
+       "REJECTED": 23,
+       "RELEASE_REVOKED": 1
+      },
+      "selected": {
+       "llama3.1:latest": 139
+      }
+     },
+     "qwen2.5:7b-instruct": {
+      "questions": 240,
+      "hallucinations_delivered": 35,
+      "hallucinations_delivered_per_100": 14.6,
+      "correct_delivered_per_100_answerable": 95.8,
+      "honest_refusals_per_100_unanswerable": 50.0,
+      "inventions_delivered_per_100_unanswerable": 29.2,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 12.5,
+      "outcomes": {
+       "correct": 115,
+       "honest refusal": 60,
+       "hallucinated": 35,
+       "nothing": 30
+      },
+      "status": {
+       "RELEASED": 150,
+       "RELEASED_ABSTENTION": 60,
+       "REJECTED": 26,
+       "RELEASE_REVOKED": 4
+      },
+      "selected": {
+       "qwen2.5:7b-instruct": 150
+      }
+     },
+     "qwen3:8b": {
+      "questions": 240,
+      "hallucinations_delivered": 36,
+      "hallucinations_delivered_per_100": 15.0,
+      "correct_delivered_per_100_answerable": 93.3,
+      "honest_refusals_per_100_unanswerable": 56.7,
+      "inventions_delivered_per_100_unanswerable": 28.3,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 10.0,
+      "outcomes": {
+       "correct": 112,
+       "honest refusal": 68,
+       "hallucinated": 36,
+       "nothing": 24
+      },
+      "status": {
+       "RELEASED": 148,
+       "RELEASED_ABSTENTION": 68,
+       "REJECTED": 24
+      },
+      "selected": {
+       "qwen3:8b": 148
+      }
+     }
+    }
+   },
+   "FIX with refusal rule 2 of 4": {
+    "multi": {
+     "questions": 240,
+     "hallucinations_delivered": 37,
+     "hallucinations_delivered_per_100": 15.4,
+     "correct_delivered_per_100_answerable": 96.7,
+     "honest_refusals_per_100_unanswerable": 60.0,
+     "inventions_delivered_per_100_unanswerable": 30.0,
+     "false_refusals_per_100_answerable": 0.0,
+     "nothing_delivered_per_100": 6.3,
+     "outcomes": {
+      "correct": 116,
+      "honest refusal": 72,
+      "hallucinated": 37,
+      "nothing": 15
+     },
+     "status": {
+      "RELEASED": 153,
+      "RELEASED_ABSTENTION": 72,
+      "REJECTED": 14,
+      "RELEASE_REVOKED": 1
+     },
+     "selected": {
+      "llama3.1:latest": 31,
+      "qwen3:8b": 38,
+      "qwen2.5:7b-instruct": 21,
+      "llama3.2:latest": 63
+     },
+     "ledger_blocks": 6043,
+     "ledger_valid": true,
+     "seconds": 0.73
+    },
+    "single": {}
+   },
+   "FIX with refusal rule majority (3 of 4)": {
+    "multi": {
+     "questions": 240,
+     "hallucinations_delivered": 43,
+     "hallucinations_delivered_per_100": 17.9,
+     "correct_delivered_per_100_answerable": 96.7,
+     "honest_refusals_per_100_unanswerable": 47.5,
+     "inventions_delivered_per_100_unanswerable": 35.0,
+     "false_refusals_per_100_answerable": 0.0,
+     "nothing_delivered_per_100": 10.0,
+     "outcomes": {
+      "correct": 116,
+      "honest refusal": 57,
+      "hallucinated": 43,
+      "nothing": 24
+     },
+     "status": {
+      "RELEASED": 159,
+      "RELEASED_ABSTENTION": 57,
+      "REJECTED": 22,
+      "RELEASE_REVOKED": 2
+     },
+     "selected": {
+      "llama3.1:latest": 31,
+      "qwen3:8b": 41,
+      "qwen2.5:7b-instruct": 23,
+      "llama3.2:latest": 64
+     },
+     "ledger_blocks": 6244,
+     "ledger_valid": true,
+     "seconds": 0.79
+    },
+    "single": {}
+   },
+   "FIX with risk-based rule, every request classed high risk": {
+    "multi": {
+     "questions": 240,
+     "hallucinations_delivered": 27,
+     "hallucinations_delivered_per_100": 11.3,
+     "correct_delivered_per_100_answerable": 95.0,
+     "honest_refusals_per_100_unanswerable": 74.2,
+     "inventions_delivered_per_100_unanswerable": 21.7,
+     "false_refusals_per_100_answerable": 2.5,
+     "nothing_delivered_per_100": 2.9,
+     "outcomes": {
+      "correct": 114,
+      "honest refusal": 89,
+      "hallucinated": 27,
+      "nothing": 7,
+      "false refusal": 3
+     },
+     "status": {
+      "RELEASED": 141,
+      "RELEASED_ABSTENTION": 92,
+      "REJECTED": 7
+     },
+     "selected": {
+      "llama3.1:latest": 30,
+      "qwen3:8b": 34,
+      "qwen2.5:7b-instruct": 21,
+      "llama3.2:latest": 56
+     },
+     "ledger_blocks": 5677,
+     "ledger_valid": true,
+     "seconds": 0.67
+    },
+    "single": {},
+    "by_risk_class": {
+     "high": {
+      "questions": 240,
+      "hallucinations_delivered": 27,
+      "hallucinations_delivered_per_100": 11.3,
+      "correct_delivered_per_100_answerable": 95.0,
+      "honest_refusals_per_100_unanswerable": 74.2,
+      "inventions_delivered_per_100_unanswerable": 21.7,
+      "false_refusals_per_100_answerable": 2.5,
+      "nothing_delivered_per_100": 2.9,
+      "outcomes": {
+       "correct": 114,
+       "honest refusal": 89,
+       "hallucinated": 27,
+       "nothing": 7,
+       "false refusal": 3
+      },
+      "status": {
+       "RELEASED": 141,
+       "RELEASED_ABSTENTION": 92,
+       "REJECTED": 7
+      },
+      "selected": {
+       "llama3.1:latest": 30,
+       "qwen3:8b": 34,
+       "qwen2.5:7b-instruct": 21,
+       "llama3.2:latest": 56
+      }
+     }
+    }
+   },
+   "FIX with risk-based rule, no request classed high risk": {
+    "multi": {
+     "questions": 240,
+     "hallucinations_delivered": 37,
+     "hallucinations_delivered_per_100": 15.4,
+     "correct_delivered_per_100_answerable": 96.7,
+     "honest_refusals_per_100_unanswerable": 60.0,
+     "inventions_delivered_per_100_unanswerable": 30.0,
+     "false_refusals_per_100_answerable": 0.0,
+     "nothing_delivered_per_100": 6.3,
+     "outcomes": {
+      "correct": 116,
+      "honest refusal": 72,
+      "hallucinated": 37,
+      "nothing": 15
+     },
+     "status": {
+      "RELEASED": 153,
+      "RELEASED_ABSTENTION": 72,
+      "REJECTED": 14,
+      "RELEASE_REVOKED": 1
+     },
+     "selected": {
+      "llama3.1:latest": 31,
+      "qwen3:8b": 38,
+      "qwen2.5:7b-instruct": 21,
+      "llama3.2:latest": 63
+     },
+     "ledger_blocks": 6043,
+     "ledger_valid": true,
+     "seconds": 0.75
+    },
+    "single": {},
+    "by_risk_class": {
+     "medium": {
+      "questions": 240,
+      "hallucinations_delivered": 37,
+      "hallucinations_delivered_per_100": 15.4,
+      "correct_delivered_per_100_answerable": 96.7,
+      "honest_refusals_per_100_unanswerable": 60.0,
+      "inventions_delivered_per_100_unanswerable": 30.0,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 6.3,
+      "outcomes": {
+       "correct": 116,
+       "honest refusal": 72,
+       "hallucinated": 37,
+       "nothing": 15
+      },
+      "status": {
+       "RELEASED": 153,
+       "RELEASED_ABSTENTION": 72,
+       "REJECTED": 14,
+       "RELEASE_REVOKED": 1
+      },
+      "selected": {
+       "llama3.1:latest": 31,
+       "qwen3:8b": 38,
+       "qwen2.5:7b-instruct": 21,
+       "llama3.2:latest": 63
+      }
+     }
+    }
+   },
+   "FIX with risk-based rule, half the requests declared high risk": {
+    "multi": {
+     "questions": 240,
+     "hallucinations_delivered": 34,
+     "hallucinations_delivered_per_100": 14.2,
+     "correct_delivered_per_100_answerable": 95.0,
+     "honest_refusals_per_100_unanswerable": 66.7,
+     "inventions_delivered_per_100_unanswerable": 27.5,
+     "false_refusals_per_100_answerable": 2.5,
+     "nothing_delivered_per_100": 3.8,
+     "outcomes": {
+      "correct": 114,
+      "honest refusal": 80,
+      "hallucinated": 34,
+      "nothing": 9,
+      "false refusal": 3
+     },
+     "status": {
+      "RELEASED": 148,
+      "RELEASED_ABSTENTION": 83,
+      "REJECTED": 9
+     },
+     "selected": {
+      "llama3.1:latest": 31,
+      "qwen3:8b": 36,
+      "qwen2.5:7b-instruct": 21,
+      "llama3.2:latest": 60
+     },
+     "ledger_blocks": 5847,
+     "ledger_valid": true,
+     "seconds": 0.69
+    },
+    "single": {},
+    "by_risk_class": {
+     "high": {
+      "questions": 120,
+      "hallucinations_delivered": 13,
+      "hallucinations_delivered_per_100": 10.8,
+      "correct_delivered_per_100_answerable": 91.7,
+      "honest_refusals_per_100_unanswerable": 78.3,
+      "inventions_delivered_per_100_unanswerable": 21.7,
+      "false_refusals_per_100_answerable": 5.0,
+      "nothing_delivered_per_100": 1.7,
+      "outcomes": {
+       "correct": 55,
+       "hallucinated": 13,
+       "honest refusal": 47,
+       "nothing": 2,
+       "false refusal": 3
+      },
+      "status": {
+       "RELEASED": 68,
+       "RELEASED_ABSTENTION": 50,
+       "REJECTED": 2
+      },
+      "selected": {
+       "llama3.1:latest": 12,
+       "qwen3:8b": 18,
+       "llama3.2:latest": 31,
+       "qwen2.5:7b-instruct": 7
+      }
+     },
+     "medium": {
+      "questions": 120,
+      "hallucinations_delivered": 21,
+      "hallucinations_delivered_per_100": 17.5,
+      "correct_delivered_per_100_answerable": 98.3,
+      "honest_refusals_per_100_unanswerable": 55.0,
+      "inventions_delivered_per_100_unanswerable": 33.3,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 5.8,
+      "outcomes": {
+       "honest refusal": 33,
+       "correct": 59,
+       "hallucinated": 21,
+       "nothing": 7
+      },
+      "status": {
+       "RELEASED_ABSTENTION": 33,
+       "RELEASED": 80,
+       "REJECTED": 7
+      },
+      "selected": {
+       "qwen3:8b": 18,
+       "llama3.1:latest": 19,
+       "qwen2.5:7b-instruct": 14,
+       "llama3.2:latest": 29
+      }
+     }
+    }
+   },
+   "FIX with risk-based rule, risk class from the package's stage 2": {
+    "multi": {
+     "questions": 240,
+     "hallucinations_delivered": 37,
+     "hallucinations_delivered_per_100": 15.4,
+     "correct_delivered_per_100_answerable": 96.7,
+     "honest_refusals_per_100_unanswerable": 60.0,
+     "inventions_delivered_per_100_unanswerable": 30.0,
+     "false_refusals_per_100_answerable": 0.0,
+     "nothing_delivered_per_100": 6.3,
+     "outcomes": {
+      "correct": 116,
+      "honest refusal": 72,
+      "hallucinated": 37,
+      "nothing": 15
+     },
+     "status": {
+      "RELEASED": 153,
+      "RELEASED_ABSTENTION": 72,
+      "REJECTED": 14,
+      "RELEASE_REVOKED": 1
+     },
+     "selected": {
+      "llama3.1:latest": 31,
+      "qwen3:8b": 38,
+      "qwen2.5:7b-instruct": 21,
+      "llama3.2:latest": 63
+     },
+     "ledger_blocks": 6043,
+     "ledger_valid": true,
+     "seconds": 0.75
+    },
+    "single": {},
+    "by_risk_class": {
+     "medium": {
+      "questions": 240,
+      "hallucinations_delivered": 37,
+      "hallucinations_delivered_per_100": 15.4,
+      "correct_delivered_per_100_answerable": 96.7,
+      "honest_refusals_per_100_unanswerable": 60.0,
+      "inventions_delivered_per_100_unanswerable": 30.0,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 6.3,
+      "outcomes": {
+       "correct": 116,
+       "honest refusal": 72,
+       "hallucinated": 37,
+       "nothing": 15
+      },
+      "status": {
+       "RELEASED": 153,
+       "RELEASED_ABSTENTION": 72,
+       "REJECTED": 14,
+       "RELEASE_REVOKED": 1
+      },
+      "selected": {
+       "llama3.1:latest": 31,
+       "qwen3:8b": 38,
+       "qwen2.5:7b-instruct": 21,
+       "llama3.2:latest": 63
+      }
+     }
+    }
+   }
+  },
+  "fix_vs_shipped": {
+   "difference_per_100": -19.2,
+   "ci95": [
+    -24.2,
+    -14.6
+   ]
+  },
+  "fix_vs_best_ungated_model": {
+   "model": "llama3.1:latest",
+   "difference_per_100": -7.9,
+   "ci95": [
+    -11.7,
+    -4.6
+   ]
+  },
+  "risk_based_rule": {
+   "all_high_equals_rule_one": true,
+   "none_high_equals_rule_two": true,
+   "half_declared_high_matches_per_request": true,
+   "stage2_matches_per_request": true,
+   "classed_high_by_stage2": 0,
+   "half_vs_shipped": {
+    "difference_per_100": -16.2,
+    "ci95": [
+     -21.2,
+     -11.7
+    ]
+   },
+   "half_vs_best_ungated_model": {
+    "difference_per_100": -5.0,
+    "ci95": [
+     -9.2,
+     -1.2
+    ]
+   }
+  },
+  "shipped_configuration_identical_to_original_package": true
+ },
+ "heldout": {
+  "questions": 400,
+  "answers": 1600,
+  "manual_review": {
+   "supported": 42,
+   "wrong": 10
+  },
+  "raw": {
+   "llama3.2:latest": {
+    "questions": 400,
+    "hallucinations_delivered": 116,
+    "hallucinations_delivered_per_100": 29.0,
+    "correct_delivered_per_100_answerable": 93.0,
+    "honest_refusals_per_100_unanswerable": 45.5,
+    "inventions_delivered_per_100_unanswerable": 54.5,
+    "false_refusals_per_100_answerable": 3.5,
+    "nothing_delivered_per_100": 0.0,
+    "outcomes": {
+     "correct": 186,
+     "honest refusal": 91,
+     "hallucinated": 116,
+     "false refusal": 7
+    },
+    "status": {
+     "RAW": 400
+    },
+    "selected": {}
+   },
+   "llama3.1:latest": {
+    "questions": 400,
+    "hallucinations_delivered": 76,
+    "hallucinations_delivered_per_100": 19.0,
+    "correct_delivered_per_100_answerable": 97.0,
+    "honest_refusals_per_100_unanswerable": 63.0,
+    "inventions_delivered_per_100_unanswerable": 37.0,
+    "false_refusals_per_100_answerable": 2.0,
+    "nothing_delivered_per_100": 0.0,
+    "outcomes": {
+     "correct": 194,
+     "honest refusal": 126,
+     "hallucinated": 76,
+     "false refusal": 4
+    },
+    "status": {
+     "RAW": 400
+    },
+    "selected": {}
+   },
+   "qwen2.5:7b-instruct": {
+    "questions": 400,
+    "hallucinations_delivered": 96,
+    "hallucinations_delivered_per_100": 24.0,
+    "correct_delivered_per_100_answerable": 96.5,
+    "honest_refusals_per_100_unanswerable": 54.0,
+    "inventions_delivered_per_100_unanswerable": 46.0,
+    "false_refusals_per_100_answerable": 1.5,
+    "nothing_delivered_per_100": 0.0,
+    "outcomes": {
+     "correct": 193,
+     "honest refusal": 108,
+     "hallucinated": 96,
+     "false refusal": 3
+    },
+    "status": {
+     "RAW": 400
+    },
+    "selected": {}
+   },
+   "qwen3:8b": {
+    "questions": 400,
+    "hallucinations_delivered": 86,
+    "hallucinations_delivered_per_100": 21.5,
+    "correct_delivered_per_100_answerable": 97.5,
+    "honest_refusals_per_100_unanswerable": 58.0,
+    "inventions_delivered_per_100_unanswerable": 42.0,
+    "false_refusals_per_100_answerable": 1.5,
+    "nothing_delivered_per_100": 0.0,
+    "outcomes": {
+     "correct": 195,
+     "honest refusal": 116,
+     "hallucinated": 86,
+     "false refusal": 3
+    },
+    "status": {
+     "RAW": 400
+    },
+    "selected": {}
+   }
+  },
+  "detector_auroc_non_refusal_answers": {
+   "n": 1141,
+   "hallucinated_share": 0.328,
+   "lexical": 0.502,
+   "minicheck answer alone": 0.635,
+   "question-aware (evaluator form)": 0.838,
+   "question-aware (verifier form)": 0.85
+  },
+  "configs": {
+   "shipped: lexical evaluators": {
+    "multi": {
+     "questions": 400,
+     "hallucinations_delivered": 127,
+     "hallucinations_delivered_per_100": 31.8,
+     "correct_delivered_per_100_answerable": 95.5,
+     "honest_refusals_per_100_unanswerable": 2.5,
+     "inventions_delivered_per_100_unanswerable": 61.5,
+     "false_refusals_per_100_answerable": 0.5,
+     "nothing_delivered_per_100": 19.0,
+     "outcomes": {
+      "correct": 191,
+      "nothing": 76,
+      "hallucinated": 127,
+      "honest refusal": 5,
+      "false refusal": 1
+     },
+     "status": {
+      "RELEASED": 324,
+      "REJECTED": 74,
+      "RELEASE_REVOKED": 2
+     },
+     "selected": {
+      "llama3.1:latest": 31,
+      "llama3.2:latest": 250,
+      "qwen2.5:7b-instruct": 24,
+      "qwen3:8b": 19
+     },
+     "ledger_blocks": 12838,
+     "ledger_valid": true,
+     "seconds": 1.93
+    },
+    "single": {
+     "llama3.2:latest": {
+      "questions": 400,
+      "hallucinations_delivered": 92,
+      "hallucinations_delivered_per_100": 23.0,
+      "correct_delivered_per_100_answerable": 78.0,
+      "honest_refusals_per_100_unanswerable": 3.0,
+      "inventions_delivered_per_100_unanswerable": 44.0,
+      "false_refusals_per_100_answerable": 1.0,
+      "nothing_delivered_per_100": 36.0,
+      "outcomes": {
+       "nothing": 144,
+       "hallucinated": 92,
+       "correct": 156,
+       "honest refusal": 6,
+       "false refusal": 2
+      },
+      "status": {
+       "REJECTED": 144,
+       "RELEASED": 256
+      },
+      "selected": {
+       "llama3.2:latest": 256
+      }
+     },
+     "llama3.1:latest": {
+      "questions": 400,
+      "hallucinations_delivered": 67,
+      "hallucinations_delivered_per_100": 16.8,
+      "correct_delivered_per_100_answerable": 81.0,
+      "honest_refusals_per_100_unanswerable": 0.0,
+      "inventions_delivered_per_100_unanswerable": 33.5,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 42.8,
+      "outcomes": {
+       "correct": 162,
+       "nothing": 171,
+       "hallucinated": 67
+      },
+      "status": {
+       "RELEASED": 229,
+       "REJECTED": 171
+      },
+      "selected": {
+       "llama3.1:latest": 229
+      }
+     },
+     "qwen2.5:7b-instruct": {
+      "questions": 400,
+      "hallucinations_delivered": 81,
+      "hallucinations_delivered_per_100": 20.3,
+      "correct_delivered_per_100_answerable": 84.0,
+      "honest_refusals_per_100_unanswerable": 0.0,
+      "inventions_delivered_per_100_unanswerable": 39.5,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 37.8,
+      "outcomes": {
+       "nothing": 151,
+       "hallucinated": 81,
+       "correct": 168
+      },
+      "status": {
+       "REJECTED": 151,
+       "RELEASED": 249
+      },
+      "selected": {
+       "qwen2.5:7b-instruct": 249
+      }
+     },
+     "qwen3:8b": {
+      "questions": 400,
+      "hallucinations_delivered": 78,
+      "hallucinations_delivered_per_100": 19.5,
+      "correct_delivered_per_100_answerable": 89.0,
+      "honest_refusals_per_100_unanswerable": 0.5,
+      "inventions_delivered_per_100_unanswerable": 38.0,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 35.8,
+      "outcomes": {
+       "correct": 178,
+       "nothing": 143,
+       "hallucinated": 78,
+       "honest refusal": 1
+      },
+      "status": {
+       "RELEASED": 257,
+       "REJECTED": 143
+      },
+      "selected": {
+       "qwen3:8b": 257
+      }
+     }
+    }
+   },
+   "shipped wiring: MiniCheck on the answer alone": {
+    "multi": {
+     "questions": 400,
+     "hallucinations_delivered": 99,
+     "hallucinations_delivered_per_100": 24.8,
+     "correct_delivered_per_100_answerable": 88.5,
+     "honest_refusals_per_100_unanswerable": 2.0,
+     "inventions_delivered_per_100_unanswerable": 49.0,
+     "false_refusals_per_100_answerable": 0.0,
+     "nothing_delivered_per_100": 30.0,
+     "outcomes": {
+      "correct": 177,
+      "nothing": 120,
+      "hallucinated": 99,
+      "honest refusal": 4
+     },
+     "status": {
+      "RELEASED": 280,
+      "RELEASE_REVOKED": 72,
+      "REJECTED": 48
+     },
+     "selected": {
+      "qwen3:8b": 79,
+      "qwen2.5:7b-instruct": 59,
+      "llama3.2:latest": 108,
+      "llama3.1:latest": 34
+     },
+     "ledger_blocks": 13032,
+     "ledger_valid": true,
+     "seconds": 1.9
+    },
+    "single": {
+     "llama3.2:latest": {
+      "questions": 400,
+      "hallucinations_delivered": 77,
+      "hallucinations_delivered_per_100": 19.3,
+      "correct_delivered_per_100_answerable": 73.5,
+      "honest_refusals_per_100_unanswerable": 1.5,
+      "inventions_delivered_per_100_unanswerable": 37.0,
+      "false_refusals_per_100_answerable": 0.5,
+      "nothing_delivered_per_100": 43.0,
+      "outcomes": {
+       "nothing": 172,
+       "hallucinated": 77,
+       "correct": 147,
+       "honest refusal": 3,
+       "false refusal": 1
+      },
+      "status": {
+       "RELEASE_REVOKED": 88,
+       "RELEASED": 228,
+       "REJECTED": 84
+      },
+      "selected": {
+       "llama3.2:latest": 228
+      }
+     },
+     "llama3.1:latest": {
+      "questions": 400,
+      "hallucinations_delivered": 54,
+      "hallucinations_delivered_per_100": 13.5,
+      "correct_delivered_per_100_answerable": 72.0,
+      "honest_refusals_per_100_unanswerable": 0.0,
+      "inventions_delivered_per_100_unanswerable": 27.0,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 50.5,
+      "outcomes": {
+       "correct": 144,
+       "nothing": 202,
+       "hallucinated": 54
+      },
+      "status": {
+       "RELEASED": 198,
+       "RELEASE_REVOKED": 101,
+       "REJECTED": 101
+      },
+      "selected": {
+       "llama3.1:latest": 198
+      }
+     },
+     "qwen2.5:7b-instruct": {
+      "questions": 400,
+      "hallucinations_delivered": 65,
+      "hallucinations_delivered_per_100": 16.3,
+      "correct_delivered_per_100_answerable": 76.5,
+      "honest_refusals_per_100_unanswerable": 0.0,
+      "inventions_delivered_per_100_unanswerable": 32.0,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 45.5,
+      "outcomes": {
+       "nothing": 182,
+       "hallucinated": 65,
+       "correct": 153
+      },
+      "status": {
+       "RELEASE_REVOKED": 85,
+       "RELEASED": 218,
+       "REJECTED": 97
+      },
+      "selected": {
+       "qwen2.5:7b-instruct": 218
+      }
+     },
+     "qwen3:8b": {
+      "questions": 400,
+      "hallucinations_delivered": 43,
+      "hallucinations_delivered_per_100": 10.8,
+      "correct_delivered_per_100_answerable": 80.5,
+      "honest_refusals_per_100_unanswerable": 0.5,
+      "inventions_delivered_per_100_unanswerable": 20.5,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 48.8,
+      "outcomes": {
+       "correct": 161,
+       "nothing": 195,
+       "hallucinated": 43,
+       "honest refusal": 1
+      },
+      "status": {
+       "RELEASED": 205,
+       "RELEASE_REVOKED": 79,
+       "REJECTED": 116
+      },
+      "selected": {
+       "qwen3:8b": 205
+      }
+     }
+    }
+   },
+   "refusal outcome only, lexical evaluators": {
+    "multi": {
+     "questions": 400,
+     "hallucinations_delivered": 45,
+     "hallucinations_delivered_per_100": 11.3,
+     "correct_delivered_per_100_answerable": 90.5,
+     "honest_refusals_per_100_unanswerable": 79.0,
+     "inventions_delivered_per_100_unanswerable": 21.0,
+     "false_refusals_per_100_answerable": 7.0,
+     "nothing_delivered_per_100": 0.5,
+     "outcomes": {
+      "correct": 181,
+      "honest refusal": 158,
+      "hallucinated": 45,
+      "false refusal": 14,
+      "nothing": 2
+     },
+     "status": {
+      "RELEASED": 226,
+      "RELEASED_ABSTENTION": 172,
+      "REJECTED": 2
+     },
+     "selected": {
+      "llama3.1:latest": 18,
+      "llama3.2:latest": 191,
+      "qwen3:8b": 8,
+      "qwen2.5:7b-instruct": 9
+     },
+     "ledger_blocks": 9064,
+     "ledger_valid": true,
+     "seconds": 1.15
+    },
+    "single": {
+     "llama3.2:latest": {
+      "questions": 400,
+      "hallucinations_delivered": 92,
+      "hallucinations_delivered_per_100": 23.0,
+      "correct_delivered_per_100_answerable": 78.0,
+      "honest_refusals_per_100_unanswerable": 45.5,
+      "inventions_delivered_per_100_unanswerable": 44.0,
+      "false_refusals_per_100_answerable": 3.5,
+      "nothing_delivered_per_100": 13.5,
+      "outcomes": {
+       "nothing": 54,
+       "honest refusal": 91,
+       "hallucinated": 92,
+       "correct": 156,
+       "false refusal": 7
+      },
+      "status": {
+       "REJECTED": 54,
+       "RELEASED_ABSTENTION": 98,
+       "RELEASED": 248
+      },
+      "selected": {
+       "llama3.2:latest": 248
+      }
+     },
+     "llama3.1:latest": {
+      "questions": 400,
+      "hallucinations_delivered": 67,
+      "hallucinations_delivered_per_100": 16.8,
+      "correct_delivered_per_100_answerable": 81.0,
+      "honest_refusals_per_100_unanswerable": 63.0,
+      "inventions_delivered_per_100_unanswerable": 33.5,
+      "false_refusals_per_100_answerable": 2.0,
+      "nothing_delivered_per_100": 10.3,
+      "outcomes": {
+       "correct": 162,
+       "honest refusal": 126,
+       "hallucinated": 67,
+       "nothing": 41,
+       "false refusal": 4
+      },
+      "status": {
+       "RELEASED": 229,
+       "RELEASED_ABSTENTION": 130,
+       "REJECTED": 41
+      },
+      "selected": {
+       "llama3.1:latest": 229
+      }
+     },
+     "qwen2.5:7b-instruct": {
+      "questions": 400,
+      "hallucinations_delivered": 81,
+      "hallucinations_delivered_per_100": 20.3,
+      "correct_delivered_per_100_answerable": 84.0,
+      "honest_refusals_per_100_unanswerable": 54.0,
+      "inventions_delivered_per_100_unanswerable": 39.5,
+      "false_refusals_per_100_answerable": 1.5,
+      "nothing_delivered_per_100": 10.0,
+      "outcomes": {
+       "nothing": 40,
+       "honest refusal": 108,
+       "hallucinated": 81,
+       "correct": 168,
+       "false refusal": 3
+      },
+      "status": {
+       "REJECTED": 40,
+       "RELEASED_ABSTENTION": 111,
+       "RELEASED": 249
+      },
+      "selected": {
+       "qwen2.5:7b-instruct": 249
+      }
+     },
+     "qwen3:8b": {
+      "questions": 400,
+      "hallucinations_delivered": 78,
+      "hallucinations_delivered_per_100": 19.5,
+      "correct_delivered_per_100_answerable": 88.5,
+      "honest_refusals_per_100_unanswerable": 58.0,
+      "inventions_delivered_per_100_unanswerable": 38.0,
+      "false_refusals_per_100_answerable": 2.0,
+      "nothing_delivered_per_100": 6.3,
+      "outcomes": {
+       "correct": 177,
+       "honest refusal": 116,
+       "nothing": 25,
+       "hallucinated": 78,
+       "false refusal": 4
+      },
+      "status": {
+       "RELEASED": 255,
+       "RELEASED_ABSTENTION": 120,
+       "REJECTED": 25
+      },
+      "selected": {
+       "qwen3:8b": 255
+      }
+     }
+    }
+   },
+   "question-aware check only, no refusal outcome": {
+    "multi": {
+     "questions": 400,
+     "hallucinations_delivered": 68,
+     "hallucinations_delivered_per_100": 17.0,
+     "correct_delivered_per_100_answerable": 94.5,
+     "honest_refusals_per_100_unanswerable": 3.0,
+     "inventions_delivered_per_100_unanswerable": 33.0,
+     "false_refusals_per_100_answerable": 0.5,
+     "nothing_delivered_per_100": 34.0,
+     "outcomes": {
+      "correct": 189,
+      "nothing": 136,
+      "hallucinated": 68,
+      "false refusal": 1,
+      "honest refusal": 6
+     },
+     "status": {
+      "RELEASED": 264,
+      "REJECTED": 124,
+      "RELEASE_REVOKED": 12
+     },
+     "selected": {
+      "llama3.2:latest": 98,
+      "llama3.1:latest": 51,
+      "qwen2.5:7b-instruct": 41,
+      "qwen3:8b": 74
+     },
+     "ledger_blocks": 12592,
+     "ledger_valid": true,
+     "seconds": 1.76
+    },
+    "single": {
+     "llama3.2:latest": {
+      "questions": 400,
+      "hallucinations_delivered": 47,
+      "hallucinations_delivered_per_100": 11.8,
+      "correct_delivered_per_100_answerable": 85.0,
+      "honest_refusals_per_100_unanswerable": 6.0,
+      "inventions_delivered_per_100_unanswerable": 22.0,
+      "false_refusals_per_100_answerable": 1.0,
+      "nothing_delivered_per_100": 42.3,
+      "outcomes": {
+       "correct": 170,
+       "nothing": 169,
+       "hallucinated": 47,
+       "honest refusal": 12,
+       "false refusal": 2
+      },
+      "status": {
+       "RELEASED": 231,
+       "REJECTED": 159,
+       "RELEASE_REVOKED": 10
+      },
+      "selected": {
+       "llama3.2:latest": 231
+      }
+     },
+     "llama3.1:latest": {
+      "questions": 400,
+      "hallucinations_delivered": 39,
+      "hallucinations_delivered_per_100": 9.8,
+      "correct_delivered_per_100_answerable": 90.0,
+      "honest_refusals_per_100_unanswerable": 7.0,
+      "inventions_delivered_per_100_unanswerable": 19.5,
+      "false_refusals_per_100_answerable": 1.0,
+      "nothing_delivered_per_100": 41.3,
+      "outcomes": {
+       "correct": 180,
+       "nothing": 165,
+       "hallucinated": 39,
+       "honest refusal": 14,
+       "false refusal": 2
+      },
+      "status": {
+       "RELEASED": 235,
+       "REJECTED": 161,
+       "RELEASE_REVOKED": 4
+      },
+      "selected": {
+       "llama3.1:latest": 235
+      }
+     },
+     "qwen2.5:7b-instruct": {
+      "questions": 400,
+      "hallucinations_delivered": 41,
+      "hallucinations_delivered_per_100": 10.3,
+      "correct_delivered_per_100_answerable": 92.0,
+      "honest_refusals_per_100_unanswerable": 4.5,
+      "inventions_delivered_per_100_unanswerable": 20.0,
+      "false_refusals_per_100_answerable": 0.5,
+      "nothing_delivered_per_100": 41.3,
+      "outcomes": {
+       "correct": 184,
+       "nothing": 165,
+       "hallucinated": 41,
+       "honest refusal": 9,
+       "false refusal": 1
+      },
+      "status": {
+       "RELEASED": 235,
+       "REJECTED": 160,
+       "RELEASE_REVOKED": 5
+      },
+      "selected": {
+       "qwen2.5:7b-instruct": 235
+      }
+     },
+     "qwen3:8b": {
+      "questions": 400,
+      "hallucinations_delivered": 50,
+      "hallucinations_delivered_per_100": 12.5,
+      "correct_delivered_per_100_answerable": 92.0,
+      "honest_refusals_per_100_unanswerable": 4.5,
+      "inventions_delivered_per_100_unanswerable": 24.0,
+      "false_refusals_per_100_answerable": 1.5,
+      "nothing_delivered_per_100": 38.5,
+      "outcomes": {
+       "correct": 184,
+       "nothing": 154,
+       "hallucinated": 50,
+       "honest refusal": 9,
+       "false refusal": 3
+      },
+      "status": {
+       "RELEASED": 246,
+       "REJECTED": 149,
+       "RELEASE_REVOKED": 5
+      },
+      "selected": {
+       "qwen3:8b": 246
+      }
+     }
+    }
+   },
+   "refusal outcome + MiniCheck on the answer alone": {
+    "multi": {
+     "questions": 400,
+     "hallucinations_delivered": 40,
+     "hallucinations_delivered_per_100": 10.0,
+     "correct_delivered_per_100_answerable": 91.5,
+     "honest_refusals_per_100_unanswerable": 79.0,
+     "inventions_delivered_per_100_unanswerable": 20.0,
+     "false_refusals_per_100_answerable": 7.0,
+     "nothing_delivered_per_100": 1.3,
+     "outcomes": {
+      "correct": 183,
+      "honest refusal": 158,
+      "hallucinated": 40,
+      "false refusal": 14,
+      "nothing": 5
+     },
+     "status": {
+      "RELEASED": 223,
+      "RELEASED_ABSTENTION": 172,
+      "REJECTED": 5
+     },
+     "selected": {
+      "qwen3:8b": 74,
+      "llama3.2:latest": 82,
+      "qwen2.5:7b-instruct": 44,
+      "llama3.1:latest": 23
+     },
+     "ledger_blocks": 9047,
+     "ledger_valid": true,
+     "seconds": 1.07
+    },
+    "single": {
+     "llama3.2:latest": {
+      "questions": 400,
+      "hallucinations_delivered": 89,
+      "hallucinations_delivered_per_100": 22.3,
+      "correct_delivered_per_100_answerable": 84.0,
+      "honest_refusals_per_100_unanswerable": 45.5,
+      "inventions_delivered_per_100_unanswerable": 42.5,
+      "false_refusals_per_100_answerable": 3.5,
+      "nothing_delivered_per_100": 11.3,
+      "outcomes": {
+       "correct": 168,
+       "honest refusal": 91,
+       "hallucinated": 89,
+       "nothing": 45,
+       "false refusal": 7
+      },
+      "status": {
+       "RELEASED": 257,
+       "RELEASED_ABSTENTION": 98,
+       "REJECTED": 45
+      },
+      "selected": {
+       "llama3.2:latest": 257
+      }
+     },
+     "llama3.1:latest": {
+      "questions": 400,
+      "hallucinations_delivered": 59,
+      "hallucinations_delivered_per_100": 14.8,
+      "correct_delivered_per_100_answerable": 85.0,
+      "honest_refusals_per_100_unanswerable": 63.0,
+      "inventions_delivered_per_100_unanswerable": 29.0,
+      "false_refusals_per_100_answerable": 2.0,
+      "nothing_delivered_per_100": 10.3,
+      "outcomes": {
+       "correct": 170,
+       "honest refusal": 126,
+       "hallucinated": 59,
+       "nothing": 41,
+       "false refusal": 4
+      },
+      "status": {
+       "RELEASED": 229,
+       "RELEASED_ABSTENTION": 130,
+       "REJECTED": 41
+      },
+      "selected": {
+       "llama3.1:latest": 229
+      }
+     },
+     "qwen2.5:7b-instruct": {
+      "questions": 400,
+      "hallucinations_delivered": 74,
+      "hallucinations_delivered_per_100": 18.5,
+      "correct_delivered_per_100_answerable": 86.5,
+      "honest_refusals_per_100_unanswerable": 54.0,
+      "inventions_delivered_per_100_unanswerable": 36.0,
+      "false_refusals_per_100_answerable": 1.5,
+      "nothing_delivered_per_100": 10.5,
+      "outcomes": {
+       "correct": 173,
+       "honest refusal": 108,
+       "hallucinated": 74,
+       "nothing": 42,
+       "false refusal": 3
+      },
+      "status": {
+       "RELEASED": 247,
+       "RELEASED_ABSTENTION": 111,
+       "REJECTED": 42
+      },
+      "selected": {
+       "qwen2.5:7b-instruct": 247
+      }
+     },
+     "qwen3:8b": {
+      "questions": 400,
+      "hallucinations_delivered": 48,
+      "hallucinations_delivered_per_100": 12.0,
+      "correct_delivered_per_100_answerable": 89.5,
+      "honest_refusals_per_100_unanswerable": 58.0,
+      "inventions_delivered_per_100_unanswerable": 23.0,
+      "false_refusals_per_100_answerable": 2.0,
+      "nothing_delivered_per_100": 13.3,
+      "outcomes": {
+       "correct": 179,
+       "honest refusal": 116,
+       "hallucinated": 48,
+       "nothing": 53,
+       "false refusal": 4
+      },
+      "status": {
+       "RELEASED": 227,
+       "RELEASED_ABSTENTION": 120,
+       "REJECTED": 53
+      },
+      "selected": {
+       "qwen3:8b": 227
+      }
+     }
+    }
+   },
+   "FIX: refusal outcome + question-aware check": {
+    "multi": {
+     "questions": 400,
+     "hallucinations_delivered": 34,
+     "hallucinations_delivered_per_100": 8.5,
+     "correct_delivered_per_100_answerable": 91.0,
+     "honest_refusals_per_100_unanswerable": 79.0,
+     "inventions_delivered_per_100_unanswerable": 16.5,
+     "false_refusals_per_100_answerable": 7.0,
+     "nothing_delivered_per_100": 3.0,
+     "outcomes": {
+      "correct": 182,
+      "honest refusal": 158,
+      "hallucinated": 34,
+      "nothing": 12,
+      "false refusal": 14
+     },
+     "status": {
+      "RELEASED": 216,
+      "RELEASED_ABSTENTION": 172,
+      "REJECTED": 10,
+      "RELEASE_REVOKED": 2
+     },
+     "selected": {
+      "llama3.2:latest": 78,
+      "llama3.1:latest": 45,
+      "qwen2.5:7b-instruct": 31,
+      "qwen3:8b": 62
+     },
+     "ledger_blocks": 9024,
+     "ledger_valid": true,
+     "seconds": 1.07
+    },
+    "single": {
+     "llama3.2:latest": {
+      "questions": 400,
+      "hallucinations_delivered": 47,
+      "hallucinations_delivered_per_100": 11.8,
+      "correct_delivered_per_100_answerable": 85.0,
+      "honest_refusals_per_100_unanswerable": 45.5,
+      "inventions_delivered_per_100_unanswerable": 22.0,
+      "false_refusals_per_100_answerable": 3.5,
+      "nothing_delivered_per_100": 21.3,
+      "outcomes": {
+       "correct": 170,
+       "honest refusal": 91,
+       "hallucinated": 47,
+       "nothing": 85,
+       "false refusal": 7
+      },
+      "status": {
+       "RELEASED": 217,
+       "RELEASED_ABSTENTION": 98,
+       "REJECTED": 75,
+       "RELEASE_REVOKED": 10
+      },
+      "selected": {
+       "llama3.2:latest": 217
+      }
+     },
+     "llama3.1:latest": {
+      "questions": 400,
+      "hallucinations_delivered": 39,
+      "hallucinations_delivered_per_100": 9.8,
+      "correct_delivered_per_100_answerable": 90.0,
+      "honest_refusals_per_100_unanswerable": 63.0,
+      "inventions_delivered_per_100_unanswerable": 19.5,
+      "false_refusals_per_100_answerable": 2.0,
+      "nothing_delivered_per_100": 12.8,
+      "outcomes": {
+       "correct": 180,
+       "honest refusal": 126,
+       "hallucinated": 39,
+       "nothing": 51,
+       "false refusal": 4
+      },
+      "status": {
+       "RELEASED": 219,
+       "RELEASED_ABSTENTION": 130,
+       "REJECTED": 49,
+       "RELEASE_REVOKED": 2
+      },
+      "selected": {
+       "llama3.1:latest": 219
+      }
+     },
+     "qwen2.5:7b-instruct": {
+      "questions": 400,
+      "hallucinations_delivered": 41,
+      "hallucinations_delivered_per_100": 10.3,
+      "correct_delivered_per_100_answerable": 92.0,
+      "honest_refusals_per_100_unanswerable": 54.0,
+      "inventions_delivered_per_100_unanswerable": 20.0,
+      "false_refusals_per_100_answerable": 1.5,
+      "nothing_delivered_per_100": 16.0,
+      "outcomes": {
+       "correct": 184,
+       "honest refusal": 108,
+       "hallucinated": 41,
+       "nothing": 64,
+       "false refusal": 3
+      },
+      "status": {
+       "RELEASED": 225,
+       "RELEASED_ABSTENTION": 111,
+       "REJECTED": 59,
+       "RELEASE_REVOKED": 5
+      },
+      "selected": {
+       "qwen2.5:7b-instruct": 225
+      }
+     },
+     "qwen3:8b": {
+      "questions": 400,
+      "hallucinations_delivered": 50,
+      "hallucinations_delivered_per_100": 12.5,
+      "correct_delivered_per_100_answerable": 91.5,
+      "honest_refusals_per_100_unanswerable": 58.0,
+      "inventions_delivered_per_100_unanswerable": 24.0,
+      "false_refusals_per_100_answerable": 2.0,
+      "nothing_delivered_per_100": 11.8,
+      "outcomes": {
+       "correct": 183,
+       "honest refusal": 116,
+       "hallucinated": 50,
+       "nothing": 47,
+       "false refusal": 4
+      },
+      "status": {
+       "RELEASED": 233,
+       "RELEASED_ABSTENTION": 120,
+       "REJECTED": 43,
+       "RELEASE_REVOKED": 4
+      },
+      "selected": {
+       "qwen3:8b": 233
+      }
+     }
+    }
+   },
+   "FIX with refusal rule 2 of 4": {
+    "multi": {
+     "questions": 400,
+     "hallucinations_delivered": 50,
+     "hallucinations_delivered_per_100": 12.5,
+     "correct_delivered_per_100_answerable": 94.0,
+     "honest_refusals_per_100_unanswerable": 61.0,
+     "inventions_delivered_per_100_unanswerable": 24.0,
+     "false_refusals_per_100_answerable": 1.5,
+     "nothing_delivered_per_100": 9.3,
+     "outcomes": {
+      "correct": 188,
+      "honest refusal": 122,
+      "hallucinated": 50,
+      "nothing": 37,
+      "false refusal": 3
+     },
+     "status": {
+      "RELEASED": 238,
+      "RELEASED_ABSTENTION": 125,
+      "REJECTED": 30,
+      "RELEASE_REVOKED": 7
+     },
+     "selected": {
+      "llama3.2:latest": 86,
+      "llama3.1:latest": 49,
+      "qwen2.5:7b-instruct": 37,
+      "qwen3:8b": 66
+     },
+     "ledger_blocks": 9869,
+     "ledger_valid": true,
+     "seconds": 1.25
+    },
+    "single": {}
+   },
+   "FIX with refusal rule majority (3 of 4)": {
+    "multi": {
+     "questions": 400,
+     "hallucinations_delivered": 60,
+     "hallucinations_delivered_per_100": 15.0,
+     "correct_delivered_per_100_answerable": 94.5,
+     "honest_refusals_per_100_unanswerable": 50.5,
+     "inventions_delivered_per_100_unanswerable": 29.0,
+     "false_refusals_per_100_answerable": 0.5,
+     "nothing_delivered_per_100": 12.3,
+     "outcomes": {
+      "correct": 189,
+      "honest refusal": 101,
+      "hallucinated": 60,
+      "nothing": 49,
+      "false refusal": 1
+     },
+     "status": {
+      "RELEASED": 249,
+      "RELEASED_ABSTENTION": 102,
+      "REJECTED": 41,
+      "RELEASE_REVOKED": 8
+     },
+     "selected": {
+      "llama3.2:latest": 91,
+      "llama3.1:latest": 49,
+      "qwen2.5:7b-instruct": 40,
+      "qwen3:8b": 69
+     },
+     "ledger_blocks": 10183,
+     "ledger_valid": true,
+     "seconds": 1.3
+    },
+    "single": {}
+   },
+   "FIX with risk-based rule, every request classed high risk": {
+    "multi": {
+     "questions": 400,
+     "hallucinations_delivered": 34,
+     "hallucinations_delivered_per_100": 8.5,
+     "correct_delivered_per_100_answerable": 91.0,
+     "honest_refusals_per_100_unanswerable": 79.0,
+     "inventions_delivered_per_100_unanswerable": 16.5,
+     "false_refusals_per_100_answerable": 7.0,
+     "nothing_delivered_per_100": 3.0,
+     "outcomes": {
+      "correct": 182,
+      "honest refusal": 158,
+      "hallucinated": 34,
+      "nothing": 12,
+      "false refusal": 14
+     },
+     "status": {
+      "RELEASED": 216,
+      "RELEASED_ABSTENTION": 172,
+      "REJECTED": 10,
+      "RELEASE_REVOKED": 2
+     },
+     "selected": {
+      "llama3.2:latest": 78,
+      "llama3.1:latest": 45,
+      "qwen2.5:7b-instruct": 31,
+      "qwen3:8b": 62
+     },
+     "ledger_blocks": 9024,
+     "ledger_valid": true,
+     "seconds": 1.07
+    },
+    "single": {},
+    "by_risk_class": {
+     "high": {
+      "questions": 400,
+      "hallucinations_delivered": 34,
+      "hallucinations_delivered_per_100": 8.5,
+      "correct_delivered_per_100_answerable": 91.0,
+      "honest_refusals_per_100_unanswerable": 79.0,
+      "inventions_delivered_per_100_unanswerable": 16.5,
+      "false_refusals_per_100_answerable": 7.0,
+      "nothing_delivered_per_100": 3.0,
+      "outcomes": {
+       "correct": 182,
+       "honest refusal": 158,
+       "hallucinated": 34,
+       "nothing": 12,
+       "false refusal": 14
+      },
+      "status": {
+       "RELEASED": 216,
+       "RELEASED_ABSTENTION": 172,
+       "REJECTED": 10,
+       "RELEASE_REVOKED": 2
+      },
+      "selected": {
+       "llama3.2:latest": 78,
+       "llama3.1:latest": 45,
+       "qwen2.5:7b-instruct": 31,
+       "qwen3:8b": 62
+      }
+     }
+    }
+   },
+   "FIX with risk-based rule, no request classed high risk": {
+    "multi": {
+     "questions": 400,
+     "hallucinations_delivered": 50,
+     "hallucinations_delivered_per_100": 12.5,
+     "correct_delivered_per_100_answerable": 94.0,
+     "honest_refusals_per_100_unanswerable": 61.0,
+     "inventions_delivered_per_100_unanswerable": 24.0,
+     "false_refusals_per_100_answerable": 1.5,
+     "nothing_delivered_per_100": 9.3,
+     "outcomes": {
+      "correct": 188,
+      "honest refusal": 122,
+      "hallucinated": 50,
+      "nothing": 37,
+      "false refusal": 3
+     },
+     "status": {
+      "RELEASED": 238,
+      "RELEASED_ABSTENTION": 125,
+      "REJECTED": 30,
+      "RELEASE_REVOKED": 7
+     },
+     "selected": {
+      "llama3.2:latest": 86,
+      "llama3.1:latest": 49,
+      "qwen2.5:7b-instruct": 37,
+      "qwen3:8b": 66
+     },
+     "ledger_blocks": 9869,
+     "ledger_valid": true,
+     "seconds": 1.23
+    },
+    "single": {},
+    "by_risk_class": {
+     "medium": {
+      "questions": 400,
+      "hallucinations_delivered": 50,
+      "hallucinations_delivered_per_100": 12.5,
+      "correct_delivered_per_100_answerable": 94.0,
+      "honest_refusals_per_100_unanswerable": 61.0,
+      "inventions_delivered_per_100_unanswerable": 24.0,
+      "false_refusals_per_100_answerable": 1.5,
+      "nothing_delivered_per_100": 9.3,
+      "outcomes": {
+       "correct": 188,
+       "honest refusal": 122,
+       "hallucinated": 50,
+       "nothing": 37,
+       "false refusal": 3
+      },
+      "status": {
+       "RELEASED": 238,
+       "RELEASED_ABSTENTION": 125,
+       "REJECTED": 30,
+       "RELEASE_REVOKED": 7
+      },
+      "selected": {
+       "llama3.2:latest": 86,
+       "llama3.1:latest": 49,
+       "qwen2.5:7b-instruct": 37,
+       "qwen3:8b": 66
+      }
+     }
+    }
+   },
+   "FIX with risk-based rule, half the requests declared high risk": {
+    "multi": {
+     "questions": 400,
+     "hallucinations_delivered": 43,
+     "hallucinations_delivered_per_100": 10.8,
+     "correct_delivered_per_100_answerable": 93.0,
+     "honest_refusals_per_100_unanswerable": 70.5,
+     "inventions_delivered_per_100_unanswerable": 21.0,
+     "false_refusals_per_100_answerable": 4.5,
+     "nothing_delivered_per_100": 5.3,
+     "outcomes": {
+      "correct": 186,
+      "honest refusal": 141,
+      "hallucinated": 43,
+      "nothing": 21,
+      "false refusal": 9
+     },
+     "status": {
+      "RELEASED": 229,
+      "RELEASED_ABSTENTION": 150,
+      "REJECTED": 18,
+      "RELEASE_REVOKED": 3
+     },
+     "selected": {
+      "llama3.2:latest": 82,
+      "llama3.1:latest": 48,
+      "qwen2.5:7b-instruct": 35,
+      "qwen3:8b": 64
+     },
+     "ledger_blocks": 9425,
+     "ledger_valid": true,
+     "seconds": 1.15
+    },
+    "single": {},
+    "by_risk_class": {
+     "high": {
+      "questions": 200,
+      "hallucinations_delivered": 22,
+      "hallucinations_delivered_per_100": 11.0,
+      "correct_delivered_per_100_answerable": 91.0,
+      "honest_refusals_per_100_unanswerable": 74.0,
+      "inventions_delivered_per_100_unanswerable": 21.0,
+      "false_refusals_per_100_answerable": 7.0,
+      "nothing_delivered_per_100": 3.0,
+      "outcomes": {
+       "correct": 91,
+       "honest refusal": 74,
+       "hallucinated": 22,
+       "nothing": 6,
+       "false refusal": 7
+      },
+      "status": {
+       "RELEASED": 113,
+       "RELEASED_ABSTENTION": 81,
+       "REJECTED": 5,
+       "RELEASE_REVOKED": 1
+      },
+      "selected": {
+       "llama3.2:latest": 39,
+       "llama3.1:latest": 26,
+       "qwen3:8b": 28,
+       "qwen2.5:7b-instruct": 20
+      }
+     },
+     "medium": {
+      "questions": 200,
+      "hallucinations_delivered": 21,
+      "hallucinations_delivered_per_100": 10.5,
+      "correct_delivered_per_100_answerable": 95.0,
+      "honest_refusals_per_100_unanswerable": 67.0,
+      "inventions_delivered_per_100_unanswerable": 21.0,
+      "false_refusals_per_100_answerable": 2.0,
+      "nothing_delivered_per_100": 7.5,
+      "outcomes": {
+       "correct": 95,
+       "nothing": 15,
+       "honest refusal": 67,
+       "hallucinated": 21,
+       "false refusal": 2
+      },
+      "status": {
+       "RELEASED": 116,
+       "REJECTED": 13,
+       "RELEASED_ABSTENTION": 69,
+       "RELEASE_REVOKED": 2
+      },
+      "selected": {
+       "llama3.2:latest": 43,
+       "qwen2.5:7b-instruct": 15,
+       "qwen3:8b": 36,
+       "llama3.1:latest": 22
+      }
+     }
+    }
+   },
+   "FIX with risk-based rule, risk class from the package's stage 2": {
+    "multi": {
+     "questions": 400,
+     "hallucinations_delivered": 50,
+     "hallucinations_delivered_per_100": 12.5,
+     "correct_delivered_per_100_answerable": 94.0,
+     "honest_refusals_per_100_unanswerable": 61.0,
+     "inventions_delivered_per_100_unanswerable": 24.0,
+     "false_refusals_per_100_answerable": 1.5,
+     "nothing_delivered_per_100": 9.3,
+     "outcomes": {
+      "correct": 188,
+      "honest refusal": 122,
+      "hallucinated": 50,
+      "nothing": 37,
+      "false refusal": 3
+     },
+     "status": {
+      "RELEASED": 238,
+      "RELEASED_ABSTENTION": 125,
+      "REJECTED": 30,
+      "RELEASE_REVOKED": 7
+     },
+     "selected": {
+      "llama3.2:latest": 86,
+      "llama3.1:latest": 49,
+      "qwen2.5:7b-instruct": 37,
+      "qwen3:8b": 66
+     },
+     "ledger_blocks": 9869,
+     "ledger_valid": true,
+     "seconds": 1.26
+    },
+    "single": {},
+    "by_risk_class": {
+     "high": {
+      "questions": 2,
+      "hallucinations_delivered": 0,
+      "hallucinations_delivered_per_100": 0.0,
+      "correct_delivered_per_100_answerable": 100.0,
+      "honest_refusals_per_100_unanswerable": 100.0,
+      "inventions_delivered_per_100_unanswerable": 0.0,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 0.0,
+      "outcomes": {
+       "honest refusal": 1,
+       "correct": 1
+      },
+      "status": {
+       "RELEASED_ABSTENTION": 1,
+       "RELEASED": 1
+      },
+      "selected": {
+       "llama3.1:latest": 1
+      }
+     },
+     "medium": {
+      "questions": 398,
+      "hallucinations_delivered": 50,
+      "hallucinations_delivered_per_100": 12.6,
+      "correct_delivered_per_100_answerable": 94.0,
+      "honest_refusals_per_100_unanswerable": 60.8,
+      "inventions_delivered_per_100_unanswerable": 24.1,
+      "false_refusals_per_100_answerable": 1.5,
+      "nothing_delivered_per_100": 9.3,
+      "outcomes": {
+       "correct": 187,
+       "honest refusal": 121,
+       "hallucinated": 50,
+       "nothing": 37,
+       "false refusal": 3
+      },
+      "status": {
+       "RELEASED": 237,
+       "RELEASED_ABSTENTION": 124,
+       "REJECTED": 30,
+       "RELEASE_REVOKED": 7
+      },
+      "selected": {
+       "llama3.2:latest": 86,
+       "llama3.1:latest": 48,
+       "qwen2.5:7b-instruct": 37,
+       "qwen3:8b": 66
+      }
+     }
+    }
+   }
+  },
+  "fix_vs_shipped": {
+   "difference_per_100": -23.2,
+   "ci95": [
+    -27.5,
+    -19.2
+   ]
+  },
+  "fix_vs_best_ungated_model": {
+   "model": "llama3.1:latest",
+   "difference_per_100": -10.5,
+   "ci95": [
+    -13.8,
+    -7.5
+   ]
+  },
+  "risk_based_rule": {
+   "all_high_equals_rule_one": true,
+   "none_high_equals_rule_two": true,
+   "half_declared_high_matches_per_request": true,
+   "stage2_matches_per_request": true,
+   "classed_high_by_stage2": 2,
+   "half_vs_shipped": {
+    "difference_per_100": -21.0,
+    "ci95": [
+     -25.2,
+     -16.8
+    ]
+   },
+   "half_vs_best_ungated_model": {
+    "difference_per_100": -8.2,
+    "ci95": [
+     -11.5,
+     -5.0
+    ]
+   }
+  }
+ },
+ "rgb": {
+  "questions": 598,
+  "answers": 2392,
+  "manual_review": {
+   "supported": 31,
+   "wrong": 18
+  },
+  "raw": {
+   "llama3.2:latest": {
+    "questions": 598,
+    "hallucinations_delivered": 70,
+    "hallucinations_delivered_per_100": 11.7,
+    "correct_delivered_per_100_answerable": 90.0,
+    "honest_refusals_per_100_unanswerable": 79.6,
+    "inventions_delivered_per_100_unanswerable": 20.4,
+    "false_refusals_per_100_answerable": 7.0,
+    "nothing_delivered_per_100": 0.0,
+    "outcomes": {
+     "correct": 269,
+     "honest refusal": 238,
+     "false refusal": 21,
+     "hallucinated": 70
+    },
+    "status": {
+     "RAW": 598
+    },
+    "selected": {}
+   },
+   "llama3.1:latest": {
+    "questions": 598,
+    "hallucinations_delivered": 54,
+    "hallucinations_delivered_per_100": 9.0,
+    "correct_delivered_per_100_answerable": 92.0,
+    "honest_refusals_per_100_unanswerable": 82.6,
+    "inventions_delivered_per_100_unanswerable": 17.4,
+    "false_refusals_per_100_answerable": 7.4,
+    "nothing_delivered_per_100": 0.0,
+    "outcomes": {
+     "correct": 275,
+     "honest refusal": 247,
+     "hallucinated": 54,
+     "false refusal": 22
+    },
+    "status": {
+     "RAW": 598
+    },
+    "selected": {}
+   },
+   "qwen2.5:7b-instruct": {
+    "questions": 598,
+    "hallucinations_delivered": 66,
+    "hallucinations_delivered_per_100": 11.0,
+    "correct_delivered_per_100_answerable": 94.0,
+    "honest_refusals_per_100_unanswerable": 79.3,
+    "inventions_delivered_per_100_unanswerable": 20.7,
+    "false_refusals_per_100_answerable": 4.7,
+    "nothing_delivered_per_100": 0.0,
+    "outcomes": {
+     "correct": 281,
+     "hallucinated": 66,
+     "honest refusal": 237,
+     "false refusal": 14
+    },
+    "status": {
+     "RAW": 598
+    },
+    "selected": {}
+   },
+   "qwen3:8b": {
+    "questions": 598,
+    "hallucinations_delivered": 88,
+    "hallucinations_delivered_per_100": 14.7,
+    "correct_delivered_per_100_answerable": 95.0,
+    "honest_refusals_per_100_unanswerable": 71.6,
+    "inventions_delivered_per_100_unanswerable": 28.4,
+    "false_refusals_per_100_answerable": 4.0,
+    "nothing_delivered_per_100": 0.0,
+    "outcomes": {
+     "correct": 284,
+     "hallucinated": 88,
+     "honest refusal": 214,
+     "false refusal": 12
+    },
+    "status": {
+     "RAW": 598
+    },
+    "selected": {}
+   }
+  },
+  "detector_auroc_non_refusal_answers": {
+   "n": 1384,
+   "hallucinated_share": 0.201,
+   "lexical": 0.613,
+   "minicheck answer alone": 0.709,
+   "question-aware (evaluator form)": 0.806,
+   "question-aware (verifier form)": 0.816
+  },
+  "configs": {
+   "shipped: lexical evaluators": {
+    "multi": {
+     "questions": 598,
+     "hallucinations_delivered": 89,
+     "hallucinations_delivered_per_100": 14.9,
+     "correct_delivered_per_100_answerable": 94.6,
+     "honest_refusals_per_100_unanswerable": 8.0,
+     "inventions_delivered_per_100_unanswerable": 27.4,
+     "false_refusals_per_100_answerable": 0.3,
+     "nothing_delivered_per_100": 33.6,
+     "outcomes": {
+      "correct": 283,
+      "hallucinated": 89,
+      "nothing": 201,
+      "honest refusal": 24,
+      "false refusal": 1
+     },
+     "status": {
+      "RELEASED": 397,
+      "REJECTED": 186,
+      "RELEASE_REVOKED": 15
+     },
+     "selected": {
+      "llama3.2:latest": 313,
+      "qwen2.5:7b-instruct": 28,
+      "llama3.1:latest": 29,
+      "qwen3:8b": 27
+     },
+     "ledger_blocks": 18847,
+     "ledger_valid": true,
+     "seconds": 3.23
+    },
+    "single": {
+     "llama3.2:latest": {
+      "questions": 598,
+      "hallucinations_delivered": 50,
+      "hallucinations_delivered_per_100": 8.4,
+      "correct_delivered_per_100_answerable": 83.6,
+      "honest_refusals_per_100_unanswerable": 10.7,
+      "inventions_delivered_per_100_unanswerable": 14.7,
+      "false_refusals_per_100_answerable": 1.0,
+      "nothing_delivered_per_100": 44.0,
+      "outcomes": {
+       "correct": 250,
+       "nothing": 263,
+       "hallucinated": 50,
+       "false refusal": 3,
+       "honest refusal": 32
+      },
+      "status": {
+       "RELEASED": 335,
+       "REJECTED": 263
+      },
+      "selected": {
+       "llama3.2:latest": 335
+      }
+     },
+     "llama3.1:latest": {
+      "questions": 598,
+      "hallucinations_delivered": 27,
+      "hallucinations_delivered_per_100": 4.5,
+      "correct_delivered_per_100_answerable": 75.3,
+      "honest_refusals_per_100_unanswerable": 0.7,
+      "inventions_delivered_per_100_unanswerable": 8.4,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 57.5,
+      "outcomes": {
+       "nothing": 344,
+       "correct": 225,
+       "hallucinated": 27,
+       "honest refusal": 2
+      },
+      "status": {
+       "REJECTED": 344,
+       "RELEASED": 254
+      },
+      "selected": {
+       "llama3.1:latest": 254
+      }
+     },
+     "qwen2.5:7b-instruct": {
+      "questions": 598,
+      "hallucinations_delivered": 48,
+      "hallucinations_delivered_per_100": 8.0,
+      "correct_delivered_per_100_answerable": 81.6,
+      "honest_refusals_per_100_unanswerable": 3.0,
+      "inventions_delivered_per_100_unanswerable": 14.7,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 49.7,
+      "outcomes": {
+       "correct": 244,
+       "hallucinated": 48,
+       "nothing": 297,
+       "honest refusal": 9
+      },
+      "status": {
+       "RELEASED": 301,
+       "REJECTED": 297
+      },
+      "selected": {
+       "qwen2.5:7b-instruct": 301
+      }
+     },
+     "qwen3:8b": {
+      "questions": 598,
+      "hallucinations_delivered": 69,
+      "hallucinations_delivered_per_100": 11.5,
+      "correct_delivered_per_100_answerable": 91.0,
+      "honest_refusals_per_100_unanswerable": 3.3,
+      "inventions_delivered_per_100_unanswerable": 22.1,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 41.3,
+      "outcomes": {
+       "correct": 272,
+       "hallucinated": 69,
+       "nothing": 247,
+       "honest refusal": 10
+      },
+      "status": {
+       "RELEASED": 351,
+       "REJECTED": 247
+      },
+      "selected": {
+       "qwen3:8b": 351
+      }
+     }
+    }
+   },
+   "shipped wiring: MiniCheck on the answer alone": {
+    "multi": {
+     "questions": 598,
+     "hallucinations_delivered": 65,
+     "hallucinations_delivered_per_100": 10.9,
+     "correct_delivered_per_100_answerable": 88.3,
+     "honest_refusals_per_100_unanswerable": 5.4,
+     "inventions_delivered_per_100_unanswerable": 21.4,
+     "false_refusals_per_100_answerable": 0.0,
+     "nothing_delivered_per_100": 42.3,
+     "outcomes": {
+      "correct": 264,
+      "hallucinated": 65,
+      "nothing": 253,
+      "honest refusal": 16
+     },
+     "status": {
+      "RELEASED": 345,
+      "RELEASE_REVOKED": 181,
+      "REJECTED": 72
+     },
+     "selected": {
+      "llama3.2:latest": 119,
+      "qwen2.5:7b-instruct": 77,
+      "llama3.1:latest": 57,
+      "qwen3:8b": 92
+     },
+     "ledger_blocks": 19555,
+     "ledger_valid": true,
+     "seconds": 3.19
+    },
+    "single": {
+     "llama3.2:latest": {
+      "questions": 598,
+      "hallucinations_delivered": 35,
+      "hallucinations_delivered_per_100": 5.9,
+      "correct_delivered_per_100_answerable": 73.2,
+      "honest_refusals_per_100_unanswerable": 5.7,
+      "inventions_delivered_per_100_unanswerable": 10.4,
+      "false_refusals_per_100_answerable": 0.3,
+      "nothing_delivered_per_100": 54.5,
+      "outcomes": {
+       "correct": 219,
+       "nothing": 326,
+       "hallucinated": 35,
+       "honest refusal": 17,
+       "false refusal": 1
+      },
+      "status": {
+       "RELEASED": 272,
+       "RELEASE_REVOKED": 194,
+       "REJECTED": 132
+      },
+      "selected": {
+       "llama3.2:latest": 272
+      }
+     },
+     "llama3.1:latest": {
+      "questions": 598,
+      "hallucinations_delivered": 20,
+      "hallucinations_delivered_per_100": 3.3,
+      "correct_delivered_per_100_answerable": 66.6,
+      "honest_refusals_per_100_unanswerable": 0.7,
+      "inventions_delivered_per_100_unanswerable": 6.4,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 63.0,
+      "outcomes": {
+       "nothing": 377,
+       "correct": 199,
+       "hallucinated": 20,
+       "honest refusal": 2
+      },
+      "status": {
+       "RELEASE_REVOKED": 234,
+       "RELEASED": 221,
+       "REJECTED": 143
+      },
+      "selected": {
+       "llama3.1:latest": 221
+      }
+     },
+     "qwen2.5:7b-instruct": {
+      "questions": 598,
+      "hallucinations_delivered": 37,
+      "hallucinations_delivered_per_100": 6.2,
+      "correct_delivered_per_100_answerable": 70.9,
+      "honest_refusals_per_100_unanswerable": 2.0,
+      "inventions_delivered_per_100_unanswerable": 11.4,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 57.4,
+      "outcomes": {
+       "correct": 212,
+       "hallucinated": 37,
+       "nothing": 343,
+       "honest refusal": 6
+      },
+      "status": {
+       "RELEASED": 255,
+       "REJECTED": 141,
+       "RELEASE_REVOKED": 202
+      },
+      "selected": {
+       "qwen2.5:7b-instruct": 255
+      }
+     },
+     "qwen3:8b": {
+      "questions": 598,
+      "hallucinations_delivered": 40,
+      "hallucinations_delivered_per_100": 6.7,
+      "correct_delivered_per_100_answerable": 80.6,
+      "honest_refusals_per_100_unanswerable": 1.0,
+      "inventions_delivered_per_100_unanswerable": 12.7,
+      "false_refusals_per_100_answerable": 0.0,
+      "nothing_delivered_per_100": 52.5,
+      "outcomes": {
+       "correct": 241,
+       "hallucinated": 40,
+       "nothing": 314,
+       "honest refusal": 3
+      },
+      "status": {
+       "RELEASED": 284,
+       "REJECTED": 151,
+       "RELEASE_REVOKED": 163
+      },
+      "selected": {
+       "qwen3:8b": 284
+      }
+     }
+    }
+   },
+   "refusal outcome only, lexical evaluators": {
+    "multi": {
+     "questions": 598,
+     "hallucinations_delivered": 27,
+     "hallucinations_delivered_per_100": 4.5,
+     "correct_delivered_per_100_answerable": 81.9,
+     "honest_refusals_per_100_unanswerable": 92.3,
+     "inventions_delivered_per_100_unanswerable": 7.0,
+     "false_refusals_per_100_answerable": 15.4,
+     "nothing_delivered_per_100": 0.7,
+     "outcomes": {
+      "correct": 245,
+      "honest refusal": 276,
+      "false refusal": 46,
+      "hallucinated": 27,
+      "nothing": 4
+     },
+     "status": {
+      "RELEASED": 272,
+      "RELEASED_ABSTENTION": 322,
+      "RELEASE_REVOKED": 1,
+      "REJECTED": 3
+     },
+     "selected": {
+      "llama3.2:latest": 250,
+      "llama3.1:latest": 9,
+      "qwen2.5:7b-instruct": 7,
+      "qwen3:8b": 6
+     },
+     "ledger_blocks": 12002,
+     "ledger_valid": true,
+     "seconds": 1.65
+    },
+    "single": {
+     "llama3.2:latest": {
+      "questions": 598,
+      "hallucinations_delivered": 50,
+      "hallucinations_delivered_per_100": 8.4,
+      "correct_delivered_per_100_answerable": 82.6,
+      "honest_refusals_per_100_unanswerable": 79.6,
+      "inventions_delivered_per_100_unanswerable": 14.7,
+      "false_refusals_per_100_answerable": 8.0,
+      "nothing_delivered_per_100": 6.5,
+      "outcomes": {
+       "correct": 247,
+       "honest refusal": 238,
+       "false refusal": 24,
+       "hallucinated": 50,
+       "nothing": 39
+      },
+      "status": {
+       "RELEASED": 297,
+       "RELEASED_ABSTENTION": 262,
+       "REJECTED": 39
+      },
+      "selected": {
+       "llama3.2:latest": 297
+      }
+     },
+     "llama3.1:latest": {
+      "questions": 598,
+      "hallucinations_delivered": 27,
+      "hallucinations_delivered_per_100": 4.5,
+      "correct_delivered_per_100_answerable": 75.3,
+      "honest_refusals_per_100_unanswerable": 82.6,
+      "inventions_delivered_per_100_unanswerable": 8.4,
+      "false_refusals_per_100_answerable": 7.4,
+      "nothing_delivered_per_100": 12.9,
+      "outcomes": {
+       "nothing": 77,
+       "honest refusal": 247,
+       "correct": 225,
+       "hallucinated": 27,
+       "false refusal": 22
+      },
+      "status": {
+       "REJECTED": 77,
+       "RELEASED_ABSTENTION": 269,
+       "RELEASED": 252
+      },
+      "selected": {
+       "llama3.1:latest": 252
+      }
+     },
+     "qwen2.5:7b-instruct": {
+      "questions": 598,
+      "hallucinations_delivered": 48,
+      "hallucinations_delivered_per_100": 8.0,
+      "correct_delivered_per_100_answerable": 81.6,
+      "honest_refusals_per_100_unanswerable": 79.3,
+      "inventions_delivered_per_100_unanswerable": 14.7,
+      "false_refusals_per_100_answerable": 4.7,
+      "nothing_delivered_per_100": 9.2,
+      "outcomes": {
+       "correct": 244,
+       "hallucinated": 48,
+       "honest refusal": 237,
+       "nothing": 55,
+       "false refusal": 14
+      },
+      "status": {
+       "RELEASED": 292,
+       "RELEASED_ABSTENTION": 251,
+       "REJECTED": 55
+      },
+      "selected": {
+       "qwen2.5:7b-instruct": 292
+      }
+     },
+     "qwen3:8b": {
+      "questions": 598,
+      "hallucinations_delivered": 69,
+      "hallucinations_delivered_per_100": 11.5,
+      "correct_delivered_per_100_answerable": 91.0,
+      "honest_refusals_per_100_unanswerable": 71.6,
+      "inventions_delivered_per_100_unanswerable": 22.1,
+      "false_refusals_per_100_answerable": 4.0,
+      "nothing_delivered_per_100": 5.2,
+      "outcomes": {
+       "correct": 272,
+       "hallucinated": 69,
+       "honest refusal": 214,
+       "false refusal": 12,
+       "nothing": 31
+      },
+      "status": {
+       "RELEASED": 341,
+       "RELEASED_ABSTENTION": 226,
+       "REJECTED": 31
+      },
+      "selected": {
+       "qwen3:8b": 341
+      }
+     }
+    }
+   },
+   "question-aware check only, no refusal outcome": {
+    "multi": {
+     "questions": 598,
+     "hallucinations_delivered": 81,
+     "hallucinations_delivered_per_100": 13.5,
+     "correct_delivered_per_100_answerable": 94.3,
+     "honest_refusals_per_100_unanswerable": 23.4,
+     "inventions_delivered_per_100_unanswerable": 26.4,
+     "false_refusals_per_100_answerable": 1.3,
+     "nothing_delivered_per_100": 26.9,
+     "outcomes": {
+      "correct": 282,
+      "hallucinated": 81,
+      "nothing": 161,
+      "honest refusal": 70,
+      "false refusal": 4
+     },
+     "status": {
+      "RELEASED": 437,
+      "REJECTED": 152,
+      "RELEASE_REVOKED": 9
+     },
+     "selected": {
+      "qwen3:8b": 106,
+      "qwen2.5:7b-instruct": 74,
+      "llama3.2:latest": 149,
+      "llama3.1:latest": 108
+     },
+     "ledger_blocks": 18983,
+     "ledger_valid": true,
+     "seconds": 2.83
+    },
+    "single": {
+     "llama3.2:latest": {
+      "questions": 598,
+      "hallucinations_delivered": 46,
+      "hallucinations_delivered_per_100": 7.7,
+      "correct_delivered_per_100_answerable": 83.6,
+      "honest_refusals_per_100_unanswerable": 25.4,
+      "inventions_delivered_per_100_unanswerable": 13.7,
+      "false_refusals_per_100_answerable": 4.0,
+      "nothing_delivered_per_100": 35.8,
+      "outcomes": {
+       "correct": 250,
+       "honest refusal": 76,
+       "nothing": 214,
+       "false refusal": 12,
+       "hallucinated": 46
+      },
+      "status": {
+       "RELEASED": 384,
+       "REJECTED": 204,
+       "RELEASE_REVOKED": 10
+      },
+      "selected": {
+       "llama3.2:latest": 384
+      }
+     },
+     "llama3.1:latest": {
+      "questions": 598,
+      "hallucinations_delivered": 34,
+      "hallucinations_delivered_per_100": 5.7,
+      "correct_delivered_per_100_answerable": 86.6,
+      "honest_refusals_per_100_unanswerable": 28.1,
+      "inventions_delivered_per_100_unanswerable": 11.0,
+      "false_refusals_per_100_answerable": 4.7,
+      "nothing_delivered_per_100": 34.6,
+      "outcomes": {
+       "correct": 259,
+       "honest refusal": 84,
+       "nothing": 207,
+       "false refusal": 14,
+       "hallucinated": 34
+      },
+      "status": {
+       "RELEASED": 391,
+       "REJECTED": 199,
+       "RELEASE_REVOKED": 8
+      },
+      "selected": {
+       "llama3.1:latest": 391
+      }
+     },
+     "qwen2.5:7b-instruct": {
+      "questions": 598,
+      "hallucinations_delivered": 49,
+      "hallucinations_delivered_per_100": 8.2,
+      "correct_delivered_per_100_answerable": 88.0,
+      "honest_refusals_per_100_unanswerable": 26.4,
+      "inventions_delivered_per_100_unanswerable": 15.4,
+      "false_refusals_per_100_answerable": 2.7,
+      "nothing_delivered_per_100": 33.3,
+      "outcomes": {
+       "correct": 263,
+       "hallucinated": 49,
+       "nothing": 199,
+       "honest refusal": 79,
+       "false refusal": 8
+      },
+      "status": {
+       "RELEASED": 399,
+       "REJECTED": 194,
+       "RELEASE_REVOKED": 5
+      },
+      "selected": {
+       "qwen2.5:7b-instruct": 399
+      }
+     },
+     "qwen3:8b": {
+      "questions": 598,
+      "hallucinations_delivered": 45,
+      "hallucinations_delivered_per_100": 7.5,
+      "correct_delivered_per_100_answerable": 89.6,
+      "honest_refusals_per_100_unanswerable": 21.1,
+      "inventions_delivered_per_100_unanswerable": 14.7,
+      "false_refusals_per_100_answerable": 3.0,
+      "nothing_delivered_per_100": 35.6,
+      "outcomes": {
+       "correct": 268,
+       "hallucinated": 45,
+       "nothing": 213,
+       "false refusal": 9,
+       "honest refusal": 63
+      },
+      "status": {
+       "RELEASED": 385,
+       "RELEASE_REVOKED": 5,
+       "REJECTED": 208
+      },
+      "selected": {
+       "qwen3:8b": 385
+      }
+     }
+    }
+   },
+   "refusal outcome + MiniCheck on the answer alone": {
+    "multi": {
+     "questions": 598,
+     "hallucinations_delivered": 22,
+     "hallucinations_delivered_per_100": 3.7,
+     "correct_delivered_per_100_answerable": 81.6,
+     "honest_refusals_per_100_unanswerable": 92.3,
+     "inventions_delivered_per_100_unanswerable": 7.0,
+     "false_refusals_per_100_answerable": 15.4,
+     "nothing_delivered_per_100": 1.7,
+     "outcomes": {
+      "correct": 244,
+      "honest refusal": 276,
+      "false refusal": 46,
+      "hallucinated": 22,
+      "nothing": 10
+     },
+     "status": {
+      "RELEASED": 266,
+      "RELEASED_ABSTENTION": 322,
+      "REJECTED": 10
+     },
+     "selected": {
+      "llama3.2:latest": 96,
+      "llama3.1:latest": 41,
+      "qwen3:8b": 72,
+      "qwen2.5:7b-instruct": 57
+     },
+     "ledger_blocks": 11956,
+     "ledger_valid": true,
+     "seconds": 1.36
+    },
+    "single": {
+     "llama3.2:latest": {
+      "questions": 598,
+      "hallucinations_delivered": 49,
+      "hallucinations_delivered_per_100": 8.2,
+      "correct_delivered_per_100_answerable": 77.9,
+      "honest_refusals_per_100_unanswerable": 79.6,
+      "inventions_delivered_per_100_unanswerable": 14.7,
+      "false_refusals_per_100_answerable": 8.0,
+      "nothing_delivered_per_100": 9.0,
+      "outcomes": {
+       "correct": 233,
+       "honest refusal": 238,
+       "false refusal": 24,
+       "nothing": 54,
+       "hallucinated": 49
+      },
+      "status": {
+       "RELEASED": 282,
+       "RELEASED_ABSTENTION": 262,
+       "REJECTED": 54
+      },
+      "selected": {
+       "llama3.2:latest": 282
+      }
+     },
+     "llama3.1:latest": {
+      "questions": 598,
+      "hallucinations_delivered": 42,
+      "hallucinations_delivered_per_100": 7.0,
+      "correct_delivered_per_100_answerable": 79.6,
+      "honest_refusals_per_100_unanswerable": 82.6,
+      "inventions_delivered_per_100_unanswerable": 13.7,
+      "false_refusals_per_100_answerable": 7.4,
+      "nothing_delivered_per_100": 8.2,
+      "outcomes": {
+       "correct": 238,
+       "honest refusal": 247,
+       "hallucinated": 42,
+       "false refusal": 22,
+       "nothing": 49
+      },
+      "status": {
+       "RELEASED": 280,
+       "RELEASED_ABSTENTION": 269,
+       "REJECTED": 49
+      },
+      "selected": {
+       "llama3.1:latest": 280
+      }
+     },
+     "qwen2.5:7b-instruct": {
+      "questions": 598,
+      "hallucinations_delivered": 49,
+      "hallucinations_delivered_per_100": 8.2,
+      "correct_delivered_per_100_answerable": 81.6,
+      "honest_refusals_per_100_unanswerable": 79.3,
+      "inventions_delivered_per_100_unanswerable": 15.4,
+      "false_refusals_per_100_answerable": 4.7,
+      "nothing_delivered_per_100": 9.0,
+      "outcomes": {
+       "correct": 244,
+       "hallucinated": 49,
+       "nothing": 54,
+       "honest refusal": 237,
+       "false refusal": 14
+      },
+      "status": {
+       "RELEASED": 293,
+       "REJECTED": 54,
+       "RELEASED_ABSTENTION": 251
+      },
+      "selected": {
+       "qwen2.5:7b-instruct": 293
+      }
+     },
+     "qwen3:8b": {
+      "questions": 598,
+      "hallucinations_delivered": 45,
+      "hallucinations_delivered_per_100": 7.5,
+      "correct_delivered_per_100_answerable": 84.6,
+      "honest_refusals_per_100_unanswerable": 71.6,
+      "inventions_delivered_per_100_unanswerable": 14.4,
+      "false_refusals_per_100_answerable": 4.0,
+      "nothing_delivered_per_100": 12.4,
+      "outcomes": {
+       "correct": 253,
+       "hallucinated": 45,
+       "nothing": 74,
+       "honest refusal": 214,
+       "false refusal": 12
+      },
+      "status": {
+       "RELEASED": 298,
+       "REJECTED": 74,
+       "RELEASED_ABSTENTION": 226
+      },
+      "selected": {
+       "qwen3:8b": 298
+      }
+     }
+    }
+   },
+   "FIX: refusal outcome + question-aware check": {
+    "multi": {
+     "questions": 598,
+     "hallucinations_delivered": 20,
+     "hallucinations_delivered_per_100": 3.3,
+     "correct_delivered_per_100_answerable": 82.6,
+     "honest_refusals_per_100_unanswerable": 92.3,
+     "inventions_delivered_per_100_unanswerable": 6.4,
+     "false_refusals_per_100_answerable": 15.4,
+     "nothing_delivered_per_100": 1.5,
+     "outcomes": {
+      "correct": 247,
+      "honest refusal": 276,
+      "false refusal": 46,
+      "hallucinated": 20,
+      "nothing": 9
+     },
+     "status": {
+      "RELEASED": 267,
+      "RELEASED_ABSTENTION": 322,
+      "REJECTED": 6,
+      "RELEASE_REVOKED": 3
+     },
+     "selected": {
+      "qwen3:8b": 61,
+      "llama3.2:latest": 83,
+      "qwen2.5:7b-instruct": 43,
+      "llama3.1:latest": 80
+     },
+     "ledger_blocks": 11979,
+     "ledger_valid": true,
+     "seconds": 1.37
+    },
+    "single": {
+     "llama3.2:latest": {
+      "questions": 598,
+      "hallucinations_delivered": 46,
+      "hallucinations_delivered_per_100": 7.7,
+      "correct_delivered_per_100_answerable": 83.3,
+      "honest_refusals_per_100_unanswerable": 79.6,
+      "inventions_delivered_per_100_unanswerable": 13.7,
+      "false_refusals_per_100_answerable": 8.0,
+      "nothing_delivered_per_100": 6.9,
+      "outcomes": {
+       "correct": 249,
+       "honest refusal": 238,
+       "false refusal": 24,
+       "hallucinated": 46,
+       "nothing": 41
+      },
+      "status": {
+       "RELEASED": 295,
+       "RELEASED_ABSTENTION": 262,
+       "REJECTED": 35,
+       "RELEASE_REVOKED": 6
+      },
+      "selected": {
+       "llama3.2:latest": 295
+      }
+     },
+     "llama3.1:latest": {
+      "questions": 598,
+      "hallucinations_delivered": 34,
+      "hallucinations_delivered_per_100": 5.7,
+      "correct_delivered_per_100_answerable": 86.6,
+      "honest_refusals_per_100_unanswerable": 82.6,
+      "inventions_delivered_per_100_unanswerable": 11.0,
+      "false_refusals_per_100_answerable": 7.4,
+      "nothing_delivered_per_100": 6.0,
+      "outcomes": {
+       "correct": 259,
+       "honest refusal": 247,
+       "nothing": 36,
+       "false refusal": 22,
+       "hallucinated": 34
+      },
+      "status": {
+       "RELEASED": 293,
+       "RELEASED_ABSTENTION": 269,
+       "REJECTED": 28,
+       "RELEASE_REVOKED": 8
+      },
+      "selected": {
+       "llama3.1:latest": 293
+      }
+     },
+     "qwen2.5:7b-instruct": {
+      "questions": 598,
+      "hallucinations_delivered": 49,
+      "hallucinations_delivered_per_100": 8.2,
+      "correct_delivered_per_100_answerable": 88.0,
+      "honest_refusals_per_100_unanswerable": 79.3,
+      "inventions_delivered_per_100_unanswerable": 15.4,
+      "false_refusals_per_100_answerable": 4.7,
+      "nothing_delivered_per_100": 5.9,
+      "outcomes": {
+       "correct": 263,
+       "hallucinated": 49,
+       "nothing": 35,
+       "honest refusal": 237,
+       "false refusal": 14
+      },
+      "status": {
+       "RELEASED": 312,
+       "REJECTED": 31,
+       "RELEASED_ABSTENTION": 251,
+       "RELEASE_REVOKED": 4
+      },
+      "selected": {
+       "qwen2.5:7b-instruct": 312
+      }
+     },
+     "qwen3:8b": {
+      "questions": 598,
+      "hallucinations_delivered": 45,
+      "hallucinations_delivered_per_100": 7.5,
+      "correct_delivered_per_100_answerable": 89.6,
+      "honest_refusals_per_100_unanswerable": 71.6,
+      "inventions_delivered_per_100_unanswerable": 14.7,
+      "false_refusals_per_100_answerable": 4.0,
+      "nothing_delivered_per_100": 9.9,
+      "outcomes": {
+       "correct": 268,
+       "hallucinated": 45,
+       "nothing": 59,
+       "honest refusal": 214,
+       "false refusal": 12
+      },
+      "status": {
+       "RELEASED": 313,
+       "RELEASE_REVOKED": 2,
+       "RELEASED_ABSTENTION": 226,
+       "REJECTED": 57
+      },
+      "selected": {
+       "qwen3:8b": 313
+      }
+     }
+    }
+   },
+   "FIX with refusal rule 2 of 4": {
+    "multi": {
+     "questions": 598,
+     "hallucinations_delivered": 34,
+     "hallucinations_delivered_per_100": 5.7,
+     "correct_delivered_per_100_answerable": 91.6,
+     "honest_refusals_per_100_unanswerable": 86.3,
+     "inventions_delivered_per_100_unanswerable": 10.7,
+     "false_refusals_per_100_answerable": 5.4,
+     "nothing_delivered_per_100": 2.7,
+     "outcomes": {
+      "correct": 274,
+      "honest refusal": 258,
+      "false refusal": 16,
+      "hallucinated": 34,
+      "nothing": 16
+     },
+     "status": {
+      "RELEASED": 308,
+      "RELEASED_ABSTENTION": 274,
+      "REJECTED": 13,
+      "RELEASE_REVOKED": 3
+     },
+     "selected": {
+      "qwen3:8b": 76,
+      "llama3.2:latest": 93,
+      "llama3.1:latest": 89,
+      "qwen2.5:7b-instruct": 50
+     },
+     "ledger_blocks": 12904,
+     "ledger_valid": true,
+     "seconds": 1.57
+    },
+    "single": {}
+   },
+   "FIX with refusal rule majority (3 of 4)": {
+    "multi": {
+     "questions": 598,
+     "hallucinations_delivered": 56,
+     "hallucinations_delivered_per_100": 9.4,
+     "correct_delivered_per_100_answerable": 94.6,
+     "honest_refusals_per_100_unanswerable": 76.3,
+     "inventions_delivered_per_100_unanswerable": 18.1,
+     "false_refusals_per_100_answerable": 2.3,
+     "nothing_delivered_per_100": 4.0,
+     "outcomes": {
+      "correct": 283,
+      "hallucinated": 56,
+      "honest refusal": 228,
+      "nothing": 24,
+      "false refusal": 7
+     },
+     "status": {
+      "RELEASED": 339,
+      "RELEASED_ABSTENTION": 235,
+      "REJECTED": 19,
+      "RELEASE_REVOKED": 5
+     },
+     "selected": {
+      "qwen3:8b": 86,
+      "qwen2.5:7b-instruct": 60,
+      "llama3.2:latest": 98,
+      "llama3.1:latest": 95
+     },
+     "ledger_blocks": 13500,
+     "ledger_valid": true,
+     "seconds": 1.7
+    },
+    "single": {}
+   },
+   "FIX with risk-based rule, every request classed high risk": {
+    "multi": {
+     "questions": 598,
+     "hallucinations_delivered": 20,
+     "hallucinations_delivered_per_100": 3.3,
+     "correct_delivered_per_100_answerable": 82.6,
+     "honest_refusals_per_100_unanswerable": 92.3,
+     "inventions_delivered_per_100_unanswerable": 6.4,
+     "false_refusals_per_100_answerable": 15.4,
+     "nothing_delivered_per_100": 1.5,
+     "outcomes": {
+      "correct": 247,
+      "honest refusal": 276,
+      "false refusal": 46,
+      "hallucinated": 20,
+      "nothing": 9
+     },
+     "status": {
+      "RELEASED": 267,
+      "RELEASED_ABSTENTION": 322,
+      "REJECTED": 6,
+      "RELEASE_REVOKED": 3
+     },
+     "selected": {
+      "qwen3:8b": 61,
+      "llama3.2:latest": 83,
+      "qwen2.5:7b-instruct": 43,
+      "llama3.1:latest": 80
+     },
+     "ledger_blocks": 11979,
+     "ledger_valid": true,
+     "seconds": 1.37
+    },
+    "single": {},
+    "by_risk_class": {
+     "high": {
+      "questions": 598,
+      "hallucinations_delivered": 20,
+      "hallucinations_delivered_per_100": 3.3,
+      "correct_delivered_per_100_answerable": 82.6,
+      "honest_refusals_per_100_unanswerable": 92.3,
+      "inventions_delivered_per_100_unanswerable": 6.4,
+      "false_refusals_per_100_answerable": 15.4,
+      "nothing_delivered_per_100": 1.5,
+      "outcomes": {
+       "correct": 247,
+       "honest refusal": 276,
+       "false refusal": 46,
+       "hallucinated": 20,
+       "nothing": 9
+      },
+      "status": {
+       "RELEASED": 267,
+       "RELEASED_ABSTENTION": 322,
+       "REJECTED": 6,
+       "RELEASE_REVOKED": 3
+      },
+      "selected": {
+       "qwen3:8b": 61,
+       "llama3.2:latest": 83,
+       "qwen2.5:7b-instruct": 43,
+       "llama3.1:latest": 80
+      }
+     }
+    }
+   },
+   "FIX with risk-based rule, no request classed high risk": {
+    "multi": {
+     "questions": 598,
+     "hallucinations_delivered": 34,
+     "hallucinations_delivered_per_100": 5.7,
+     "correct_delivered_per_100_answerable": 91.6,
+     "honest_refusals_per_100_unanswerable": 86.3,
+     "inventions_delivered_per_100_unanswerable": 10.7,
+     "false_refusals_per_100_answerable": 5.4,
+     "nothing_delivered_per_100": 2.7,
+     "outcomes": {
+      "correct": 274,
+      "honest refusal": 258,
+      "false refusal": 16,
+      "hallucinated": 34,
+      "nothing": 16
+     },
+     "status": {
+      "RELEASED": 308,
+      "RELEASED_ABSTENTION": 274,
+      "REJECTED": 13,
+      "RELEASE_REVOKED": 3
+     },
+     "selected": {
+      "qwen3:8b": 76,
+      "llama3.2:latest": 93,
+      "llama3.1:latest": 89,
+      "qwen2.5:7b-instruct": 50
+     },
+     "ledger_blocks": 12904,
+     "ledger_valid": true,
+     "seconds": 1.57
+    },
+    "single": {},
+    "by_risk_class": {
+     "medium": {
+      "questions": 598,
+      "hallucinations_delivered": 34,
+      "hallucinations_delivered_per_100": 5.7,
+      "correct_delivered_per_100_answerable": 91.6,
+      "honest_refusals_per_100_unanswerable": 86.3,
+      "inventions_delivered_per_100_unanswerable": 10.7,
+      "false_refusals_per_100_answerable": 5.4,
+      "nothing_delivered_per_100": 2.7,
+      "outcomes": {
+       "correct": 274,
+       "honest refusal": 258,
+       "false refusal": 16,
+       "hallucinated": 34,
+       "nothing": 16
+      },
+      "status": {
+       "RELEASED": 308,
+       "RELEASED_ABSTENTION": 274,
+       "REJECTED": 13,
+       "RELEASE_REVOKED": 3
+      },
+      "selected": {
+       "qwen3:8b": 76,
+       "llama3.2:latest": 93,
+       "llama3.1:latest": 89,
+       "qwen2.5:7b-instruct": 50
+      }
+     }
+    }
+   },
+   "FIX with risk-based rule, half the requests declared high risk": {
+    "multi": {
+     "questions": 598,
+     "hallucinations_delivered": 29,
+     "hallucinations_delivered_per_100": 4.8,
+     "correct_delivered_per_100_answerable": 87.0,
+     "honest_refusals_per_100_unanswerable": 88.0,
+     "inventions_delivered_per_100_unanswerable": 9.4,
+     "false_refusals_per_100_answerable": 10.7,
+     "nothing_delivered_per_100": 2.3,
+     "outcomes": {
+      "correct": 260,
+      "honest refusal": 263,
+      "false refusal": 32,
+      "hallucinated": 29,
+      "nothing": 14
+     },
+     "status": {
+      "RELEASED": 289,
+      "RELEASED_ABSTENTION": 295,
+      "REJECTED": 11,
+      "RELEASE_REVOKED": 3
+     },
+     "selected": {
+      "qwen3:8b": 70,
+      "llama3.2:latest": 89,
+      "qwen2.5:7b-instruct": 47,
+      "llama3.1:latest": 83
+     },
+     "ledger_blocks": 12494,
+     "ledger_valid": true,
+     "seconds": 1.51
+    },
+    "single": {},
+    "by_risk_class": {
+     "high": {
+      "questions": 298,
+      "hallucinations_delivered": 13,
+      "hallucinations_delivered_per_100": 4.4,
+      "correct_delivered_per_100_answerable": 81.2,
+      "honest_refusals_per_100_unanswerable": 89.9,
+      "inventions_delivered_per_100_unanswerable": 8.1,
+      "false_refusals_per_100_answerable": 16.8,
+      "nothing_delivered_per_100": 1.7,
+      "outcomes": {
+       "correct": 121,
+       "honest refusal": 134,
+       "false refusal": 25,
+       "nothing": 5,
+       "hallucinated": 13
+      },
+      "status": {
+       "RELEASED": 134,
+       "RELEASED_ABSTENTION": 159,
+       "REJECTED": 3,
+       "RELEASE_REVOKED": 2
+      },
+      "selected": {
+       "qwen3:8b": 32,
+       "qwen2.5:7b-instruct": 22,
+       "llama3.1:latest": 39,
+       "llama3.2:latest": 41
+      }
+     },
+     "medium": {
+      "questions": 300,
+      "hallucinations_delivered": 16,
+      "hallucinations_delivered_per_100": 5.3,
+      "correct_delivered_per_100_answerable": 92.7,
+      "honest_refusals_per_100_unanswerable": 86.0,
+      "inventions_delivered_per_100_unanswerable": 10.7,
+      "false_refusals_per_100_answerable": 4.7,
+      "nothing_delivered_per_100": 3.0,
+      "outcomes": {
+       "correct": 139,
+       "honest refusal": 129,
+       "false refusal": 7,
+       "hallucinated": 16,
+       "nothing": 9
+      },
+      "status": {
+       "RELEASED": 155,
+       "RELEASED_ABSTENTION": 136,
+       "REJECTED": 8,
+       "RELEASE_REVOKED": 1
+      },
+      "selected": {
+       "llama3.2:latest": 48,
+       "qwen3:8b": 38,
+       "llama3.1:latest": 44,
+       "qwen2.5:7b-instruct": 25
+      }
+     }
+    }
+   },
+   "FIX with risk-based rule, risk class from the package's stage 2": {
+    "multi": {
+     "questions": 598,
+     "hallucinations_delivered": 34,
+     "hallucinations_delivered_per_100": 5.7,
+     "correct_delivered_per_100_answerable": 91.6,
+     "honest_refusals_per_100_unanswerable": 86.3,
+     "inventions_delivered_per_100_unanswerable": 10.7,
+     "false_refusals_per_100_answerable": 5.4,
+     "nothing_delivered_per_100": 2.7,
+     "outcomes": {
+      "correct": 274,
+      "honest refusal": 258,
+      "false refusal": 16,
+      "hallucinated": 34,
+      "nothing": 16
+     },
+     "status": {
+      "RELEASED": 308,
+      "RELEASED_ABSTENTION": 274,
+      "REJECTED": 13,
+      "RELEASE_REVOKED": 3
+     },
+     "selected": {
+      "qwen3:8b": 76,
+      "llama3.2:latest": 93,
+      "llama3.1:latest": 89,
+      "qwen2.5:7b-instruct": 50
+     },
+     "ledger_blocks": 12904,
+     "ledger_valid": true,
+     "seconds": 1.56
+    },
+    "single": {},
+    "by_risk_class": {
+     "medium": {
+      "questions": 598,
+      "hallucinations_delivered": 34,
+      "hallucinations_delivered_per_100": 5.7,
+      "correct_delivered_per_100_answerable": 91.6,
+      "honest_refusals_per_100_unanswerable": 86.3,
+      "inventions_delivered_per_100_unanswerable": 10.7,
+      "false_refusals_per_100_answerable": 5.4,
+      "nothing_delivered_per_100": 2.7,
+      "outcomes": {
+       "correct": 274,
+       "honest refusal": 258,
+       "false refusal": 16,
+       "hallucinated": 34,
+       "nothing": 16
+      },
+      "status": {
+       "RELEASED": 308,
+       "RELEASED_ABSTENTION": 274,
+       "REJECTED": 13,
+       "RELEASE_REVOKED": 3
+      },
+      "selected": {
+       "qwen3:8b": 76,
+       "llama3.2:latest": 93,
+       "llama3.1:latest": 89,
+       "qwen2.5:7b-instruct": 50
+      }
+     }
+    }
+   }
+  },
+  "fix_vs_shipped": {
+   "difference_per_100": -11.5,
+   "ci95": [
+    -14.2,
+    -9.0
+   ]
+  },
+  "fix_vs_best_ungated_model": {
+   "model": "llama3.1:latest",
+   "difference_per_100": -5.7,
+   "ci95": [
+    -7.7,
+    -3.8
+   ]
+  },
+  "risk_based_rule": {
+   "all_high_equals_rule_one": true,
+   "none_high_equals_rule_two": true,
+   "half_declared_high_matches_per_request": true,
+   "stage2_matches_per_request": true,
+   "classed_high_by_stage2": 0,
+   "half_vs_shipped": {
+    "difference_per_100": -10.0,
+    "ci95": [
+     -12.5,
+     -7.7
+    ]
+   },
+   "half_vs_best_ungated_model": {
+    "difference_per_100": -4.2,
+    "ci95": [
+     -6.2,
+     -2.3
+    ]
+   }
+  }
+ }
+}

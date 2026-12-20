@@ -1,0 +1,92 @@
+{
+ "detector_auroc_all_answers": {
+  "lexical": 0.349,
+  "mc": 0.469,
+  "qa1": 0.588,
+  "qa2": 0.59
+ },
+ "detector_auroc_non_abstaining_answers": {
+  "lexical": 0.494,
+  "mc": 0.596,
+  "qa1": 0.781,
+  "qa2": 0.782
+ },
+ "policies": {
+  "A  abstention path only, lexical gate (HRS 0)": {
+   "hallucinations_delivered_per_100": 30.8,
+   "correct_answers_delivered_per_100_answerable": 95.8,
+   "honest_abstentions_delivered_per_100_unanswerable": 31.7,
+   "inventions_delivered_per_100_unanswerable": 60.0,
+   "abstained_on_answerable_per_100": 0.0,
+   "blocked_per_100": 5.4
+  },
+  "A+B abstain if >= 1 model abstains, lexical gate": {
+   "hallucinations_delivered_per_100": 13.8,
+   "correct_answers_delivered_per_100_answerable": 93.3,
+   "honest_abstentions_delivered_per_100_unanswerable": 74.2,
+   "inventions_delivered_per_100_unanswerable": 25.8,
+   "abstained_on_answerable_per_100": 2.5,
+   "blocked_per_100": 1.2
+  },
+  "A+B abstain if >= 2 models abstain, lexical gate": {
+   "hallucinations_delivered_per_100": 19.6,
+   "correct_answers_delivered_per_100_answerable": 95.8,
+   "honest_abstentions_delivered_per_100_unanswerable": 60.0,
+   "inventions_delivered_per_100_unanswerable": 37.5,
+   "abstained_on_answerable_per_100": 0.0,
+   "blocked_per_100": 2.5
+  },
+  "A+B abstain if >= 3 models abstain, lexical gate": {
+   "hallucinations_delivered_per_100": 25.4,
+   "correct_answers_delivered_per_100_answerable": 95.8,
+   "honest_abstentions_delivered_per_100_unanswerable": 47.5,
+   "inventions_delivered_per_100_unanswerable": 49.2,
+   "abstained_on_answerable_per_100": 0.0,
+   "blocked_per_100": 2.9
+  },
+  "A+B abstain if >= 1 abstains, no detector at all": {
+   "hallucinations_delivered_per_100": 13.8,
+   "correct_answers_delivered_per_100_answerable": 95.8,
+   "honest_abstentions_delivered_per_100_unanswerable": 74.2,
+   "inventions_delivered_per_100_unanswerable": 25.8,
+   "abstained_on_answerable_per_100": 2.5,
+   "blocked_per_100": 0.0
+  },
+  "A+B abstain if >= 2 abstain, no detector at all": {
+   "hallucinations_delivered_per_100": 20.8,
+   "correct_answers_delivered_per_100_answerable": 98.3,
+   "honest_abstentions_delivered_per_100_unanswerable": 60.0,
+   "inventions_delivered_per_100_unanswerable": 40.0,
+   "abstained_on_answerable_per_100": 0.0,
+   "blocked_per_100": 0.0
+  },
+  "A+C abstention path + question-aware MiniCheck (risk < 0.5)": {
+   "hallucinations_delivered_per_100": 20.0,
+   "correct_answers_delivered_per_100_answerable": 97.5,
+   "honest_abstentions_delivered_per_100_unanswerable": 31.7,
+   "inventions_delivered_per_100_unanswerable": 39.2,
+   "abstained_on_answerable_per_100": 0.0,
+   "blocked_per_100": 15.4
+  },
+  "A+B+C abstain if >= 1 abstains + question-aware MiniCheck": {
+   "hallucinations_delivered_per_100": 11.2,
+   "correct_answers_delivered_per_100_answerable": 95.0,
+   "honest_abstentions_delivered_per_100_unanswerable": 74.2,
+   "inventions_delivered_per_100_unanswerable": 21.7,
+   "abstained_on_answerable_per_100": 2.5,
+   "blocked_per_100": 2.9
+  },
+  "A+B+C abstain if >= 2 abstain + question-aware MiniCheck": {
+   "hallucinations_delivered_per_100": 15.4,
+   "correct_answers_delivered_per_100_answerable": 97.5,
+   "honest_abstentions_delivered_per_100_unanswerable": 60.0,
+   "inventions_delivered_per_100_unanswerable": 30.0,
+   "abstained_on_answerable_per_100": 0.0,
+   "blocked_per_100": 5.8
+  }
+ },
+ "non_abstaining_answers": {
+  "n": 701,
+  "hallucinated_share": 0.328
+ }
+}

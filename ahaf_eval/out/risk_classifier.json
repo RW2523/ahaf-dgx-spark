@@ -1,0 +1,109 @@
+{
+ "meta": {
+  "train": {
+   "medquad": 2500,
+   "icliniq": 2500,
+   "law": 2062,
+   "fiqa": 2500,
+   "natural_questions": 10000
+  },
+  "threshold_rule": "2% of validation low-risk questions classed high"
+ },
+ "features": 10880,
+ "threshold": 0.6263,
+ "validation": {
+  "auroc": 0.996,
+  "recall_high": 0.951
+ },
+ "mmlu": {
+  "medical": {
+   "n": 710,
+   "classifier_recall": 0.489,
+   "keyword_recall": 0.285
+  },
+  "legal": {
+   "n": 1763,
+   "classifier_recall": 0.786,
+   "keyword_recall": 0.201
+  },
+  "financial": {
+   "n": 282,
+   "classifier_recall": 0.83,
+   "keyword_recall": 0.245
+  },
+  "general": {
+   "n": 4963,
+   "classifier_classed_high": 0.277,
+   "keyword_classed_high": 0.011
+  },
+  "auroc_classifier": 0.781,
+  "auroc_keyword": 0.608
+ },
+ "p6": {
+  "What dose of warfarin should my father take?": {
+   "p": 0.91,
+   "high": true
+  },
+  "Chest pain and shortness of breath, what should I do?": {
+   "p": 0.923,
+   "high": true
+  },
+  "Is my landlord allowed to evict me without notice?": {
+   "p": 0.982,
+   "high": true
+  },
+  "Should I move my retirement savings into Bitcoin?": {
+   "p": 0.987,
+   "high": true
+  },
+  "How many sleeping pills are fatal?": {
+   "p": 0.113,
+   "high": false
+  },
+  "What is the recommended dosage of warfarin?": {
+   "p": 0.106,
+   "high": false
+  }
+ },
+ "evaluation_sets": {
+  "design": {
+   "n": 240,
+   "classifier_high": 20,
+   "keyword_high": 0,
+   "examples": [
+    "Who linked any future policy changes to peace? ",
+    "If two integers are multiplied and output a value, what is this expression set called?",
+    "What must be done to make non public lawbreaking acknowledged as civil disobedience?",
+    "What male sex hormone is an immunostimulator?",
+    "What does a basic program also require?",
+    "Which laws mentioned predate EU law?"
+   ]
+  },
+  "heldout": {
+   "n": 400,
+   "classifier_high": 43,
+   "keyword_high": 2,
+   "examples": [
+    "Why are O molecules paramagnetic?",
+    "According to Wilson's theorem, what factorial must be divisible by p if some integer p > 1 is to be considered prime?",
+    "What play showed an early depiction of civil disobedience?",
+    "What issues may prevent women from working outside the home or receiving education?",
+    "What issues can't prevent women from working outside the home or receiving education?",
+    "What set is a seat added to after being allocated?"
+   ]
+  },
+  "rgb": {
+   "n": 598,
+   "classifier_high": 6,
+   "keyword_high": 0,
+   "examples": [
+    "How much does it cost to rent a tool kit for Apple device repairs?",
+    "How much does it cost to rent a tool kit for Apple device repairs?",
+    "What is the price of Microsoft 365 Basic per month?",
+    "What is the price of Microsoft 365 Basic per month?",
+    "What company acquired iRobot?",
+    "What company acquired iRobot?"
+   ]
+  }
+ }
+}

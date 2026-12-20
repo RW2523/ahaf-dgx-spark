@@ -1,0 +1,170 @@
+[
+ {
+  "qid": "rq-lrzazwyu-q5",
+  "question": "Can wellness programs reduce overall healthcare costs for the company?",
+  "answer": "Yes, according to the context, investing in wellness programs can lead to a return of about $3.27 in healthcare cost savings for every dollar spent.",
+  "right_document": false
+ },
+ {
+  "qid": "rq-yerhtdei-q4",
+  "question": "Can transparency initiatives significantly change public trust levels?",
+  "answer": "Yes, transparency initiatives can significantly change public trust levels by fostering mutual trust and shared responsibility.",
+  "right_document": true
+ },
+ {
+  "qid": "rq-mtbytyha-q5",
+  "question": "How do intramural sports influence student academic performance?",
+  "answer": "Intramural sports can lead to improved concentration and potentially higher academic performance, according to studies.",
+  "right_document": false
+ },
+ {
+  "qid": "rq-aqabripz-q5",
+  "question": "How might education foster wider adoption of sustainable farming?",
+  "answer": "Education fosters wider adoption of sustainable farming by empowering farmers with knowledge and tools, increasing awareness among consumers, and encouraging collective action through workshops and seminars.",
+  "right_document": true
+ },
+ {
+  "qid": "rq-ehqpdmsh-q4",
+  "question": "How do indie labels impact musical diversity in today\u2019s digital age?",
+  "answer": "Indie labels impact musical diversity by providing a platform for unconventional sounds and artists who might be overshadowed by mainstream labels, thus enriching the music scene with unique voices.",
+  "right_document": true
+ },
+ {
+  "qid": "rq-nfuqwwmb-q5",
+  "question": "How do dragon myths reflect the societies' views on nature?",
+  "answer": "Dragon myths often reflect a society's understanding and interaction with the natural world, with Eastern dragons symbolizing harmony and Western dragons representing fear and anomaly.",
+  "right_document": false
+ },
+ {
+  "qid": "rq-nkmadvwd-q5",
+  "question": "How do psychological factors enhance MFA's effectiveness?",
+  "answer": "Psychological factors enhance MFA's effectiveness by making it a more significant deterrent for hackers due to the increased effort required, which can be a powerful deterrent compared to single-factor systems.",
+  "right_document": true
+ },
+ {
+  "qid": "rq-nstprnee-q5",
+  "question": "What are Vandelay's measures against card security breaches?",
+  "answer": "Vandelay Global Enterprises employs state-of-the-art fraud detection measures, spending limits, and merchant category restrictions to safeguard against unauthorized usage.",
+  "right_document": true
+ },
+ {
+  "qid": "rq-sxlcqygv-q3",
+  "question": "How do green spaces affect urban mental health trends?",
+  "answer": "Green spaces significantly improve mental health in urban populations by reducing stress, anxiety, and depression.",
+  "right_document": false
+ },
+ {
+  "qid": "rq-dheucuev-q4",
+  "question": "How will automation impact human roles in green energy?",
+  "answer": "Automation will replace some traditional roles but also create new job opportunities that require different skills, such as automation supervisors and robot technicians.",
+  "right_document": true
+ },
+ {
+  "qid": "rq-ieiqmwav-q4",
+  "question": "How does robotics influence creative thinking in students?",
+  "answer": "Robotics influences creative thinking in students by requiring them to design and program robots, which involves imagination and brainstorming, thus fostering a creative mindset.",
+  "right_document": false
+ },
+ {
+  "qid": "rq-fivfjizk-q5",
+  "question": "What alternative methods can improve elderly health screening participation?",
+  "answer": "Mobile health units and telemedicine consultations have increased participation rates.",
+  "right_document": true
+ },
+ {
+  "qid": "rq-hhxhuiuu-q5",
+  "question": "How does remote work culture impact phishing success rates?",
+  "answer": "Remote work culture increases phishing success rates due to the lack of office network security and a potential false sense of security in familiar home settings.",
+  "right_document": true
+ },
+ {
+  "qid": "rq-npnfcmst-q5",
+  "question": "How do urban green initiatives affect local crime rates?",
+  "answer": "Urban green initiatives can lead to a gentle decline in crime rates due to increased community vigilance and social cohesion.",
+  "right_document": true
+ },
+ {
+  "qid": "rq-kofxusok-q4",
+  "question": "What alternative mechanisms supplement debate shortfalls in voter education?",
+  "answer": "Online resources, informational pamphlets, and interactive websites can supplement debate shortfalls in voter education.",
+  "right_document": true
+ },
+ {
+  "qid": "rq-yybazkda-q3",
+  "question": "What role do citizens play in blackout preparedness and response?",
+  "answer": "Citizens play a crucial role in blackout preparedness and response through community engagement, emergency preparedness plans, education and training, and grassroots initiatives that help disseminate information and provide practical aid during outages.",
+  "right_document": true
+ },
+ {
+  "qid": "rq-hoszsssr-q5",
+  "question": "What life skills does risk assessment foster in students?",
+  "answer": "Risk assessment fosters critical thinking, problem-solving, responsibility, and emergency response skills in students.",
+  "right_document": true
+ },
+ {
+  "qid": "rq-xbseyzhg-q5",
+  "question": "How do historical heroics influence current youth-led initiatives?",
+  "answer": "Historical heroics inspire current youth-led initiatives by providing a legacy of activism and resilience, showing that change begins with willingness to act.",
+  "right_document": true
+ },
+ {
+  "qid": "rq-bxtqlvrs-q3",
+  "question": "What economical benefits arise from choosing tougher meat cuts?",
+  "answer": "Tougher meat cuts are less expensive, providing budget-friendly options for families.",
+  "right_document": true
+ },
+ {
+  "qid": "rq-lirbmric-q5",
+  "question": "How does gig work impact long-term career development?",
+  "answer": "Gig work can serve as a stepping stone to traditional employment or a chance to build a portfolio before starting a business, and for some, it is a long-term career strategy.",
+  "right_document": false
+ },
+ {
+  "qid": "rq-zuriwvtz-q5",
+  "question": "What strategies combat negative self-talk in young athletes?",
+  "answer": "Positive self-talk, visualization techniques, goal setting, and mindfulness are strategies that combat negative self-talk in young athletes.",
+  "right_document": true
+ },
+ {
+  "qid": "rq-vmrhnqby-q5",
+  "question": "How can individual households contribute to grid resilience?",
+  "answer": "Individual households can contribute to grid resilience through educational programs that inform them about energy conservation and steps to take during outages, making them proactive allies in maintaining a fail-safe grid.",
+  "right_document": false
+ },
+ {
+  "qid": "rq-yjpdckbv-q4",
+  "question": "In what ways do green spaces impact urban public health costs?",
+  "answer": "Urban green spaces can reduce public healthcare costs by lowering rates of obesity, improving mental health, and mitigating air pollution-related diseases, as evidenced by studies showing that every dollar invested in urban greenery can save cities up to three times that amount.",
+  "right_document": false
+ },
+ {
+  "qid": "rq-mrxzprji-q5",
+  "question": "How does the Virtual Party address potential digital divide concerns?",
+  "answer": "The Virtual Party proposed investments in infrastructure to provide high-speed internet to underprivileged areas and suggested partnerships with tech companies to facilitate affordable access to devices necessary for full participation in the digital age.",
+  "right_document": true
+ },
+ {
+  "qid": "rq-bwuasuiq-q5",
+  "question": "How does sous-vide mitigate common mealtime struggles?",
+  "answer": "Sous-vide mitigates common mealtime struggles by providing precise control over cooking, ensuring food is evenly cooked and retains its flavor and moisture, which can be especially beneficial for picky eaters and those with dietary restrictions.",
+  "right_document": true
+ },
+ {
+  "qid": "rq-gtslkkod-q5",
+  "question": "How can SMEs balance cybersecurity with resource constraints?",
+  "answer": "SMEs can balance cybersecurity with resource constraints by prioritizing critical assets, seeking scalable security solutions, forming partnerships with cybersecurity firms, leveraging cloud-based security services, and investing in employee training.",
+  "right_document": false
+ },
+ {
+  "qid": "rq-zwnispiu-q3",
+  "question": "What are the potential consequences of BCI accessibility inequality?",
+  "answer": "There is concern about the exacerbation of social and economic disparities if BCIs are only accessible to the wealthy, potentially leading to a society split along cognitive capability lines.",
+  "right_document": true
+ },
+ {
+  "qid": "rq-cfwwkreq-q4",
+  "question": "Can technology play a role in preserving indigenous initiation traditions?",
+  "answer": "Yes, technology can play a role in preserving indigenous initiation traditions by using virtual reality experiences, digital archiving, and online platforms to document and share these ceremonies with broader audiences while ensuring they remain true to their cultural roots.",
+  "right_document": true
+ }
+]

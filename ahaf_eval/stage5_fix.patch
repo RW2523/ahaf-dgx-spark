@@ -1,0 +1,935 @@
+diff -ruN -x __pycache__ -x .pytest_cache ahaf_src/ahaf_multiagent/ahaf/abstention.py ahaf_v2/ahaf_multiagent/ahaf/abstention.py
+--- ahaf_src/ahaf_multiagent/ahaf/abstention.py	1969-12-31 19:00:00.000000000 -0500
++++ ahaf_v2/ahaf_multiagent/ahaf/abstention.py	2026-12-13 21:49:01.472631003 -0500
+@@ -0,0 +1,97 @@
++"""Refusal ("I cannot answer this from the context") as a first-class outcome of the AHAF flow.
++
++In the original flow a refusal is scored like any other answer. It shares no content with the sources, so a
++claim-level evaluator reports it as unsupported and the gate blocks it, while a fluent answer assembled from the
++sources' own words passes. With an `AbstentionDetector` set in `AHAFConfig.abstention_detector`:
++
++  * a refusal is recognised at stage 4, recorded in the ledger, and never scored;
++  * when at least `AHAFConfig.abstention_rule` generators refuse, the pipeline releases the refusal
++    (`Status.RELEASED_ABSTENTION`) instead of an answer: a refusal by one model is evidence that the sources
++    may not hold the answer, which no evaluator of a single answer can see;
++  * below that number the refusing responses are left out of selection and flagged as disagreement.
++
++The rule can depend on the risk class that stage 2 gave the request. A mapping such as `RISK_BASED_RULE`
++({"high": "one", "default": 2}) releases the refusal on a single refusing generator for a high-risk request and
++asks for two on any other: one refusal is the safest rule but withholds answers that the other generators had
++right, so it is kept for the requests where a wrong answer costs most.
++
++The default detector is a list of refusal phrasings. Any object with `is_abstention(text) -> bool` can replace it
++(for example a classifier), and the generator prompt should ask for one fixed refusal sentence.
++"""
++from __future__ import annotations
++
++import re
++from collections.abc import Mapping
++from dataclasses import dataclass
++from types import MappingProxyType
++
++DEFAULT_PATTERNS = (
++    r"cannot answer|can't answer|can not answer|unable to answer|unanswerable|not enough information",
++    r"cannot be (determined|answered)",
++    r"(does not|doesn't|did not|didn't) (contain|mention|provide|specify|say|state|include|give|indicate|address)",
++    r"(is|are|was|were) not (mentioned|provided|specified|stated|given|addressed|indicated)",
++    r"no (information|mention|answer|indication)",
++    r"cannot verify|can't verify|there is no [^.]* mentioned",
++)
++
++
++@dataclass
++class AbstentionDetector:
++    """Phrase-based refusal detector. `max_words` keeps a long answer that mentions a gap in passing from
++    being read as a refusal; an empty answer counts as a refusal."""
++    patterns: tuple = DEFAULT_PATTERNS
++    max_words: int = 60
++
++    def __post_init__(self) -> None:
++        self._re = re.compile("|".join(f"(?:{p})" for p in self.patterns), re.I)
++
++    def is_abstention(self, text: str) -> bool:
++        text = (text or "").strip()
++        if not text:
++            return True
++        return len(text.split()) <= self.max_words and bool(self._re.search(text))
++
++
++# One refusal is enough for a high-risk request; any other request needs two.
++RISK_BASED_RULE = MappingProxyType({"high": "one", "default": 2})
++
++
++def rule_for_risk(rule, risk_class: str | None = None):
++    """The rule that applies to a request of the given stage 2 risk class. A plain rule applies to every request.
++    A mapping is read by risk class and falls back to its "default" entry, which it must have."""
++    if not isinstance(rule, Mapping):
++        return rule
++    if "default" not in rule:
++        raise ValueError('a risk-based abstention rule needs a "default" entry')
++    for key in rule:
++        if not isinstance(key, str):
++            raise ValueError(f"risk class {key!r} in an abstention rule is not a string")
++    return rule.get(risk_class, rule["default"])
++
++
++def validate_rule(rule, n: int) -> None:
++    """Raise ValueError when the rule, or any entry of a risk-based rule, cannot be applied to n generators."""
++    if isinstance(rule, Mapping):
++        rule_for_risk(rule)
++        for entry in rule.values():
++            if isinstance(entry, Mapping):
++                raise ValueError("a risk-based abstention rule cannot contain another mapping")
++            required_abstentions(entry, n)
++    else:
++        required_abstentions(rule, n)
++
++
++def required_abstentions(rule, n: int, risk_class: str | None = None) -> int:
++    """Number of refusing generators at which the refusal is released: 'one', 'majority', 'all', an integer,
++    or a mapping from risk class to one of those (see `rule_for_risk`)."""
++    rule = rule_for_risk(rule, risk_class)
++    if isinstance(rule, bool):
++        raise ValueError(f"unknown abstention rule {rule!r}")
++    if isinstance(rule, int):
++        if not 1 <= rule <= n:
++            raise ValueError(f"abstention rule {rule} outside 1..{n}")
++        return rule
++    try:
++        return {"one": 1, "majority": n // 2 + 1, "all": n}[rule]
++    except KeyError:
++        raise ValueError(f"unknown abstention rule {rule!r}") from None
+diff -ruN -x __pycache__ -x .pytest_cache ahaf_src/ahaf_multiagent/ahaf/agents.py ahaf_v2/ahaf_multiagent/ahaf/agents.py
+--- ahaf_src/ahaf_multiagent/ahaf/agents.py	2026-11-25 05:24:15.000000000 -0500
++++ ahaf_v2/ahaf_multiagent/ahaf/agents.py	2026-12-13 09:21:32.008197068 -0500
+@@ -1,6 +1,8 @@
+ """Stages 4-7 agents: generators, evaluators, approvers, verifiers."""
+ from __future__ import annotations
+ 
++import functools
++import inspect
+ import random
+ import re
+ from dataclasses import dataclass, field
+@@ -72,6 +74,32 @@
+ 
+ 
+ # --------------------------------------------------------------------------- Stage 5: evaluators
++@functools.lru_cache(maxsize=None)
++def _takes_request(fn) -> bool:
++    try:
++        params = inspect.signature(fn).parameters
++    except (TypeError, ValueError):
++        return False
++    return "req" in params or any(p.kind is p.VAR_KEYWORD for p in params.values())
++
++
++def _with_request(method, req, *args):
++    """Call an evaluate/attest method, passing the stage-1 request as `req=` when the method declares it.
++    Agents written against the original interface (no `req` parameter) are called as before."""
++    if req is not None and _takes_request(getattr(method, "__func__", method)):
++        return method(*args, req=req)
++    return method(*args)
++
++
++def evaluate_with_request(evaluator, resp: Response, ctx: GroundedContext, req: Optional[Request] = None):
++    return _with_request(evaluator.evaluate, req, resp, ctx)
++
++
++def attest_with_request(verifier, resp: Response, ctx: GroundedContext, audit_findings: list[str],
++                        req: Optional[Request] = None):
++    return _with_request(verifier.attest, req, resp, ctx, audit_findings)
++
++
+ def _norm(v: str) -> str:
+     v = v.lower().strip()
+     v = re.sub(r"(?<=\d),(?=\d{3}\b)", "", v)        # 1,000 -> 1000
+@@ -121,7 +149,9 @@
+                 return any(f.key == claim.key and self._match(f.value, claim.value) for f in d.facts)
+         return False
+ 
+-    def evaluate(self, resp: Response, ctx: GroundedContext) -> Evaluation:
++    def evaluate(self, resp: Response, ctx: GroundedContext, req: Optional[Request] = None) -> Evaluation:
++        """`req` is the stage-1 request. Claim-level evaluators do not use it; question-aware detectors do
++        (see ahaf.detectors.ResponseLevelEvaluator)."""
+         verdicts = [self.check_claim(c, ctx) for c in resp.claims]
+         n = len(verdicts)
+         if n == 0:   # an answer with no checkable claims carries no grounded content
+@@ -176,11 +206,14 @@
+     def agent_id(self) -> str:
+         return self.identity.agent_id
+ 
+-    def attest(self, resp: Response, ctx: GroundedContext, audit_findings: list[str]) -> Attestation:
++    def attest(self, resp: Response, ctx: GroundedContext, audit_findings: list[str],
++               req: Optional[Request] = None) -> Attestation:
+         checker = self.checker or Evaluator(self.identity, family=self.family)
+-        ev = checker.evaluate(resp, ctx)
++        ev = evaluate_with_request(checker, resp, ctx, req)
+         findings = list(audit_findings)
+-        if ev.components.F > 0:
++        # A contradiction is a CONTRADICT verdict. For claim-level checkers this equals F > 0; for a
++        # response-level detector F is a continuous risk, which is above zero for every answer.
++        if any(v is Verdict.CONTRADICT for v in ev.verdicts):
+             findings.append(f"independent check found contradicted claims (F={ev.components.F:.1f})")
+         if ev.hrs > self.max_hrs:
+             findings.append(f"independent HRS {ev.hrs:.1f} exceeds {self.max_hrs:.1f}")
+diff -ruN -x __pycache__ -x .pytest_cache ahaf_src/ahaf_multiagent/ahaf/detectors.py ahaf_v2/ahaf_multiagent/ahaf/detectors.py
+--- ahaf_src/ahaf_multiagent/ahaf/detectors.py	2026-11-25 05:25:03.000000000 -0500
++++ ahaf_v2/ahaf_multiagent/ahaf/detectors.py	2026-12-13 09:21:32.008239066 -0500
+@@ -14,11 +14,11 @@
+ import json
+ import urllib.request
+ from dataclasses import dataclass, field
+-from typing import Callable
++from typing import Callable, Optional
+ 
+ from .agents import Evaluator
+ from .hrs import hrs
+-from .records import Evaluation, GroundedContext, HRSComponents, Response, Verdict
++from .records import Evaluation, GroundedContext, HRSComponents, Request, Response, Verdict
+ from .text_eval import claims_from_text, context_text
+ 
+ Scorer = Callable[[str, str], float]
+@@ -26,16 +26,30 @@
+ 
+ @dataclass
+ class ResponseLevelEvaluator(Evaluator):
++    """`question_aware=True` checks the question and the answer together instead of the answer alone.
++
++    An answer to a question the sources cannot answer is usually built from the sources' own words, so the
++    answer alone looks supported. Stated together with its question ("Who founded X? Jane Doe.") it is a
++    claim the sources do not entail. The request reaches the evaluator through evaluate(..., req=request);
++    without a request the answer is checked alone, as before."""
+     scorer: Scorer = None
+     threshold: float = 0.5
++    question_aware: bool = False
++    qa_template: str = "{question} {answer}"
++
++    def statement(self, resp: Response, req: Optional[Request] = None) -> str:
++        """The text handed to the scorer as the claim."""
++        if self.question_aware and req is not None and req.query.strip():
++            return self.qa_template.format(question=req.query.strip(), answer=resp.text)
++        return resp.text
+ 
+-    def evaluate(self, resp: Response, ctx: GroundedContext) -> Evaluation:
++    def evaluate(self, resp: Response, ctx: GroundedContext, req: Optional[Request] = None) -> Evaluation:
+         if self.scorer is None:
+             raise ValueError("ResponseLevelEvaluator needs a scorer(context, answer) -> risk")
+-        risk = float(self.scorer(context_text(ctx), resp.text))
++        risk = float(self.scorer(context_text(ctx), self.statement(resp, req)))
+         if not 0.0 <= risk <= 1.0:
+             raise ValueError(f"scorer returned risk {risk} outside [0, 1]")
+-        claims = resp.claims or claims_from_text(resp.text)
++        claims = resp.claims or claims_from_text(resp.text, keep_short=True)
+         v = Verdict.CONTRADICT if risk >= self.threshold else Verdict.SUPPORT
+         comps = HRSComponents(G=0.0, F=100.0 * risk, Q=0.0, C=0.0)
+         return Evaluation(self.agent_id, self.family, resp.model_id, [v] * len(claims), comps,
+diff -ruN -x __pycache__ -x .pytest_cache ahaf_src/ahaf_multiagent/ahaf/__init__.py ahaf_v2/ahaf_multiagent/ahaf/__init__.py
+--- ahaf_src/ahaf_multiagent/ahaf/__init__.py	2026-11-25 05:53:14.000000000 -0500
++++ ahaf_v2/ahaf_multiagent/ahaf/__init__.py	2026-12-13 21:49:09.562327741 -0500
+@@ -1,4 +1,5 @@
+ """AHAF multi-agent reference implementation (Fig. 6 of the AHAF paper)."""
++from .abstention import RISK_BASED_RULE, AbstentionDetector
+ from .agents import CallableGenerator, Evaluator, NoisyGenerator, PolicyApprover, ScriptedGenerator, Verifier
+ from .crypto import Identity, Registry
+ from .grounding import ContextValidator, GroundingLayer, KnowledgeBase
+diff -ruN -x __pycache__ -x .pytest_cache ahaf_src/ahaf_multiagent/ahaf/pipeline.py ahaf_v2/ahaf_multiagent/ahaf/pipeline.py
+--- ahaf_src/ahaf_multiagent/ahaf/pipeline.py	2026-11-25 05:24:15.000000000 -0500
++++ ahaf_v2/ahaf_multiagent/ahaf/pipeline.py	2026-12-13 21:49:09.562232555 -0500
+@@ -8,10 +8,12 @@
+ 
+ import statistics
+ from collections import Counter
++from collections.abc import Mapping
+ from dataclasses import asdict, dataclass, field
+ from typing import Optional
+ 
+-from .agents import Evaluator, Generator, PolicyApprover, Verifier
++from .abstention import required_abstentions, rule_for_risk, validate_rule
++from .agents import Evaluator, Generator, PolicyApprover, Verifier, attest_with_request, evaluate_with_request
+ from .grounding import GroundingLayer
+ from .hrs import risk_level
+ from .ledger import Ledger
+@@ -53,6 +55,16 @@
+     verifier_rule: str = "majority"        # how many verifier confirmations keep a release in force
+     high_risk_min_band_rule: Optional[str] = "majority"   # minimum quorum for requests classed high risk
+     bands: Optional[list] = None   # calibrated Table VI band limits (see ahaf.calibration); None = design values
++    # Refusal handling (see ahaf.abstention). None keeps the original flow, in which a refusal is scored as an
++    # unsupported answer. With a detector, refusals are never scored, and the refusal itself is released when
++    # at least `abstention_rule` generators refuse: 'one', 'majority', 'all' or an integer. A mapping from the
++    # stage 2 risk class to one of those, with a "default" entry, sets the rule by risk: for example
++    # ahaf.abstention.RISK_BASED_RULE, {"high": "one", "default": 2}.
++    abstention_detector: Optional[object] = None
++    abstention_rule: object = "one"
++    # What is released as the refusal. A fixed sentence, not a generator's own wording, so that nothing a
++    # model added after "I cannot answer" leaves the system unchecked.
++    abstention_message: str = "The sources provided do not contain the answer to this question."
+ 
+ 
+ class AHAFPipeline:
+@@ -79,6 +91,8 @@
+         for a in [*self.evaluators, *self.approvers, *self.verifiers]:
+             if not self.ledger.registry.known(a.agent_id):
+                 raise ValueError(f"agent {a.agent_id} is not registered with the permissioned ledger")
++        if self.config.abstention_detector is not None:
++            validate_rule(self.config.abstention_rule, len(self.generators))   # raises on a bad rule
+ 
+     @property
+     def n(self) -> int:
+@@ -113,7 +127,9 @@
+                 split.append(c.key)
+         return status, split
+ 
+-    def _audit(self, request_id: str, approvals: int, required: int) -> list[str]:
++    def _audit(self, request_id: str, approvals: int, required: int, candidates: Optional[int] = None) -> list[str]:
++        """`candidates` is the number of responses that were scored (all n unless some generators refused)."""
++        candidates = self.n if candidates is None else candidates
+         findings = []
+         ok, problems = self.ledger.verify_new()
+         if not ok:
+@@ -121,8 +137,8 @@
+         counts = self.ledger.count_by_type(request_id)
+         if counts.get("RESPONSE", 0) != self.n:
+             findings.append(f"expected {self.n} RESPONSE records, found {counts.get('RESPONSE', 0)}")
+-        if counts.get("EVALUATION", 0) != self.n * self.n:
+-            findings.append(f"expected {self.n * self.n} EVALUATION records, found {counts.get('EVALUATION', 0)}")
++        if counts.get("EVALUATION", 0) != self.n * candidates:
++            findings.append(f"expected {self.n * candidates} EVALUATION records, found {counts.get('EVALUATION', 0)}")
+         if counts.get("VOTE", 0) != self.n:
+             findings.append(f"expected {self.n} VOTE records, found {counts.get('VOTE', 0)}")
+         if approvals < required:
+@@ -143,33 +159,71 @@
+ 
+         # Stage 4: n generators, same context
+         responses = [g.generate(req, ctx) for g in self.generators]
++        detector = self.config.abstention_detector
+         for r in responses:
+-            L.append("RESPONSE", rid, r.model_id, {"model_id": r.model_id, "text": r.text,
+-                                                   "claims": [asdict(c) for c in r.claims]})
+-
+-        # Stage 5: every evaluator assesses every response (n x n), each evaluation signed
+-        by_model: dict[str, list[Evaluation]] = {r.model_id: [] for r in responses}
++            payload = {"model_id": r.model_id, "text": r.text, "claims": [asdict(c) for c in r.claims]}
++            if detector is not None:
++                r.abstained = bool(detector.is_abstention(r.text))
++                payload["abstained"] = r.abstained
++            L.append("RESPONSE", rid, r.model_id, payload)
++
++        # Refusals. A refusal makes no claim about the sources, so it is not scored. When enough generators
++        # refuse, the refusal is the outcome: no answer is selected and nothing is put to approvers or verifiers.
++        abstained = [r.model_id for r in responses if r.abstained] if detector is not None else []
++        by_risk: dict = {}
++        if detector is not None:
++            need = required_abstentions(self.config.abstention_rule, self.n, ctx.risk_class)
++            # With a risk-based rule the ledger also records which entry applied, so the number can be audited.
++            by_risk = ({"risk_class": ctx.risk_class,
++                        "abstention_rule": rule_for_risk(self.config.abstention_rule, ctx.risk_class)}
++                       if isinstance(self.config.abstention_rule, Mapping) else {})
++            if len(abstained) >= need:
++                status = Status.RELEASED_ABSTENTION
++                L.append("AGGREGATE", rid, "aggregator", {
++                    "abstentions": abstained, "required_abstentions": need, "n": self.n,
++                    "selected_model": abstained[0], **by_risk})
++                message = self.config.abstention_message
++                L.append("DECISION", rid, "aggregator", {
++                    "status": status.value, "selected_model": abstained[0], "abstentions": abstained,
++                    "required_abstentions": need, "n": self.n, **by_risk,
++                    "reason": f"{len(abstained)} of {self.n} generators refused to answer from the sources"})
++                L.append("FINAL", rid, "aggregator", {"status": status.value, "verifier_confirmations": None,
++                                                      "released_text": message})
++                return self._decision(rid, status, abstained[0], None, None, None, 0, [], {},
++                                      {"generator_calls": self.n, "evaluations": 0, "votes": 0, "attestations": 0},
++                                      abstained, message)
++        candidates = [r for r in responses if not (detector is not None and r.abstained)]
++
++        # Stage 5: every evaluator assesses every candidate response (n x n when no generator refused), each
++        # evaluation signed. The request is passed on so that an evaluator can check the answer against the question.
++        by_model: dict[str, list[Evaluation]] = {r.model_id: [] for r in candidates}
+         for ev_agent in self.evaluators:
+-            for r in responses:
+-                ev = ev_agent.evaluate(r, ctx)
++            for r in candidates:
++                ev = evaluate_with_request(ev_agent, r, ctx, req)
+                 payload = {"evaluator": ev.evaluator_id, "family": ev.family, "model_id": ev.model_id,
+                            "verdicts": [v.value for v in ev.verdicts], "components": asdict(ev.components),
+                            "hrs": ev.hrs}
+                 L.append("EVALUATION", rid, ev_agent.agent_id, payload, ev_agent.identity.sign(payload))
+                 by_model[r.model_id].append(ev)
+         median_hrs = {m: statistics.median(e.hrs for e in evs) for m, evs in by_model.items()}
+-        order = [r.model_id for r in responses]
++        order = [r.model_id for r in candidates]
+         selected_id = min(order, key=lambda m: (median_hrs[m], order.index(m)))
+-        selected = next(r for r in responses if r.model_id == selected_id)
++        selected = next(r for r in candidates if r.model_id == selected_id)
+         claim_status, evaluator_split = self._claim_status(selected, by_model[selected_id])
+-        flagged = sorted(set(self._flag_disagreements(responses)) | set(evaluator_split))
++        # a refusal below the release rule is disagreement between the generators and is flagged as such
++        flagged = sorted(set(self._flag_disagreements(candidates)) | set(evaluator_split)
++                         | {f"abstention|{m}" for m in abstained})
+         agg = median_hrs[selected_id]
+         level = risk_level(agg, self.config.bands) if self.config.bands else risk_level(agg)
+-        L.append("AGGREGATE", rid, "aggregator", {
+-            "median_hrs": median_hrs, "selected_model": selected_id, "aggregated_hrs": agg,
+-            "risk_level": level.value, "claim_status": claim_status, "flagged_claims": flagged})
++        aggregate = {"median_hrs": median_hrs, "selected_model": selected_id, "aggregated_hrs": agg,
++                     "risk_level": level.value, "claim_status": claim_status, "flagged_claims": flagged}
++        if detector is not None:
++            aggregate["abstentions"] = abstained
++            if by_risk:
++                aggregate.update(required_abstentions=need, **by_risk)
++        L.append("AGGREGATE", rid, "aggregator", aggregate)
+ 
+-        counts = {"generator_calls": self.n, "evaluations": self.n * self.n}
++        counts = {"generator_calls": self.n, "evaluations": self.n * len(candidates)}
+         rule = self.policy.rules[level]
+         required = self.policy.required(level, self.n)
+         if required is not None and ctx.risk_class == "high" and self.config.high_risk_min_band_rule:
+@@ -185,7 +239,7 @@
+                 "reason": f"HRS {agg:.1f} in {level.value} band", "action": rule,
+                 "escalated_to": "verifiers" if rule == "escalate" else None})
+             return self._decision(rid, status, selected_id, agg, level, None, 0, flagged, claim_status,
+-                                  {**counts, "votes": 0, "attestations": 0})
++                                  {**counts, "votes": 0, "attestations": 0}, abstained)
+ 
+         # Stage 6: collective approval, k-of-n signed votes, dissent recorded
+         votes = [a.vote(agg, claim_status, flagged) for a in self.approvers]
+@@ -201,11 +255,11 @@
+         counts["votes"] = self.n
+         if not released:
+             return self._decision(rid, status, selected_id, agg, level, required, approvals, flagged,
+-                                  claim_status, {**counts, "attestations": 0})
++                                  claim_status, {**counts, "attestations": 0}, abstained)
+ 
+         # Stage 7: independent verification of the released response, signed attestations
+-        audit = self._audit(rid, approvals, required)
+-        atts = [v.attest(selected, ctx, audit) for v in self.verifiers]
++        audit = self._audit(rid, approvals, required, len(candidates))
++        atts = [attest_with_request(v, selected, ctx, audit, req) for v in self.verifiers]
+         for vf, at in zip(self.verifiers, atts):
+             payload = asdict(at)
+             L.append("ATTESTATION", rid, vf.agent_id, payload, vf.identity.sign(payload))
+@@ -220,11 +274,13 @@
+         L.append("FINAL", rid, "aggregator", {"status": status.value, "verifier_confirmations": confirmed})
+         counts["attestations"] = self.n
+         return self._decision(rid, status, selected_id, agg, level, required, approvals, flagged,
+-                              claim_status, counts)
++                              claim_status, counts, abstained,
++                              selected.text if status is Status.RELEASED else None)
+ 
+-    def _decision(self, rid, status, selected, agg, level, required, approvals, flagged, claim_status, counts):
++    def _decision(self, rid, status, selected, agg, level, required, approvals, flagged, claim_status, counts,
++                  abstentions=(), released_text=None):
+         return Decision(rid, status, selected, agg, level, required, approvals, flagged, claim_status, counts,
+-                        self.ledger.head)
++                        self.ledger.head, list(abstentions), released_text)
+ 
+ 
+ def claim_status_from_ledger(ledger: Ledger, request_id: str, claim_keys: list[str]) -> dict[str, str]:
+diff -ruN -x __pycache__ -x .pytest_cache ahaf_src/ahaf_multiagent/ahaf/records.py ahaf_v2/ahaf_multiagent/ahaf/records.py
+--- ahaf_src/ahaf_multiagent/ahaf/records.py	2026-11-25 05:24:15.000000000 -0500
++++ ahaf_v2/ahaf_multiagent/ahaf/records.py	2026-12-13 09:24:49.559758966 -0500
+@@ -29,6 +29,7 @@
+     BLOCKED_REGENERATE = "BLOCKED_REGENERATE"   # Critical band (Table VI)
+     BLOCKED_ESCALATED = "BLOCKED_ESCALATED"     # Unacceptable band (Table VI)
+     RELEASE_REVOKED = "RELEASE_REVOKED"         # verifiers did not confirm the release
++    RELEASED_ABSTENTION = "RELEASED_ABSTENTION"  # enough generators refused: the refusal is what is released
+ 
+ 
+ @dataclass(frozen=True)
+@@ -88,6 +89,7 @@
+     text: str
+     claims: list[Claim]
+     reasoning: list[ReasoningStep] = field(default_factory=list)
++    abstained: bool = False     # set at stage 4 when an abstention detector recognises a refusal
+ 
+ 
+ @dataclass
+@@ -136,6 +138,8 @@
+     claim_status: dict[str, str]
+     counts: dict[str, int]
+     ledger_head: str
++    abstentions: list[str] = field(default_factory=list)   # generator models that refused to answer
++    released_text: Optional[str] = None    # what leaves the system: the selected answer, or the refusal message
+ 
+     def to_dict(self) -> dict:
+         d = asdict(self)
+diff -ruN -x __pycache__ -x .pytest_cache ahaf_src/ahaf_multiagent/ahaf/text_eval.py ahaf_v2/ahaf_multiagent/ahaf/text_eval.py
+--- ahaf_src/ahaf_multiagent/ahaf/text_eval.py	2026-11-25 05:24:50.000000000 -0500
++++ ahaf_v2/ahaf_multiagent/ahaf/text_eval.py	2026-12-13 09:21:32.008135135 -0500
+@@ -46,8 +46,13 @@
+     return json.dumps(obj, ensure_ascii=False)
+ 
+ 
+-def claims_from_text(text: str, doc_id: str | None = None) -> list[Claim]:
++def claims_from_text(text: str, doc_id: str | None = None, keep_short: bool = False) -> list[Claim]:
++    """Sentence-level claims. A sentence needs two words to count; with keep_short=True an answer that yields
++    no sentence at all (a one-word answer such as "Paris.") becomes one claim instead of none, so that it is
++    still checked rather than treated as content-free."""
+     sents = [s.strip() for s in _SENT.split(text.strip()) if len(_WORD.findall(s)) >= 2]
++    if keep_short and not sents and text.strip():
++        sents = [text.strip()]
+     return [Claim("answer", f"sentence {i}", s, doc_id) for i, s in enumerate(sents)]
+ 
+ 
+diff -ruN -x __pycache__ -x .pytest_cache ahaf_src/ahaf_multiagent/STAGE5_FIX.md ahaf_v2/ahaf_multiagent/STAGE5_FIX.md
+--- ahaf_src/ahaf_multiagent/STAGE5_FIX.md	1969-12-31 19:00:00.000000000 -0500
++++ ahaf_v2/ahaf_multiagent/STAGE5_FIX.md	2026-12-13 21:59:04.943387510 -0500
+@@ -0,0 +1,75 @@
++# Stage 5 fix: refusal as an outcome, and question-aware evaluation
++
++This copy of the package adds two opt-in changes to the original `ahaf_multiagent` code. With the options off,
++every decision is identical to the original package (checked on the 240 live requests of the evaluation and on
++the RAGTruth experiment).
++
++## Why
++
++In the original flow, stage 5 is called as `evaluate(response, context)`. The evaluator never sees the question,
++and a refusal ("I cannot answer this from the context") is scored like any other answer.
++
++- A refusal shares no words with the sources, so it is reported as unsupported and blocked.
++- An answer to a question the sources cannot answer is usually built from the sources' own words, so it is
++  reported as supported and released.
++
++On a live run with four local models this made the gate deliver more hallucinated answers than the models
++did without it.
++
++## What changed
++
++| File | Change |
++| --- | --- |
++| `ahaf/abstention.py` (new) | `AbstentionDetector` (refusal phrasings, replaceable by any object with `is_abstention(text)`) `required_abstentions(rule, n, risk_class=None)`, and `RISK_BASED_RULE` with `rule_for_risk(rule, risk_class)` for a rule set by risk class |
++| `ahaf/pipeline.py` | `AHAFConfig.abstention_detector`, `abstention_rule` (`'one'`, `'majority'`, `'all'`, an integer, or a mapping from the stage 2 risk class to one of those) and `abstention_message`. Refusals are recorded and not scored. When enough generators refuse, the pipeline returns `Status.RELEASED_ABSTENTION` and releases the fixed message. Below the rule, refusing responses are left out of selection and flagged as `abstention|<model>`. The request is passed to evaluators and verifiers. The stage 7 audit expects n x (scored candidates) evaluations |
++| `ahaf/agents.py` | `Evaluator.evaluate(resp, ctx, req=None)` and `Verifier.attest(resp, ctx, audit_findings, req=None)`. Agents written without a `req` parameter are called as before. A verifier now reads a contradiction from the CONTRADICT verdicts instead of `F > 0`, so a response-level detector can serve as a verifier's checker |
++| `ahaf/detectors.py` | `ResponseLevelEvaluator(question_aware=True, qa_template="{question} {answer}")` hands the scorer the question and the answer as one statement |
++| `ahaf/text_eval.py` | `claims_from_text(..., keep_short=True)` keeps a one-word answer as one claim instead of none |
++| `ahaf/records.py` | `Status.RELEASED_ABSTENTION`, `Response.abstained`, `Decision.abstentions`, `Decision.released_text` |
++| `tests/test_stage5_fix.py` (new) | 38 tests, 8 of them for the risk-based rule; the original 70 are unchanged and pass |
++
++## Use
++
++```python
++from ahaf import AbstentionDetector, AHAFConfig
++from ahaf.detectors import ResponseLevelEvaluator, minicheck_scorer
++
++score = minicheck_scorer()                      # any scorer(context, statement) -> risk in [0, 1]
++evaluators = [ResponseLevelEvaluator(identity, family="minicheck-question-aware", scorer=score,
++                                     question_aware=True) for identity in evaluator_identities]
++config = AHAFConfig(abstention_detector=AbstentionDetector(), abstention_rule="one",
++                    require_distinct_evaluator_families=False)
++```
++
++Ask every generator for one fixed refusal sentence when the sources do not hold the answer, and build
++free-text claims with `claims_from_text(text, doc_id, keep_short=True)`.
++
++## Refusal rule set by risk
++
++With `abstention_rule="one"` a single refusing model withholds an answer the other models had right. On long
++passages that was frequent (46 of 299 answerable requests in the RGB test). The rule can therefore depend on the
++risk class that stage 2 gives the request:
++
++```python
++from ahaf import RISK_BASED_RULE          # {"high": "one", "default": 2}
++
++config = AHAFConfig(abstention_detector=AbstentionDetector(), abstention_rule=RISK_BASED_RULE,
++                    require_distinct_evaluator_families=False)
++```
++
++- A request classed `high` is refused when one generator refuses; any other request needs two.
++- Any mapping works, for example `{"high": "one", "low": "majority", "default": 2}`. It must have a `"default"`
++  entry, and every entry is checked against the number of generators when the pipeline is built.
++- With a mapping, the AGGREGATE and DECISION records also hold `risk_class`, `abstention_rule` (the entry that
++  applied) and `required_abstentions`. With a plain rule the records are unchanged.
++- The risk class is the one stage 2 sets: `high` when the requester declares it or when the request contains one
++  of the ten high-risk terms in `ahaf/grounding.py`. In the three test sets that list classed 2 of 1,238
++  questions as high risk, so in practice the requester has to declare the risk.
++
++## Limits
++
++- The refusal detector is a phrase list. A refusal worded another way is treated as an answer and scored.
++- With `abstention_rule="one"`, one model's wrong refusal withholds an answer the others had right.
++- A refusal is released without approver votes or verifier attestations: it asserts nothing about the sources.
++  The DECISION and FINAL records name the refusing models and the rule.
++- The question-aware check needs a response-level detector. The lexical evaluators cannot use the question.
+diff -ruN -x __pycache__ -x .pytest_cache ahaf_src/ahaf_multiagent/tests/test_stage5_fix.py ahaf_v2/ahaf_multiagent/tests/test_stage5_fix.py
+--- ahaf_src/ahaf_multiagent/tests/test_stage5_fix.py	1969-12-31 19:00:00.000000000 -0500
++++ ahaf_v2/ahaf_multiagent/tests/test_stage5_fix.py	2026-12-13 21:49:35.244736016 -0500
+@@ -0,0 +1,379 @@
++"""Tests for the stage 5 fix: refusal as an outcome, and question-aware evaluation.
++
++Every new behaviour is opt-in. The first group of tests pins the original behaviour with the options off.
++"""
++import pytest
++
++from ahaf import (RISK_BASED_RULE, AbstentionDetector, AHAFConfig, AHAFPipeline, CallableGenerator, Document, Identity, Ledger,
++                  PolicyApprover, Registry, Request, Response, Status, Verifier)
++from ahaf.abstention import required_abstentions, rule_for_risk
++from ahaf.agents import Evaluator
++from ahaf.detectors import ResponseLevelEvaluator
++from ahaf.grounding import ContextValidator
++from ahaf.records import GroundedContext, Verdict
++from ahaf.text_eval import TextEvaluator, claims_from_text
++
++PASSAGE = ("The Rhine rises in the Swiss canton of Graubuenden and flows north through Germany and the "
++           "Netherlands to the North Sea. Johann Tulla straightened the Upper Rhine in the nineteenth century.")
++REFUSAL = "I cannot answer this from the context."
++INVENTED = "Johann Tulla straightened the Rhine in the Netherlands."      # built from the passage's own words
++GOOD = "The Rhine flows north through Germany and the Netherlands."
++QUESTION = "Who straightened the Rhine in the Netherlands?"               # the passage does not say
++
++
++def pipeline(answers, config=None, evaluators=None, verifiers=None, limit=40.0):
++    """A text-mode pipeline whose generators return the given answers ({model_id: text})."""
++    n = len(answers)
++    reg = Registry()
++    led = Ledger(reg)
++
++    def ident(name, role):
++        i = Identity(name, role)
++        reg.register(i)
++        return i
++
++    fams = ["number", "entity", "overlap"]
++    evs = (evaluators(ident, n) if evaluators else
++           [TextEvaluator(ident(f"evaluator-{k + 1}", "evaluator"), family=fams[k % 3]) for k in range(n)])
++    aps = [PolicyApprover(ident(f"approver-{k + 1}", "approver"), max_hrs=limit) for k in range(n)]
++    if verifiers:
++        vfs = verifiers(ident, n)
++    else:
++        vfs = []
++        for k in range(n):
++            vi = ident(f"verifier-{k + 1}", "verifier")
++            vfs.append(Verifier(vi, max_hrs=limit, checker=TextEvaluator(vi, family="overlap")))
++    gens = [CallableGenerator(m, (lambda t: lambda r, c: Response("", t, claims_from_text(t, "SRC", keep_short=True)))(t))
++            for m, t in answers.items()]
++
++    class Grounding:
++        agent_id = "grounding"
++
++        def ground(self, r):
++            return GroundedContext(r.request_id, "medium", [Document("SRC", "test", True, (), PASSAGE)])
++
++    cfg = config or AHAFConfig()
++    cfg.require_distinct_evaluator_families = False
++    return AHAFPipeline(Grounding(), gens, evs, aps, vfs, led, config=cfg)
++
++
++def request(rid="R1"):
++    return Request(rid, QUESTION, "reading comprehension", "test")
++
++
++def with_refusals(rule="one"):
++    return AHAFConfig(abstention_detector=AbstentionDetector(), abstention_rule=rule)
++
++
++# ------------------------------------------------------------------ options off: original behaviour
++def test_default_flow_scores_a_refusal_and_releases_the_invented_answer():
++    """The defect: three models refuse, one invents an answer from the passage's words, the invention is released."""
++    p = pipeline({"a": REFUSAL, "b": REFUSAL, "c": REFUSAL, "d": INVENTED})
++    d = p.run(request())
++    assert d.status is Status.RELEASED and d.selected_model == "d"
++    assert d.abstentions == []
++    assert all("abstained" not in b.payload for b in p.ledger.records("R1", "RESPONSE"))
++    assert "abstentions" not in p.ledger.records("R1", "AGGREGATE")[0].payload
++    assert p.ledger.count_by_type("R1")["EVALUATION"] == 16
++
++
++def test_default_flow_blocks_a_lone_refusal():
++    d = pipeline({"a": REFUSAL}).run(request())
++    assert d.status is not Status.RELEASED and d.status is not Status.RELEASED_ABSTENTION
++
++
++# ------------------------------------------------------------------ refusal detector
++@pytest.mark.parametrize("text", [REFUSAL, "The context does not mention who did that.",
++                                  "That is not stated in the passage.", "There is no information about this.", ""])
++def test_detector_recognises_refusals(text):
++    assert AbstentionDetector().is_abstention(text)
++
++
++@pytest.mark.parametrize("text", [GOOD, INVENTED, "Paris.", "No."])
++def test_detector_leaves_answers_alone(text):
++    assert not AbstentionDetector().is_abstention(text)
++
++
++def test_detector_ignores_a_gap_mentioned_inside_a_long_answer():
++    long = " ".join([GOOD] * 8) + " The passage does not mention the length of the river."
++    assert not AbstentionDetector().is_abstention(long)
++    assert AbstentionDetector(max_words=500).is_abstention(long)
++
++
++def test_abstention_rule_values():
++    assert [required_abstentions(r, 5) for r in ("one", "majority", "all", 2)] == [1, 3, 5, 2]
++    for bad in ("most", 0, 6, True):
++        with pytest.raises(ValueError):
++            required_abstentions(bad, 5)
++    with pytest.raises(ValueError):
++        pipeline({"a": GOOD}, with_refusals("most"))
++
++
++# ------------------------------------------------------------------ refusal as an outcome
++def test_refusals_are_released_instead_of_the_invented_answer():
++    p = pipeline({"a": REFUSAL, "b": REFUSAL, "c": REFUSAL, "d": INVENTED}, with_refusals())
++    d = p.run(request())
++    assert d.status is Status.RELEASED_ABSTENTION
++    assert d.abstentions == ["a", "b", "c"] and d.selected_model == "a"
++    assert d.aggregated_hrs is None and d.risk_level is None
++    assert d.counts == {"generator_calls": 4, "evaluations": 0, "votes": 0, "attestations": 0}
++    counts = p.ledger.count_by_type("R1")
++    assert counts == {"REQUEST": 1, "CONTEXT": 1, "RESPONSE": 4, "AGGREGATE": 1, "DECISION": 1, "FINAL": 1}
++    assert [b.payload["abstained"] for b in p.ledger.records("R1", "RESPONSE")] == [True, True, True, False]
++    assert p.ledger.records("R1", "DECISION")[0].payload["abstentions"] == ["a", "b", "c"]
++    assert p.ledger.verify_chain()[0]
++    assert d.to_dict()["status"] == "RELEASED_ABSTENTION" and d.to_dict()["abstentions"] == ["a", "b", "c"]
++
++
++def test_the_released_refusal_is_a_fixed_sentence_not_a_model_text():
++    """A model may add an unsupported claim after its refusal; that text must not be what is released."""
++    leaky = "The context does not say, but it was probably Napoleon."
++    cfg = with_refusals()
++    p = pipeline({"a": leaky, "b": GOOD}, cfg)
++    d = p.run(request())
++    assert d.status is Status.RELEASED_ABSTENTION
++    assert d.released_text == cfg.abstention_message and "Napoleon" not in d.released_text
++    assert p.ledger.records("R1", "FINAL")[0].payload["released_text"] == cfg.abstention_message
++
++
++def test_released_text_is_the_selected_answer_and_absent_when_blocked():
++    assert pipeline({"a": GOOD}).run(request()).released_text == GOOD
++    blocked = pipeline({"a": "Napoleon crossed the Alps in 1800 with 40000 soldiers."}).run(request())
++    assert blocked.status is not Status.RELEASED and blocked.released_text is None
++
++
++def test_one_refusal_is_enough_by_default():
++    d = pipeline({"a": GOOD, "b": REFUSAL, "c": GOOD}, with_refusals()).run(request())
++    assert d.status is Status.RELEASED_ABSTENTION and d.abstentions == ["b"]
++
++
++def test_single_agent_flow_releases_its_refusal():
++    d = pipeline({"a": REFUSAL}, with_refusals()).run(request())
++    assert d.status is Status.RELEASED_ABSTENTION
++
++
++def test_refusal_below_the_rule_is_excluded_from_selection_and_flagged():
++    p = pipeline({"a": REFUSAL, "b": GOOD, "c": GOOD}, with_refusals("majority"))
++    d = p.run(request())
++    assert d.status is Status.RELEASED and d.selected_model == "b"
++    assert d.abstentions == ["a"] and "abstention|a" in d.flagged_claims
++    assert d.counts["evaluations"] == 6                       # 3 evaluators x 2 scored candidates
++    assert p.ledger.count_by_type("R1")["EVALUATION"] == 6
++    agg = p.ledger.records("R1", "AGGREGATE")[0].payload
++    assert set(agg["median_hrs"]) == {"b", "c"} and agg["abstentions"] == ["a"]
++    # the stage 7 audit expects n x candidates evaluations, so the release is confirmed, not revoked
++    assert all(b.payload["confirmed"] for b in p.ledger.records("R1", "ATTESTATION"))
++
++
++def test_flagged_refusal_can_block_release():
++    cfg = with_refusals("all")
++    p = pipeline({"a": REFUSAL, "b": GOOD, "c": GOOD}, cfg)
++    for a in p.approvers:
++        a.reject_on_flags = True
++    assert p.run(request()).status is Status.REJECTED
++
++
++def test_no_refusal_leaves_the_flow_unchanged():
++    answers = {"a": GOOD, "b": INVENTED, "c": GOOD}
++    d0 = pipeline(answers).run(request())
++    d1 = pipeline(answers, with_refusals()).run(request())
++    assert (d0.status, d0.selected_model, d0.aggregated_hrs, d0.flagged_claims, d0.counts) == \
++           (d1.status, d1.selected_model, d1.aggregated_hrs, d1.flagged_claims, d1.counts)
++    assert d1.abstentions == []
++
++
++# ------------------------------------------------------------------ the request reaches stage 5 and stage 7
++class Recording(Evaluator):
++    seen = None
++
++    def evaluate(self, resp, ctx, req=None):
++        type(self).seen = req
++        return super().evaluate(resp, ctx, req)
++
++
++class OldInterface(Evaluator):
++    """Written against the original two-argument interface."""
++    def evaluate(self, resp, ctx):
++        return super().evaluate(resp, ctx)
++
++
++def test_request_is_passed_to_evaluators_that_declare_it():
++    Recording.seen = None
++    p = pipeline({"a": GOOD}, evaluators=lambda ident, n: [Recording(ident("evaluator-1", "evaluator"))])
++    p.run(request())
++    assert Recording.seen is not None and Recording.seen.query == QUESTION
++
++
++def test_evaluators_with_the_original_interface_still_work():
++    p = pipeline({"a": GOOD}, evaluators=lambda ident, n: [OldInterface(ident("evaluator-1", "evaluator"))])
++    assert p.run(request()).counts["evaluations"] == 1
++
++
++# ------------------------------------------------------------------ question-aware response-level detector
++def scorer_log():
++    calls = []
++
++    def scorer(context, statement):
++        calls.append(statement)
++        return 0.9 if "?" in statement else 0.1      # stands in for a detector that rejects question + answer
++    return scorer, calls
++
++
++def ctx():
++    return GroundedContext("R1", "medium", [Document("SRC", "test", True, (), PASSAGE)])
++
++
++def test_question_aware_evaluator_checks_question_and_answer_together():
++    scorer, calls = scorer_log()
++    ev = ResponseLevelEvaluator(Identity("e", "evaluator"), family="qa", scorer=scorer, question_aware=True)
++    resp = Response("m", INVENTED, claims_from_text(INVENTED, "SRC"))
++    out = ev.evaluate(resp, ctx(), request())
++    assert calls == [f"{QUESTION} {INVENTED}"]
++    assert out.verdicts == [Verdict.CONTRADICT] and out.components.F == pytest.approx(90.0)
++    # no request, or the option off: the answer is checked alone, as in the original
++    assert ev.evaluate(resp, ctx()).verdicts == [Verdict.SUPPORT]
++    plain = ResponseLevelEvaluator(Identity("e2", "evaluator"), family="mc", scorer=scorer)
++    assert plain.evaluate(resp, ctx(), request()).verdicts == [Verdict.SUPPORT]
++    assert calls[1:] == [INVENTED, INVENTED]
++
++
++def test_question_aware_template_is_configurable():
++    scorer, calls = scorer_log()
++    ev = ResponseLevelEvaluator(Identity("e", "evaluator"), family="qa", scorer=scorer, question_aware=True,
++                                qa_template='The answer to the question "{question}" is: {answer}')
++    ev.evaluate(Response("m", "Tulla.", []), ctx(), request())
++    assert calls == [f'The answer to the question "{QUESTION}" is: Tulla.']
++
++
++def test_one_word_answer_is_still_given_a_verdict():
++    assert claims_from_text("Tulla.") == []                               # original behaviour kept
++    assert [c.value for c in claims_from_text("Tulla.", keep_short=True)] == ["Tulla."]
++    assert claims_from_text("", keep_short=True) == []
++    ev = ResponseLevelEvaluator(Identity("e", "evaluator"), family="mc", scorer=lambda c, a: 0.9)
++    assert ev.evaluate(Response("m", "Tulla.", []), ctx()).verdicts == [Verdict.CONTRADICT]
++
++
++def test_question_aware_pipeline_blocks_the_invented_answer():
++    scorer, _ = scorer_log()
++
++    def evs(ident, n):
++        return [ResponseLevelEvaluator(ident(f"evaluator-{k + 1}", "evaluator"), family="qa", scorer=scorer,
++                                       question_aware=True) for k in range(n)]
++    d = pipeline({"a": INVENTED, "b": INVENTED}, evaluators=evs).run(request())
++    assert d.status is Status.REJECTED
++    assert set(d.claim_status.values()) == {Verdict.CONTRADICT.value}
++
++
++# ------------------------------------------------------------------ verifier with a response-level checker
++def test_verifier_accepts_a_low_detector_risk_and_rejects_a_high_one():
++    vi = Identity("verifier-1", "verifier")
++    resp = Response("m", GOOD, claims_from_text(GOOD, "SRC"))
++    low = Verifier(vi, checker=ResponseLevelEvaluator(vi, family="mc", scorer=lambda c, a: 0.01))
++    high = Verifier(vi, checker=ResponseLevelEvaluator(vi, family="mc", scorer=lambda c, a: 0.80))
++    assert low.attest(resp, ctx(), []).confirmed          # was revoked before: any F above zero was a finding
++    att = high.attest(resp, ctx(), [])
++    assert not att.confirmed and "contradicted" in att.findings[0]
++
++
++def test_verifier_passes_the_request_to_a_question_aware_checker():
++    scorer, calls = scorer_log()
++    vi = Identity("verifier-1", "verifier")
++    v = Verifier(vi, checker=ResponseLevelEvaluator(vi, family="qa", scorer=scorer, question_aware=True))
++    att = v.attest(Response("m", INVENTED, claims_from_text(INVENTED, "SRC")), ctx(), [], request())
++    assert calls == [f"{QUESTION} {INVENTED}"] and not att.confirmed
++
++
++def test_claim_level_verifier_is_unchanged():
++    vi = Identity("verifier-1", "verifier")
++    v = Verifier(vi, checker=TextEvaluator(vi, family="overlap"))
++    wrong_number = "The Rhine was straightened in 1750."
++    assert not v.attest(Response("m", wrong_number, claims_from_text(wrong_number, "SRC")), ctx(), []).confirmed
++    assert v.attest(Response("m", GOOD, claims_from_text(GOOD, "SRC")), ctx(), []).confirmed
++
++
++# ------------------------------------------------------------------ refusal rule set by risk class
++def with_risk(answers, risk_class, rule=RISK_BASED_RULE):
++    """A pipeline whose stage 2 gives every request the stated risk class."""
++    p = pipeline(answers, with_refusals(rule))
++
++    class Grounding:
++        agent_id = "grounding"
++
++        def ground(self, r):
++            return GroundedContext(r.request_id, risk_class, [Document("SRC", "test", True, (), PASSAGE)])
++
++    p.grounding = Grounding()
++    return p
++
++
++ONE_REFUSAL = {"a": GOOD, "b": REFUSAL, "c": GOOD, "d": GOOD}
++TWO_REFUSALS = {"a": GOOD, "b": REFUSAL, "c": REFUSAL, "d": GOOD}
++
++
++def test_risk_based_rule_values():
++    assert rule_for_risk("majority", "high") == "majority"              # a plain rule ignores the risk class
++    assert rule_for_risk(RISK_BASED_RULE, "high") == "one"
++    assert [rule_for_risk(RISK_BASED_RULE, c) for c in ("medium", "low", None, "unheard-of")] == [2, 2, 2, 2]
++    assert [required_abstentions(RISK_BASED_RULE, 4, c) for c in ("high", "medium")] == [1, 2]
++    assert required_abstentions({"high": "one", "low": "all", "default": "majority"}, 5, "low") == 5
++
++
++def test_risk_based_rule_is_checked_when_the_pipeline_is_built():
++    for bad in ({"high": "one"},                              # no default entry
++                {"high": "most", "default": 2},               # unknown rule
++                {"high": "one", "default": 5},                # more refusals than generators
++                {"high": {"default": 1}, "default": 2},       # nested mapping
++                {1: "one", "default": 2}):                    # risk class is not a string
++        with pytest.raises(ValueError):
++            pipeline(ONE_REFUSAL, with_refusals(bad))
++    with pytest.raises(ValueError):                           # default of two cannot be met by one generator
++        pipeline({"a": GOOD}, with_refusals(RISK_BASED_RULE))
++
++
++def test_high_risk_request_is_refused_on_one_refusal():
++    p = with_risk(ONE_REFUSAL, "high")
++    d = p.run(request())
++    assert d.status is Status.RELEASED_ABSTENTION and d.abstentions == ["b"]
++    decision = p.ledger.records("R1", "DECISION")[0].payload
++    assert (decision["risk_class"], decision["abstention_rule"], decision["required_abstentions"]) == ("high", "one", 1)
++    assert p.ledger.verify_chain()[0]
++
++
++def test_other_request_is_answered_despite_one_refusal():
++    p = with_risk(ONE_REFUSAL, "medium")
++    d = p.run(request())
++    assert d.status is Status.RELEASED and d.selected_model == "a" and d.released_text == GOOD
++    assert d.abstentions == ["b"] and "abstention|b" in d.flagged_claims
++    aggregate = p.ledger.records("R1", "AGGREGATE")[0].payload
++    assert (aggregate["risk_class"], aggregate["abstention_rule"], aggregate["required_abstentions"]) == ("medium", 2, 2)
++    assert p.ledger.verify_chain()[0]
++
++
++def test_other_request_is_refused_on_two_refusals():
++    d = with_risk(TWO_REFUSALS, "low").run(request())
++    assert d.status is Status.RELEASED_ABSTENTION and d.abstentions == ["b", "c"]
++
++
++def test_same_answers_different_risk_class_different_outcome():
++    statuses = {c: with_risk(ONE_REFUSAL, c).run(request()).status for c in ("high", "medium", "low")}
++    assert statuses == {"high": Status.RELEASED_ABSTENTION, "medium": Status.RELEASED, "low": Status.RELEASED}
++
++
++def test_plain_rule_leaves_the_ledger_records_as_they_were():
++    p = with_risk(ONE_REFUSAL, "high", rule="one")
++    p.run(request())
++    assert "risk_class" not in p.ledger.records("R1", "DECISION")[0].payload
++    q = with_risk(ONE_REFUSAL, "high", rule=2)
++    q.run(request())
++    assert {"risk_class", "abstention_rule", "required_abstentions"}.isdisjoint(q.ledger.records("R1", "AGGREGATE")[0].payload)
++
++
++def test_stage_2_risk_class_drives_the_rule():
++    """The class comes from the package's own stage 2: declared by the requester, or a high-risk term in the request."""
++    validator = ContextValidator()
++    declared = Request("R1", QUESTION, "reading comprehension", "test", declared_risk="high")
++    by_term = Request("R2", "What dosage does the label state?", "reading comprehension", "test")
++    plain = Request("R3", QUESTION, "reading comprehension", "test")
++    classes = [validator.classify_risk(r) for r in (declared, by_term, plain)]
++    assert classes == ["high", "high", "medium"]
++    assert [required_abstentions(RISK_BASED_RULE, 4, c) for c in classes] == [1, 1, 2]

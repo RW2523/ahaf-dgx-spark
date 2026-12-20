@@ -1,0 +1,133 @@
+{
+ "gate_limit": 0.0,
+ "multi": {
+  "n": 6,
+  "release_rate": 0.58,
+  "rate_among_released": 0.022988505747126436,
+  "selected_models": {
+   "gpt-4-0613": 82,
+   "llama-2-7b-chat": 2,
+   "gpt-3.5-turbo-0613": 163,
+   "llama-2-70b-chat": 3,
+   "mistral-7B-instruct": 8,
+   "llama-2-13b-chat": 3
+  },
+  "sources_with_a_faithful_answer": 0.9844444444444445,
+  "ledger_valid": true
+ },
+ "single": {
+  "gpt-3.5-turbo-0613": {
+   "raw_rate": 0.10222222222222223,
+   "release_rate": 0.38222222222222224,
+   "rate_among_released": 0.011627906976744186,
+   "ledger_valid": true
+  },
+  "gpt-4-0613": {
+   "raw_rate": 0.09333333333333334,
+   "release_rate": 0.4711111111111111,
+   "rate_among_released": 0.02358490566037736,
+   "ledger_valid": true
+  },
+  "llama-2-13b-chat": {
+   "raw_rate": 0.46,
+   "release_rate": 0.12,
+   "rate_among_released": 0.12962962962962962,
+   "ledger_valid": true
+  },
+  "llama-2-70b-chat": {
+   "raw_rate": 0.38,
+   "release_rate": 0.20444444444444446,
+   "rate_among_released": 0.13043478260869565,
+   "ledger_valid": true
+  },
+  "llama-2-7b-chat": {
+   "raw_rate": 0.5022222222222222,
+   "release_rate": 0.14222222222222222,
+   "rate_among_released": 0.28125,
+   "ledger_valid": true
+  },
+  "mistral-7B-instruct": {
+   "raw_rate": 0.5577777777777778,
+   "release_rate": 0.23333333333333334,
+   "rate_among_released": 0.23809523809523808,
+   "ledger_valid": true
+  }
+ },
+ "decisions": {
+  "total": 3150,
+  "status_counts": {
+   "REJECTED": 538,
+   "BLOCKED_REGENERATE": 1333,
+   "RELEASED": 960,
+   "BLOCKED_ESCALATED": 319
+  },
+  "release_revoked_by_verifiers": 0,
+  "partial_votes": 0,
+  "releases_at_hrs_above_limit": 0,
+  "rejections_at_hrs_within_limit": 0
+ },
+ "by_task": {
+  "QA": {
+   "sources": 150,
+   "raw_hallucination_rate_all_models": 0.17777777777777778,
+   "multi_release_rate": 0.8666666666666667,
+   "multi_hallucinated_among_released": 0.007692307692307693,
+   "mean_words_per_answer": 111.19777777777777
+  },
+  "Summary": {
+   "sources": 150,
+   "raw_hallucination_rate_all_models": 0.22666666666666666,
+   "multi_release_rate": 0.8733333333333333,
+   "multi_hallucinated_among_released": 0.03816793893129771,
+   "mean_words_per_answer": 110.11111111111111
+  },
+  "Data2txt": {
+   "sources": 150,
+   "raw_hallucination_rate_all_models": 0.6433333333333333,
+   "multi_release_rate": 0.0,
+   "multi_hallucinated_among_released": null,
+   "mean_words_per_answer": 157.86555555555555
+  }
+ },
+ "selection_length": {
+  "released": 261,
+  "mean_words_selected": 99.13409961685824,
+  "mean_words_of_the_six_candidates": 109.77586206896552,
+  "selected_is_shortest_share": 0.26053639846743293,
+  "selected_in_shorter_half_share": 0.5670498084291188
+ },
+ "faithful_answers": {
+  "n": 1757,
+  "blocked_share": 0.6414342629482072,
+  "sentence_quartile_cuts": [
+   4.0,
+   5.0,
+   7.0
+  ],
+  "release_rate_by_length_quartile": {
+   "1 shortest quarter": 0.4885844748858447,
+   "2": 0.35507246376811596,
+   "3": 0.33676092544987146,
+   "4 longest quarter": 0.1839080459770115
+  },
+  "blocked_share_by_model": {
+   "gpt-3.5-turbo-0613": 0.5792079207920793,
+   "gpt-4-0613": 0.49264705882352944,
+   "llama-2-13b-chat": 0.8065843621399177,
+   "llama-2-70b-chat": 0.7132616487455197,
+   "llama-2-7b-chat": 0.7946428571428572,
+   "mistral-7B-instruct": 0.5979899497487438
+  }
+ },
+ "baselines": {
+  "gpt-4 no gate": {
+   "release_rate": 1.0,
+   "hallucinated": 0.09333333333333334
+  },
+  "gpt-3.5 no gate": {
+   "release_rate": 1.0,
+   "hallucinated": 0.10222222222222223
+  },
+  "oracle: any faithful answer exists": 0.9844444444444445
+ }
+}

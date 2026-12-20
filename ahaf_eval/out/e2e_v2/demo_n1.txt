@@ -1,0 +1,15 @@
+
+AHAF multi-agent flow, n = 1
+------------------------------------------------------------
+#00 REQUEST     de60a7cacaa4  
+#01 CONTEXT     1293e30e610e  
+#02 RESPONSE    04da33c3cbf3  model-A
+#03 EVALUATION  8f04b10d57fe  evaluator-1 (exact) -> model-A: HRS 13.3 [signed]
+#04 AGGREGATE   15271be69f4f  selected model-A, median HRS 13.3 (Low), flagged []
+#05 VOTE        9ffb66fa62d3  approver-1: reject - contradicted claims: ai rmf|release year [signed]
+#06 DECISION    16d163d185c9  REJECTED (0 approvals, 1 required)
+------------------------------------------------------------
+status: REJECTED | selected: model-A | HRS 13.3 (Low) | approvals 0 (required 1)
+agent work: {'generator_calls': 1, 'evaluations': 1, 'votes': 1, 'attestations': 0}
+ledger blocks: 7 | chain valid: True 
+ledger written to /home/echomind/Desktop/hal/ahaf_eval/out/e2e_v2/demo_n1.json

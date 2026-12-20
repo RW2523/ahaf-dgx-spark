@@ -1,0 +1,306 @@
+{
+  "data": {
+    "train": 1201,
+    "test": 2700,
+    "test_hallucination_rate": 0.34925925925925927,
+    "test_rate_by_model": {
+      "gpt-3.5-turbo-0613": 0.10222222222222223,
+      "gpt-4-0613": 0.09333333333333334,
+      "llama-2-13b-chat": 0.46,
+      "llama-2-70b-chat": 0.38,
+      "llama-2-7b-chat": 0.5022222222222222,
+      "mistral-7B-instruct": 0.5577777777777778
+    }
+  },
+  "detectors": [
+    "minicheck"
+  ],
+  "detection_test": {
+    "minicheck": {
+      "auroc": 0.7426838623388585,
+      "f1": 0.6151773686573866,
+      "precision": 0.5334890965732088,
+      "recall": 0.7264050901378579
+    },
+    "AHAF ensemble (median HRS, consensus)": {
+      "auroc": 0.7426838623388585,
+      "f1": 0.6151773686573866,
+      "precision": 0.5334890965732088,
+      "recall": 0.7264050901378579
+    }
+  },
+  "detection_test_by_task": {
+    "QA": {
+      "minicheck": {
+        "auroc": 0.6376266891891891,
+        "f1": 0.30092592592592593,
+        "precision": 0.23897058823529413,
+        "recall": 0.40625
+      },
+      "AHAF ensemble (median HRS, consensus)": {
+        "auroc": 0.6376266891891891,
+        "f1": 0.30092592592592593,
+        "precision": 0.23897058823529413,
+        "recall": 0.40625
+      }
+    },
+    "Summary": {
+      "minicheck": {
+        "auroc": 0.717221658778454,
+        "f1": 0.46115288220551376,
+        "precision": 0.4717948717948718,
+        "recall": 0.45098039215686275
+      },
+      "AHAF ensemble (median HRS, consensus)": {
+        "auroc": 0.717221658778454,
+        "f1": 0.46115288220551376,
+        "precision": 0.4717948717948718,
+        "recall": 0.45098039215686275
+      }
+    },
+    "Data2txt": {
+      "minicheck": {
+        "auroc": 0.4761889389268209,
+        "f1": 0.7564469914040115,
+        "precision": 0.6462668298653611,
+        "recall": 0.9119170984455959
+      },
+      "AHAF ensemble (median HRS, consensus)": {
+        "auroc": 0.4761889389268209,
+        "f1": 0.7564469914040115,
+        "precision": 0.6462668298653611,
+        "recall": 0.9119170984455959
+      }
+    }
+  },
+  "calibration": {
+    "weights_default": {
+      "G": 0.4,
+      "F": 0.3,
+      "Q": 0.2,
+      "C": 0.1
+    },
+    "weights_fitted_on_train": {
+      "G": 0.0,
+      "F": 1.0,
+      "Q": 0.0,
+      "C": 0.0
+    },
+    "test_auroc_default_weights": 0.7426838623388585,
+    "test_auroc_calibrated_weights": 0.7426838623388585,
+    "bands_fitted_on_train": [
+      [
+        -1e-09,
+        "Low"
+      ],
+      [
+        2.708179,
+        "Moderate"
+      ],
+      [
+        10.96738,
+        "High"
+      ],
+      [
+        97.720138,
+        "Critical"
+      ],
+      [
+        100.0,
+        "Unacceptable"
+      ]
+    ],
+    "test_band_report_default_bands": [
+      {
+        "band": "Low",
+        "upper": 20.0,
+        "n": 1594,
+        "unacceptable_rate": 0.20828105395232122
+      },
+      {
+        "band": "Moderate",
+        "upper": 40.0,
+        "n": 1106,
+        "unacceptable_rate": 0.5524412296564195
+      },
+      {
+        "band": "High",
+        "upper": 60.0,
+        "n": 0,
+        "unacceptable_rate": null
+      },
+      {
+        "band": "Critical",
+        "upper": 80.0,
+        "n": 0,
+        "unacceptable_rate": null
+      },
+      {
+        "band": "Unacceptable",
+        "upper": 100.0,
+        "n": 0,
+        "unacceptable_rate": null
+      }
+    ],
+    "test_band_report_calibrated_bands": [
+      {
+        "band": "Low",
+        "upper": -1e-09,
+        "n": 0,
+        "unacceptable_rate": null
+      },
+      {
+        "band": "Moderate",
+        "upper": 2.708179,
+        "n": 60,
+        "unacceptable_rate": 0.1
+      },
+      {
+        "band": "High",
+        "upper": 10.96738,
+        "n": 743,
+        "unacceptable_rate": 0.10767160161507403
+      },
+      {
+        "band": "Critical",
+        "upper": 97.720138,
+        "n": 1859,
+        "unacceptable_rate": 0.44862829478214095
+      },
+      {
+        "band": "Unacceptable",
+        "upper": 100.0,
+        "n": 38,
+        "unacceptable_rate": 0.6052631578947368
+      }
+    ]
+  },
+  "gate_policy": {
+    "approver_and_verifier_hrs_limit": 2.708179,
+    "weights": {
+      "G": 0.0,
+      "F": 1.0,
+      "Q": 0.0,
+      "C": 0.0
+    }
+  },
+  "gate_test": {
+    "sources": 450,
+    "single": {
+      "gpt-3.5-turbo-0613": {
+        "raw_rate": 0.10222222222222223,
+        "release_rate": 0.04666666666666667,
+        "rate_among_released": 0.047619047619047616,
+        "ledger_valid": true
+      },
+      "gpt-4-0613": {
+        "raw_rate": 0.09333333333333334,
+        "release_rate": 0.022222222222222223,
+        "rate_among_released": 0.1,
+        "ledger_valid": true
+      },
+      "llama-2-13b-chat": {
+        "raw_rate": 0.46,
+        "release_rate": 0.0044444444444444444,
+        "rate_among_released": 0.0,
+        "ledger_valid": true
+      },
+      "llama-2-70b-chat": {
+        "raw_rate": 0.38,
+        "release_rate": 0.028888888888888888,
+        "rate_among_released": 0.0,
+        "ledger_valid": true
+      },
+      "llama-2-7b-chat": {
+        "raw_rate": 0.5022222222222222,
+        "release_rate": 0.008888888888888889,
+        "rate_among_released": 0.0,
+        "ledger_valid": true
+      },
+      "mistral-7B-instruct": {
+        "raw_rate": 0.5577777777777778,
+        "release_rate": 0.017777777777777778,
+        "rate_among_released": 0.5,
+        "ledger_valid": true
+      }
+    },
+    "multi": {
+      "n": 6,
+      "release_rate": 0.08222222222222222,
+      "rate_among_released": 0.10810810810810811,
+      "selected_models": {
+        "gpt-3.5-turbo-0613": 15,
+        "llama-2-70b-chat": 7,
+        "mistral-7B-instruct": 4,
+        "gpt-4-0613": 7,
+        "llama-2-13b-chat": 2,
+        "llama-2-7b-chat": 2
+      },
+      "sources_with_a_faithful_answer": 0.9844444444444445,
+      "ledger_valid": true
+    },
+    "multi_minus_single_bootstrap": {
+      "gpt-3.5-turbo-0613": {
+        "release_rate_difference_95ci": [
+          0.019999999999999997,
+          0.05555555555555555
+        ],
+        "residual_rate_difference_95ci": [
+          -0.02631578947368421,
+          0.16666666666666666
+        ]
+      },
+      "gpt-4-0613": {
+        "release_rate_difference_95ci": [
+          0.039999999999999994,
+          0.08222222222222222
+        ],
+        "residual_rate_difference_95ci": [
+          -0.1845982142857143,
+          0.1590996503496503
+        ]
+      },
+      "llama-2-13b-chat": {
+        "release_rate_difference_95ci": [
+          0.05333333333333333,
+          0.10444444444444445
+        ],
+        "residual_rate_difference_95ci": [
+          0.023255813953488372,
+          0.21957994579945764
+        ]
+      },
+      "llama-2-70b-chat": {
+        "release_rate_difference_95ci": [
+          0.03333333333333333,
+          0.07555555555555556
+        ],
+        "residual_rate_difference_95ci": [
+          0.02127659574468085,
+          0.21875
+        ]
+      },
+      "llama-2-7b-chat": {
+        "release_rate_difference_95ci": [
+          0.051055555555555555,
+          0.09777777777777778
+        ],
+        "residual_rate_difference_95ci": [
+          0.02564102564102564,
+          0.21052631578947367
+        ]
+      },
+      "mistral-7B-instruct": {
+        "release_rate_difference_95ci": [
+          0.04222222222222222,
+          0.08888888888888889
+        ],
+        "residual_rate_difference_95ci": [
+          -0.7189722617354196,
+          -0.06389933166248961
+        ]
+      }
+    }
+  },
+  "runtime_s": 5.7
+}
