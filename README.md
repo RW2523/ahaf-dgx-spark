@@ -3,7 +3,7 @@
 This repository holds the AHAF multi-agent package as received, the updated package with every change as an optional
 setting, and the scripts and stored results behind each test run on an NVIDIA DGX Spark (December 2026).
 
-The repository is private because it contains the authors' unpublished code and manuscript text.
+The original package and the manuscript are the work of the AHAF authors (Rawal and Agrawal, Grambling State University).
 
 ## What is where
 
@@ -108,6 +108,11 @@ second sample, correct answers fell from 98.0 per 100 answerable (original) to 9
 
 A test of version 4, with its settings unchanged, on legal contracts (CUAD), medical abstracts (PubMedQA) and
 financial reports (TAT-QA): `ahaf_eval/domain_prep.py`, `ahaf_eval/domain_eval.py`. Results are not in yet.
+
+## Data sources
+
+The stored question sets in `ahaf_eval/out` contain text from public datasets, used under their licences: SQuAD 2.0
+(CC BY-SA 4.0), RGB, RepLiQA (CC BY 4.0), RAGTruth (MIT), CUAD (CC BY 4.0), PubMedQA (MIT) and TAT-QA (CC BY 4.0).
 
 ## Known limits
 
