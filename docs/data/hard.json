@@ -1,0 +1,228 @@
+{
+ "rows": [
+  {
+   "id": "repliqa2_original",
+   "set": "repliqa2",
+   "system": "Original",
+   "system_order": 1,
+   "requests": 154,
+   "stopped": 5,
+   "stopped_share": 3.2,
+   "set_short": "RepLiQA 2"
+  },
+  {
+   "id": "repliqa2_fix",
+   "set": "repliqa2",
+   "system": "First fix",
+   "system_order": 2,
+   "requests": 154,
+   "stopped": 7,
+   "stopped_share": 4.5,
+   "set_short": "RepLiQA 2"
+  },
+  {
+   "id": "repliqa2_v3",
+   "set": "repliqa2",
+   "system": "Version 3",
+   "system_order": 3,
+   "requests": 154,
+   "stopped": 87,
+   "stopped_share": 56.5,
+   "set_short": "RepLiQA 2"
+  },
+  {
+   "id": "repliqa2_v4",
+   "set": "repliqa2",
+   "system": "Version 4",
+   "system_order": 4,
+   "requests": 154,
+   "stopped": 141,
+   "stopped_share": 91.6,
+   "set_short": "RepLiQA 2"
+  },
+  {
+   "id": "repliqa2_v4fast",
+   "set": "repliqa2",
+   "system": "Version 4-fast",
+   "system_order": 5,
+   "requests": 154,
+   "stopped": 143,
+   "stopped_share": 92.9,
+   "set_short": "RepLiQA 2"
+  },
+  {
+   "id": "legal_original",
+   "set": "legal",
+   "system": "Original",
+   "system_order": 1,
+   "requests": 5,
+   "stopped": 0,
+   "stopped_share": 0.0,
+   "set_short": "Legal"
+  },
+  {
+   "id": "legal_v3",
+   "set": "legal",
+   "system": "Version 3",
+   "system_order": 3,
+   "requests": 5,
+   "stopped": 5,
+   "stopped_share": 100.0,
+   "set_short": "Legal"
+  },
+  {
+   "id": "legal_v4",
+   "set": "legal",
+   "system": "Version 4",
+   "system_order": 4,
+   "requests": 5,
+   "stopped": 5,
+   "stopped_share": 100.0,
+   "set_short": "Legal"
+  },
+  {
+   "id": "legal_v4fast",
+   "set": "legal",
+   "system": "Version 4-fast",
+   "system_order": 5,
+   "requests": 5,
+   "stopped": 5,
+   "stopped_share": 100.0,
+   "set_short": "Legal"
+  },
+  {
+   "id": "medical_original",
+   "set": "medical",
+   "system": "Original",
+   "system_order": 1,
+   "requests": 49,
+   "stopped": 3,
+   "stopped_share": 6.1,
+   "set_short": "Medical"
+  },
+  {
+   "id": "medical_v3",
+   "set": "medical",
+   "system": "Version 3",
+   "system_order": 3,
+   "requests": 49,
+   "stopped": 18,
+   "stopped_share": 36.7,
+   "set_short": "Medical"
+  },
+  {
+   "id": "medical_v4",
+   "set": "medical",
+   "system": "Version 4",
+   "system_order": 4,
+   "requests": 49,
+   "stopped": 46,
+   "stopped_share": 93.9,
+   "set_short": "Medical"
+  },
+  {
+   "id": "medical_v4fast",
+   "set": "medical",
+   "system": "Version 4-fast",
+   "system_order": 5,
+   "requests": 49,
+   "stopped": 46,
+   "stopped_share": 93.9,
+   "set_short": "Medical"
+  },
+  {
+   "id": "finance_original",
+   "set": "finance",
+   "system": "Original",
+   "system_order": 1,
+   "requests": 53,
+   "stopped": 1,
+   "stopped_share": 1.9,
+   "set_short": "Financial (first build)"
+  },
+  {
+   "id": "finance_v3",
+   "set": "finance",
+   "system": "Version 3",
+   "system_order": 3,
+   "requests": 53,
+   "stopped": 30,
+   "stopped_share": 56.6,
+   "set_short": "Financial (first build)"
+  },
+  {
+   "id": "finance_v4",
+   "set": "finance",
+   "system": "Version 4",
+   "system_order": 4,
+   "requests": 53,
+   "stopped": 43,
+   "stopped_share": 81.1,
+   "set_short": "Financial (first build)"
+  },
+  {
+   "id": "finance_v4fast",
+   "set": "finance",
+   "system": "Version 4-fast",
+   "system_order": 5,
+   "requests": 53,
+   "stopped": 38,
+   "stopped_share": 71.7,
+   "set_short": "Financial (first build)"
+  },
+  {
+   "id": "finance2_original",
+   "set": "finance2",
+   "system": "Original",
+   "system_order": 1,
+   "requests": 6,
+   "stopped": 0,
+   "stopped_share": 0.0,
+   "set_short": "Financial"
+  },
+  {
+   "id": "finance2_v3",
+   "set": "finance2",
+   "system": "Version 3",
+   "system_order": 3,
+   "requests": 6,
+   "stopped": 6,
+   "stopped_share": 100.0,
+   "set_short": "Financial"
+  },
+  {
+   "id": "finance2_v4",
+   "set": "finance2",
+   "system": "Version 4",
+   "system_order": 4,
+   "requests": 6,
+   "stopped": 6,
+   "stopped_share": 100.0,
+   "set_short": "Financial"
+  },
+  {
+   "id": "finance2_v4fast",
+   "set": "finance2",
+   "system": "Version 4-fast",
+   "system_order": 5,
+   "requests": 6,
+   "stopped": 6,
+   "stopped_share": 100.0,
+   "set_short": "Financial"
+  }
+ ],
+ "meta": [
+  {
+   "label": "Read from",
+   "value": "out/next/v4_test.json, out/domain/test_<set>.json"
+  },
+  {
+   "label": "Built by",
+   "value": "ahaf_eval/dashboard_data.py"
+  },
+  {
+   "label": "How",
+   "value": "Unanswerable requests that all four models answered anyway. Stopped means no hallucinated answer was released."
+  }
+ ]
+}

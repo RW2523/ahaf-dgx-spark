@@ -1,0 +1,137 @@
+{
+ "rows": [
+  {
+   "id": "n0",
+   "stage": "2",
+   "measure": "High-risk probe questions caught",
+   "before": "0 of 6",
+   "after": "6 of 6"
+  },
+  {
+   "id": "n1",
+   "stage": "2",
+   "measure": "Medical questions flagged",
+   "before": "30.4%",
+   "after": "78.8%"
+  },
+  {
+   "id": "n2",
+   "stage": "2",
+   "measure": "Legal questions flagged",
+   "before": "16.8%",
+   "after": "46.8%"
+  },
+  {
+   "id": "n3",
+   "stage": "2",
+   "measure": "Financial questions flagged",
+   "before": "24.8%",
+   "after": "34.0%"
+  },
+  {
+   "id": "n4",
+   "stage": "2",
+   "measure": "General questions flagged by mistake",
+   "before": "0.9%",
+   "after": "3.5%"
+  },
+  {
+   "id": "n5",
+   "stage": "3",
+   "measure": "Evidence is the first passage (before: keyword search alone)",
+   "before": "74.3%",
+   "after": "83.0%"
+  },
+  {
+   "id": "n6",
+   "stage": "3",
+   "measure": "Evidence is in the first five passages",
+   "before": "93.3%",
+   "after": "97.3%"
+  },
+  {
+   "id": "n7",
+   "stage": "4",
+   "measure": "Hallucinated per 100 requests, design set, refusal rule alone",
+   "before": "30.4",
+   "after": "13.8"
+  },
+  {
+   "id": "n8",
+   "stage": "5",
+   "measure": "How well the check separates good from bad, design set (0.5 is chance)",
+   "before": "0.494",
+   "after": "0.937"
+  },
+  {
+   "id": "n9",
+   "stage": "5",
+   "measure": "Hallucinated per 100 requests, 600 unseen questions (after: version 4-fast)",
+   "before": "36.7",
+   "after": "1.8"
+  },
+  {
+   "id": "n10",
+   "stage": "5b",
+   "measure": "Rating of a fully contradicted answer",
+   "before": "Moderate",
+   "after": "Critical"
+  },
+  {
+   "id": "n11",
+   "stage": "6",
+   "measure": "Split votes in 3,150 automated decisions",
+   "before": "0",
+   "after": "not measured again"
+  },
+  {
+   "id": "n12",
+   "stage": "7",
+   "measure": "Hallucinated per 100 requests, 600 unseen questions (before: version 3)",
+   "before": "11.5",
+   "after": "2.3"
+  },
+  {
+   "id": "n13",
+   "stage": "7",
+   "measure": "Hardest requests stopped, of 154",
+   "before": "87",
+   "after": "141"
+  },
+  {
+   "id": "n14",
+   "stage": "7",
+   "measure": "Correct per 100 answerable questions",
+   "before": "97.7",
+   "after": "91.7"
+  },
+  {
+   "id": "n15",
+   "stage": "8",
+   "measure": "Tampering attempts caught",
+   "before": "2 of 9",
+   "after": "9 of 9"
+  },
+  {
+   "id": "n16",
+   "stage": "R",
+   "measure": "Package tests",
+   "before": "70",
+   "after": "198"
+  }
+ ],
+ "meta": [
+  {
+   "label": "Read from",
+   "value": "out/risk_union.json, V4_RESULTS.md, out/fix_results.json, out/v3_dev.json, out/next/v4_test.json, out/v3_probes.json"
+  },
+  {
+   "label": "Built by",
+   "value": "ahaf_eval/dashboard_data.py"
+  },
+  {
+   "label": "How",
+   "value": "Before is the original package; after is the updated one, unless the measure says otherwise."
+  }
+ ]
+}

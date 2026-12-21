@@ -134,8 +134,9 @@ removed, every candidate checked by hand before any model answered) and the froz
 and 4-fast released no hallucinated answer in 104 and 122 released answers, with 79.4 and 93.1 correct answers per 100
 answerable questions. With the stage 2 risk classifier choosing the limits for each request, versions 3 and 4 release
 almost nothing on medical text (6.7 correct per 100 answerable); version 4-fast barely changes (67.3). Details:
-`ahaf_eval/DOMAIN2_RESULTS.md`. An interactive dashboard of every result is built from `ahaf_dashboard/` and
-`ahaf_eval/dashboard_data.py`.
+`ahaf_eval/DOMAIN2_RESULTS.md`. An interactive dashboard of every result, with the architecture flow of each version, is
+published at https://rw2523.github.io/ahaf-dgx-spark/ from the `docs/` folder. `docs/EDITING.md` explains how to change
+the drawing (one JSON file) and how to rebuild the result files.
 
 ## Known limits
 

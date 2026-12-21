@@ -1,0 +1,90 @@
+{
+  "meta": {"about": "Experiments outside the main frozen tests. Numbers copied from ahaf_eval/V4_RESULTS.md and the stored test files named in each table."},
+  "rows": [
+    {"id": "one_vs_four", "group": "models", "title": "One model against four",
+     "note": "Same frozen settings. One model means llama3.1 8B alone writes the answer. Each cell: hallucinated per 100 requests / correct per 100 answerable questions.",
+     "source": "out/next/v4_test.json, out/domain/test_<set>.json",
+     "columns": ["Question set", "Version 4, four models", "Version 4, one model", "Version 4-fast, four models", "Version 4-fast, one model"],
+     "rows": [
+       ["RepLiQA, second sample (600)", "2.3 / 91.7", "1.8 / 91.0", "1.8 / 92.0", "1.7 / 89.3"],
+       ["Legal contracts (300)", "0.0 / 46.0", "0.0 / 40.0", "0.0 / 48.7", "0.0 / 47.3"],
+       ["Medical abstracts (300)", "1.0 / 61.3", "0.7 / 54.7", "1.0 / 71.3", "0.7 / 63.3"],
+       ["Financial reports, rebuilt (262)", "0.0 / 79.4", "0.0 / 75.6", "0.0 / 93.1", "0.0 / 90.1"]
+     ],
+     "takeaway": "Four models never lowered the hallucination rate. They released a few more correct answers, at four times the cost of writing."},
+
+    {"id": "writer", "group": "models", "title": "A larger model as the answer writer",
+     "note": "RepLiQA first sample, 600 requests, one model writing, graded automatically. This is a development set.",
+     "source": "V4_RESULTS.md, section Qwen 4; out/next/qwen4_writer.json",
+     "columns": ["Answer writer", "Refused, of 300 unanswerable", "No gate: hallucinated per 100", "No gate: correct per 100 answerable", "Nemotron gate: hallucinated per 100", "Nemotron gate: correct per 100 answerable"],
+     "rows": [
+       ["llama3.1 8B", "63", "39.7", "98.7", "3.2", "87.7"],
+       ["qwen3 8B", "82", "36.5", "99.0", "3.2", "87.7"],
+       ["llama3.2 3B", "105", "33.0", "97.7", "3.0", "84.3"],
+       ["qwen2.5 7B", "122", "30.0", "99.0", "3.2", "87.0"],
+       ["qwen2.5vl 32B", "126", "29.3", "98.7", "3.3", "88.0"],
+       ["Qwen 4 (35B)", "185", "19.3", "98.0", "3.0", "89.0"]
+     ],
+     "takeaway": "With no gate, Qwen 4 hallucinates a third less than the best small model. Behind the Nemotron gate the writer makes no measurable difference."},
+
+    {"id": "judge_auroc", "group": "judges", "title": "Qwen 4 as the judge: how well it separates good answers from bad",
+     "note": "0.5 is a coin toss and 1.0 is perfect. The second RepLiQA sample had already been used once when Qwen 4 was tried, so that column is a second look, not a new unseen test.",
+     "source": "V4_RESULTS.md, section Qwen 4; out/next/qwen4_eval.json",
+     "columns": ["Judge", "SQuAD design", "SQuAD held-out", "RGB news", "RepLiQA 1", "RepLiQA 2"],
+     "rows": [
+       ["Nemotron 3.5 Decision 8B", "0.903", "0.926", "0.950", "0.963", "0.976"],
+       ["Qwen 4 (35B)", "0.921", "0.933", "0.924", "0.950", "0.969"],
+       ["qwen2.5 7B", "0.881", "0.877", "0.869", "0.941", "0.970"]
+     ],
+     "takeaway": "Qwen 4 is about as good a judge as Nemotron, not better. With its reasoning step on it was worse (0.880 against 0.955) and took 2.7 seconds a judgment instead of 0.5."},
+
+    {"id": "judge_gate", "group": "judges", "title": "Qwen 4 as the only check at stage 5",
+     "note": "The position Nemotron holds in version 4-fast. Limits chosen on the development sets; results on the second RepLiQA sample.",
+     "source": "V4_RESULTS.md, section Qwen 4",
+     "columns": ["Judge", "Limit (0 to 100)", "Hallucinated per 100 requests", "Correct per 100 answerable", "Hallucinated share of released"],
+     "rows": [
+       ["Nemotron (version 4-fast, as tested)", "1", "1.8", "92.0", "3.8%"],
+       ["Qwen 4", "10", "2.3", "90.7", "4.9%"],
+       ["Release if either passes", "Each at its own", "1.8", "93.3", "3.8%"],
+       ["Release only if both pass", "Each at its own", "2.2", "90.3", "4.6%"]
+     ],
+     "takeaway": "Releasing when either judge passes kept the same hallucinated answers and released 4 more correct ones. It needs a new unseen set before it can be claimed. A 32B judge added nothing once Nemotron was in, so no 70B judge was run."},
+
+    {"id": "retrieval", "group": "retrieval", "title": "Retrieval: how often the evidence is found",
+     "note": "3,591 RepLiQA documents cut into 29,998 passages. 300 answerable questions. Found at k means the top k passages hold at least 80% of the words of the evidence paragraph. This is a development set.",
+     "source": "V4_RESULTS.md, section Retrieval; out/next/rag_retrieval_repliqa.json",
+     "columns": ["Retrieval", "Top 1", "Top 3", "Top 5", "Top 10"],
+     "rows": [
+       ["Keyword search (BM25)", "74.3%", "91.3%", "93.3%", "96.0%"],
+       ["Vector search", "70.3%", "90.7%", "94.0%", "97.0%"],
+       ["Hybrid (both, ranks merged)", "72.7%", "94.0%", "96.3%", "98.0%"],
+       ["Keyword search + reranker", "83.3%", "96.0%", "96.3%", "98.3%"],
+       ["Hybrid + reranker", "83.0%", "96.7%", "97.3%", "99.0%"]
+     ],
+     "takeaway": "The reranker is what helps: it puts the evidence first for about 10 more questions in 100."},
+
+    {"id": "rewriting", "group": "retrieval", "title": "Question rewriting before retrieval",
+     "note": "First 200 requests (100 answerable), on top of hybrid search with the reranker. Queries written by qwen2.5 7B.",
+     "source": "V4_RESULTS.md, section Retrieval",
+     "columns": ["Added to the question", "Top 1", "Top 3", "Top 5", "Top 10"],
+     "rows": [
+       ["Nothing", "83%", "97%", "97%", "98%"],
+       ["A rewritten keyword query", "83%", "97%", "97%", "98%"],
+       ["Two paraphrases", "83%", "98%", "98%", "99%"],
+       ["A hypothetical answer passage (HyDE)", "83%", "97%", "97%", "98%"],
+       ["All three", "83%", "98%", "98%", "99%"]
+     ],
+     "takeaway": "Rewriting changed nothing, and paraphrases found the evidence for one more question in 100. Each costs an extra model call, so it stays switched off."},
+
+    {"id": "rag_end_to_end", "group": "retrieval", "title": "Answering from retrieved passages",
+     "note": "One writer (qwen2.5 7B) answers from the top 5 passages, and the version 4-fast rule checks the answer against those passages. Graded automatically.",
+     "source": "V4_RESULTS.md, section Retrieval",
+     "columns": ["Context given to the writer", "Evidence in context", "Correct per 100 answerable, no gate", "Correct per 100 answerable, with gate", "Refusals on the 300 unanswerable requests"],
+     "rows": [
+       ["The right document, handed over", "100%", "99.0", "87.0", "122"],
+       ["Keyword search, top 5 passages", "93.3%", "96.3", "81.7", "77"],
+       ["Hybrid + reranker, top 5 passages", "97.3%", "96.0", "82.3", "29"]
+     ],
+     "takeaway": "Retrieval costs about 3 correct answers per 100. No hallucination rate is reported for it: with 3,591 documents to search, another document often answers a question marked unanswerable."}
+  ]
+}
