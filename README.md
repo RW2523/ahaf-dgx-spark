@@ -104,10 +104,23 @@ Hallucinated answers per 100 requests. Half of the requests in each set cannot b
 Only two cells are tests on unseen data: the first RepLiQA sample for version 3 and the second for version 4. On the
 second sample, correct answers fell from 98.0 per 100 answerable (original) to 91.7 (version 4).
 
-## In progress
+## Legal, medical and financial documents
 
-A test of version 4, with its settings unchanged, on legal contracts (CUAD), medical abstracts (PubMedQA) and
-financial reports (TAT-QA): `ahaf_eval/domain_prep.py`, `ahaf_eval/domain_eval.py`. Results are not in yet.
+Versions 3 and 4 were then tested, with their settings unchanged, on commercial contracts (CUAD), medical abstracts
+(PubMedQA) and financial reports (TAT-QA), 300 requests each. Full write-up: `ahaf_eval/DOMAIN_RESULTS.md`.
+
+Hallucinated share of released answers (target 10%):
+
+| System | Legal | Medical | Financial |
+|---|---|---|---|
+| AHAF as published | 22.7% | 46.9% | 42.2% |
+| Version 3 | 3.4% | 30.7% | 15.5% |
+| Version 4 | 0.0% | 3.2% | 7.4% |
+| Version 4-fast | 0.0% | 2.7% | 9.7% |
+
+Version 4 meets the target on all three, and withholds many correct answers: it released 46.0, 61.3 and 84.0 correct
+answers per 100 answerable questions, against 84.0, 92.0 and 94.0 for the published gate. The financial set's
+"unanswerable" labels are noisy, which overstates its hallucination figures; see the write-up.
 
 ## Data sources
 
@@ -117,5 +130,7 @@ The stored question sets in `ahaf_eval/out` contain text from public datasets, u
 ## Known limits
 
 - Four generators are no better than one once the decision model is in the gate.
-- The release limits have been confirmed on one kind of document only.
+- The frozen release limits keep hallucinations under the target on legal, medical and financial documents, but
+  withhold a third of the correct answers there. They have not been calibrated per kind of document.
+- With the high-risk limits, version 4 releases almost nothing on medical text.
 - Answers graded by hand have had one reviewer.

@@ -1,0 +1,284 @@
+470 graded answers; 47 to hand check
+
+[0] P=0.000
+ Q: How many restricted stock shares were issued for new awards under the Omnibus Incentive Plan as of December 31, 2018?
+ GOLD: 1,478
+ EVIDENCE: (1) As of December 31, 2018, there were 1,478 restricted stock shares issued for new awards under the Omnibus Incentive Plan and (5,024) restricted stock shares forfeited that were not yet reflected by our Recordkeeper. The table above (shares available under the Omnibus Incentive Plan) reflects this activity as occurred, creating a reconciling difference between shares issued and number of shares available under the Omnibus Plan.
+ ANSWER: 571,438.
+
+[1] P=0.000
+ Q: How many restricted stock shares were issued for new awards under the Omnibus Incentive Plan as of December 31, 2018?
+ GOLD: 1,478
+ EVIDENCE: (1) As of December 31, 2018, there were 1,478 restricted stock shares issued for new awards under the Omnibus Incentive Plan and (5,024) restricted stock shares forfeited that were not yet reflected by our Recordkeeper. The table above (shares available under the Omnibus Incentive Plan) reflects this activity as occurred, creating a reconciling difference between shares issued and number of shares available under the Omnibus Plan.
+ ANSWER: -571,438
+
+[2] P=0.000
+ Q: What is the average recorded investment of impaired leases and loans for Americas for December 2019?
+ GOLD: $138 million
+ EVIDENCE: The average recorded investment of impaired leases and loans for Americas, EMEA and Asia Pacific was $138 million, $49 million and $45 million, respectively, for the year ended December 31, 2019. Both interest income recognized, and interest income recognized on a cash basis on impaired leases and loans were immaterial for the year ended December 31, 2019.
+ ANSWER: $112 million.
+
+[3] P=0.001
+ Q: What is the average recorded investment of impaired leases and loans for Americas for December 2019?
+ GOLD: $138 million
+ EVIDENCE: The average recorded investment of impaired leases and loans for Americas, EMEA and Asia Pacific was $138 million, $49 million and $45 million, respectively, for the year ended December 31, 2019. Both interest income recognized, and interest income recognized on a cash basis on impaired leases and loans were immaterial for the year ended December 31, 2019.
+ ANSWER: $112 million
+
+[4] P=0.001
+ Q: How many restricted stock shares were issued for new awards under the Omnibus Incentive Plan as of December 31, 2018?
+ GOLD: 1,478
+ EVIDENCE: (1) As of December 31, 2018, there were 1,478 restricted stock shares issued for new awards under the Omnibus Incentive Plan and (5,024) restricted stock shares forfeited that were not yet reflected by our Recordkeeper. The table above (shares available under the Omnibus Incentive Plan) reflects this activity as occurred, creating a reconciling difference between shares issued and number of shares available under the Omnibus Plan.
+ ANSWER: As of December 31, 2018, 571,438 restricted stock shares were issued for new awards under the Omnibus Incentive Plan.
+
+[5] P=0.001
+ Q: What is the average recorded investment of impaired leases and loans for Americas for December 2019?
+ GOLD: $138 million
+ EVIDENCE: The average recorded investment of impaired leases and loans for Americas, EMEA and Asia Pacific was $138 million, $49 million and $45 million, respectively, for the year ended December 31, 2019. Both interest income recognized, and interest income recognized on a cash basis on impaired leases and loans were immaterial for the year ended December 31, 2019.
+ ANSWER: $3,419.
+
+[6] P=0.003
+ Q: What was the result of the adoption of the new revenue recognition guidance?
+ GOLD: net revenue for fiscal 2019 increased $47 million, and our operating expenses decreased $12 million
+ EVIDENCE: As a result of the adoption of the new revenue recognition guidance, our net revenue for fiscal 2019 increased $47 million, and our operating expenses decreased $12 million. See Note 3 for additional information related to the impact of the new guidance on the timing and amounts of revenues recognized in fiscal 2019.
+ ANSWER: The adoption of the new revenue recognition guidance resulted in an increase in total assets by $114 million and a decrease in total liabilities by $128 million.
+
+[7] P=0.011
+ Q: What is included in Other external purchases?
+ GOLD: Include office building expenses, professional service fees, Canadian Radio-television and Telecommunications Commission (“CRTC”) fees, losses and gains on disposals and write-offs of property, plant and equipment and other administrative expenses.
+ EVIDENCE: (3) Include office building expenses, professional service fees, Canadian Radio-television and Telecommunications Commission (“CRTC”) fees, losses and gains on disposals and write-offs of property, plant and equipment and other administrative expenses.
+ ANSWER: According to the context, "Other external purchases" includes equipment sold, content and programming costs, payments to other carriers, franchise fees, and network costs.
+
+[8] P=0.026
+ Q: In which year is the amortization of purchased intangibles included in the CMS results larger?
+ GOLD: 2018
+ EVIDENCE: Amortization of Purchased Intangibles: Amortization of purchased intangibles included in the CMS results amounted to $19.5 million in 2019 and $20.8 million in 2018.
+ ANSWER: The amortization of purchased intangibles included in the CMS results is larger in 2019.
+
+[9] P=0.035
+ Q: What was the debt issuance cost in 2018?
+ GOLD: $3.1 million
+ EVIDENCE: The Company paid debt issuance costs of $3.1 million on September 12, 2018 in connection with the Credit Agreement. The debt issuance costs are being amortized over the five-year term of the Credit Agreement.
+ ANSWER: The unamortized debt issuance costs in 2018 were $0.
+
+[10] P=0.042
+ Q: In 2018, what constituted Impairment, restructuring charges and other related closure costs?
+ GOLD: (i) $19 million related to the set-top box restructuring plan and (ii) $2 million of impairment of acquired technologies, for which it was determined that they had no future alternative use.
+ EVIDENCE: In 2018 we recorded $21 million of impairment, restructuring charges and other related closure costs, consisting of: (i) $19 million related to the set-top box restructuring plan and (ii) $2 million of impairment of acquired technologies, for which it was determined that they had no future alternative use.
+ ANSWER: The impairment, restructuring charges and other related closure costs in 2018 consisted of $19 million for the set-top box restructuring plan, $2 million for impairment of acquired technologies, a $3 million charge relating to the update of an unused lease provision, and a $5 million income for the reversal of provisions.
+
+[11] P=0.050
+ Q: In 2018, what constituted Impairment, restructuring charges and other related closure costs?
+ GOLD: (i) $19 million related to the set-top box restructuring plan and (ii) $2 million of impairment of acquired technologies, for which it was determined that they had no future alternative use.
+ EVIDENCE: In 2018 we recorded $21 million of impairment, restructuring charges and other related closure costs, consisting of: (i) $19 million related to the set-top box restructuring plan and (ii) $2 million of impairment of acquired technologies, for which it was determined that they had no future alternative use.
+ ANSWER: In 2018, Impairment, restructuring charges and other related closure costs consisted of $19 million related to the set-top box restructuring plan, $2 million of impairment of acquired technologies, a $3 million charge relating to the update of the existing unused lease provision, and a $5 million income for the reversal of provisions related to previously announced restructuring plans.
+
+[12] P=0.052
+ Q: How much did North America's Gross profit increased in 2019 compared to 2018?
+ GOLD: 19%
+ EVIDENCE: North America’s gross profit in 2019 increased 19% compared to 2018, and as a percentage of net sales, gross margin increased by approximately 80 basis points year over year. The year over year net increase in gross margin was primarily attributable to the following:
+ ANSWER: North America's gross profit increased by $138,419 in 2019 compared to 2018.
+
+[13] P=0.070
+ Q: In 2018, what constituted Impairment, restructuring charges and other related closure costs?
+ GOLD: (i) $19 million related to the set-top box restructuring plan and (ii) $2 million of impairment of acquired technologies, for which it was determined that they had no future alternative use.
+ EVIDENCE: In 2018 we recorded $21 million of impairment, restructuring charges and other related closure costs, consisting of: (i) $19 million related to the set-top box restructuring plan and (ii) $2 million of impairment of acquired technologies, for which it was determined that they had no future alternative use.
+ ANSWER: In 2018, Impairment, restructuring charges and other related closure costs constituted $21 million, consisting of $19 million related to the set-top box restructuring plan, $2 million of impairment of acquired technologies, $3 million charge relating to the update of the existing unused lease provision, and $5 million income for the reversal of provisions related to previously announced restructuring plans.
+
+[14] P=0.090
+ Q: Which years was the total stock-based compensation cost capitalized in inventory less than $0.8 million?
+ GOLD: 2019, 2018 and 2017
+ EVIDENCE: Total stock-based compensation cost capitalized in inventory was less than $0.8 million in the years ended December 31, 2019, 2018 and 2017.
+ ANSWER: The total stock-based compensation cost was less than $0.8 million in the years 2019 and 2017.
+
+[15] P=0.105
+ Q: What caused the Operating (non-GAAP) other (income) and expense to increase?
+ GOLD: The year-to-year change was primarily driven by the same factors excluding lower non-operating retirement-related costs.
+ EVIDENCE: Operating (non-GAAP) other (income) and expense was $1,431 million of income in 2019 and increased $1,010 million compared to the prior-year period. The year-to-year change was primarily driven by the same factors excluding lower non-operating retirement-related costs.
+ ANSWER: The Operating (non-GAAP) other (income) and expense increased primarily due to higher non-operating retirement-related costs/(income).
+
+[16] P=0.111
+ Q: What does the table show?
+ GOLD: Company’s PSU awards, SLO awards and restricted stock awards.
+ EVIDENCE: The following table years ended December 31, 2019, 2018 and 2017 related to the Company’s PSU awards, SLO awards and restricted stock awards.
+ ANSWER: The table shows the share-based incentive compensation expense and associated tax benefits for the Company for the years ended December 31, 2019, 2018, and 2017.
+
+[17] P=0.124
+ Q: When is the recognition of deferred tax liabilities not required?
+ GOLD: we are able to control the timing of our temporary difference reversal and it is probable that the temporary difference will not reverse
+ EVIDENCE: For our investments in controlled entities and associated entities, recognition of deferred tax liabilities is required unless we are able to control the timing of our temporary difference reversal and it is probable that the temporary difference will not reverse.
+ ANSWER: The recognition of deferred tax liabilities is not required for all taxable temporary differences, except to the extent that the deferred tax liability arises from the initial recognition of goodwill and/or an asset or liability in a transaction that does not affect accounting profit or taxable income at the time of the transaction.
+
+[18] P=0.124
+ Q: What is included in Other external purchases?
+ GOLD: Include office building expenses, professional service fees, Canadian Radio-television and Telecommunications Commission (“CRTC”) fees, losses and gains on disposals and write-offs of property, plant and equipment and other administrative expenses.
+ EVIDENCE: (3) Include office building expenses, professional service fees, Canadian Radio-television and Telecommunications Commission (“CRTC”) fees, losses and gains on disposals and write-offs of property, plant and equipment and other administrative expenses.
+ ANSWER: Other external purchases include payments for goods and services obtained from external suppliers.
+
+[19] P=0.150
+ Q: What was the total compensation of the sole member of our Managing Board, President and Chief Executive Officer in 2018?
+ GOLD: 12% fixed to 88% variable
+ EVIDENCE: (3) In 2019, the total compensation of the sole member of our Managing Board, President and Chief Executive Officer was 46% fixed to 54% variable, compared to 12% fixed to 88% variable in 2018 and 44% fixed to 56% variable in 2017.
+ ANSWER: The total compensation of the sole member of our Managing Board, President and Chief Executive Officer in 2018 was $11,114,344.
+
+[20] P=0.185
+ Q: How much was the profit increase for the period from continuing operations attributable to owners of the Corporation?
+ GOLD: 20.8%
+ EVIDENCE: Fiscal 2019 fourth-quarter profit for the period from continuing operations and profit for the period from continuing operations attributable to owners of the Corporation increased by 21.8% and 20.8%, respectively, as a result of: • higher adjusted EBITDA; and • the decrease in financial expense.
+ ANSWER: The profit increased by $15,097 (87,850 - 72,753).
+
+[21] P=0.253
+ Q: How much did the R&D expenses amounted for in 2019, 2018 and 2017?
+ GOLD: The R&D expenses were net of research tax credits in France and Italy, which amounted to $126 million in 2019, $138 million in 2018 and $124 million in 2017.
+ EVIDENCE: The R&D expenses were net of research tax credits in France and Italy, which amounted to $126 million in 2019, $138 million in 2018 and $124 million in 2017.
+ ANSWER: $1,498 million in 2019, $1,398 million in 2018, and $1,296 million in 2017.
+
+[22] P=0.279
+ Q: When is the recognition of deferred tax liabilities not required?
+ GOLD: we are able to control the timing of our temporary difference reversal and it is probable that the temporary difference will not reverse
+ EVIDENCE: For our investments in controlled entities and associated entities, recognition of deferred tax liabilities is required unless we are able to control the timing of our temporary difference reversal and it is probable that the temporary difference will not reverse.
+ ANSWER: The recognition of deferred tax liabilities is not required for the initial recognition of goodwill and for the initial recognition of an asset or liability in a transaction that is not a business combination and affects neither the accounting profit nor the taxable income at the time of the transaction.
+
+[23] P=0.303
+ Q: When were the debt derivatives related to the repayment due?
+ GOLD: August 2018
+ EVIDENCE: In April 2018, we settled the debt derivatives related to the repayment of the entire outstanding principal amount of our US$1.4 billion ($1.8 billion) 6.8% senior notes otherwise due in August 2018. See “Sources and Uses of Cash” for more information.
+ ANSWER: The debt derivatives related to the repayment were settled in April 2018.
+
+[24] P=0.303
+ Q: When were the debt derivatives related to the repayment due?
+ GOLD: August 2018
+ EVIDENCE: In April 2018, we settled the debt derivatives related to the repayment of the entire outstanding principal amount of our US$1.4 billion ($1.8 billion) 6.8% senior notes otherwise due in August 2018. See “Sources and Uses of Cash” for more information.
+ ANSWER: The debt derivatives related to the repayment of the entire outstanding principal amount of our US$1.4 billion senior notes were settled in April 2018.
+
+[25] P=0.311
+ Q: What was the reason for the increase in the Adjusted EBITDA?
+ GOLD: Adjusted EBITA was clearly up compared to fiscal 2018, with increases in the imaging and advance therapies businesses. The diagnostics business recorded lower Adjusted EBITA year-over-year due mainly to Combined Management Report 13 increases in costs related to its Atellica Solution platform.
+ EVIDENCE: Adjusted EBITA was clearly up compared to fiscal 2018, with increases in the imaging and advance therapies businesses. The diagnostics business recorded lower Adjusted EBITA year-over-year due mainly to Combined Management Report 13 increases in costs related to its Atellica Solution platform. Severance charges were € 57 million in fiscal 2019 and € 96 million in fiscal 2018. The order backlog for Siemens Healthineers was € 18 billion at the end of the fiscal year, of which € 6 billion are
+expected to be converted into revenue in fiscal 2020.
+ ANSWER: The increase in Adjusted EBITDA was mainly due to clear growth in all businesses, particularly the imaging and advanced therapies businesses.
+
+[26] P=0.331
+ Q: What additional items are included in Other and Intersegment of GWL Corporate?
+ GOLD: includes all other company level activities that are not allocated to the reportable operating segments, such as net interest expense, corporate activities and administrative costs. Also included are preferred share dividends paid.
+ EVIDENCE: (i) Included in Other and Intersegment, GWL Corporate includes all other company level activities that are not allocated to the reportable operating segments, such as net interest expense, corporate activities and administrative costs. Also included are preferred share dividends paid.
+ ANSWER: In addition to net interest expense, corporate activities, administrative costs, and preferred share dividends, the "Other" category also includes Weston Foods income taxes paid.
+
+[27] P=0.351
+ Q: What was the total compensation of the sole member of our Managing Board, President and Chief Executive Officer in 2018?
+ GOLD: 12% fixed to 88% variable
+ EVIDENCE: (3) In 2019, the total compensation of the sole member of our Managing Board, President and Chief Executive Officer was 46% fixed to 54% variable, compared to 12% fixed to 88% variable in 2018 and 44% fixed to 56% variable in 2017.
+ ANSWER: $11,114,344
+
+[28] P=0.394
+ Q: When is the recognition of deferred tax liabilities not required?
+ GOLD: we are able to control the timing of our temporary difference reversal and it is probable that the temporary difference will not reverse
+ EVIDENCE: For our investments in controlled entities and associated entities, recognition of deferred tax liabilities is required unless we are able to control the timing of our temporary difference reversal and it is probable that the temporary difference will not reverse.
+ ANSWER: Deferred tax liabilities are not recognised for the initial recognition of goodwill and for the initial recognition of an asset or liability in a transaction that is not a business combination and affects neither accounting profit nor taxable income at the time of the transaction.
+
+[29] P=0.400
+ Q: What was the total compensation of the sole member of our Managing Board, President and Chief Executive Officer in 2018?
+ GOLD: 12% fixed to 88% variable
+ EVIDENCE: (3) In 2019, the total compensation of the sole member of our Managing Board, President and Chief Executive Officer was 46% fixed to 54% variable, compared to 12% fixed to 88% variable in 2018 and 44% fixed to 56% variable in 2017.
+ ANSWER: $11,114,344.
+
+[30] P=0.446
+ Q: When is the recognition of deferred tax liabilities not required?
+ GOLD: we are able to control the timing of our temporary difference reversal and it is probable that the temporary difference will not reverse
+ EVIDENCE: For our investments in controlled entities and associated entities, recognition of deferred tax liabilities is required unless we are able to control the timing of our temporary difference reversal and it is probable that the temporary difference will not reverse.
+ ANSWER: When the deferred tax liability arises from the initial recognition of goodwill or an asset/liability in a transaction that affects neither accounting profit nor taxable income.
+
+[31] P=0.473
+ Q: What does the table show?
+ GOLD: Company’s PSU awards, SLO awards and restricted stock awards.
+ EVIDENCE: The following table years ended December 31, 2019, 2018 and 2017 related to the Company’s PSU awards, SLO awards and restricted stock awards.
+ ANSWER: The table shows the Company's share-based incentive compensation expense for various years, broken down by type of award and year granted or settled.
+
+[32] P=0.614
+ Q: How much did the R&D expenses amounted for in 2019, 2018 and 2017?
+ GOLD: The R&D expenses were net of research tax credits in France and Italy, which amounted to $126 million in 2019, $138 million in 2018 and $124 million in 2017.
+ EVIDENCE: The R&D expenses were net of research tax credits in France and Italy, which amounted to $126 million in 2019, $138 million in 2018 and $124 million in 2017.
+ ANSWER: The R&D expenses were $1,498 million in 2019, $1,398 million in 2018, and $1,296 million in 2017.
+
+[33] P=0.618
+ Q: How much did the R&D expenses amounted for in 2019, 2018 and 2017?
+ GOLD: The R&D expenses were net of research tax credits in France and Italy, which amounted to $126 million in 2019, $138 million in 2018 and $124 million in 2017.
+ EVIDENCE: The R&D expenses were net of research tax credits in France and Italy, which amounted to $126 million in 2019, $138 million in 2018 and $124 million in 2017.
+ ANSWER: The R&D expenses amounted to $1,498 million in 2019, $1,398 million in 2018, and $1,296 million in 2017.
+
+[34] P=0.621
+ Q: What amount of Financing receivables pledged as collateral for borrowings in December 2018 and 2019?
+ GOLD: Financing receivables pledged as collateral for borrowings were $1,062 million and $710 million at December 31, 2019 and 2018, respectively.
+ EVIDENCE: The company utilizes certain of its financing receivables as collateral for nonrecourse borrowings. Financing receivables pledged as collateral for borrowings were $1,062 million and $710 million at December 31, 2019 and 2018, respectively. These borrowings are included in note P, “Borrowings.”
+ ANSWER: $710 million and $1,062 million respectively.
+
+[35] P=0.636
+ Q: What does the table show?
+ GOLD: Company’s PSU awards, SLO awards and restricted stock awards.
+ EVIDENCE: The following table years ended December 31, 2019, 2018 and 2017 related to the Company’s PSU awards, SLO awards and restricted stock awards.
+ ANSWER: The table shows the share-based incentive compensation expense for the years ended December 31, 2019, 2018, and 2017, including details of various awards and programs.
+
+[36] P=0.657
+ Q: What was the additional inclusion in net intangible asset balance due to foreign currency translation?
+ GOLD: include a decrease of $42 million in net intangible asset balances due to foreign currency translation
+ EVIDENCE: * Amounts as of December 31, 2019 include a decrease of $42 million in net intangible asset balances due to foreign currency translation. There was no foreign currency impact on net intangible assets for the year ended December 31, 2018.
+ ANSWER: The additional inclusion in net intangible asset balance due to foreign currency translation is a decrease of $42 million.
+
+[37] P=0.676
+ Q: How are the realized and unrealized losses recognized?
+ GOLD: in earnings and reported in foreign exchange (loss) gain in the consolidated statements of loss.
+ EVIDENCE: Realized and unrealized losses of the cross currency swaps are recognized in earnings and reported in foreign exchange (loss) gain in the consolidated statements of loss. The effect of the gains (losses) on cross currency swaps on the consolidated statements of loss is as follows:
+ ANSWER: Realized losses on cross currency swaps are recognized in earnings.
+
+[38] P=0.692
+ Q: How much was the profit increase for the period from continuing operations attributable to owners of the Corporation?
+ GOLD: 20.8%
+ EVIDENCE: Fiscal 2019 fourth-quarter profit for the period from continuing operations and profit for the period from continuing operations attributable to owners of the Corporation increased by 21.8% and 20.8%, respectively, as a result of: • higher adjusted EBITDA; and • the decrease in financial expense.
+ ANSWER: The profit for the period from continuing operations attributable to owners of the Corporation increased by $15,097 (from $72,753 in 2018 to $87,850 in 2019).
+
+[39] P=0.705
+ Q: What is included in Other external purchases?
+ GOLD: Include office building expenses, professional service fees, Canadian Radio-television and Telecommunications Commission (“CRTC”) fees, losses and gains on disposals and write-offs of property, plant and equipment and other administrative expenses.
+ EVIDENCE: (3) Include office building expenses, professional service fees, Canadian Radio-television and Telecommunications Commission (“CRTC”) fees, losses and gains on disposals and write-offs of property, plant and equipment and other administrative expenses.
+ ANSWER: Equipment sold, content and programming costs, payments to other carriers, franchise fees, network costs, office building expenses, professional service fees, CRTC fees, losses and gains on disposals and write-offs of property, plant and equipment.
+
+[40] P=0.715
+ Q: What was the additional inclusion in net intangible asset balance due to foreign currency translation?
+ GOLD: include a decrease of $42 million in net intangible asset balances due to foreign currency translation
+ EVIDENCE: * Amounts as of December 31, 2019 include a decrease of $42 million in net intangible asset balances due to foreign currency translation. There was no foreign currency impact on net intangible assets for the year ended December 31, 2018.
+ ANSWER: The additional inclusion in net intangible asset balance due to foreign currency translation was a decrease of $42 million.
+
+[41] P=0.778
+ Q: What does the table show?
+ GOLD: weighted-average fair value of options and weighted-average assumptions
+ EVIDENCE: For the periods indicated, the weighted-average fair value of options and weighted-average assumptions were as follows:
+ ANSWER: The table shows the weighted-average assumptions used for options granted in three consecutive years, from 2017 to 2019.
+
+[42] P=0.781
+ Q: What was the additional inclusion in net intangible asset balance due to foreign currency translation?
+ GOLD: include a decrease of $42 million in net intangible asset balances due to foreign currency translation
+ EVIDENCE: * Amounts as of December 31, 2019 include a decrease of $42 million in net intangible asset balances due to foreign currency translation. There was no foreign currency impact on net intangible assets for the year ended December 31, 2018.
+ ANSWER: $42 million.
+
+[43] P=0.818
+ Q: What does the table show?
+ GOLD: Company’s PSU awards, SLO awards and restricted stock awards.
+ EVIDENCE: The following table years ended December 31, 2019, 2018 and 2017 related to the Company’s PSU awards, SLO awards and restricted stock awards.
+ ANSWER: The table shows the Company's share-based incentive compensation expense for various award types over three years, ending December 31, 2017, 2018, and 2019.
+
+[44] P=0.829
+ Q: What does the table represent?
+ GOLD: reconciliation of the combined Canadian federal and provincial income tax rate with our effective income tax rate
+ EVIDENCE: A reconciliation of the combined Canadian federal and provincial income tax rate with our effective income tax rate is as follows:
+ ANSWER: The table represents the reconciliation of the expected statutory income tax rate with the effective income tax rate for the years ended June 30, 2019, 2018, and 2017.
+
+[45] P=0.857
+ Q: What was the value of the common shares excluded from the computation of diluted EPS for the year ended December 31, 2017?
+ GOLD: 0.2
+ EVIDENCE: For the years ended December 31, 2019 and December 31, 2018, the Company had a net loss available to common shareholders and, as a result, all common stock equivalents were excluded from the computation of diluted EPS as their inclusion would have been anti-dilutive. For the year ended December 31, 2017, awards under the Company’s stock-based compensation plans for common shares of 0.2 million, were excluded from the computation of diluted EPS as their inclusion would have been anti-dilutive. For all periods presented, preferred stock convertible into 0.9 million common shares was excluded as 
+ ANSWER: The awards under the Company's stock-based compensation plans for common shares were excluded from the computation of diluted EPS as their inclusion would have been anti-dilutive.
+
+[46] P=0.889
+ Q: What does the pro forma financial information for fiscal 2019 and 2018 combine?
+ GOLD: The pro forma financial information for fiscal 2019 and 2018 combines the historical results of the Company, the adjusted historical results of PlanGrid for fiscal 2019 and 2018 considering the date the Company acquired PlanGrid and the effects of the pro forma adjustments described above
+ EVIDENCE: The pro forma financial information for fiscal 2019 and 2018 combines the historical results of the Company, the adjusted historical results of PlanGrid for fiscal 2019 and 2018 considering the date the Company acquired PlanGrid and the effects of the pro forma adjustments described above
+ ANSWER: The historical results of Autodesk and the adjusted historical results of PlanGrid, as though they were combined as of the beginning of Autodesk's fiscal year 2018.

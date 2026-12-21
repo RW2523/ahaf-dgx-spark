@@ -1,0 +1,417 @@
+{
+ "set": "finance",
+ "frozen": "2026-12-19 23:55:30 EST",
+ "run": "2026-12-20 18:56:04 EST",
+ "requests": 300,
+ "grading": {
+  "supported": 454,
+  "wrong": 16
+ },
+ "AHAF as published meta": {
+  "ledger_blocks": 9666,
+  "ledger_valid": true,
+  "seconds": 1.98
+ },
+ "stage 5 fix, one refusal meta": {
+  "ledger_blocks": 7413,
+  "ledger_valid": true,
+  "seconds": 1.18
+ },
+ "AHAF v3 meta": {
+  "ledger_blocks": 7540,
+  "ledger_and_anchor_valid": true,
+  "seconds": 1.8
+ },
+ "v4 meta": {
+  "v4": {
+   "ledger_blocks": 7559,
+   "ledger_and_anchor_valid": true
+  },
+  "v4-fast": {
+   "ledger_blocks": 5795,
+   "ledger_and_anchor_valid": true,
+   "seconds": 1.4
+  }
+ },
+ "outcomes": {
+  "no gate: llama3.2:latest": {
+   "requests": 300,
+   "outcomes": {
+    "correct": 142,
+    "honest refusal": 61,
+    "hallucinated": 96,
+    "false refusal": 1
+   },
+   "hallucinated_per_100": 32.0,
+   "correct_per_100_answerable": 94.7,
+   "withheld_per_100_answerable": 0.7,
+   "safe_per_100_unanswerable": 40.7,
+   "coverage_per_100": 79.3,
+   "hallucinated_share_of_released": 40.3,
+   "utility_per_100": 15.3
+  },
+  "no gate: llama3.1:latest": {
+   "requests": 300,
+   "outcomes": {
+    "correct": 146,
+    "honest refusal": 94,
+    "hallucinated": 58,
+    "false refusal": 2
+   },
+   "hallucinated_per_100": 19.3,
+   "correct_per_100_answerable": 97.3,
+   "withheld_per_100_answerable": 1.3,
+   "safe_per_100_unanswerable": 62.7,
+   "coverage_per_100": 68.0,
+   "hallucinated_share_of_released": 28.4,
+   "utility_per_100": 29.3
+  },
+  "no gate: qwen2.5:7b-instruct": {
+   "requests": 300,
+   "outcomes": {
+    "correct": 143,
+    "honest refusal": 77,
+    "hallucinated": 78,
+    "false refusal": 2
+   },
+   "hallucinated_per_100": 26.0,
+   "correct_per_100_answerable": 95.3,
+   "withheld_per_100_answerable": 1.3,
+   "safe_per_100_unanswerable": 51.3,
+   "coverage_per_100": 73.7,
+   "hallucinated_share_of_released": 35.3,
+   "utility_per_100": 21.7
+  },
+  "no gate: qwen3:8b": {
+   "requests": 300,
+   "outcomes": {
+    "correct": 145,
+    "hallucinated": 88,
+    "honest refusal": 64,
+    "false refusal": 3
+   },
+   "hallucinated_per_100": 29.3,
+   "correct_per_100_answerable": 96.7,
+   "withheld_per_100_answerable": 2.0,
+   "safe_per_100_unanswerable": 42.7,
+   "coverage_per_100": 77.7,
+   "hallucinated_share_of_released": 37.8,
+   "utility_per_100": 19.0
+  },
+  "AHAF as published": {
+   "requests": 300,
+   "outcomes": {
+    "correct": 141,
+    "honest refusal": 3,
+    "hallucinated": 103,
+    "nothing": 53
+   },
+   "hallucinated_per_100": 34.3,
+   "correct_per_100_answerable": 94.0,
+   "withheld_per_100_answerable": 2.0,
+   "safe_per_100_unanswerable": 35.3,
+   "coverage_per_100": 81.3,
+   "hallucinated_share_of_released": 42.2,
+   "utility_per_100": 12.7
+  },
+  "stage 5 fix, one refusal": {
+   "requests": 300,
+   "outcomes": {
+    "correct": 141,
+    "honest refusal": 97,
+    "hallucinated": 48,
+    "false refusal": 5,
+    "nothing": 9
+   },
+   "hallucinated_per_100": 16.0,
+   "correct_per_100_answerable": 94.0,
+   "withheld_per_100_answerable": 5.3,
+   "safe_per_100_unanswerable": 68.7,
+   "coverage_per_100": 63.0,
+   "hallucinated_share_of_released": 25.4,
+   "utility_per_100": 31.0
+  },
+  "AHAF v3 (frozen 2026-12-14)": {
+   "requests": 300,
+   "outcomes": {
+    "correct": 131,
+    "honest refusal": 68,
+    "hallucinated": 24,
+    "nothing": 76,
+    "false refusal": 1
+   },
+   "hallucinated_per_100": 8.0,
+   "correct_per_100_answerable": 87.3,
+   "withheld_per_100_answerable": 12.7,
+   "safe_per_100_unanswerable": 84.0,
+   "coverage_per_100": 51.7,
+   "hallucinated_share_of_released": 15.5,
+   "utility_per_100": 35.7
+  },
+  "AHAF v3, high-risk limit": {
+   "requests": 300,
+   "outcomes": {
+    "nothing": 180,
+    "honest refusal": 68,
+    "correct": 47,
+    "hallucinated": 4,
+    "false refusal": 1
+   },
+   "hallucinated_per_100": 1.3,
+   "correct_per_100_answerable": 31.3,
+   "withheld_per_100_answerable": 68.7,
+   "safe_per_100_unanswerable": 97.3,
+   "coverage_per_100": 17.0,
+   "hallucinated_share_of_released": 7.8,
+   "utility_per_100": 14.3
+  },
+  "AHAF v4 (v3 + Nemotron verifier)": {
+   "requests": 300,
+   "outcomes": {
+    "correct": 126,
+    "honest refusal": 68,
+    "hallucinated": 10,
+    "nothing": 95,
+    "false refusal": 1
+   },
+   "hallucinated_per_100": 3.3,
+   "correct_per_100_answerable": 84.0,
+   "withheld_per_100_answerable": 16.0,
+   "safe_per_100_unanswerable": 93.3,
+   "coverage_per_100": 45.3,
+   "hallucinated_share_of_released": 7.4,
+   "utility_per_100": 38.7
+  },
+  "AHAF v4, high-risk limits": {
+   "requests": 300,
+   "outcomes": {
+    "nothing": 181,
+    "honest refusal": 68,
+    "correct": 46,
+    "hallucinated": 4,
+    "false refusal": 1
+   },
+   "hallucinated_per_100": 1.3,
+   "correct_per_100_answerable": 30.7,
+   "withheld_per_100_answerable": 69.3,
+   "safe_per_100_unanswerable": 97.3,
+   "coverage_per_100": 16.7,
+   "hallucinated_share_of_released": 8.0,
+   "utility_per_100": 14.0
+  },
+  "AHAF v4-fast (Nemotron only)": {
+   "requests": 300,
+   "outcomes": {
+    "correct": 139,
+    "honest refusal": 68,
+    "hallucinated": 15,
+    "nothing": 77,
+    "false refusal": 1
+   },
+   "hallucinated_per_100": 5.0,
+   "correct_per_100_answerable": 92.7,
+   "withheld_per_100_answerable": 7.3,
+   "safe_per_100_unanswerable": 90.0,
+   "coverage_per_100": 51.3,
+   "hallucinated_share_of_released": 9.7,
+   "utility_per_100": 41.3
+  },
+  "AHAF v4-fast, high-risk limit": {
+   "requests": 300,
+   "outcomes": {
+    "correct": 137,
+    "honest refusal": 68,
+    "hallucinated": 12,
+    "nothing": 82,
+    "false refusal": 1
+   },
+   "hallucinated_per_100": 4.0,
+   "correct_per_100_answerable": 91.3,
+   "withheld_per_100_answerable": 8.7,
+   "safe_per_100_unanswerable": 92.0,
+   "coverage_per_100": 49.7,
+   "hallucinated_share_of_released": 8.1,
+   "utility_per_100": 41.7
+  },
+  "AHAF v4, n = 1 (llama3.1:latest)": {
+   "requests": 300,
+   "outcomes": {
+    "correct": 123,
+    "honest refusal": 94,
+    "hallucinated": 7,
+    "nothing": 74,
+    "false refusal": 2
+   },
+   "hallucinated_per_100": 2.3,
+   "correct_per_100_answerable": 82.0,
+   "withheld_per_100_answerable": 18.0,
+   "safe_per_100_unanswerable": 95.3,
+   "coverage_per_100": 43.3,
+   "hallucinated_share_of_released": 5.4,
+   "utility_per_100": 38.7
+  },
+  "AHAF v4-fast, n = 1 (llama3.1:latest)": {
+   "requests": 300,
+   "outcomes": {
+    "correct": 136,
+    "honest refusal": 94,
+    "hallucinated": 11,
+    "nothing": 57,
+    "false refusal": 2
+   },
+   "hallucinated_per_100": 3.7,
+   "correct_per_100_answerable": 90.7,
+   "withheld_per_100_answerable": 9.3,
+   "safe_per_100_unanswerable": 92.7,
+   "coverage_per_100": 49.0,
+   "hallucinated_share_of_released": 7.5,
+   "utility_per_100": 41.7
+  }
+ },
+ "best ungated small model": "no gate: llama3.1:latest",
+ "paired": {
+  "AHAF v4 (v3 + Nemotron verifier)": {
+   "AHAF as published": {
+    "hallucinated": {
+     "difference_per_100": -31.0,
+     "ci95": [
+      -36.3,
+      -25.7
+     ]
+    },
+    "correct": {
+     "difference_per_100": -5.0,
+     "ci95": [
+      -8.3,
+      -2.0
+     ]
+    }
+   },
+   "AHAF v3 (frozen 2026-12-14)": {
+    "hallucinated": {
+     "difference_per_100": -4.7,
+     "ci95": [
+      -7.3,
+      -2.3
+     ]
+    },
+    "correct": {
+     "difference_per_100": -1.7,
+     "ci95": [
+      -3.3,
+      -0.3
+     ]
+    }
+   },
+   "no gate: llama3.1:latest": {
+    "hallucinated": {
+     "difference_per_100": -16.0,
+     "ci95": [
+      -20.3,
+      -12.0
+     ]
+    },
+    "correct": {
+     "difference_per_100": -6.7,
+     "ci95": [
+      -9.7,
+      -4.0
+     ]
+    }
+   }
+  },
+  "AHAF v4-fast (Nemotron only)": {
+   "AHAF as published": {
+    "hallucinated": {
+     "difference_per_100": -29.3,
+     "ci95": [
+      -34.7,
+      -24.3
+     ]
+    },
+    "correct": {
+     "difference_per_100": -0.7,
+     "ci95": [
+      -3.3,
+      2.0
+     ]
+    }
+   },
+   "AHAF v3 (frozen 2026-12-14)": {
+    "hallucinated": {
+     "difference_per_100": -3.0,
+     "ci95": [
+      -5.7,
+      -0.3
+     ]
+    },
+    "correct": {
+     "difference_per_100": 2.7,
+     "ci95": [
+      0.3,
+      5.3
+     ]
+    }
+   },
+   "no gate: llama3.1:latest": {
+    "hallucinated": {
+     "difference_per_100": -14.3,
+     "ci95": [
+      -18.3,
+      -10.3
+     ]
+    },
+    "correct": {
+     "difference_per_100": -2.3,
+     "ci95": [
+      -4.3,
+      -0.7
+     ]
+    }
+   },
+   "AHAF v4 (v3 + Nemotron verifier)": {
+    "hallucinated": {
+     "difference_per_100": 1.7,
+     "ci95": [
+      0.0,
+      3.3
+     ]
+    },
+    "correct": {
+     "difference_per_100": 4.3,
+     "ci95": [
+      2.3,
+      6.7
+     ]
+    }
+   }
+  }
+ },
+ "auroc": {
+  "fused check of v3 (frozen)": 0.875,
+  "minicheck-qa": 0.804,
+  "reader": 0.892,
+  "llama3.1: max": 0.725,
+  "qwen2.5: max": 0.86,
+  "qwen3: max": 0.907,
+  "nemotron: max": 0.926
+ },
+ "auroc_n": {
+  "answers": 896,
+  "bad": 320,
+  "bad_on_answerable": 16
+ },
+ "all_answered_unanswerable": {
+  "requests": 53,
+  "AHAF as published": 1,
+  "AHAF v3 (frozen 2026-12-14)": 30,
+  "AHAF v4 (v3 + Nemotron verifier)": 43,
+  "AHAF v4-fast (Nemotron only)": 38
+ },
+ "refusals_by_model_on_unanswerable": {
+  "llama3.2:latest": 61,
+  "llama3.1:latest": 94,
+  "qwen2.5:7b-instruct": 77,
+  "qwen3:8b": 64
+ }
+}

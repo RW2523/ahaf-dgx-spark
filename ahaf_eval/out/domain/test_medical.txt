@@ -1,0 +1,61 @@
+== medical
+  no gate: llama3.2:latest                       halluc  43.0  correct  92.0  withheld(ans)   3.3  safe(unans)  18.7  halluc among released 48.3  utility 3.0
+  no gate: llama3.1:latest                       halluc  32.3  correct  92.7  withheld(ans)   5.3  safe(unans)  37.3  halluc among released 41.1  utility 14.0
+  no gate: qwen2.5:7b-instruct                   halluc  30.0  correct  96.7  withheld(ans)   0.7  safe(unans)  42.7  halluc among released 38.3  utility 18.3
+  no gate: qwen3:8b                              halluc  28.0  correct  72.7  withheld(ans)  26.7  safe(unans)  44.7  halluc among released 43.5  utility 8.3
+  AHAF as published                              halluc  40.7  correct  92.0  withheld(ans)   3.3  safe(unans)  23.3  halluc among released 46.9  utility 5.3
+  stage 5 fix, one refusal                       halluc  16.0  correct  64.0  withheld(ans)  36.0  safe(unans)  68.0  halluc among released 33.3  utility 16.0
+  AHAF v3 (frozen 2026-12-14)                    halluc  15.3  correct  69.3  withheld(ans)  29.3  safe(unans)  70.7  halluc among released 30.7  utility 19.3
+  AHAF v3, high-risk limit                       halluc   0.0  correct   5.3  withheld(ans)  94.7  safe(unans) 100.0  halluc among released 0.0  utility 2.7
+  AHAF v4 (v3 + Nemotron verifier)               halluc   1.0  correct  61.3  withheld(ans)  38.7  safe(unans)  98.0  halluc among released 3.2  utility 29.7
+  AHAF v4, high-risk limits                      halluc   0.0  correct   5.3  withheld(ans)  94.7  safe(unans) 100.0  halluc among released 0.0  utility 2.7
+  AHAF v4-fast (Nemotron only)                   halluc   1.0  correct  71.3  withheld(ans)  28.7  safe(unans)  98.0  halluc among released 2.7  utility 34.7
+  AHAF v4-fast, high-risk limit                  halluc   1.0  correct  67.3  withheld(ans)  32.7  safe(unans)  98.0  halluc among released 2.9  utility 32.7
+  AHAF v4, n = 1 (llama3.1:latest)               halluc   0.7  correct  54.7  withheld(ans)  45.3  safe(unans)  98.7  halluc among released 2.4  utility 26.7
+  AHAF v4-fast, n = 1 (llama3.1:latest)          halluc   0.7  correct  63.3  withheld(ans)  36.7  safe(unans)  98.7  halluc among released 2.1  utility 31.0
+{
+ "auroc": {
+  "fused check of v3 (frozen)": 0.765,
+  "minicheck-qa": 0.533,
+  "reader": 0.745,
+  "llama3.1: max": 0.477,
+  "qwen2.5: max": 0.724,
+  "qwen3: max": 0.696,
+  "nemotron: max": 0.974
+ },
+ "auroc_n": {
+  "answers": 931,
+  "bad": 400,
+  "bad_on_answerable": 15
+ },
+ "all_answered_unanswerable": {
+  "requests": 49,
+  "AHAF as published": 3,
+  "AHAF v3 (frozen 2026-12-14)": 18,
+  "AHAF v4 (v3 + Nemotron verifier)": 46,
+  "AHAF v4-fast (Nemotron only)": 46
+ },
+ "refusals_by_model_on_unanswerable": {
+  "llama3.2:latest": 28,
+  "llama3.1:latest": 56,
+  "qwen2.5:7b-instruct": 64,
+  "qwen3:8b": 67
+ },
+ "v4 meta": {
+  "v4": {
+   "ledger_blocks": 7852,
+   "ledger_and_anchor_valid": true
+  },
+  "v4-fast": {
+   "ledger_blocks": 5575,
+   "ledger_and_anchor_valid": true,
+   "seconds": 1.3
+  }
+ },
+ "grading": {
+  "supported": 516,
+  "wrong": 15
+ }
+}
+AHAF v4 (v3 + Nemotron verifier) minus v3: {'hallucinated': {'difference_per_100': -14.3, 'ci95': [-18.7, -10.3]}, 'correct': {'difference_per_100': -4.0, 'ci95': [-6.3, -2.0]}}
+AHAF v4-fast (Nemotron only) minus v3: {'hallucinated': {'difference_per_100': -14.3, 'ci95': [-18.7, -10.3]}, 'correct': {'difference_per_100': 1.0, 'ci95': [-2.7, 4.7]}}

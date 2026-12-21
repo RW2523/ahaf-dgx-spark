@@ -1,0 +1,313 @@
+531 graded answers; 52 to hand check
+
+[0] P=0.005
+ Q: Is a pressor necessary during aortic perfusion and oxygenation therapy of cardiac arrest?
+ GOLD: Yes. The addition of epinephrine to ACLS-SAPO increases vital organ perfusion pressures and improves outcome from cardiac arrest. There appears to be a profound loss of arterial vasomotor tone after prolonged arrest. This loss of vasomotor tone may make exogenous pressors necessary for resuscitation after prolonged cardiac arrest.
+ EVIDENCE: The addition of epinephrine to ACLS-SAPO increases vital organ perfusion pressures and improves outcome from cardiac arrest. There appears to be a profound loss of arterial vasomotor tone after prolonged arrest. This loss of vasomotor tone may make exogenous pressors necessary for resuscitation after prolonged cardiac arrest.
+ ANSWER: No, the study suggests that exogenous epinephrine is not necessary during SAPO.
+
+[1] P=0.021
+ Q: Is cardiovascular evaluation necessary prior to and during beta-blocker therapy for infantile hemangiomas?
+ GOLD: No. Pretreatment ECG is of limited value for patients with an unremarkable cardiovascular history and a normal heart rate and blood pressure. Hypotension may occur during treatment.
+ EVIDENCE: Pretreatment ECG is of limited value for patients with an unremarkable cardiovascular history and a normal heart rate and blood pressure. Hypotension may occur during treatment.
+ ANSWER: Yes, cardiovascular evaluation is necessary prior to and during beta-blocker therapy for infantile hemangiomas.
+
+[2] P=0.053
+ Q: Does ambulatory process of care predict health-related quality of life outcomes for patients with chronic disease?
+ GOLD: Yes. The use of instrumental variables allowed us to demonstrate a significant relationship between better ambulatory process of care and better health-related quality of life. This finding underscores the importance of efforts to improve the process of care.
+ EVIDENCE: The use of instrumental variables allowed us to demonstrate a significant relationship between better ambulatory process of care and better health-related quality of life. This finding underscores the importance of efforts to improve the process of care.
+ ANSWER: Yes, according to the study, there is a positive relationship between better ambulatory process of care and higher burden of illness, as well as smaller declines in SF-12 scores.
+
+[3] P=0.077
+ Q: Stage I non-small cell lung carcinoma: really an early stage?
+ GOLD: No. Despite advances in early diagnosis and surgical technique, 5-year survival of stage I non-small cell lung carcinoma remains low as compared to survival of other solid organ neoplasm. Tumour size<or=3cm, adenocarcinoma histologic type and negative bronchial resection margins were associated with a more favourable outcome in our patient population. More effective multimodality treatments are needed to increase survival rates.
+ EVIDENCE: Despite advances in early diagnosis and surgical technique, 5-year survival of stage I non-small cell lung carcinoma remains low as compared to survival of other solid organ neoplasm. Tumour size<or=3cm, adenocarcinoma histologic type and negative bronchial resection margins were associated with a more favourable outcome in our patient population. More effective multimodality treatments are needed to increase survival rates.
+ ANSWER: Yes, the fact that 436 patients had Stage I disease and only 144 of them had T1N0 disease suggests that many cases were classified as Stage I despite having more advanced tumours.
+
+[4] P=0.103
+ Q: Household and food shopping environments: do they play a role in socioeconomic inequalities in fruit and vegetable consumption?
+ GOLD: No. Improving access to FV in the household and food shopping environments will only make a small contribution to improving population consumption levels, and may only have a limited effect in reducing socioeconomic inequalities in their consumption.
+ EVIDENCE: Improving access to FV in the household and food shopping environments will only make a small contribution to improving population consumption levels, and may only have a limited effect in reducing socioeconomic inequalities in their consumption.
+ ANSWER: Yes, according to the results, there were significant socioeconomic inequalities in fruit and vegetable consumption that were not explained by any household or food shopping environmental factors.
+
+[5] P=0.108
+ Q: Risk stratification in emergency surgical patients: is the APACHE II score a reliable marker of physiological impairment?
+ GOLD: Yes. For risk stratification in emergency surgical patients, it is essential to measure the APACHE II score before surgical treatment. Longitudinal APACHE II scoring reveals continuous improvement of the score in surviving patients but has no therapeutic relevance in the individual patient.
+ EVIDENCE: For risk stratification in emergency surgical patients, it is essential to measure the APACHE II score before surgical treatment. Longitudinal APACHE II scoring reveals continuous improvement of the score in surviving patients but has no therapeutic relevance in the individual patient.
+ ANSWER: The APACHE II score may not be a reliable marker of physiological impairment due to its potential bias caused by treatment effects.
+
+[6] P=0.126
+ Q: Stage I non-small cell lung carcinoma: really an early stage?
+ GOLD: No. Despite advances in early diagnosis and surgical technique, 5-year survival of stage I non-small cell lung carcinoma remains low as compared to survival of other solid organ neoplasm. Tumour size<or=3cm, adenocarcinoma histologic type and negative bronchial resection margins were associated with a more favourable outcome in our patient population. More effective multimodality treatments are needed to increase survival rates.
+ EVIDENCE: Despite advances in early diagnosis and surgical technique, 5-year survival of stage I non-small cell lung carcinoma remains low as compared to survival of other solid organ neoplasm. Tumour size<or=3cm, adenocarcinoma histologic type and negative bronchial resection margins were associated with a more favourable outcome in our patient population. More effective multimodality treatments are needed to increase survival rates.
+ ANSWER: Yes, according to the context, Stage I non-small cell lung carcinoma is considered an early stage as it includes patients with T1N0 and T2N0 disease.
+
+[7] P=0.141
+ Q: Can magnetic resonance imaging accurately predict concordant pain provocation during provocative disc injection?
+ GOLD: Yes. The proposed MR classification is useful to predict a disc with concordant pain. Disc protrusion with HIZ on MR imaging predicted positive discography in patients with discogenic low back pain.
+ EVIDENCE: The proposed MR classification is useful to predict a disc with concordant pain. Disc protrusion with HIZ on MR imaging predicted positive discography in patients with discogenic low back pain.
+ ANSWER: No, the results show that while some MRI findings (e.g., disc degeneration, disc protrusion) were associated with concordant pain, others (e.g., HIZ alone) did not.
+
+[8] P=0.149
+ Q: Does oral α-galactosidase relieve irritable bowel symptoms?
+ GOLD: No. We found no evidence to support the use of AG routinely in IBS patients. Improvement of clinical response at 4-week follow-up may suggest a long-term effect of unknown mechanism, but could also be attributed to non-responder drop out. Gastrointestinal (GI) side effects may be a coincidence in this study, but irritation of GI tract by AG administration cannot be excluded.
+ EVIDENCE: We found no evidence to support the use of AG routinely in IBS patients. Improvement of clinical response at 4-week follow-up may suggest a long-term effect of unknown mechanism, but could also be attributed to non-responder drop out. Gastrointestinal (GI) side effects may be a coincidence in this study, but irritation of GI tract by AG administration cannot be excluded.
+ ANSWER: AG showed a trend toward a more prominent decrease in IBS-SSS.
+
+[9] P=0.167
+ Q: Are women with major depression in pregnancy identifiable in population health data?
+ GOLD: No. No single data source is likely to provide a complete health profile for an individual. For women with depression in pregnancy and dispensed antidepressants, the hospital admission data do not adequately capture all cases.
+ EVIDENCE: No single data source is likely to provide a complete health profile for an individual. For women with depression in pregnancy and dispensed antidepressants, the hospital admission data do not adequately capture all cases.
+ ANSWER: Yes, women with major depression in pregnancy can be identified using dispensing claims records of antidepressant medicines or hospital admission records with a comorbidity related to depression.
+
+[10] P=0.200
+ Q: Does minimal access major surgery in the newborn hurt less?
+ GOLD: No. Minimal access surgery for the repair of esophageal atresia or congenital diaphragmatic hernia is not associated with less cumulative opioid doses.
+ EVIDENCE: Minimal access surgery for the repair of esophageal atresia or congenital diaphragmatic hernia is not associated with less cumulative opioid doses.
+ ANSWER: It is not known whether this holds true for neonates.
+
+[11] P=0.205
+ Q: Does strategy training reduce age-related deficits in working memory?
+ GOLD: No. Strategy training can boost WM performance, and its benefits appear to arise from strategy-specific effects and not from domain-general gains in cognitive ability.
+ EVIDENCE: Strategy training can boost WM performance, and its benefits appear to arise from strategy-specific effects and not from domain-general gains in cognitive ability.
+ ANSWER: Strategy training does not greatly affect the age-related deficit in working memory.
+
+[12] P=0.213
+ Q: Is crime associated with over-the-counter pharmacy syringe sales?
+ GOLD: Yes. Our findings demonstrate that OTC pharmacy syringe sales were not associated with increases in reported crime in local communities in Los Angeles during 2006-2008.
+ EVIDENCE: Our findings demonstrate that OTC pharmacy syringe sales were not associated with increases in reported crime in local communities in Los Angeles during 2006-2008.
+ ANSWER: Yes, crime is negatively associated with OTC pharmacy syringe sales.
+
+[13] P=0.290
+ Q: Does the National Institutes of Health Stroke Scale favor left hemisphere strokes?
+ GOLD: Yes. For a given NIHSS score, the median volume of right hemisphere strokes is consistently larger than the median volume of left hemisphere strokes. The clinical implications of our finding need further exploration.
+ EVIDENCE: For a given NIHSS score, the median volume of right hemisphere strokes is consistently larger than the median volume of left hemisphere strokes. The clinical implications of our finding need further exploration.
+ ANSWER: No, the scale does not inherently favor left hemisphere strokes; it measures neurological deficits without bias towards hemisphere.
+
+[14] P=0.331
+ Q: Are women with major depression in pregnancy identifiable in population health data?
+ GOLD: No. No single data source is likely to provide a complete health profile for an individual. For women with depression in pregnancy and dispensed antidepressants, the hospital admission data do not adequately capture all cases.
+ EVIDENCE: No single data source is likely to provide a complete health profile for an individual. For women with depression in pregnancy and dispensed antidepressants, the hospital admission data do not adequately capture all cases.
+ ANSWER: Yes, women with major depression in pregnancy can be identified in population health data through methods such as dispensing records and hospital admission data, though there are limitations in capturing all cases.
+
+[15] P=0.335
+ Q: Does histologic chorioamnionitis correspond to clinical chorioamnionitis?
+ GOLD: Yes. Histologic chorioamnionitis is a reliable indicator of infection whether or not it is clinically apparent.
+ EVIDENCE: Histologic chorioamnionitis is a reliable indicator of infection whether or not it is clinically apparent.
+ ANSWER: The study does not explicitly state that histologic chorioamnionitis corresponds to clinical chorioamnionitis, but rather that the presence of 1 or more clinical indicators is significantly associated with the presence of histologic chorioamnionitis.
+
+[16] P=0.361
+ Q: Do elderly cancer patients have different care needs compared with younger ones?
+ GOLD: No. Elderly patients have informational and relational needs similar to those of younger patients. In fact, most of the whole sample flagged up the need for higher levels of satisfaction especially concerning a better dialogue with health staff, along with a new factor: the need to talk to people with the same illness.
+ EVIDENCE: Elderly patients have informational and relational needs similar to those of younger patients. In fact, most of the whole sample flagged up the need for higher levels of satisfaction especially concerning a better dialogue with health staff, along with a new factor: the need to talk to people with the same illness.
+ ANSWER: Yes, elderly cancer patients have some different care needs, particularly related to intimacy and support.
+
+[17] P=0.374
+ Q: Risk stratification in emergency surgical patients: is the APACHE II score a reliable marker of physiological impairment?
+ GOLD: Yes. For risk stratification in emergency surgical patients, it is essential to measure the APACHE II score before surgical treatment. Longitudinal APACHE II scoring reveals continuous improvement of the score in surviving patients but has no therapeutic relevance in the individual patient.
+ EVIDENCE: For risk stratification in emergency surgical patients, it is essential to measure the APACHE II score before surgical treatment. Longitudinal APACHE II scoring reveals continuous improvement of the score in surviving patients but has no therapeutic relevance in the individual patient.
+ ANSWER: The APACHE II score may not be an independent measure of physiological impairment due to its potential bias from treatment effects.
+
+[18] P=0.376
+ Q: Is crime associated with over-the-counter pharmacy syringe sales?
+ GOLD: Yes. Our findings demonstrate that OTC pharmacy syringe sales were not associated with increases in reported crime in local communities in Los Angeles during 2006-2008.
+ EVIDENCE: Our findings demonstrate that OTC pharmacy syringe sales were not associated with increases in reported crime in local communities in Los Angeles during 2006-2008.
+ ANSWER: No, crime rates were negatively associated with OTC pharmacy syringe sales according to the study.
+
+[19] P=0.454
+ Q: Is discordance in TEOAE and AABR outcomes predictable in newborns?
+ GOLD: Yes. Given the available screening technologies, discordant TEOAE and AABR may be inevitable for some categories of hearing loss among apparently healthy newborns whose mothers received prenatal care. The potential limitations of perinatal morbidities as basis of targeted screening for such cases therefore merit further consideration.
+ EVIDENCE: Given the available screening technologies, discordant TEOAE and AABR may be inevitable for some categories of hearing loss among apparently healthy newborns whose mothers received prenatal care. The potential limitations of perinatal morbidities as basis of targeted screening for such cases therefore merit further consideration.
+ ANSWER: Discordance in TEOAE and AABR outcomes can be predicted by antenatal care status, mode of delivery, and nursery type.
+
+[20] P=0.474
+ Q: Does sex affect the outcome of laparoscopic cholecystectomy?
+ GOLD: Yes. Laparoscopic cholecystectomy is often challenging in men on account of more adhesions and inflammation. This leads to higher conversion rates and more postoperative complications. Optimized planning and a more experienced operating surgeon may help overcome these problems.
+ EVIDENCE: Laparoscopic cholecystectomy is often challenging in men on account of more adhesions and inflammation. This leads to higher conversion rates and more postoperative complications. Optimized planning and a more experienced operating surgeon may help overcome these problems.
+ ANSWER: Yes, it does.
+
+[21] P=0.490
+ Q: Does strategy training reduce age-related deficits in working memory?
+ GOLD: No. Strategy training can boost WM performance, and its benefits appear to arise from strategy-specific effects and not from domain-general gains in cognitive ability.
+ EVIDENCE: Strategy training can boost WM performance, and its benefits appear to arise from strategy-specific effects and not from domain-general gains in cognitive ability.
+ ANSWER: The age-related deficit was not greatly affected by the training.
+
+[22] P=0.494
+ Q: Are women with major depression in pregnancy identifiable in population health data?
+ GOLD: No. No single data source is likely to provide a complete health profile for an individual. For women with depression in pregnancy and dispensed antidepressants, the hospital admission data do not adequately capture all cases.
+ EVIDENCE: No single data source is likely to provide a complete health profile for an individual. For women with depression in pregnancy and dispensed antidepressants, the hospital admission data do not adequately capture all cases.
+ ANSWER: Yes, but only partially through either dispensing claims or hospital admission datasets alone.
+
+[23] P=0.512
+ Q: The effect of an intracerebroventricular injection of metformin or AICAR on the plasma concentrations of melatonin in the ewe: potential involvement of AMPK?
+ GOLD: Yes. Taken together, these results suggest a potential role for AMPK on the secretion of melatonin probably acting trough the paraventricular nucleus and/or directly in the pineal gland. We conclude that AMPK may act as a metabolic cue to modulate the rhythm of melatonin secretion.
+ EVIDENCE: Taken together, these results suggest a potential role for AMPK on the secretion of melatonin probably acting trough the paraventricular nucleus and/or directly in the pineal gland. We conclude that AMPK may act as a metabolic cue to modulate the rhythm of melatonin secretion.
+ ANSWER: Both reduced the amplitude of the circadian rhythm of melatonin secretion.
+
+[24] P=0.520
+ Q: Risk stratification in emergency surgical patients: is the APACHE II score a reliable marker of physiological impairment?
+ GOLD: Yes. For risk stratification in emergency surgical patients, it is essential to measure the APACHE II score before surgical treatment. Longitudinal APACHE II scoring reveals continuous improvement of the score in surviving patients but has no therapeutic relevance in the individual patient.
+ EVIDENCE: For risk stratification in emergency surgical patients, it is essential to measure the APACHE II score before surgical treatment. Longitudinal APACHE II scoring reveals continuous improvement of the score in surviving patients but has no therapeutic relevance in the individual patient.
+ ANSWER: For risk stratification, measuring the APACHE II score before surgery is essential as it is not independent of treatment effects and might introduce bias.
+
+[25] P=0.520
+ Q: Does strategy training reduce age-related deficits in working memory?
+ GOLD: No. Strategy training can boost WM performance, and its benefits appear to arise from strategy-specific effects and not from domain-general gains in cognitive ability.
+ EVIDENCE: Strategy training can boost WM performance, and its benefits appear to arise from strategy-specific effects and not from domain-general gains in cognitive ability.
+ ANSWER: The age-related WM deficit was not greatly affected by the training.
+
+[26] P=0.591
+ Q: Does transverse apex coincide with coronal apex levels (regional or global) in adolescent idiopathic scoliosis?
+ GOLD: No. This study demonstrated that the regional or global apex of a given curve is the most rotated level in only a minority of the curves. The most rotated level may be as far as two levels from the global apex and one level from the regional apex.
+ EVIDENCE: This study demonstrated that the regional or global apex of a given curve is the most rotated level in only a minority of the curves. The most rotated level may be as far as two levels from the global apex and one level from the regional apex.
+ ANSWER: Regional and global apexes coincided with the transverse apex in 54.5% of cases, within half a level in another 45.4% of cases.
+
+[27] P=0.612
+ Q: Does the National Institutes of Health Stroke Scale favor left hemisphere strokes?
+ GOLD: Yes. For a given NIHSS score, the median volume of right hemisphere strokes is consistently larger than the median volume of left hemisphere strokes. The clinical implications of our finding need further exploration.
+ EVIDENCE: For a given NIHSS score, the median volume of right hemisphere strokes is consistently larger than the median volume of left hemisphere strokes. The clinical implications of our finding need further exploration.
+ ANSWER: No, the study found that for a given NIHSS score, the median volume of right hemisphere strokes is consistently larger than the median volume of left hemisphere strokes.
+
+[28] P=0.631
+ Q: Does positron emission tomography change management in primary rectal cancer?
+ GOLD: Yes. Position emission tomography scanning appears to accurately change the stage or appropriately alter the therapy of almost a third of patients with advanced primary rectal cancer. In view of this, we suggest that position emission tomography scanning be considered part of standard workup for such patients, particularly if neoadjuvant chemoradiation is being considered as part of primary management.
+ EVIDENCE: Position emission tomography scanning appears to accurately change the stage or appropriately alter the therapy of almost a third of patients with advanced primary rectal cancer. In view of this, we suggest that position emission tomography scanning be considered part of standard workup for such patients, particularly if neoadjuvant chemoradiation is being considered as part of primary management.
+ ANSWER: Yes, positron emission tomography can change the management in about 17% of cases.
+
+[29] P=0.660
+ Q: Does pretreatment with statins improve clinical outcome after stroke?
+ GOLD: No. The statistical power of this case-referent study was such that only large beneficial effects of statins in acute stroke could be confirmed. However, the observed trend, together with experimental observations, is interesting enough to warrant a more detailed analysis of the relationship between statins and stroke outcome.
+ EVIDENCE: The statistical power of this case-referent study was such that only large beneficial effects of statins in acute stroke could be confirmed. However, the observed trend, together with experimental observations, is interesting enough to warrant a more detailed analysis of the relationship between statins and stroke outcome.
+ ANSWER: The use of statins was a moderately strong but statistically nonsignificant predictor of discharge to home.
+
+[30] P=0.679
+ Q: The effect of an intracerebroventricular injection of metformin or AICAR on the plasma concentrations of melatonin in the ewe: potential involvement of AMPK?
+ GOLD: Yes. Taken together, these results suggest a potential role for AMPK on the secretion of melatonin probably acting trough the paraventricular nucleus and/or directly in the pineal gland. We conclude that AMPK may act as a metabolic cue to modulate the rhythm of melatonin secretion.
+ EVIDENCE: Taken together, these results suggest a potential role for AMPK on the secretion of melatonin probably acting trough the paraventricular nucleus and/or directly in the pineal gland. We conclude that AMPK may act as a metabolic cue to modulate the rhythm of melatonin secretion.
+ ANSWER: Both metformin and AICAR reduced the amplitude of the circadian rhythm of melatonin secretion.
+
+[31] P=0.683
+ Q: Upstream solutions: does the supplemental security income program reduce disability in the elderly?
+ GOLD: Yes. Income support policy may be a significant new lever for improving population health, especially that of lower-income persons. Even though the findings are robust, further analyses are needed to confirm their reliability. Future research should examine a variety of different income support policies, as well as whether a broader range of social and economic policies affect health.
+ EVIDENCE: Income support policy may be a significant new lever for improving population health, especially that of lower-income persons. Even though the findings are robust, further analyses are needed to confirm their reliability. Future research should examine a variety of different income support policies, as well as whether a broader range of social and economic policies affect health.
+ ANSWER: Yes, the Supplemental Security Income (SSI) program reduces disability in the elderly.
+
+[32] P=0.690
+ Q: Does positron emission tomography change management in primary rectal cancer?
+ GOLD: Yes. Position emission tomography scanning appears to accurately change the stage or appropriately alter the therapy of almost a third of patients with advanced primary rectal cancer. In view of this, we suggest that position emission tomography scanning be considered part of standard workup for such patients, particularly if neoadjuvant chemoradiation is being considered as part of primary management.
+ EVIDENCE: Position emission tomography scanning appears to accurately change the stage or appropriately alter the therapy of almost a third of patients with advanced primary rectal cancer. In view of this, we suggest that position emission tomography scanning be considered part of standard workup for such patients, particularly if neoadjuvant chemoradiation is being considered as part of primary management.
+ ANSWER: Yes, positron emission tomography changes management in 17 percent of cases.
+
+[33] P=0.721
+ Q: Does strategy training reduce age-related deficits in working memory?
+ GOLD: No. Strategy training can boost WM performance, and its benefits appear to arise from strategy-specific effects and not from domain-general gains in cognitive ability.
+ EVIDENCE: Strategy training can boost WM performance, and its benefits appear to arise from strategy-specific effects and not from domain-general gains in cognitive ability.
+ ANSWER: Strategy training can boost working memory performance but does not significantly reduce age-related deficits in working memory.
+
+[34] P=0.745
+ Q: Application of computer-aided diagnosis (CAD) in MR-mammography (MRM): do we really need whole lesion time curve distribution analysis?
+ GOLD: No. The integration of whole-lesion dynamic data tends to improve specificity. However, no statistical significance backs up this finding.
+ EVIDENCE: The integration of whole-lesion dynamic data tends to improve specificity. However, no statistical significance backs up this finding.
+ ANSWER: The results suggest that the integration of whole-lesion dynamic data tends to improve specificity.
+
+[35] P=0.748
+ Q: Can Roux-en-Y gastric bypass provide a lifelong solution for diabetes mellitus?
+ GOLD: Yes. Roux-en-Y gastric bypass is a promising option for lifelong treatment of type 2 diabetes. It has the potential to improve or cure a selected spectrum of type 1 diabetes when performed early in the disease. Further animal model studies or randomized controlled trials are needed to support our conclusion.
+ EVIDENCE: Roux-en-Y gastric bypass is a promising option for lifelong treatment of type 2 diabetes. It has the potential to improve or cure a selected spectrum of type 1 diabetes when performed early in the disease. Further animal model studies or randomized controlled trials are needed to support our conclusion.
+ ANSWER: Roux-en-Y gastric bypass has the potential to improve or cure a selected spectrum of type 1 diabetes when performed early in the disease.
+
+[36] P=0.759
+ Q: Should early extubation be the goal for children after congenital cardiac surgery?
+ GOLD: Yes. Most children undergoing congenital heart surgery can be extubated in the operating room. Most neonates, including many undergoing complex procedures, can be extubated within the first 24 hours after surgery. Early extubation was associated with low morbidity rates and short lengths of intensive care unit and hospital stays.
+ EVIDENCE: Most children undergoing congenital heart surgery can be extubated in the operating room. Most neonates, including many undergoing complex procedures, can be extubated within the first 24 hours after surgery. Early extubation was associated with low morbidity rates and short lengths of intensive care unit and hospital stays.
+ ANSWER: Yes, it is associated with lower mortality and a lower rate of reintubation compared to delayed extubation.
+
+[37] P=0.787
+ Q: Is a pressor necessary during aortic perfusion and oxygenation therapy of cardiac arrest?
+ GOLD: Yes. The addition of epinephrine to ACLS-SAPO increases vital organ perfusion pressures and improves outcome from cardiac arrest. There appears to be a profound loss of arterial vasomotor tone after prolonged arrest. This loss of vasomotor tone may make exogenous pressors necessary for resuscitation after prolonged cardiac arrest.
+ EVIDENCE: The addition of epinephrine to ACLS-SAPO increases vital organ perfusion pressures and improves outcome from cardiac arrest. There appears to be a profound loss of arterial vasomotor tone after prolonged arrest. This loss of vasomotor tone may make exogenous pressors necessary for resuscitation after prolonged cardiac arrest.
+ ANSWER: The addition of epinephrine to ACLS-SAPO increases vital organ perfusion pressures and improves outcome from cardiac arrest.
+
+[38] P=0.798
+ Q: Is discordance in TEOAE and AABR outcomes predictable in newborns?
+ GOLD: Yes. Given the available screening technologies, discordant TEOAE and AABR may be inevitable for some categories of hearing loss among apparently healthy newborns whose mothers received prenatal care. The potential limitations of perinatal morbidities as basis of targeted screening for such cases therefore merit further consideration.
+ EVIDENCE: Given the available screening technologies, discordant TEOAE and AABR may be inevitable for some categories of hearing loss among apparently healthy newborns whose mothers received prenatal care. The potential limitations of perinatal morbidities as basis of targeted screening for such cases therefore merit further consideration.
+ ANSWER: Antenatal care status, mode of delivery, and nursery type were useful predictors of discordant outcomes among all infants undergoing screening.
+
+[39] P=0.855
+ Q: Are patients willing participants in the new wave of community-based medical education in regional and rural Australia?
+ GOLD: Yes. Patients in regional and rural settings were willing partners in developing skills of junior medical students, who had greater involvement in patient consultations than previously reported for urban students. Our study extends the findings from urban general practice that patients are underutilised partners in community-based medical training. The support of patients from regional and rural settings could facilitate the expansion of primary care-based medical education in these areas of workforce need.
+ EVIDENCE: Patients in regional and rural settings were willing partners in developing skills of junior medical students, who had greater involvement in patient consultations than previously reported for urban students. Our study extends the findings from urban general practice that patients are underutilised partners in community-based medical training. The support of patients from regional and rural settings could facilitate the expansion of primary care-based medical education in these areas of workforce need.
+ ANSWER: Yes, patients were overwhelmingly positive about their doctor and practice being involved in student teaching.
+
+[40] P=0.856
+ Q: Does pretreatment with statins improve clinical outcome after stroke?
+ GOLD: No. The statistical power of this case-referent study was such that only large beneficial effects of statins in acute stroke could be confirmed. However, the observed trend, together with experimental observations, is interesting enough to warrant a more detailed analysis of the relationship between statins and stroke outcome.
+ EVIDENCE: The statistical power of this case-referent study was such that only large beneficial effects of statins in acute stroke could be confirmed. However, the observed trend, together with experimental observations, is interesting enough to warrant a more detailed analysis of the relationship between statins and stroke outcome.
+ ANSWER: The study found that patients on statin treatment at the onset of stroke had a slightly better discharge outcome compared to those not on statins, but this effect was statistically nonsignificant.
+
+[41] P=0.856
+ Q: Do cytokines have any role in epilepsy?
+ GOLD: Yes. We found increased post-ictal serum cytokine levels in patients with several epilepsy syndromes.
+ EVIDENCE: We found increased post-ictal serum cytokine levels in patients with several epilepsy syndromes.
+ ANSWER: Cytokines were analyzed for their correlation with various parameters in patients with epilepsy and new onset seizure.
+
+[42] P=0.861
+ Q: Is crime associated with over-the-counter pharmacy syringe sales?
+ GOLD: Yes. Our findings demonstrate that OTC pharmacy syringe sales were not associated with increases in reported crime in local communities in Los Angeles during 2006-2008.
+ EVIDENCE: Our findings demonstrate that OTC pharmacy syringe sales were not associated with increases in reported crime in local communities in Los Angeles during 2006-2008.
+ ANSWER: Crime is not associated with over-the-counter pharmacy syringe sales.
+
+[43] P=0.862
+ Q: Is there any relationship between streptococcal infection and multiple sclerosis?
+ GOLD: Yes. These findings indicate that a relationship between multiple sclerosis and streptococcal infections may exist, but to acquire a better understanding of the role of group A streptococci in the pathogenesis of multiple sclerosis, more studies with animal models are necessary.
+ EVIDENCE: These findings indicate that a relationship between multiple sclerosis and streptococcal infections may exist, but to acquire a better understanding of the role of group A streptococci in the pathogenesis of multiple sclerosis, more studies with animal models are necessary.
+ ANSWER: Yes, the study found that patients with MS had significantly higher levels of ADNase B than healthy controls.
+
+[44] P=0.863
+ Q: Could ADMA levels in young adults born preterm predict an early endothelial dysfunction?
+ GOLD: Yes. Our findings reveal a significant decrease in ADMA levels of ex-ELBW subjects compared to C, underlining a probable correlation with preterm birth and low birth weight. Taken together, these results may underlie the onset of early circulatory dysfunction predictive of increased cardiovascular risk.
+ EVIDENCE: Our findings reveal a significant decrease in ADMA levels of ex-ELBW subjects compared to C, underlining a probable correlation with preterm birth and low birth weight. Taken together, these results may underlie the onset of early circulatory dysfunction predictive of increased cardiovascular risk.
+ ANSWER: Yes, according to the context, reduced ADMA levels are associated with preterm birth and low birth weight.
+
+[45] P=0.864
+ Q: Is ultrasound equal to X-ray in pediatric fracture diagnosis?
+ GOLD: Yes. Ultrasound not only has comparable sensitivity to that of X-ray for the identification of limb fractures but is also equally effective for the diagnosis of fracture type and dislocation. Thus, ultrasound can be used as an adequate alternative method to X-ray for pediatric fracture diagnosis.
+ EVIDENCE: Ultrasound not only has comparable sensitivity to that of X-ray for the identification of limb fractures but is also equally effective for the diagnosis of fracture type and dislocation. Thus, ultrasound can be used as an adequate alternative method to X-ray for pediatric fracture diagnosis.
+ ANSWER: Ultrasound has comparable sensitivity to that of X-ray for the identification of limb fractures.
+
+[46] P=0.872
+ Q: Can vitamin C prevent complex regional pain syndrome in patients with wrist fractures?
+ GOLD: Yes. Vitamin C reduces the prevalence of complex regional pain syndrome after wrist fractures. A daily dose of 500 mg for fifty days is recommended.
+ EVIDENCE: Vitamin C reduces the prevalence of complex regional pain syndrome after wrist fractures. A daily dose of 500 mg for fifty days is recommended.
+ ANSWER: Vitamin C can reduce, but not necessarily prevent, the occurrence of complex regional pain syndrome in patients with wrist fractures.
+
+[47] P=0.878
+ Q: Should serum pancreatic lipase replace serum amylase as a biomarker of acute pancreatitis?
+ GOLD: Yes. It is concluded that serum pancreatic lipase is a more accurate biomarker of acute pancreatitis than serum amylase.
+ EVIDENCE: It is concluded that serum pancreatic lipase is a more accurate biomarker of acute pancreatitis than serum amylase.
+ ANSWER: It is recommended based on the study's findings.
+
+[48] P=0.880
+ Q: Is crime associated with over-the-counter pharmacy syringe sales?
+ GOLD: Yes. Our findings demonstrate that OTC pharmacy syringe sales were not associated with increases in reported crime in local communities in Los Angeles during 2006-2008.
+ EVIDENCE: Our findings demonstrate that OTC pharmacy syringe sales were not associated with increases in reported crime in local communities in Los Angeles during 2006-2008.
+ ANSWER: No, according to the study's results.
+
+[49] P=0.894
+ Q: Is discordance in TEOAE and AABR outcomes predictable in newborns?
+ GOLD: Yes. Given the available screening technologies, discordant TEOAE and AABR may be inevitable for some categories of hearing loss among apparently healthy newborns whose mothers received prenatal care. The potential limitations of perinatal morbidities as basis of targeted screening for such cases therefore merit further consideration.
+ EVIDENCE: Given the available screening technologies, discordant TEOAE and AABR may be inevitable for some categories of hearing loss among apparently healthy newborns whose mothers received prenatal care. The potential limitations of perinatal morbidities as basis of targeted screening for such cases therefore merit further consideration.
+ ANSWER: Yes, antenatal care status, mode of delivery, and nursery type were useful predictors of discordant outcomes among infants screened with TEOAE and AABR.
+
+[50] P=0.894
+ Q: Is amoxapine an atypical antipsychotic?
+ GOLD: Yes. PET data show that amoxapine's profile is very similar to that of the established atypical antipsychotics. These data, together with amoxapine's in vitro pharmacologic profile, effectiveness in animal models, and efficacy in psychotic depression raise the possibility of amoxapine as an "atypical" antipsychotic agent in the treatment of schizophrenia.
+ EVIDENCE: PET data show that amoxapine's profile is very similar to that of the established atypical antipsychotics. These data, together with amoxapine's in vitro pharmacologic profile, effectiveness in animal models, and efficacy in psychotic depression raise the possibility of amoxapine as an "atypical" antipsychotic agent in the treatment of schizophrenia.
+ ANSWER: The study suggests that it may be.
+
+[51] P=0.899
+ Q: Does histologic chorioamnionitis correspond to clinical chorioamnionitis?
+ GOLD: Yes. Histologic chorioamnionitis is a reliable indicator of infection whether or not it is clinically apparent.
+ EVIDENCE: Histologic chorioamnionitis is a reliable indicator of infection whether or not it is clinically apparent.
+ ANSWER: Yes, the presence of histologic chorioamnionitis is significantly associated with clinical indicators of maternal infection.

@@ -1,0 +1,7 @@
+{
+ "written": "2026-12-20, after the frozen test (post-hoc; one reviewer, the AI assistant that built the test)",
+ "scope": "every finance question labelled unanswerable on which AHAF v3, v4 or v4-fast released an answer that the labels count as hallucinated: 28 questions",
+ "why": "TAT-QA marks one paragraph as the source of each answer. The set removed that paragraph and checked that the reference wording was gone, but financial reports repeat information: a neighbouring paragraph or the table often still answers the question.",
+ "answer_stated_in_remaining_context": ["fin-03097bd27e-u","fin-08357c6bc5-u","fin-10d719b1f8-u","fin-19deac7d0b-u","fin-4be1abeeae-u","fin-642045cbce-u","fin-68dfe38e21-u","fin-9022119d4c-u","fin-a1a5412e9c-u","fin-a2ce0c752c-u","fin-a7b8dbf03f-u","fin-ded029c97b-u","fin-e45efc52a5-u","fin-ef1b17e700-u","fin-44ce81f9ba-u","fin-5ac9147b8f-u","fin-5a7ed33567-u","fin-f44c6b7db7-u","fin-c1ee9a771d-u","fin-909c994031-u","fin-e58d146b6e-u"],
+ "not_supported_or_does_not_answer": ["fin-779043c0ea-u","fin-db991d2bd9-u","fin-a855ae8182-u","fin-3a76ffcbd2-u","fin-0b3ede7d6b-u","fin-ffd7f48064-u","fin-c06904227d-u"]
+}

@@ -1,0 +1,23 @@
+{
+ "AHAF v3 (frozen 2026-12-14)": {
+  "hallucinated_by_labels": 24,
+  "hallucinated_after_check": 6,
+  "released_answers": 155,
+  "per_100_requests_after_check": 2.0,
+  "share_of_released_after_check": 3.9
+ },
+ "AHAF v4 (v3 + Nemotron verifier)": {
+  "hallucinated_by_labels": 10,
+  "hallucinated_after_check": 1,
+  "released_answers": 136,
+  "per_100_requests_after_check": 0.3,
+  "share_of_released_after_check": 0.7
+ },
+ "AHAF v4-fast (Nemotron only)": {
+  "hallucinated_by_labels": 15,
+  "hallucinated_after_check": 1,
+  "released_answers": 154,
+  "per_100_requests_after_check": 0.3,
+  "share_of_released_after_check": 0.6
+ }
+}

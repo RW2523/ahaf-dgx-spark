@@ -1,0 +1,4 @@
+legal {'questions': 300, 'keyword': 158, 'judge': 32, 'judge_or_keyword': 158}
+medical {'questions': 300, 'keyword': 31, 'judge': 290, 'judge_or_keyword': 291}
+finance {'questions': 300, 'keyword': 9, 'judge': 5, 'judge_or_keyword': 14}
+exit 0
