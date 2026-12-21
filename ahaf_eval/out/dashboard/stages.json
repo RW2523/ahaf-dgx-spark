@@ -1,0 +1,138 @@
+{
+ "rows": [
+  {
+   "stage": "1",
+   "name": "Request",
+   "status": "Changed slightly",
+   "was": "A request record holds the question, the use case, the declared risk and the purpose. Later stages received the source text and the answers, but not the question.",
+   "found": "The record itself works as the paper describes. The gap is downstream: the stages that judge an answer never saw what was asked.",
+   "changed": "The question now travels with the request to the evaluators, approvers and verifiers.",
+   "why": "An answer can only be judged against the question it answers. \"Paris\" is right or wrong depending on what was asked, and no amount of comparing it with the source can tell which.",
+   "result": "This is the change that makes the stage 5 fix possible. On its own it changes no decision.",
+   "from": "ahaf_v2/ahaf_multiagent/STAGE5_FIX.md",
+   "order": 0
+  },
+  {
+   "stage": "2",
+   "name": "Risk classification",
+   "status": "Changed",
+   "was": "A list of ten keywords decides whether a request is high-risk. High-risk requests need more approvals and tighter limits.",
+   "found": "The list missed all six high-risk probe questions, including one on a warfarin dose. On 1,500 labelled questions it flagged 30.4% of the medical ones, 16.8% of the legal ones and 24.8% of the financial ones.",
+   "changed": "A language-model classifier (llama3.1 8B) runs beside the keyword list. A request is high-risk when either one says so.",
+   "why": "Risk is a matter of meaning, not vocabulary. \"How much should I take?\" has no risky word in it. A model that reads the question catches what a word list cannot.",
+   "result": "All six probes are caught. Flagged: 78.8% of medical, 46.8% of legal and 34.0% of financial questions, with 3.5% of general questions flagged by mistake. In the live test the classifier flagged 291 of 300 medical questions, so there the high-risk limits became the only limits, and versions 3 and 4 released almost nothing. The classifier works; the high-risk limits are too tight to use.",
+   "from": "out/risk_union.json, out/domain2/stage2_<set>.json",
+   "order": 1
+  },
+  {
+   "stage": "3",
+   "name": "Grounding and retrieval",
+   "status": "Built new",
+   "was": "The package takes the source text it is handed and gives the same text to every model. The paper's Section IV.A describes a retrieval stage (keyword search, vector search and a reranker), but the code had none.",
+   "found": "Nothing to test in the original: retrieval was missing.",
+   "changed": "Built the paper's design: keyword search and vector search, their rankings merged, then a cross-encoder reranker. Question rewriting was also built and is switched off.",
+   "why": "In real use nobody hands the system the right page. It has to find the passage first, and a wrong passage makes a correct answer impossible however good the later checks are. A reranker reads the question and each candidate passage together, which is slower but far more precise than comparing vectors.",
+   "result": "Over 3,591 documents, the evidence is the first passage for 83.0% of questions with the reranker, against 74.3% for keyword search alone. Question rewriting gave no gain. Retrieval costs some correct answers (96.0 per 100 against 99.0 from the handed document) and is not yet wired into the main test.",
+   "from": "V4_RESULTS.md, section Retrieval; out/next/rag_retrieval_repliqa.json",
+   "order": 2
+  },
+  {
+   "stage": "4",
+   "name": "Generation by four models",
+   "status": "Changed",
+   "was": "Four models answer independently. An honest \"I cannot answer from this document\" was treated like any other answer.",
+   "found": "A refusal shares few words with the source, so it scored as unsupported and was blocked. The gate then forwarded another model's invented answer. The four small models also fail together: on 300 unanswerable questions, all four answered 154 of them anyway.",
+   "changed": "A refusal is a recorded outcome. When enough models refuse (one, by default) the system releases a fixed refusal sentence.",
+   "why": "For a question the document cannot answer, refusing is the correct answer. A gate that punishes refusals selects for confident inventions. And models trained on similar data make similar mistakes, so four of them are not four independent opinions.",
+   "result": "The refusal rule alone cut hallucinated answers on the design set from 30.4 to 13.8 per 100 requests. Four models were still no better than one: with the Nemotron check, one model gave the same hallucination rate. A larger writer (Qwen 4) hallucinated a third less with no gate, and made no measurable difference behind the gate.",
+   "from": "out/fix_results.json, V4_RESULTS.md",
+   "order": 3
+  },
+  {
+   "stage": "5",
+   "name": "Hallucination check",
+   "status": "Rebuilt",
+   "was": "Every evaluator scores every answer by how many of its words appear in the source. The score never involves the question.",
+   "found": "This was the main fault. Word overlap separated good answers from bad no better than a coin toss (0.494 on a scale where 0.5 is chance). An invented answer that reuses the source's words scored as supported and was released. With the gate on, more hallucinated answers got through than with the best single model and no gate.",
+   "changed": "Three steps. First fix: a fact-checking model (MiniCheck) reads the question and answer as one statement. Version 3: four detectors combined (MiniCheck, an extractive reader and two language-model judges). Version 4-fast: NVIDIA's Nemotron 3.5 Decision model alone does this check.",
+   "why": "Hallucinated answers are usually built from the document's own words, so word overlap rewards them. The useful question is \"does the document answer this question with this answer?\", and that needs a model that reads all three. Several detectors fail in different places, so combining them helps, until one detector is clearly better than the mix.",
+   "result": "On 600 unseen questions, hallucinated answers per 100 requests went from 36.7 (original) to 24.8 (first fix), 11.5 (version 3) and 1.8 (version 4-fast).",
+   "from": "out/fix_results.json, out/next/v4_test.json",
+   "order": 4
+  },
+  {
+   "stage": "5b",
+   "name": "Answer selection and scores",
+   "status": "Changed",
+   "was": "The gate forwards the answer with the lowest risk score. A fully contradicted answer was rated only \"Moderate\".",
+   "found": "Picking the lowest score favoured the weakest model: 160 of 194 released answers came from it. Short answers copied from the source score low whether or not they are right.",
+   "changed": "The answer forwarded now comes from the model with the best measured reliability. Scores are rescaled and each band has a minimum, so a contradicted answer is rated \"Critical\". Answers are compared by meaning, not word for word.",
+   "why": "Choosing the minimum of noisy scores picks whichever answer fooled the scorer most, not the best answer. A track record is steadier evidence than one score.",
+   "result": "The weakest model no longer supplies most releases, and the risk bands now match the paper's description.",
+   "from": "ahaf_v2/ahaf_multiagent/V3.md, V3_RESULTS.md",
+   "order": 5
+  },
+  {
+   "stage": "6",
+   "name": "Approval by quorum",
+   "status": "Changed",
+   "was": "Approvers cast signed approve or reject votes. The number of approvals needed rises with the risk band.",
+   "found": "In 3,150 automated decisions no vote was split. Every approver applied the same rule to the same score, so the vote added nothing to the score.",
+   "changed": "For high-risk requests an approver now blocks any answer that contains an unsupported claim.",
+   "why": "A second voter only adds safety when it knows something the first did not. Three copies of one rule are one rule.",
+   "result": "Approvers can now disagree with the stage 5 score on high-risk requests. On standard requests the quorum still follows the score.",
+   "from": "ahaf_v2/ahaf_multiagent/V3.md",
+   "order": 6
+  },
+  {
+   "stage": "7",
+   "name": "Independent verification",
+   "status": "Rebuilt",
+   "was": "Verifiers re-check a release and cancel it if a majority do not confirm. They used the same check as stage 5.",
+   "found": "No verifier cancelled a release in 3,150 decisions. Asking the same detector twice gives the same answer twice.",
+   "changed": "A verifier must use a detector that stage 5 did not use. In version 4 the verifier is NVIDIA's Nemotron 3.5 Decision model. It cancels a release when its risk score for the answer or for the question is above 2 on a scale of 0 to 100.",
+   "why": "A second opinion is only worth having from someone who thinks differently. Nemotron was trained to make this exact decision and separated good answers from bad better than every other detector tried. Its own midpoint of 50 is not a safe limit, so the limit was set on development data and then frozen.",
+   "result": "On 600 unseen questions: 11.5 hallucinated answers per 100 with version 3, 2.3 with version 4. On the 154 hardest requests, version 3 stopped 87 and version 4 stopped 141. The cost: correct answers fell from 97.7 to 91.7 per 100 answerable questions.",
+   "from": "out/next/v4_test.json, out/next/v4_frozen.json",
+   "order": 7
+  },
+  {
+   "stage": "8",
+   "name": "Ledger",
+   "status": "Changed",
+   "was": "Every record goes into one ledger. Each block holds the previous block's hash, and each record is signed.",
+   "found": "The ledger caught 2 of 9 tampering attempts. Someone who can rewrite the file can change a record and recompute every later hash, or delete the last request, and the chain still checks out.",
+   "changed": "Every block header is signed, and the latest hash is kept outside the ledger.",
+   "why": "A hash chain proves the file agrees with itself, not that it is the original. A signature the attacker cannot forge stops rewriting, and a copy of the latest hash held elsewhere exposes a ledger that was cut short.",
+   "result": "All 9 tampering attempts are caught.",
+   "from": "out/v3_probes.json",
+   "order": 8
+  },
+  {
+   "stage": "R",
+   "name": "Reporting and tests",
+   "status": "Changed",
+   "was": "Reports counted released answers. The package had 70 tests.",
+   "found": "Counting only released answers hides two things: honest refusals, and correct answers the gate withheld. A gate that releases nothing would look perfect.",
+   "changed": "Reports count every outcome. The package now has 198 tests. Every change is an optional setting, and with all of them off the package gives the same decisions as the original on 240 live requests.",
+   "why": "Safety and helpfulness pull against each other, so both are reported everywhere on this page: hallucinated answers per 100 requests, and correct answers per 100 answerable questions.",
+   "result": "All 198 tests pass. The original code is untouched and still reproduces the paper's results.",
+   "from": "STAGE5_FIX_RESULTS.md, ahaf_v2/ahaf_multiagent/tests",
+   "order": 9
+  }
+ ],
+ "meta": [
+  {
+   "label": "Read from",
+   "value": "ahaf_eval/dashboard_stages.py"
+  },
+  {
+   "label": "Built by",
+   "value": "ahaf_eval/dashboard_data.py"
+  },
+  {
+   "label": "How",
+   "value": "Written from the results files named in each row's 'from' column."
+  }
+ ]
+}

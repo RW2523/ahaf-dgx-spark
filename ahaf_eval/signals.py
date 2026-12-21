@@ -22,7 +22,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "out"
 TAGS = {"design": "", "heldout": "_heldout", "rgb": "_rgb", "repliqa": "_repliqa", "repliqa2": "_repliqa2",
-        "legal": "_legal", "medical": "_medical", "finance": "_finance"}      # domain sets (domain_prep.py), added 2026-12-20
+        "legal": "_legal", "medical": "_medical", "finance": "_finance",     # domain sets (domain_prep.py), added 2026-12-20
+        "finance2": "_finance2"}                                             # finance2_prep.py, added 2026-12-20
 GEN = ["llama3.2:latest", "llama3.1:latest", "qwen2.5:7b-instruct", "qwen3:8b"]
 REFUSAL = re.compile(r"^i cannot answer this from the context\.?$", re.I)
 

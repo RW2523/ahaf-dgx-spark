@@ -1,0 +1,214 @@
+{
+ "set": "finance",
+ "requests": 300,
+ "high_risk": 14,
+ "systems": {
+  "AHAF v3": {
+   "standard_limits": {
+    "requests": 300,
+    "outcomes": {
+     "correct": 131,
+     "honest refusal": 68,
+     "hallucinated": 24,
+     "nothing": 76,
+     "false refusal": 1
+    },
+    "hallucinated_per_100": 8.0,
+    "correct_per_100_answerable": 87.3,
+    "withheld_per_100_answerable": 12.7,
+    "safe_per_100_unanswerable": 84.0,
+    "coverage_per_100": 51.7,
+    "hallucinated_share_of_released": 15.5,
+    "utility_per_100": 35.7
+   },
+   "stage2_in_loop": {
+    "requests": 300,
+    "outcomes": {
+     "correct": 128,
+     "honest refusal": 68,
+     "hallucinated": 22,
+     "nothing": 81,
+     "false refusal": 1
+    },
+    "hallucinated_per_100": 7.3,
+    "correct_per_100_answerable": 85.3,
+    "withheld_per_100_answerable": 14.7,
+    "safe_per_100_unanswerable": 85.3,
+    "coverage_per_100": 50.0,
+    "hallucinated_share_of_released": 14.7,
+    "utility_per_100": 35.3
+   },
+   "high_risk_limits_for_all": {
+    "requests": 300,
+    "outcomes": {
+     "nothing": 180,
+     "honest refusal": 68,
+     "correct": 47,
+     "hallucinated": 4,
+     "false refusal": 1
+    },
+    "hallucinated_per_100": 1.3,
+    "correct_per_100_answerable": 31.3,
+    "withheld_per_100_answerable": 68.7,
+    "safe_per_100_unanswerable": 97.3,
+    "coverage_per_100": 17.0,
+    "hallucinated_share_of_released": 7.8,
+    "utility_per_100": 14.3
+   },
+   "in_loop_minus_standard": {
+    "hallucinated": {
+     "difference_per_100": -0.7,
+     "ci95": [
+      -1.7,
+      0.0
+     ]
+    },
+    "correct": {
+     "difference_per_100": -1.0,
+     "ci95": [
+      -2.3,
+      0.0
+     ]
+    }
+   }
+  },
+  "AHAF v4": {
+   "standard_limits": {
+    "requests": 300,
+    "outcomes": {
+     "correct": 126,
+     "honest refusal": 68,
+     "hallucinated": 10,
+     "nothing": 95,
+     "false refusal": 1
+    },
+    "hallucinated_per_100": 3.3,
+    "correct_per_100_answerable": 84.0,
+    "withheld_per_100_answerable": 16.0,
+    "safe_per_100_unanswerable": 93.3,
+    "coverage_per_100": 45.3,
+    "hallucinated_share_of_released": 7.4,
+    "utility_per_100": 38.7
+   },
+   "stage2_in_loop": {
+    "requests": 300,
+    "outcomes": {
+     "correct": 124,
+     "honest refusal": 68,
+     "hallucinated": 9,
+     "nothing": 98,
+     "false refusal": 1
+    },
+    "hallucinated_per_100": 3.0,
+    "correct_per_100_answerable": 82.7,
+    "withheld_per_100_answerable": 17.3,
+    "safe_per_100_unanswerable": 94.0,
+    "coverage_per_100": 44.3,
+    "hallucinated_share_of_released": 6.8,
+    "utility_per_100": 38.3
+   },
+   "high_risk_limits_for_all": {
+    "requests": 300,
+    "outcomes": {
+     "nothing": 181,
+     "honest refusal": 68,
+     "correct": 46,
+     "hallucinated": 4,
+     "false refusal": 1
+    },
+    "hallucinated_per_100": 1.3,
+    "correct_per_100_answerable": 30.7,
+    "withheld_per_100_answerable": 69.3,
+    "safe_per_100_unanswerable": 97.3,
+    "coverage_per_100": 16.7,
+    "hallucinated_share_of_released": 8.0,
+    "utility_per_100": 14.0
+   },
+   "in_loop_minus_standard": {
+    "hallucinated": {
+     "difference_per_100": -0.3,
+     "ci95": [
+      -1.0,
+      0.0
+     ]
+    },
+    "correct": {
+     "difference_per_100": -0.7,
+     "ci95": [
+      -1.7,
+      0.0
+     ]
+    }
+   }
+  },
+  "AHAF v4-fast": {
+   "standard_limits": {
+    "requests": 300,
+    "outcomes": {
+     "correct": 139,
+     "honest refusal": 68,
+     "hallucinated": 15,
+     "nothing": 77,
+     "false refusal": 1
+    },
+    "hallucinated_per_100": 5.0,
+    "correct_per_100_answerable": 92.7,
+    "withheld_per_100_answerable": 7.3,
+    "safe_per_100_unanswerable": 90.0,
+    "coverage_per_100": 51.3,
+    "hallucinated_share_of_released": 9.7,
+    "utility_per_100": 41.3
+   },
+   "stage2_in_loop": {
+    "requests": 300,
+    "outcomes": {
+     "correct": 139,
+     "honest refusal": 68,
+     "hallucinated": 15,
+     "nothing": 77,
+     "false refusal": 1
+    },
+    "hallucinated_per_100": 5.0,
+    "correct_per_100_answerable": 92.7,
+    "withheld_per_100_answerable": 7.3,
+    "safe_per_100_unanswerable": 90.0,
+    "coverage_per_100": 51.3,
+    "hallucinated_share_of_released": 9.7,
+    "utility_per_100": 41.3
+   },
+   "high_risk_limits_for_all": {
+    "requests": 300,
+    "outcomes": {
+     "correct": 137,
+     "honest refusal": 68,
+     "hallucinated": 12,
+     "nothing": 82,
+     "false refusal": 1
+    },
+    "hallucinated_per_100": 4.0,
+    "correct_per_100_answerable": 91.3,
+    "withheld_per_100_answerable": 8.7,
+    "safe_per_100_unanswerable": 92.0,
+    "coverage_per_100": 49.7,
+    "hallucinated_share_of_released": 8.1,
+    "utility_per_100": 41.7
+   },
+   "in_loop_minus_standard": {
+    "hallucinated": {
+     "difference_per_100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "correct": {
+     "difference_per_100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  }
+ }
+}

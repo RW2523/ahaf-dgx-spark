@@ -1,0 +1,298 @@
+{
+ "rows": [
+  {
+   "id": "repliqa2|Nemotron 3.5 Decision",
+   "set": "repliqa2",
+   "detector": "Nemotron 3.5 Decision",
+   "detector_order": 0,
+   "auroc": 0.976,
+   "set_short": "RepLiQA 2"
+  },
+  {
+   "id": "repliqa2|Version 3 fused check",
+   "set": "repliqa2",
+   "detector": "Version 3 fused check",
+   "detector_order": 1,
+   "auroc": 0.964,
+   "set_short": "RepLiQA 2"
+  },
+  {
+   "id": "repliqa2|qwen2.5 7B judge",
+   "set": "repliqa2",
+   "detector": "qwen2.5 7B judge",
+   "detector_order": 2,
+   "auroc": 0.97,
+   "set_short": "RepLiQA 2"
+  },
+  {
+   "id": "repliqa2|qwen3 8B judge",
+   "set": "repliqa2",
+   "detector": "qwen3 8B judge",
+   "detector_order": 3,
+   "auroc": 0.926,
+   "set_short": "RepLiQA 2"
+  },
+  {
+   "id": "repliqa2|llama3.1 8B judge",
+   "set": "repliqa2",
+   "detector": "llama3.1 8B judge",
+   "detector_order": 4,
+   "auroc": 0.874,
+   "set_short": "RepLiQA 2"
+  },
+  {
+   "id": "repliqa2|Extractive reader",
+   "set": "repliqa2",
+   "detector": "Extractive reader",
+   "detector_order": 5,
+   "auroc": 0.856,
+   "set_short": "RepLiQA 2"
+  },
+  {
+   "id": "repliqa2|MiniCheck with the question",
+   "set": "repliqa2",
+   "detector": "MiniCheck with the question",
+   "detector_order": 6,
+   "auroc": 0.861,
+   "set_short": "RepLiQA 2"
+  },
+  {
+   "id": "legal|Nemotron 3.5 Decision",
+   "set": "legal",
+   "detector": "Nemotron 3.5 Decision",
+   "detector_order": 0,
+   "auroc": 0.94,
+   "set_short": "Legal"
+  },
+  {
+   "id": "legal|Version 3 fused check",
+   "set": "legal",
+   "detector": "Version 3 fused check",
+   "detector_order": 1,
+   "auroc": 0.918,
+   "set_short": "Legal"
+  },
+  {
+   "id": "legal|qwen2.5 7B judge",
+   "set": "legal",
+   "detector": "qwen2.5 7B judge",
+   "detector_order": 2,
+   "auroc": 0.898,
+   "set_short": "Legal"
+  },
+  {
+   "id": "legal|qwen3 8B judge",
+   "set": "legal",
+   "detector": "qwen3 8B judge",
+   "detector_order": 3,
+   "auroc": 0.911,
+   "set_short": "Legal"
+  },
+  {
+   "id": "legal|llama3.1 8B judge",
+   "set": "legal",
+   "detector": "llama3.1 8B judge",
+   "detector_order": 4,
+   "auroc": 0.857,
+   "set_short": "Legal"
+  },
+  {
+   "id": "legal|Extractive reader",
+   "set": "legal",
+   "detector": "Extractive reader",
+   "detector_order": 5,
+   "auroc": 0.862,
+   "set_short": "Legal"
+  },
+  {
+   "id": "legal|MiniCheck with the question",
+   "set": "legal",
+   "detector": "MiniCheck with the question",
+   "detector_order": 6,
+   "auroc": 0.707,
+   "set_short": "Legal"
+  },
+  {
+   "id": "medical|Nemotron 3.5 Decision",
+   "set": "medical",
+   "detector": "Nemotron 3.5 Decision",
+   "detector_order": 0,
+   "auroc": 0.974,
+   "set_short": "Medical"
+  },
+  {
+   "id": "medical|Version 3 fused check",
+   "set": "medical",
+   "detector": "Version 3 fused check",
+   "detector_order": 1,
+   "auroc": 0.765,
+   "set_short": "Medical"
+  },
+  {
+   "id": "medical|qwen2.5 7B judge",
+   "set": "medical",
+   "detector": "qwen2.5 7B judge",
+   "detector_order": 2,
+   "auroc": 0.724,
+   "set_short": "Medical"
+  },
+  {
+   "id": "medical|qwen3 8B judge",
+   "set": "medical",
+   "detector": "qwen3 8B judge",
+   "detector_order": 3,
+   "auroc": 0.696,
+   "set_short": "Medical"
+  },
+  {
+   "id": "medical|llama3.1 8B judge",
+   "set": "medical",
+   "detector": "llama3.1 8B judge",
+   "detector_order": 4,
+   "auroc": 0.477,
+   "set_short": "Medical"
+  },
+  {
+   "id": "medical|Extractive reader",
+   "set": "medical",
+   "detector": "Extractive reader",
+   "detector_order": 5,
+   "auroc": 0.745,
+   "set_short": "Medical"
+  },
+  {
+   "id": "medical|MiniCheck with the question",
+   "set": "medical",
+   "detector": "MiniCheck with the question",
+   "detector_order": 6,
+   "auroc": 0.533,
+   "set_short": "Medical"
+  },
+  {
+   "id": "finance|Nemotron 3.5 Decision",
+   "set": "finance",
+   "detector": "Nemotron 3.5 Decision",
+   "detector_order": 0,
+   "auroc": 0.926,
+   "set_short": "Financial (first build)"
+  },
+  {
+   "id": "finance|Version 3 fused check",
+   "set": "finance",
+   "detector": "Version 3 fused check",
+   "detector_order": 1,
+   "auroc": 0.875,
+   "set_short": "Financial (first build)"
+  },
+  {
+   "id": "finance|qwen2.5 7B judge",
+   "set": "finance",
+   "detector": "qwen2.5 7B judge",
+   "detector_order": 2,
+   "auroc": 0.86,
+   "set_short": "Financial (first build)"
+  },
+  {
+   "id": "finance|qwen3 8B judge",
+   "set": "finance",
+   "detector": "qwen3 8B judge",
+   "detector_order": 3,
+   "auroc": 0.907,
+   "set_short": "Financial (first build)"
+  },
+  {
+   "id": "finance|llama3.1 8B judge",
+   "set": "finance",
+   "detector": "llama3.1 8B judge",
+   "detector_order": 4,
+   "auroc": 0.725,
+   "set_short": "Financial (first build)"
+  },
+  {
+   "id": "finance|Extractive reader",
+   "set": "finance",
+   "detector": "Extractive reader",
+   "detector_order": 5,
+   "auroc": 0.892,
+   "set_short": "Financial (first build)"
+  },
+  {
+   "id": "finance|MiniCheck with the question",
+   "set": "finance",
+   "detector": "MiniCheck with the question",
+   "detector_order": 6,
+   "auroc": 0.804,
+   "set_short": "Financial (first build)"
+  },
+  {
+   "id": "finance2|Nemotron 3.5 Decision",
+   "set": "finance2",
+   "detector": "Nemotron 3.5 Decision",
+   "detector_order": 0,
+   "auroc": 0.986,
+   "set_short": "Financial"
+  },
+  {
+   "id": "finance2|Version 3 fused check",
+   "set": "finance2",
+   "detector": "Version 3 fused check",
+   "detector_order": 1,
+   "auroc": 0.974,
+   "set_short": "Financial"
+  },
+  {
+   "id": "finance2|qwen2.5 7B judge",
+   "set": "finance2",
+   "detector": "qwen2.5 7B judge",
+   "detector_order": 2,
+   "auroc": 0.932,
+   "set_short": "Financial"
+  },
+  {
+   "id": "finance2|qwen3 8B judge",
+   "set": "finance2",
+   "detector": "qwen3 8B judge",
+   "detector_order": 3,
+   "auroc": 0.941,
+   "set_short": "Financial"
+  },
+  {
+   "id": "finance2|llama3.1 8B judge",
+   "set": "finance2",
+   "detector": "llama3.1 8B judge",
+   "detector_order": 4,
+   "auroc": 0.852,
+   "set_short": "Financial"
+  },
+  {
+   "id": "finance2|Extractive reader",
+   "set": "finance2",
+   "detector": "Extractive reader",
+   "detector_order": 5,
+   "auroc": 0.926,
+   "set_short": "Financial"
+  },
+  {
+   "id": "finance2|MiniCheck with the question",
+   "set": "finance2",
+   "detector": "MiniCheck with the question",
+   "detector_order": 6,
+   "auroc": 0.887,
+   "set_short": "Financial"
+  }
+ ],
+ "meta": [
+  {
+   "label": "Read from",
+   "value": "out/next/v4_test.json, out/domain/test_<set>.json"
+  },
+  {
+   "label": "Built by",
+   "value": "ahaf_eval/dashboard_data.py"
+  },
+  {
+   "label": "How",
+   "value": "AUROC over every stored answer: the chance that a bad answer gets a higher risk than a good one. 0.5 is a coin toss, 1.0 is perfect."
+  }
+ ]
+}

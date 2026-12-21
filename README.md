@@ -127,6 +127,16 @@ answers per 100 answerable questions, against 84.0, 92.0 and 94.0 for the publis
 The stored question sets in `ahaf_eval/out` contain text from public datasets, used under their licences: SQuAD 2.0
 (CC BY-SA 4.0), RGB, RepLiQA (CC BY 4.0), RAGTruth (MIT), CUAD (CC BY 4.0), PubMedQA (MIT) and TAT-QA (CC BY 4.0).
 
+### The rebuilt financial set and stage 2 in the loop
+
+The first financial set's "unanswerable" labels were flawed, so the set was rebuilt (table lookups with the table row
+removed, every candidate checked by hand before any model answered) and the frozen test was run once on it: versions 4
+and 4-fast released no hallucinated answer in 104 and 122 released answers, with 79.4 and 93.1 correct answers per 100
+answerable questions. With the stage 2 risk classifier choosing the limits for each request, versions 3 and 4 release
+almost nothing on medical text (6.7 correct per 100 answerable); version 4-fast barely changes (67.3). Details:
+`ahaf_eval/DOMAIN2_RESULTS.md`. An interactive dashboard of every result is built from `ahaf_dashboard/` and
+`ahaf_eval/dashboard_data.py`.
+
 ## Known limits
 
 - Four generators are no better than one once the decision model is in the gate.

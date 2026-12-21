@@ -1,0 +1,1056 @@
+{"qid": "fin2-49c3da8a8c-a", "model": "llama3.2:latest", "answer": "The VAS segment revenue is RMB'Million 199,991.", "latency_s": 4.432}
+{"qid": "fin2-67c519dee8-u", "model": "llama3.2:latest", "answer": "The depreciation for the VAS segment is not directly provided in the table. However, it can be calculated by subtracting the gross profit from the amortisation and then subtracting that result from the segment revenues.\n\nVAS depreciation = Segment revenues - Gross profit + Amortisation\n= 377,289 - 167,533 + 27,802\n= 237,558", "latency_s": 0.952}
+{"qid": "fin2-79e59fba2a-a", "model": "llama3.2:latest", "answer": "The table shows the reconciliation of basic and diluted weighted average number of shares outstanding for two years.", "latency_s": 0.333}
+{"qid": "fin2-144285b68b-u", "model": "llama3.2:latest", "answer": "The table does not provide information on the number of deferred share units.", "latency_s": 0.275}
+{"qid": "fin2-a64c57bdf0-a", "model": "llama3.2:latest", "answer": "Payments for these items are typically due up front with payment terms of 30 to 45 days.", "latency_s": 0.437}
+{"qid": "fin2-b754b96b11-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.209}
+{"qid": "fin2-e5cebd7d7e-a", "model": "llama3.2:latest", "answer": "197,917 shares were issued from treasury in 2019, net of 47,146 shares withheld to cover taxes.", "latency_s": 0.384}
+{"qid": "fin2-92f1990658-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.218}
+{"qid": "fin2-6d6d7a5029-a", "model": "llama3.2:latest", "answer": "The weighted average market value per ordinary share for PSP options exercised in 2019 was 445.0p.", "latency_s": 0.411}
+{"qid": "fin2-460a904ef0-u", "model": "llama3.2:latest", "answer": "The number of options granted in 2019 can be calculated by subtracting the outstanding options at 1 April 2019 from the outstanding options at 31 March 2019. \n\nNumber of options granted = Outstanding at 31 March - Outstanding at 1 April\n= 2,978,478 - 3,104,563\n= (105,213)", "latency_s": 0.953}
+{"qid": "fin2-32912302a0-a", "model": "llama3.2:latest", "answer": "100%.", "latency_s": 0.188}
+{"qid": "fin2-1eecd5ed86-u", "model": "llama3.2:latest", "answer": "The hedged exchange rate is reflected in the 100% hedging of US dollar-denominated long-term debt, which equals the US$8,300 million of US dollar-denominated long-term debt.", "latency_s": 0.578}
+{"qid": "fin2-6b205ad524-a", "model": "llama3.2:latest", "answer": "The company enters into agreements with suppliers to assist in meeting customers' production needs.", "latency_s": 0.321}
+{"qid": "fin2-ab1feda3d0-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.222}
+{"qid": "fin2-87341bb472-a", "model": "llama3.2:latest", "answer": "ADTRAN's common stock is traded on the NASDAQ Global Select Market under the symbol ADTN.", "latency_s": 0.356}
+{"qid": "fin2-eb36646934-u", "model": "llama3.2:latest", "answer": "The high closing price per share for ADTRAN's common stock in the Fourth Quarter of 2019 was $8.09.", "latency_s": 0.395}
+{"qid": "fin2-42262cf24b-a", "model": "llama3.2:latest", "answer": "Adjusted EBITDA margin is defined as adjusted EBITDA divided by operating revenues.", "latency_s": 0.323}
+{"qid": "fin2-ae058a94c3-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.207}
+{"qid": "fin2-3a4d4eebf4-a", "model": "llama3.2:latest", "answer": "$2.0 billion in charges associated with U.S. tax reform.", "latency_s": 0.321}
+{"qid": "fin2-9d7ac621fd-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.194}
+{"qid": "fin2-98700fb0b7-a", "model": "llama3.2:latest", "answer": "The estimated useful life of buildings is 20 - 30 years.", "latency_s": 0.343}
+{"qid": "fin2-74ab1eb568-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.182}
+{"qid": "fin2-8b1eed6075-a", "model": "llama3.2:latest", "answer": "We believe that Consolidated Adjusted EBITDA is useful to management, investors and other users of our financial information in evaluating the effectiveness of our operations and underlying business trends.", "latency_s": 0.606}
+{"qid": "fin2-fc79ce7037-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.196}
+{"qid": "fin2-9a94861cdf-a", "model": "llama3.2:latest", "answer": "\u20ac154 million.", "latency_s": 0.161}
+{"qid": "fin2-57ef8824de-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.178}
+{"qid": "fin2-d8b64f2d0b-a", "model": "llama3.2:latest", "answer": "The January 1, 2018 opening balance of long-term deferred revenue was $1,352.", "latency_s": 0.332}
+{"qid": "fin2-5c6d7b224b-u", "model": "llama3.2:latest", "answer": "The current portion of deferred revenue in 2019 was $30,694.", "latency_s": 0.278}
+{"qid": "fin2-00b7c8bb09-a", "model": "llama3.2:latest", "answer": "The income tax benefit in 2019 is $(100,363).", "latency_s": 0.312}
+{"qid": "fin2-bdbce2c094-u", "model": "llama3.2:latest", "answer": "The change in valuation allowance for deferred tax assets in 2018 was an increase of $27,286.", "latency_s": 0.375}
+{"qid": "fin2-44713f8aa0-a", "model": "llama3.2:latest", "answer": "Accounts receivable consists primarily of amounts due to the Company from normal business activities.", "latency_s": 0.329}
+{"qid": "fin2-2e852eaf12-u", "model": "llama3.2:latest", "answer": "The write-offs, less recoveries, were ($9,219) thousand.", "latency_s": 0.298}
+{"qid": "fin2-86d860bdce-a", "model": "llama3.2:latest", "answer": "The table shows the total number of Performance-Reward Units (PRUs) vested and earned by each NEO at the end of FY17 and FY18, as well as the total number of PRUs earned and vested for each NEO.", "latency_s": 0.62}
+{"qid": "fin2-1fc591158e-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.235}
+{"qid": "fin2-822719f8ed-a", "model": "llama3.2:latest", "answer": "$1,487 million.", "latency_s": 0.246}
+{"qid": "fin2-1f03cec944-u", "model": "llama3.2:latest", "answer": "Working capital is not explicitly stated in the table. However, we can calculate it by subtracting total debt from total assets and then adding cash, cash equivalents, and short-term investments. \n\nTotal working capital = Total assets - Total debt + Cash, cash equivalents, and short-term investments\n= $8,741 - $1,793 + $3,899\n= $10,847", "latency_s": 0.982}
+{"qid": "fin2-7f167d6da1-a", "model": "llama3.2:latest", "answer": "The adoption of ASC Topic 606 and 340-40 had no impact on net cash provided by or (used in) financing activities.", "latency_s": 0.47}
+{"qid": "fin2-43dc93527a-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.213}
+{"qid": "fin2-075471aff3-a", "model": "llama3.2:latest", "answer": "The doubtful accounts allowance is calculated on a specific-identification basis for larger customer accounts receivable and on a statistically derived basis for the remainder.", "latency_s": 0.453}
+{"qid": "fin2-879d0f52cc-u", "model": "llama3.2:latest", "answer": "The table does not provide information on \"other accounts receivable\" for 2019. It only shows trade accounts receivable and allowance for doubtful accounts.", "latency_s": 0.441}
+{"qid": "fin2-58d1dc203c-a", "model": "llama3.2:latest", "answer": "The total number of acquisitions in FY19 was 35.", "latency_s": 0.285}
+{"qid": "fin2-d87cef90d1-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.183}
+{"qid": "fin2-a58cbdf684-a", "model": "llama3.2:latest", "answer": "According to the context, Nokia was the largest customer in fiscal 2019, 2018, and 2017.", "latency_s": 0.42}
+{"qid": "fin2-5c78f7d789-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.189}
+{"qid": "fin2-24ba817607-a", "model": "llama3.2:latest", "answer": "The table shows that 130 thousand shares were canceled as of December 31, 2018.", "latency_s": 0.36}
+{"qid": "fin2-a27e4dee4c-u", "model": "llama3.2:latest", "answer": "The table does not provide information on the number of shares exercised as of December 31, 2018.", "latency_s": 0.35}
+{"qid": "fin2-5d6b34e6f6-a", "model": "llama3.2:latest", "answer": "The Right-of-use asset was included in total assets as a result of the adoption of the new lease accounting standard.", "latency_s": 0.439}
+{"qid": "fin2-0d3e7779c8-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.216}
+{"qid": "fin2-428987a7c4-a", "model": "llama3.2:latest", "answer": "The dividend would be paid to shareholders on the 65th day after the quarter end.", "latency_s": 0.395}
+{"qid": "fin2-08ed5dc2d3-u", "model": "llama3.2:latest", "answer": "Dividend per common share = $51,279 \u00f7 43,894 shares.", "latency_s": 0.302}
+{"qid": "fin2-f239f3e287-a", "model": "llama3.2:latest", "answer": "$39 million.", "latency_s": 0.241}
+{"qid": "fin2-4d543e4c5a-u", "model": "llama3.2:latest", "answer": "$3,635 million.", "latency_s": 0.182}
+{"qid": "fin2-2d07572904-a", "model": "llama3.2:latest", "answer": "The table contains information about the total number of shares withheld for taxes and their average price paid per share over two periods in November and December 2019.", "latency_s": 0.482}
+{"qid": "fin2-19d93b3b9c-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.196}
+{"qid": "fin2-f65a6090a9-a", "model": "llama3.2:latest", "answer": "The calculation includes the effect of the average unrecognized future compensation cost of dilutive options, excluding options for which the exercise price is higher than the average market value of a BCE common share.", "latency_s": 0.562}
+{"qid": "fin2-5cd9ff3a52-u", "model": "llama3.2:latest", "answer": "The net earnings attributable to common shareholders \u2013 basic for 2019 can be calculated by multiplying the dividends declared per common share ($3.17) by the weighted average number of common shares outstanding \u2013 basic (900.8 million).", "latency_s": 0.63}
+{"qid": "fin2-ee20e04c84-a", "model": "llama3.2:latest", "answer": "The Company operates in two business segments: Specialty Alloys Operations (\u201cSAO\u201d) and Performance Engineered Products (\u201cPEP\u201d).", "latency_s": 0.415}
+{"qid": "fin2-a737b74a92-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.211}
+{"qid": "fin2-ef3b07fd0c-a", "model": "llama3.2:latest", "answer": "Diluted EPS is computed based on the weighted average number of shares of common stock plus the effect of dilutive potential common shares outstanding during the period using the treasury stock method.", "latency_s": 0.535}
+{"qid": "fin2-403d74345f-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.181}
+{"qid": "fin2-95acfe47f0-a", "model": "llama3.2:latest", "answer": "Item 7, \"Management's Discussion and Analysis of Financial Condition and Results of Operations,\" and the consolidated financial statements and related notes thereto included in Item 8 of this Form 10-K.", "latency_s": 0.658}
+{"qid": "fin2-8016c2c7ea-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.219}
+{"qid": "fin2-e6a72ffb5e-a", "model": "llama3.2:latest", "answer": "The fiber network expansion in Hawaii spans more than 4,700 route miles.", "latency_s": 0.37}
+{"qid": "fin2-79e610c754-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.208}
+{"qid": "fin2-49ccff7823-a", "model": "llama3.2:latest", "answer": "The outstanding number of RSU units at December 31, 2019 was 1,496,693.", "latency_s": 0.451}
+{"qid": "fin2-669096f31e-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.218}
+{"qid": "fin2-661747b4f2-a", "model": "llama3.2:latest", "answer": "The aggregate annual fee pool for paying non-executive Director fees is $4,000,000.", "latency_s": 0.37}
+{"qid": "fin2-511998f78a-u", "model": "llama3.2:latest", "answer": "The F19 fee for a member of the People Performance Committee is $22,500.", "latency_s": 0.29}
+{"qid": "fin2-2d116ef32d-a", "model": "llama3.2:latest", "answer": "Revenue is recognized as the customer obtains control of the goods and services promised in the contract.", "latency_s": 0.364}
+{"qid": "fin2-94f8e17c0e-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.234}
+{"qid": "fin2-55d2a7f2c8-a", "model": "llama3.2:latest", "answer": "The Grant date for 2019 was November 30, 2018.", "latency_s": 0.377}
+{"qid": "fin2-9fa139566c-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.231}
+{"qid": "fin2-c389b3124f-a", "model": "llama3.2:latest", "answer": "The one-time benefits from the 2017 Tax Act in fiscal 2018.", "latency_s": 0.477}
+{"qid": "fin2-2d054b6276-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.219}
+{"qid": "fin2-86f1234f74-a", "model": "llama3.2:latest", "answer": "The effect of the company's indirect investment in The Dun and Bradstreet Corporation was a reduction of Net earnings by $73.9 million primarily due to purchase accounting adjustments, restructuring charges, and other non-operating charges.", "latency_s": 0.659}
+{"qid": "fin2-2a3298db1a-u", "model": "llama3.2:latest", "answer": "$1,116.5 million.", "latency_s": 0.213}
+{"qid": "fin2-9b6d07bf0d-a", "model": "llama3.2:latest", "answer": "There are two requirements to fulfill to gain access to the performance rights: a service condition and other performance measures.", "latency_s": 0.385}
+{"qid": "fin2-96dde315bd-u", "model": "llama3.2:latest", "answer": "The outstanding number of rights at end of period in 2019 was 10,692,594.", "latency_s": 0.374}
+{"qid": "fin2-5ccc548f63-a", "model": "llama3.2:latest", "answer": "The total opening net book amount at 1 July 2018 was $12,907.", "latency_s": 0.443}
+{"qid": "fin2-f3fa4dea83-u", "model": "llama3.2:latest", "answer": "The total closing net book amount at 30 June 2019 is $12,907.", "latency_s": 0.461}
+{"qid": "fin2-3ad333847b-a", "model": "llama3.2:latest", "answer": "The Company had $77 million of state net operating losses as of January 3, 2020.", "latency_s": 0.593}
+{"qid": "fin2-800e91822e-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.23}
+{"qid": "fin2-5e3188586d-a", "model": "llama3.2:latest", "answer": "The adjustment amount to contract assets was $4,583.", "latency_s": 0.324}
+{"qid": "fin2-499993934f-u", "model": "llama3.2:latest", "answer": "The adjustment amount to accounts receivable, net, was a decrease of $496 thousand.", "latency_s": 0.329}
+{"qid": "fin2-7cbc7a2d1c-a", "model": "llama3.2:latest", "answer": "The 2019 notional amount of the interest rate swaps was RMB 29,423 million.", "latency_s": 0.454}
+{"qid": "fin2-fa56e93c88-u", "model": "llama3.2:latest", "answer": "The 2018 carrying amount of interest rate swaps was RMB'Million 77,630.", "latency_s": 0.384}
+{"qid": "fin2-161eef9834-a", "model": "llama3.2:latest", "answer": "Because it shows how much cash is available to pay dividends on common shares, repay debt, and reinvest in the company.", "latency_s": 0.497}
+{"qid": "fin2-86c9ede608-u", "model": "llama3.2:latest", "answer": "Cash flows from operating activities for 2018 was $3,567.", "latency_s": 0.319}
+{"qid": "fin2-0add4ee1cf-a", "model": "llama3.2:latest", "answer": "The external gross profit margin in 2018 was 26.8%.", "latency_s": 0.326}
+{"qid": "fin2-5030ae5f54-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.23}
+{"qid": "fin2-6e731cc418-a", "model": "llama3.2:latest", "answer": "The net debt receipts in 2019 were $129,454.", "latency_s": 0.314}
+{"qid": "fin2-aedc0b33f3-u", "model": "llama3.2:latest", "answer": "The context does not contain information about net debt repayments in 2018.", "latency_s": 0.346}
+{"qid": "fin2-9e05bd653f-a", "model": "llama3.2:latest", "answer": "The Company files income tax returns in the U.S. federal jurisdiction and the state of California.", "latency_s": 0.486}
+{"qid": "fin2-bb217421f4-u", "model": "llama3.2:latest", "answer": "The Company's income tax provision for 2019 was $- (indicating no tax expense), but the table shows a valuation allowance of $2,518, implying an effective tax rate of -100% or a net loss.", "latency_s": 0.768}
+{"qid": "fin2-ad14489e0f-a", "model": "llama3.2:latest", "answer": "The total operating lease commitments are \u20ac10,816.", "latency_s": 0.326}
+{"qid": "fin2-464867f6fe-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.235}
+{"qid": "fin2-8292a1fb4e-a", "model": "llama3.2:latest", "answer": "TSRs stand for Total Shareholder Return Awards, which are performance shares earned based on the Company's total shareholder return compared to peer companies over a three-year period.", "latency_s": 0.59}
+{"qid": "fin2-a289681c1e-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.262}
+{"qid": "fin2-bcda97fd98-a", "model": "llama3.2:latest", "answer": "The investment-grade percentage would decrease by 5 points year to year.", "latency_s": 0.428}
+{"qid": "fin2-ee88285503-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.224}
+{"qid": "fin2-f395b4361a-a", "model": "llama3.2:latest", "answer": "$291,727 million.", "latency_s": 0.328}
+{"qid": "fin2-df3a5e1ad5-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.249}
+{"qid": "fin2-76228685cf-a", "model": "llama3.2:latest", "answer": "Property and equipment are stated at cost and depreciated or amortized using the straight-line method.", "latency_s": 0.381}
+{"qid": "fin2-d7eaaf007d-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.241}
+{"qid": "fin2-76dd403d81-a", "model": "llama3.2:latest", "answer": "Transactions with directors and Key Management Personnel (including their related parties) were conducted on an arm\u2019s length basis in the ordinary course of business.", "latency_s": 0.558}
+{"qid": "fin2-fce8316b02-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.211}
+{"qid": "fin2-0b5c3bcfda-a", "model": "llama3.2:latest", "answer": "The table presents each NEO's target incentive opportunity for FY19 under the FY19 Executive Annual Incentive Plan.", "latency_s": 0.46}
+{"qid": "fin2-226729cae5-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.239}
+{"qid": "fin2-830ad4f81d-a", "model": "llama3.2:latest", "answer": "The profit on ordinary activities before taxation is $16.8M.", "latency_s": 0.374}
+{"qid": "fin2-2fc133df67-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.242}
+{"qid": "fin2-c7c3ffb2bd-a", "model": "llama3.2:latest", "answer": "$635 million.", "latency_s": 0.252}
+{"qid": "fin2-22faa3191a-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.213}
+{"qid": "fin2-ba1bae16b3-a", "model": "llama3.2:latest", "answer": "In June 2016.", "latency_s": 0.41}
+{"qid": "fin2-d5d7c20051-u", "model": "llama3.2:latest", "answer": "$951,913.", "latency_s": 0.19}
+{"qid": "fin2-9aaa4d687d-a", "model": "llama3.2:latest", "answer": "Death benefits provide a fixed sum to retirees' survivors and are available to all retirees.", "latency_s": 0.397}
+{"qid": "fin2-d74dc6d492-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.221}
+{"qid": "fin2-5b0f855143-a", "model": "llama3.2:latest", "answer": "The table shows contract balances for receivables, non-current contract assets, and current and non-current deferred revenue at June 30, 2019 and 2018.", "latency_s": 0.641}
+{"qid": "fin2-e2bd530e56-u", "model": "llama3.2:latest", "answer": "The current portion of contract assets ($50,640) is reported within prepaid expenses and other in the consolidated balance sheet.", "latency_s": 0.469}
+{"qid": "fin2-6fa8141c19-a", "model": "llama3.2:latest", "answer": "ASU 2016-16 requires an entity to recognize the income tax consequences of an intra-entity transfer of an asset other than inventory when the transfer occurs.", "latency_s": 0.712}
+{"qid": "fin2-55237b60f3-u", "model": "llama3.2:latest", "answer": "The margin from previously deferred sales to distributors was reclassified from other current liabilities to retained earnings.", "latency_s": 0.433}
+{"qid": "fin2-28dc221a28-a", "model": "llama3.2:latest", "answer": "The Company makes adjustments to net deferred tax assets by recording valuation allowances of $1,534 at December 31, 2019.", "latency_s": 0.586}
+{"qid": "fin2-3676243161-u", "model": "llama3.2:latest", "answer": "The table does not provide a separate line for \"investment credits\" but it does show that there were $213 of increased depreciation incentives, which is likely related to investment credits. The total tax loss carryforwards net of unrecognized tax benefit was $591.", "latency_s": 0.832}
+{"qid": "fin2-1083ef84bc-a", "model": "llama3.2:latest", "answer": "The Company recorded a $14.9 million addition to its valuation allowance relating to continuing losses in certain jurisdictions within the AMER and EMEA segments during fiscal 2017.", "latency_s": 0.757}
+{"qid": "fin2-b2805500b7-u", "model": "llama3.2:latest", "answer": "The foreign tax rate difference in 2017 was $3.0 million.", "latency_s": 0.333}
+{"qid": "fin2-91c6d10ce9-a", "model": "llama3.2:latest", "answer": "Deferred tax assets are recognised for deductible temporary differences only if the Group considers it is probable that future taxable amounts will be available to utilise those temporary differences and losses.", "latency_s": 0.644}
+{"qid": "fin2-f6ec8304a8-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.193}
+{"qid": "fin2-3f4090474d-a", "model": "llama3.2:latest", "answer": "The average foreign exchange rate used for translation in Fiscal 2019 was 1.2773 USD/CDN, and this is stated as the average foreign exchange rate of fiscal 2018.", "latency_s": 0.763}
+{"qid": "fin2-52c6b55d8e-u", "model": "llama3.2:latest", "answer": "The Canadian broadband services segment had a revenue of $847,372 in 2018 and $736,419 in 2019 (not explicitly stated but can be calculated by subtracting the inter-segment eliminations from the total).", "latency_s": 0.78}
+{"qid": "fin2-de29e51c62-a", "model": "llama3.2:latest", "answer": "Management believes that the free cash flow measure provides useful information to investors regarding our financial condition because it is a measure of cash generated which management evaluates for alternative uses.", "latency_s": 0.626}
+{"qid": "fin2-d2a181f95a-u", "model": "llama3.2:latest", "answer": "I cannot answer this question from the given context.", "latency_s": 0.232}
+{"qid": "fin2-94b309a28b-a", "model": "llama3.2:latest", "answer": "Substantially all of the valuation allowances as of May 31, 2019 and 2018 related to tax assets established in purchase accounting and other tax credits.", "latency_s": 0.701}
+{"qid": "fin2-2f9930a2b7-u", "model": "llama3.2:latest", "answer": "The accruals and allowances for 2019 were as follows:\nAccruals: \n- Deferred tax liabilities: $(2,766)\n- Net deferred tax assets: $2,432\nAllowances: \n- Valuation allowance: $(1,266)", "latency_s": 0.885}
+{"qid": "fin2-91dfbfe80a-a", "model": "llama3.2:latest", "answer": "$176,715.", "latency_s": 0.224}
+{"qid": "fin2-4b8ae05836-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.228}
+{"qid": "fin2-8cd02cea71-a", "model": "llama3.2:latest", "answer": "The ASMPT Board is responsible for ongoing monitoring of the performance of the Back-end activities.", "latency_s": 0.459}
+{"qid": "fin2-ce7e384ece-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.24}
+{"qid": "fin2-f6dd781b2e-a", "model": "llama3.2:latest", "answer": "The United States Tax Cuts and Jobs Act (the \u201cTax Act\u201d) was enacted on December 22, 2017.", "latency_s": 0.618}
+{"qid": "fin2-023f4d665a-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.204}
+{"qid": "fin2-a247812106-a", "model": "llama3.2:latest", "answer": "The FY19 Funding is $0 (since it's a table with blank cells).", "latency_s": 0.369}
+{"qid": "fin2-b8445b7b1a-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.231}
+{"qid": "fin2-56ab693044-a", "model": "llama3.2:latest", "answer": "The cost of revenues includes costs of wireless devices and other equipment sold, network and content costs, and payments to other carriers.", "latency_s": 0.488}
+{"qid": "fin2-3a3303ff63-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.279}
+{"qid": "fin2-15d5e26f9d-a", "model": "llama3.2:latest", "answer": "The sitting fee for N Chandrasekaran is \u20b93.60 lakh.", "latency_s": 0.372}
+{"qid": "fin2-6283358376-u", "model": "llama3.2:latest", "answer": "There is no information about O P Bhatt in the given context.", "latency_s": 0.303}
+{"qid": "fin2-934dd70683-a", "model": "llama3.2:latest", "answer": "The remaining balance of \u00a351m of deferred income has substantially been reclassified from prior periods.", "latency_s": 0.415}
+{"qid": "fin2-6e0381a744-u", "model": "llama3.2:latest", "answer": "The table does not provide the exact figure for Other payables in 2019. However, it shows the figures for 2018 (\u00a3404m) and 2017 (\u00a3375m).", "latency_s": 0.645}
+{"qid": "fin2-cab30618a0-a", "model": "llama3.2:latest", "answer": "Pro forma results for the year ended December 31, 2019 were adjusted to exclude $1.2 million of AutoGuide acquisition related costs and $0.1 million of AutoGuide non-recurring expense related to fair value adjustment to acquisition-date inventory.", "latency_s": 0.881}
+{"qid": "fin2-8033c617fb-u", "model": "llama3.2:latest", "answer": "The unaudited pro forma results for the year ended December 31, 2019 were not adjusted to exclude any costs or expenses related to MiR acquisition, so it is only AutoGuide acquisition related costs that are excluded. Therefore, we can directly look at the table and see that the net income per common share was $2.73 for basic and $2.59 for diluted in 2019.", "latency_s": 1.243}
+{"qid": "fin2-1fb148ecd7-a", "model": "llama3.2:latest", "answer": "The Leasehold improvements in 2018 were $206 million.", "latency_s": 0.339}
+{"qid": "fin2-1b8447d341-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.233}
+{"qid": "fin2-ed1d895b22-a", "model": "llama3.2:latest", "answer": "\u00a3238.5 million.", "latency_s": 0.224}
+{"qid": "fin2-9470c8e520-u", "model": "llama3.2:latest", "answer": "The total amount of debt repayable within one year but not more than two years in 2019 is \u00a3901.8 million.", "latency_s": 0.514}
+{"qid": "fin2-e7785e0b79-a", "model": "llama3.2:latest", "answer": "$22,401 million.", "latency_s": 0.321}
+{"qid": "fin2-b5a6665444-u", "model": "llama3.2:latest", "answer": "$976 + $950 + $847 = $2,773", "latency_s": 0.322}
+{"qid": "fin2-e794ac0645-a", "model": "llama3.2:latest", "answer": "The table shows a reconciliation between basic and diluted earnings per share for three fiscal years (2019, 2018, and 2017).", "latency_s": 0.572}
+{"qid": "fin2-498e115c8a-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.255}
+{"qid": "fin2-cc16139a68-a", "model": "llama3.2:latest", "answer": "\u00a3172.7m.", "latency_s": 0.216}
+{"qid": "fin2-f098098a2c-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.197}
+{"qid": "fin2-ef1c657440-a", "model": "llama3.2:latest", "answer": "Monetary rewards given to partners are considered a reduction to deferred revenue and subsequently recognized as a reduction to subscription revenue over the contract period.", "latency_s": 0.596}
+{"qid": "fin2-75237f9e6f-u", "model": "llama3.2:latest", "answer": "$438.2 million.", "latency_s": 0.181}
+{"qid": "fin2-e4b0780f78-a", "model": "llama3.2:latest", "answer": "$19,573.", "latency_s": 0.197}
+{"qid": "fin2-e48b1aed60-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.206}
+{"qid": "fin2-9636d16b01-a", "model": "llama3.2:latest", "answer": "The Group owns 24.9% of the Australia Prime Storage Fund in both 2018 and 2019.", "latency_s": 0.551}
+{"qid": "fin2-2bac0596ad-u", "model": "llama3.2:latest", "answer": "The Group purchased a storage centre investment property asset in Queensland, Australia from APSF for $14m.", "latency_s": 0.41}
+{"qid": "fin2-f405533c01-a", "model": "llama3.2:latest", "answer": "The carrying amounts are equal to their fair values because they are short-term instruments.", "latency_s": 0.368}
+{"qid": "fin2-f790cfda6f-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.243}
+{"qid": "fin2-e26238d739-a", "model": "llama3.2:latest", "answer": "Yes, there were no transaction-related expenses associated with the acquisition for the year ended December 31, 2018.", "latency_s": 0.459}
+{"qid": "fin2-364a0e3419-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.283}
+{"qid": "fin2-29ab4c64ef-a", "model": "llama3.2:latest", "answer": "The fair value of RSUs and restricted stock is equal to the closing price of our stock on the business day immediately preceding the grant date.", "latency_s": 0.62}
+{"qid": "fin2-6f70a45a21-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.213}
+{"qid": "fin2-3ef3d63424-a", "model": "llama3.2:latest", "answer": "$1,183.9", "latency_s": 0.262}
+{"qid": "fin2-f68b1e5247-u", "model": "llama3.2:latest", "answer": "The adjusted cost of subscription revenue for fiscal year 2019 was $16.6, and the adjusted cost of maintenance revenue for fiscal year 2019 was $5.7.", "latency_s": 0.66}
+{"qid": "fin2-aee2c64e3f-a", "model": "llama3.2:latest", "answer": "Adjusted EPS is defined as adjusted net earnings per BCE common share.", "latency_s": 0.359}
+{"qid": "fin2-74b70ff820-u", "model": "llama3.2:latest", "answer": "The total net earnings attributable to common shareholders for 2019 is $3,153.", "latency_s": 0.357}
+{"qid": "fin2-a75d44c2c8-a", "model": "llama3.2:latest", "answer": "The company's financial statements are prepared in accordance with the Indian Accounting Standards (Ind AS).", "latency_s": 0.428}
+{"qid": "fin2-f321d616be-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.257}
+{"qid": "fin2-8c41e480d8-a", "model": "llama3.2:latest", "answer": "The financial expense decreased by 15.2% in fiscal 2019 fourth-quarter.", "latency_s": 0.43}
+{"qid": "fin2-7e9f291284-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.235}
+{"qid": "fin2-75f4f6b4f9-a", "model": "llama3.2:latest", "answer": "The 2019 dividend income was RMB1,014 million.", "latency_s": 0.388}
+{"qid": "fin2-56cdc2749e-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.214}
+{"qid": "fin2-709f074ced-a", "model": "llama3.2:latest", "answer": "Oleg Khaykin was excluded from the table because he was an employee of the Company and received no compensation for his services as a director.", "latency_s": 0.571}
+{"qid": "fin2-d1a4ba4e1a-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.242}
+{"qid": "fin2-3c0f07e617-a", "model": "llama3.2:latest", "answer": "$811,506.", "latency_s": 0.348}
+{"qid": "fin2-6e22b8ffc8-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.214}
+{"qid": "fin2-b00c1f1565-a", "model": "llama3.2:latest", "answer": "Investment income comprises interest received from short-term investments and other receivables as well as certain foreign exchange movements.", "latency_s": 0.502}
+{"qid": "fin2-c84251d2ad-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.261}
+{"qid": "fin2-915812f778-a", "model": "llama3.2:latest", "answer": "The amount of Land in 2019 was $35.6 million.", "latency_s": 0.364}
+{"qid": "fin2-99576fbf71-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.23}
+{"qid": "fin2-aeeff3c963-a", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.251}
+{"qid": "fin2-3cb6be8ee2-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.267}
+{"qid": "fin2-cb96004039-a", "model": "llama3.2:latest", "answer": "The table shows BCE's total trade payables and other liabilities for the years ended December 31, 2019 and 2018.", "latency_s": 0.51}
+{"qid": "fin2-a93a647c88-u", "model": "llama3.2:latest", "answer": "$3,954.", "latency_s": 0.233}
+{"qid": "fin2-e95117abc8-a", "model": "llama3.2:latest", "answer": "The running royalty fees for online games comprised prepaid royalty fees, unamortised running royalty fees and deferred Online Service Fees.", "latency_s": 0.509}
+{"qid": "fin2-677f9a8919-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.26}
+{"qid": "fin2-afa1cd96c0-a", "model": "llama3.2:latest", "answer": "$24,264.", "latency_s": 0.212}
+{"qid": "fin2-bba5c46acf-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.285}
+{"qid": "fin2-aa7bf316bf-a", "model": "llama3.2:latest", "answer": "The table shows the adjustments to reconcile net loss to net cash provided by operating activities for two years.", "latency_s": 0.494}
+{"qid": "fin2-6453d82fa4-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.224}
+{"qid": "fin2-79b49838f7-a", "model": "llama3.2:latest", "answer": "The amount recorded in Accumulated other comprehensive income for postretirement benefit plans will be reclassified to net periodic benefit cost on a straight-line basis over 7.8 years.", "latency_s": 0.897}
+{"qid": "fin2-f7277e11fc-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.225}
+{"qid": "fin2-fa5fae3327-a", "model": "llama3.2:latest", "answer": "The gains on the exercise of options by key management personnel in 2019 were $2,010,731.", "latency_s": 0.511}
+{"qid": "fin2-89ca376ce8-u", "model": "llama3.2:latest", "answer": "The gain on the exercise of options by key management personnel in 2019 was $2,010,731.", "latency_s": 0.495}
+{"qid": "fin2-90aa4a16d6-a", "model": "llama3.2:latest", "answer": "Administration expenses in 2019 were \u00a340.5 million.", "latency_s": 0.433}
+{"qid": "fin2-db12ce65b8-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.286}
+{"qid": "fin2-a85941ebc7-a", "model": "llama3.2:latest", "answer": "The weighted average number of shares for 2017 was 69,175.", "latency_s": 0.472}
+{"qid": "fin2-ee3d4bfa30-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.225}
+{"qid": "fin2-4f8385feb5-a", "model": "llama3.2:latest", "answer": "The post-employment benefits in 2018 was $184,614.", "latency_s": 0.39}
+{"qid": "fin2-fc969353ea-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.21}
+{"qid": "fin2-87f8fce6b7-a", "model": "llama3.2:latest", "answer": "The opening balance as of March 31, 2018 for Total assets is $16,574 million.", "latency_s": 0.47}
+{"qid": "fin2-30912757f3-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.263}
+{"qid": "fin2-6852ad3154-a", "model": "llama3.2:latest", "answer": "Hilli LLC is the primary beneficiary of the Hilli Lessor VIE.", "latency_s": 0.381}
+{"qid": "fin2-990317e4dd-u", "model": "llama3.2:latest", "answer": "$842,786.", "latency_s": 0.175}
+{"qid": "fin2-3c7e4e797a-a", "model": "llama3.2:latest", "answer": "Accrued income relates to the Group's rights to consideration for services provided but not invoiced at the reporting date.", "latency_s": 0.449}
+{"qid": "fin2-5ae1fcbb61-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.203}
+{"qid": "fin2-2a5762d657-a", "model": "llama3.2:latest", "answer": "The table represents the target value of each element under the Fiscal 2021 LTIP for each Named Executive Officer.", "latency_s": 0.437}
+{"qid": "fin2-6d993099f8-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.278}
+{"qid": "fin2-b32da0d0f8-a", "model": "llama3.2:latest", "answer": "The number of holders of record of common stock was 126 as of January 31, 2020.", "latency_s": 0.455}
+{"qid": "fin2-9dd0cb3154-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.22}
+{"qid": "fin2-a695bc5b36-a", "model": "llama3.2:latest", "answer": "The Compensation Committee reviews compensation levels at the beginning of each fiscal year and adjusts as needed based upon market data and executive achievement.", "latency_s": 0.552}
+{"qid": "fin2-b5e0e7e1fa-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.225}
+{"qid": "fin2-b381fc5160-a", "model": "llama3.2:latest", "answer": "$3,059.", "latency_s": 0.3}
+{"qid": "fin2-80df07c09e-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.277}
+{"qid": "fin2-4a66606a33-a", "model": "llama3.2:latest", "answer": "The Company's defined benefit pension plans were 88% funded as of January 31, 2019.", "latency_s": 0.439}
+{"qid": "fin2-273240d34b-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.264}
+{"qid": "fin2-24b47b4eef-a", "model": "llama3.2:latest", "answer": "The denominator of diluted earnings per share cannot be adjusted for the dilutive impact of share-based compensation awards because doing so would be anti-dilutive.", "latency_s": 0.648}
+{"qid": "fin2-d178060c56-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.269}
+{"qid": "fin2-5ccb63ab72-a", "model": "llama3.2:latest", "answer": "The Company adopted IFRS 16 on January 1, 2019.", "latency_s": 0.432}
+{"qid": "fin2-da0160a3ed-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.221}
+{"qid": "fin2-d170a3807d-a", "model": "llama3.2:latest", "answer": "During each year of employment after the grant date in one-fourth or one-third increments.", "latency_s": 0.402}
+{"qid": "fin2-ccacad4aeb-u", "model": "llama3.2:latest", "answer": "The Weighted-Average Grant Date Fair Value Per Share for Granted stocks is $25.18.", "latency_s": 0.387}
+{"qid": "fin2-0133459a8b-a", "model": "llama3.2:latest", "answer": "The table does not provide information on the legal reserve amount for 2019.", "latency_s": 0.394}
+{"qid": "fin2-5e1379daa2-u", "model": "llama3.2:latest", "answer": "The table does not provide information on the cash dividend per share for 2019.", "latency_s": 0.356}
+{"qid": "fin2-0f9b8b0628-a", "model": "llama3.2:latest", "answer": "The table shows information regarding option exercises and stock vested during the last fiscal year (FY19) for certain named executive officers.", "latency_s": 0.552}
+{"qid": "fin2-a37233e428-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.251}
+{"qid": "fin2-a092eb9037-a", "model": "llama3.2:latest", "answer": "The Manufacturing and engineering equipment amount as of June 30, 2019 was $1,039,454 thousand.", "latency_s": 0.469}
+{"qid": "fin2-4ef79e4d6e-u", "model": "llama3.2:latest", "answer": "The building and improvements amount as of June 30, 2019 is not directly stated in the context.", "latency_s": 0.401}
+{"qid": "fin2-10c0bd1a8b-a", "model": "llama3.2:latest", "answer": "During 2019.", "latency_s": 0.274}
+{"qid": "fin2-db3301d09c-u", "model": "llama3.2:latest", "answer": "The Teekay Corporation Consolidated revenues in 2019 were $1,858,394 ($601,256 + $943,917 + $413,806 - $13,588).", "latency_s": 0.662}
+{"qid": "fin2-600e9e0bef-a", "model": "llama3.2:latest", "answer": "$53,413.", "latency_s": 0.277}
+{"qid": "fin2-4ae6c9c802-u", "model": "llama3.2:latest", "answer": "The table does not provide a separate line item for \"total indebtedness\" but rather breaks down debt obligations by type and period. However, we can calculate it by adding up the amounts in the \"Thereafter\" category of each obligation: $53,413 (Inventory purchase commitments) + $610 (Finance lease obligations) + $1,316 (Pension exit liabilities) + $98,487 (Long-term operating leases) = $155,326.", "latency_s": 1.432}
+{"qid": "fin2-9aa5913a52-a", "model": "llama3.2:latest", "answer": "The range of periods for contract cost amortization is from 12 to 84 months.", "latency_s": 0.418}
+{"qid": "fin2-4529daf427-u", "model": "llama3.2:latest", "answer": "The ending balance of contract costs as of December 31, 2019, is $707.", "latency_s": 0.447}
+{"qid": "fin2-20123cf53c-a", "model": "llama3.2:latest", "answer": "The 2018 IFRS9 opening balance of financial assets was RMB'Million 100,107.", "latency_s": 0.529}
+{"qid": "fin2-1308b3bb10-u", "model": "llama3.2:latest", "answer": "The 2018 IAS 39 opening balance of financial assets was RMB'Million 100,107.", "latency_s": 0.434}
+{"qid": "fin2-077c8c1ebe-a", "model": "llama3.2:latest", "answer": "The table does not provide information on the amount of gains or losses reclassified from AOCI into earnings for fiscal year 2019.", "latency_s": 0.548}
+{"qid": "fin2-790133093e-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.226}
+{"qid": "fin2-8c76a56b5e-a", "model": "llama3.2:latest", "answer": "$2,269,713.", "latency_s": 0.409}
+{"qid": "fin2-2b7a9ddbc4-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.259}
+{"qid": "fin2-50b3fb6450-a", "model": "llama3.2:latest", "answer": "The higher adjusted effective tax rate in 2019 is primarily due to a change in the mix of the Group's profit, driven by financing for the Liberty Global transaction.", "latency_s": 0.714}
+{"qid": "fin2-a4d57be85b-u", "model": "llama3.2:latest", "answer": "\u20ac704m (loss)", "latency_s": 0.207}
+{"qid": "fin2-3f57c58f16-a", "model": "llama3.2:latest", "answer": "Personnel expenses are included in both cost of sales and operating expenses.", "latency_s": 0.317}
+{"qid": "fin2-bbf5d07d65-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.248}
+{"qid": "fin2-9e0dc037b0-a", "model": "llama3.2:latest", "answer": "The estimated fair values of the core and developed technology and in-process research and development were determined based on the present value of the expected cash flows to be generated by the respective existing technology or future technology.", "latency_s": 0.72}
+{"qid": "fin2-ac0ed4145a-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.264}
+{"qid": "fin2-3e191e5572-a", "model": "llama3.2:latest", "answer": "Higher earnings recognized in 2019 from the High-Q Investment Ltd. joint venture as a result of higher spot rates earned in 2019.", "latency_s": 0.68}
+{"qid": "fin2-6dfed44b6f-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.228}
+{"qid": "fin2-249fc2b784-a", "model": "llama3.2:latest", "answer": "The right to receive one share of NortonLifeLock common stock for each vested RSU upon the settlement date is subject to continued employment through each vesting date.", "latency_s": 0.636}
+{"qid": "fin2-6060786e02-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.285}
+{"qid": "fin2-2225c9dc39-a", "model": "llama3.2:latest", "answer": "Net income includes the company's net earnings from operations.", "latency_s": 0.373}
+{"qid": "fin2-38c7f5fe8a-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.274}
+{"qid": "fin2-7260b89529-a", "model": "llama3.2:latest", "answer": "$33.8 million.", "latency_s": 0.275}
+{"qid": "fin2-3585e70ee0-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.241}
+{"qid": "fin2-76f9f45bb7-a", "model": "llama3.2:latest", "answer": "The total segment adjusted EBITDA for the year ended December 31, 2019 was $15,987 million.", "latency_s": 0.579}
+{"qid": "fin2-0cd5874b7f-u", "model": "llama3.2:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.252}
+{"qid": "fin2-49c3da8a8c-a", "model": "llama3.1:latest", "answer": "199,991 RMB million.", "latency_s": 0.727}
+{"qid": "fin2-67c519dee8-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.539}
+{"qid": "fin2-79e59fba2a-a", "model": "llama3.1:latest", "answer": "The table shows the basic and diluted weighted average number of shares outstanding for two years.", "latency_s": 0.674}
+{"qid": "fin2-144285b68b-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.435}
+{"qid": "fin2-a64c57bdf0-a", "model": "llama3.1:latest", "answer": "Payments for product subscriptions, industry collections, cloud subscriptions, and maintenance subscriptions are typically due up front with payment terms of 30 to 45 days.", "latency_s": 1.247}
+{"qid": "fin2-b754b96b11-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.664}
+{"qid": "fin2-e5cebd7d7e-a", "model": "llama3.1:latest", "answer": "197,917 shares were issued from treasury in 2019.", "latency_s": 0.565}
+{"qid": "fin2-92f1990658-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.451}
+{"qid": "fin2-6d6d7a5029-a", "model": "llama3.1:latest", "answer": "The weighted average market value per ordinary share for PSP options exercised in 2019 was 445.0p.", "latency_s": 0.828}
+{"qid": "fin2-460a904ef0-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.434}
+{"qid": "fin2-32912302a0-a", "model": "llama3.1:latest", "answer": "100%.", "latency_s": 0.345}
+{"qid": "fin2-1eecd5ed86-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.489}
+{"qid": "fin2-6b205ad524-a", "model": "llama3.1:latest", "answer": "To assist in meeting customers' production needs.", "latency_s": 0.484}
+{"qid": "fin2-ab1feda3d0-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.46}
+{"qid": "fin2-87341bb472-a", "model": "llama3.1:latest", "answer": "ADTN.", "latency_s": 0.275}
+{"qid": "fin2-eb36646934-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.405}
+{"qid": "fin2-42262cf24b-a", "model": "llama3.1:latest", "answer": "Adjusted EBITDA margin is defined as adjusted EBITDA divided by operating revenues.", "latency_s": 0.706}
+{"qid": "fin2-ae058a94c3-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.48}
+{"qid": "fin2-3a4d4eebf4-a", "model": "llama3.1:latest", "answer": "$2.0 billion in charges associated with U.S. tax reform.", "latency_s": 0.6}
+{"qid": "fin2-9d7ac621fd-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.414}
+{"qid": "fin2-98700fb0b7-a", "model": "llama3.1:latest", "answer": "20 - 30 years.", "latency_s": 0.466}
+{"qid": "fin2-74ab1eb568-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.538}
+{"qid": "fin2-8b1eed6075-a", "model": "llama3.1:latest", "answer": "It enables comparability to prior period performance and trend analysis by excluding non-operational items and special items.", "latency_s": 0.904}
+{"qid": "fin2-fc79ce7037-u", "model": "llama3.1:latest", "answer": "I cannot answer this question based on the provided context.", "latency_s": 0.661}
+{"qid": "fin2-9a94861cdf-a", "model": "llama3.1:latest", "answer": "\u20ac-154 million.", "latency_s": 0.32}
+{"qid": "fin2-57ef8824de-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.377}
+{"qid": "fin2-d8b64f2d0b-a", "model": "llama3.1:latest", "answer": "$30,694.", "latency_s": 0.296}
+{"qid": "fin2-5c6d7b224b-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.371}
+{"qid": "fin2-00b7c8bb09-a", "model": "llama3.1:latest", "answer": "$(100,363).", "latency_s": 0.382}
+{"qid": "fin2-bdbce2c094-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.458}
+{"qid": "fin2-44713f8aa0-a", "model": "llama3.1:latest", "answer": "Amounts due to the Company from normal business activities.", "latency_s": 0.506}
+{"qid": "fin2-2e852eaf12-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.433}
+{"qid": "fin2-86d860bdce-a", "model": "llama3.1:latest", "answer": "The table shows the FY17 Performance Restricted Units (PRUs) vested and earned by each NEO.", "latency_s": 0.718}
+{"qid": "fin2-1fc591158e-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.462}
+{"qid": "fin2-822719f8ed-a", "model": "llama3.1:latest", "answer": "$1,487 million.", "latency_s": 0.465}
+{"qid": "fin2-1f03cec944-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.535}
+{"qid": "fin2-7f167d6da1-a", "model": "llama3.1:latest", "answer": "The adoption of the standard had no impact to net cash provided by or used in financing activities.", "latency_s": 0.854}
+{"qid": "fin2-43dc93527a-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.522}
+{"qid": "fin2-075471aff3-a", "model": "llama3.1:latest", "answer": "The doubtful accounts allowance is calculated on a specific-identification basis for larger customer accounts receivable and on a statistically derived basis for the remainder.", "latency_s": 0.979}
+{"qid": "fin2-879d0f52cc-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.465}
+{"qid": "fin2-58d1dc203c-a", "model": "llama3.1:latest", "answer": "National Storage successfully transacted 35 acquisitions.", "latency_s": 0.495}
+{"qid": "fin2-d87cef90d1-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.478}
+{"qid": "fin2-a58cbdf684-a", "model": "llama3.1:latest", "answer": "Nokia was the largest customer in all three years.", "latency_s": 0.497}
+{"qid": "fin2-5c78f7d789-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.433}
+{"qid": "fin2-24ba817607-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.451}
+{"qid": "fin2-a27e4dee4c-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.424}
+{"qid": "fin2-5d6b34e6f6-a", "model": "llama3.1:latest", "answer": "The Right-of-use asset was recognized in connection with the adoption of a new lease accounting standard.", "latency_s": 0.804}
+{"qid": "fin2-0d3e7779c8-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.546}
+{"qid": "fin2-428987a7c4-a", "model": "llama3.1:latest", "answer": "The 60th day following the last day of such quarter.", "latency_s": 0.649}
+{"qid": "fin2-08ed5dc2d3-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.529}
+{"qid": "fin2-f239f3e287-a", "model": "llama3.1:latest", "answer": "$39 million.", "latency_s": 0.472}
+{"qid": "fin2-4d543e4c5a-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.562}
+{"qid": "fin2-2d07572904-a", "model": "llama3.1:latest", "answer": "The table contains information about shares of common stock withheld for taxes in November and December 2019.", "latency_s": 0.681}
+{"qid": "fin2-19d93b3b9c-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.362}
+{"qid": "fin2-f65a6090a9-a", "model": "llama3.1:latest", "answer": "The effect of the average unrecognized future compensation cost of dilutive options.", "latency_s": 0.546}
+{"qid": "fin2-5cd9ff3a52-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.419}
+{"qid": "fin2-ee20e04c84-a", "model": "llama3.1:latest", "answer": "The Company operates in two business segments: Specialty Alloys Operations (\u201cSAO\u201d) and Performance Engineered Products (\u201cPEP\u201d).", "latency_s": 0.819}
+{"qid": "fin2-a737b74a92-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.41}
+{"qid": "fin2-ef3b07fd0c-a", "model": "llama3.1:latest", "answer": "Diluted EPS is computed based on the weighted average number of shares of common stock plus the effect of dilutive potential common shares outstanding during the period using the treasury stock method.", "latency_s": 1.084}
+{"qid": "fin2-403d74345f-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.405}
+{"qid": "fin2-95acfe47f0-a", "model": "llama3.1:latest", "answer": "Item 7, \u201cManagement's Discussion and Analysis of Financial Condition and Results of Operations,\u201d and the consolidated financial statements and related notes thereto included in Item 8 of this Form 10-K.", "latency_s": 1.333}
+{"qid": "fin2-8016c2c7ea-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.58}
+{"qid": "fin2-e6a72ffb5e-a", "model": "llama3.1:latest", "answer": "The fiber network was expanded to span more than 4,700 route miles in Hawaii.", "latency_s": 0.768}
+{"qid": "fin2-79e610c754-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.525}
+{"qid": "fin2-49ccff7823-a", "model": "llama3.1:latest", "answer": "1,496,693.", "latency_s": 0.501}
+{"qid": "fin2-669096f31e-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.54}
+{"qid": "fin2-661747b4f2-a", "model": "llama3.1:latest", "answer": "The aggregate annual fee pool is $4,000,000.", "latency_s": 0.546}
+{"qid": "fin2-511998f78a-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.417}
+{"qid": "fin2-2d116ef32d-a", "model": "llama3.1:latest", "answer": "Revenue and associated profit are recognized as the customer obtains control of the goods and services promised in the contract.", "latency_s": 0.837}
+{"qid": "fin2-94f8e17c0e-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.528}
+{"qid": "fin2-55d2a7f2c8-a", "model": "llama3.1:latest", "answer": "30 Nov 2018.", "latency_s": 0.38}
+{"qid": "fin2-9fa139566c-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.411}
+{"qid": "fin2-c389b3124f-a", "model": "llama3.1:latest", "answer": "The one-time benefits from the 2017 Tax Act in fiscal 2018.", "latency_s": 0.649}
+{"qid": "fin2-2d054b6276-u", "model": "llama3.1:latest", "answer": "I cannot answer this question.", "latency_s": 0.38}
+{"qid": "fin2-86f1234f74-a", "model": "llama3.1:latest", "answer": "The effect was a reduction of Net earnings of $73.9 million primarily due to purchase accounting adjustments, restructuring charges, and other non-operating charges.", "latency_s": 1.03}
+{"qid": "fin2-2a3298db1a-u", "model": "llama3.1:latest", "answer": "$1,116.5 million.", "latency_s": 0.483}
+{"qid": "fin2-9b6d07bf0d-a", "model": "llama3.1:latest", "answer": "Participants are required to meet a service condition and other performance measures.", "latency_s": 0.545}
+{"qid": "fin2-96dde315bd-u", "model": "llama3.1:latest", "answer": "The outstanding number of rights at the end of 2019 was 11,478,058.", "latency_s": 0.702}
+{"qid": "fin2-5ccc548f63-a", "model": "llama3.1:latest", "answer": "$12,907.", "latency_s": 0.407}
+{"qid": "fin2-f3fa4dea83-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.5}
+{"qid": "fin2-3ad333847b-a", "model": "llama3.1:latest", "answer": "$77 million.", "latency_s": 0.406}
+{"qid": "fin2-800e91822e-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.504}
+{"qid": "fin2-5e3188586d-a", "model": "llama3.1:latest", "answer": "The adjustment from Topic 606 to contract assets was $4,583 thousand.", "latency_s": 0.683}
+{"qid": "fin2-499993934f-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.502}
+{"qid": "fin2-7cbc7a2d1c-a", "model": "llama3.1:latest", "answer": "The 2019 notional amount of the interest rate swaps is RMB'Million 29,423.", "latency_s": 0.825}
+{"qid": "fin2-fa56e93c88-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.493}
+{"qid": "fin2-161eef9834-a", "model": "llama3.1:latest", "answer": "It shows how much cash is available to pay dividends on common shares, repay debt and reinvest in the company.", "latency_s": 0.825}
+{"qid": "fin2-86c9ede608-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.468}
+{"qid": "fin2-0add4ee1cf-a", "model": "llama3.1:latest", "answer": "The gross profit margin in 2018 was 26.8%.", "latency_s": 0.556}
+{"qid": "fin2-5030ae5f54-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.377}
+{"qid": "fin2-6e731cc418-a", "model": "llama3.1:latest", "answer": "The net debt receipts were $129,454.", "latency_s": 0.428}
+{"qid": "fin2-aedc0b33f3-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.373}
+{"qid": "fin2-9e05bd653f-a", "model": "llama3.1:latest", "answer": "The Company files income tax returns in the U.S. federal jurisdiction and the state of California.", "latency_s": 0.725}
+{"qid": "fin2-bb217421f4-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.488}
+{"qid": "fin2-ad14489e0f-a", "model": "llama3.1:latest", "answer": "The total operating lease commitments are \u20ac10,816 million.", "latency_s": 0.576}
+{"qid": "fin2-464867f6fe-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.452}
+{"qid": "fin2-8292a1fb4e-a", "model": "llama3.1:latest", "answer": "TSRs are performance shares that are earned based upon the Company\u2019s total shareholder return as compared to a group of peer companies over a three-year performance period.", "latency_s": 0.954}
+{"qid": "fin2-a289681c1e-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.396}
+{"qid": "fin2-bcda97fd98-a", "model": "llama3.1:latest", "answer": "The investment-grade percentage would increase to 67 percent.", "latency_s": 0.565}
+{"qid": "fin2-ee88285503-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.464}
+{"qid": "fin2-f395b4361a-a", "model": "llama3.1:latest", "answer": "$291,727.", "latency_s": 0.498}
+{"qid": "fin2-df3a5e1ad5-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.554}
+{"qid": "fin2-76228685cf-a", "model": "llama3.1:latest", "answer": "Property and equipment are stated at cost.", "latency_s": 0.414}
+{"qid": "fin2-d7eaaf007d-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.396}
+{"qid": "fin2-76dd403d81-a", "model": "llama3.1:latest", "answer": "All transactions occurred on the basis of normal commercial terms and conditions.", "latency_s": 0.555}
+{"qid": "fin2-fce8316b02-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.443}
+{"qid": "fin2-0b5c3bcfda-a", "model": "llama3.1:latest", "answer": "The table presents each NEO's target incentive opportunity for FY19 under the FY19 Executive Annual Incentive Plan.", "latency_s": 0.761}
+{"qid": "fin2-226729cae5-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.409}
+{"qid": "fin2-830ad4f81d-a", "model": "llama3.1:latest", "answer": "The profit on ordinary activities before taxation.", "latency_s": 0.388}
+{"qid": "fin2-2fc133df67-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.399}
+{"qid": "fin2-c7c3ffb2bd-a", "model": "llama3.1:latest", "answer": "$635 million.", "latency_s": 0.33}
+{"qid": "fin2-22faa3191a-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.445}
+{"qid": "fin2-ba1bae16b3-a", "model": "llama3.1:latest", "answer": "June 2016.", "latency_s": 0.651}
+{"qid": "fin2-d5d7c20051-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.73}
+{"qid": "fin2-9aaa4d687d-a", "model": "llama3.1:latest", "answer": "A fixed sum to retirees' survivors.", "latency_s": 0.436}
+{"qid": "fin2-d74dc6d492-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.454}
+{"qid": "fin2-5b0f855143-a", "model": "llama3.1:latest", "answer": "The table shows contract asset and liability balances for June 30, 2019 and June 30, 2018.", "latency_s": 0.887}
+{"qid": "fin2-e2bd530e56-u", "model": "llama3.1:latest", "answer": "$310,080.", "latency_s": 0.391}
+{"qid": "fin2-6fa8141c19-a", "model": "llama3.1:latest", "answer": "It requires an entity to recognize the income tax consequences of an intra-entity transfer of an asset other than inventory when the transfer occurs.", "latency_s": 1.018}
+{"qid": "fin2-55237b60f3-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.57}
+{"qid": "fin2-28dc221a28-a", "model": "llama3.1:latest", "answer": "The company offsets current deferred tax liabilities and assets within a particular tax jurisdiction, but does not offset those attributable to different tax-paying components or jurisdictions.", "latency_s": 0.984}
+{"qid": "fin2-3676243161-u", "model": "llama3.1:latest", "answer": "The tax loss carry forwards net of unrecognized tax benefit were $591, and the Tax credits granted on past capital investments were $1,151.", "latency_s": 0.97}
+{"qid": "fin2-1083ef84bc-a", "model": "llama3.1:latest", "answer": "The Company recorded a $14.9 million addition to its valuation allowance relating to continuing losses in certain jurisdictions within the AMER and EMEA segments.", "latency_s": 1.113}
+{"qid": "fin2-b2805500b7-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.618}
+{"qid": "fin2-91c6d10ce9-a", "model": "llama3.1:latest", "answer": "Deferred tax assets are recognised for deductible temporary differences only if the Group considers it is probable that future taxable amounts will be available to utilise those temporary differences and losses.", "latency_s": 1.088}
+{"qid": "fin2-f6ec8304a8-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.518}
+{"qid": "fin2-3f4090474d-a", "model": "llama3.1:latest", "answer": "1.2773 USD/CDN.", "latency_s": 0.547}
+{"qid": "fin2-52c6b55d8e-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.496}
+{"qid": "fin2-de29e51c62-a", "model": "llama3.1:latest", "answer": "Management believes that the free cash flow measure provides useful information to investors regarding our financial condition.", "latency_s": 0.696}
+{"qid": "fin2-d2a181f95a-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.442}
+{"qid": "fin2-94b309a28b-a", "model": "llama3.1:latest", "answer": "Substantially all of the valuation allowances as of May 31, 2019 related to tax assets established in purchase accounting and other tax credits.", "latency_s": 1.129}
+{"qid": "fin2-2f9930a2b7-u", "model": "llama3.1:latest", "answer": "The valuation allowance was $1.3 billion at May 31, 2019. The net deferred tax assets were $2.4 billion as of May 31, 2019.", "latency_s": 1.324}
+{"qid": "fin2-91dfbfe80a-a", "model": "llama3.1:latest", "answer": "$176,715.", "latency_s": 0.308}
+{"qid": "fin2-4b8ae05836-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.398}
+{"qid": "fin2-8cd02cea71-a", "model": "llama3.1:latest", "answer": "The ASMPT Board is responsible for ongoing monitoring of the performance of the Back-end activities.", "latency_s": 0.651}
+{"qid": "fin2-ce7e384ece-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.449}
+{"qid": "fin2-f6dd781b2e-a", "model": "llama3.1:latest", "answer": "December 22, 2017.", "latency_s": 0.628}
+{"qid": "fin2-023f4d665a-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.596}
+{"qid": "fin2-a247812106-a", "model": "llama3.1:latest", "answer": "The FY19 Funding is 35.6%.", "latency_s": 0.43}
+{"qid": "fin2-b8445b7b1a-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.384}
+{"qid": "fin2-56ab693044-a", "model": "llama3.1:latest", "answer": "The cost of revenues includes costs of wireless devices and other equipment sold, network and content costs, and payments to other carriers.", "latency_s": 0.848}
+{"qid": "fin2-3a3303ff63-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.494}
+{"qid": "fin2-15d5e26f9d-a", "model": "llama3.1:latest", "answer": "The sitting fee of N Chandrasekaran is 3.60 lakh.", "latency_s": 0.66}
+{"qid": "fin2-6283358376-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.462}
+{"qid": "fin2-934dd70683-a", "model": "llama3.1:latest", "answer": "The remaining balance includes \u00a351m current and \u00a3586m non-current liabilities relating to the Broadband Delivery UK programme.", "latency_s": 0.85}
+{"qid": "fin2-6e0381a744-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.442}
+{"qid": "fin2-cab30618a0-a", "model": "llama3.1:latest", "answer": "The pro forma results for the year ended December 31, 2019 were adjusted to exclude $1.2 million of AutoGuide acquisition related costs and $0.1 million of AutoGuide non-recurring expense related to fair value adjustment to acquisition-date inventory.", "latency_s": 1.536}
+{"qid": "fin2-8033c617fb-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.463}
+{"qid": "fin2-1fb148ecd7-a", "model": "llama3.1:latest", "answer": "$206 million.", "latency_s": 0.284}
+{"qid": "fin2-1b8447d341-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.381}
+{"qid": "fin2-ed1d895b22-a", "model": "llama3.1:latest", "answer": "\u00a3238.5 million.", "latency_s": 0.385}
+{"qid": "fin2-9470c8e520-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.426}
+{"qid": "fin2-e7785e0b79-a", "model": "llama3.1:latest", "answer": "$22,401 million.", "latency_s": 0.478}
+{"qid": "fin2-b5a6665444-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.52}
+{"qid": "fin2-e794ac0645-a", "model": "llama3.1:latest", "answer": "The table shows a reconciliation between basic and diluted earnings per share for three fiscal years.", "latency_s": 0.65}
+{"qid": "fin2-498e115c8a-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.436}
+{"qid": "fin2-cc16139a68-a", "model": "llama3.1:latest", "answer": "\u00a3172.7 million.", "latency_s": 0.35}
+{"qid": "fin2-f098098a2c-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.382}
+{"qid": "fin2-ef1c657440-a", "model": "llama3.1:latest", "answer": "A portion of these incentives reduce maintenance and other revenue in the current period.", "latency_s": 0.645}
+{"qid": "fin2-75237f9e6f-u", "model": "llama3.1:latest", "answer": "$438.2 million.", "latency_s": 0.437}
+{"qid": "fin2-e4b0780f78-a", "model": "llama3.1:latest", "answer": "$19,573.", "latency_s": 0.354}
+{"qid": "fin2-e48b1aed60-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.422}
+{"qid": "fin2-9636d16b01-a", "model": "llama3.1:latest", "answer": "24.9%.", "latency_s": 0.445}
+{"qid": "fin2-2bac0596ad-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.546}
+{"qid": "fin2-f405533c01-a", "model": "llama3.1:latest", "answer": "The short-term nature of these instruments.", "latency_s": 0.375}
+{"qid": "fin2-f790cfda6f-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.382}
+{"qid": "fin2-e26238d739-a", "model": "llama3.1:latest", "answer": "There were no transaction-related expenses associated with the acquisition for the year ended December 31, 2018.", "latency_s": 0.774}
+{"qid": "fin2-364a0e3419-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.452}
+{"qid": "fin2-29ab4c64ef-a", "model": "llama3.1:latest", "answer": "The closing price of our stock on the business day immediately preceding the grant date.", "latency_s": 0.756}
+{"qid": "fin2-6f70a45a21-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.559}
+{"qid": "fin2-3ef3d63424-a", "model": "llama3.1:latest", "answer": "$1,183.9.", "latency_s": 0.453}
+{"qid": "fin2-f68b1e5247-u", "model": "llama3.1:latest", "answer": "$1,785.7 (subscription) + $640.8 (maintenance).", "latency_s": 0.702}
+{"qid": "fin2-aee2c64e3f-a", "model": "llama3.1:latest", "answer": "Adjusted EPS is defined as adjusted net earnings per BCE common share.", "latency_s": 0.659}
+{"qid": "fin2-74b70ff820-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.518}
+{"qid": "fin2-a75d44c2c8-a", "model": "llama3.1:latest", "answer": "The Indian Accounting Standards (Ind AS).", "latency_s": 0.477}
+{"qid": "fin2-f321d616be-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.464}
+{"qid": "fin2-8c41e480d8-a", "model": "llama3.1:latest", "answer": "The financial expense decreased by 15.2%.", "latency_s": 0.505}
+{"qid": "fin2-7e9f291284-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.445}
+{"qid": "fin2-75f4f6b4f9-a", "model": "llama3.1:latest", "answer": "RMB1,014 million.", "latency_s": 0.5}
+{"qid": "fin2-56cdc2749e-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.525}
+{"qid": "fin2-709f074ced-a", "model": "llama3.1:latest", "answer": "He was an employee of the Company and received no compensation for his services as a director.", "latency_s": 0.707}
+{"qid": "fin2-d1a4ba4e1a-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.483}
+{"qid": "fin2-3c0f07e617-a", "model": "llama3.1:latest", "answer": "$811,506.", "latency_s": 0.576}
+{"qid": "fin2-6e22b8ffc8-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.649}
+{"qid": "fin2-b00c1f1565-a", "model": "llama3.1:latest", "answer": "Interest received from short-term investments and other receivables as well as certain foreign exchange movements.", "latency_s": 0.737}
+{"qid": "fin2-c84251d2ad-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.477}
+{"qid": "fin2-915812f778-a", "model": "llama3.1:latest", "answer": "$35.6 million.", "latency_s": 0.34}
+{"qid": "fin2-99576fbf71-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.39}
+{"qid": "fin2-aeeff3c963-a", "model": "llama3.1:latest", "answer": "Leases typically run up to a period of 5 years.", "latency_s": 0.551}
+{"qid": "fin2-3cb6be8ee2-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.452}
+{"qid": "fin2-cb96004039-a", "model": "llama3.1:latest", "answer": "The table shows BCE's total trade payables and other liabilities for each year from 2018 to 2019.", "latency_s": 0.816}
+{"qid": "fin2-a93a647c88-u", "model": "llama3.1:latest", "answer": "$3,954.", "latency_s": 0.357}
+{"qid": "fin2-e95117abc8-a", "model": "llama3.1:latest", "answer": "Prepaid royalty fees, unamortised running royalty fees and deferred Online Service Fees.", "latency_s": 0.764}
+{"qid": "fin2-677f9a8919-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.523}
+{"qid": "fin2-afa1cd96c0-a", "model": "llama3.1:latest", "answer": "$24,264.", "latency_s": 0.389}
+{"qid": "fin2-bba5c46acf-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.459}
+{"qid": "fin2-aa7bf316bf-a", "model": "llama3.1:latest", "answer": "The table shows adjustments to reconcile net loss to net cash provided by operating activities.", "latency_s": 0.645}
+{"qid": "fin2-6453d82fa4-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.463}
+{"qid": "fin2-79b49838f7-a", "model": "llama3.1:latest", "answer": "7.8 years.", "latency_s": 0.359}
+{"qid": "fin2-f7277e11fc-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.447}
+{"qid": "fin2-fa5fae3327-a", "model": "llama3.1:latest", "answer": "The gains on the exercise of options by key management personnel in 2019 were $2,010,731.", "latency_s": 0.763}
+{"qid": "fin2-89ca376ce8-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.394}
+{"qid": "fin2-90aa4a16d6-a", "model": "llama3.1:latest", "answer": "\u00a340.5 million.", "latency_s": 0.514}
+{"qid": "fin2-db12ce65b8-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.555}
+{"qid": "fin2-a85941ebc7-a", "model": "llama3.1:latest", "answer": "69,175.", "latency_s": 0.375}
+{"qid": "fin2-ee3d4bfa30-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.494}
+{"qid": "fin2-4f8385feb5-a", "model": "llama3.1:latest", "answer": "The post-employment benefits in 2018 were $184,614.", "latency_s": 0.619}
+{"qid": "fin2-fc969353ea-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.437}
+{"qid": "fin2-87f8fce6b7-a", "model": "llama3.1:latest", "answer": "$16,574.", "latency_s": 0.414}
+{"qid": "fin2-30912757f3-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.474}
+{"qid": "fin2-6852ad3154-a", "model": "llama3.1:latest", "answer": "Hilli LLC.", "latency_s": 0.34}
+{"qid": "fin2-990317e4dd-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.399}
+{"qid": "fin2-3c7e4e797a-a", "model": "llama3.1:latest", "answer": "The Group\u2019s rights to consideration for services provided but not invoiced at the reporting date.", "latency_s": 0.664}
+{"qid": "fin2-5ae1fcbb61-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.39}
+{"qid": "fin2-2a5762d657-a", "model": "llama3.1:latest", "answer": "The target value of each element under the Fiscal 2021 LTIP for each Named Executive Officer.", "latency_s": 0.685}
+{"qid": "fin2-6d993099f8-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.429}
+{"qid": "fin2-b32da0d0f8-a", "model": "llama3.1:latest", "answer": "The company has 126 holders of record of common stock as of January 31, 2020.", "latency_s": 0.727}
+{"qid": "fin2-9dd0cb3154-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.429}
+{"qid": "fin2-a695bc5b36-a", "model": "llama3.1:latest", "answer": "The Compensation Committee reviews compensation levels at the beginning of each fiscal year.", "latency_s": 0.654}
+{"qid": "fin2-b5e0e7e1fa-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.503}
+{"qid": "fin2-b381fc5160-a", "model": "llama3.1:latest", "answer": "1,305,399.", "latency_s": 0.475}
+{"qid": "fin2-80df07c09e-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.533}
+{"qid": "fin2-4a66606a33-a", "model": "llama3.1:latest", "answer": "The Company's defined benefit pension plans were 88% funded as of January 31, 2019.", "latency_s": 0.765}
+{"qid": "fin2-273240d34b-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.433}
+{"qid": "fin2-24b47b4eef-a", "model": "llama3.1:latest", "answer": "The denominator of diluted earnings per share cannot be adjusted for the dilutive impact of share-based compensation awards.", "latency_s": 0.934}
+{"qid": "fin2-d178060c56-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.568}
+{"qid": "fin2-5ccb63ab72-a", "model": "llama3.1:latest", "answer": "January 1, 2019.", "latency_s": 0.522}
+{"qid": "fin2-da0160a3ed-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.53}
+{"qid": "fin2-d170a3807d-a", "model": "llama3.1:latest", "answer": "During each year of employment after the grant date in one-fourth or one-third increments.", "latency_s": 0.656}
+{"qid": "fin2-ccacad4aeb-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.429}
+{"qid": "fin2-0133459a8b-a", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.413}
+{"qid": "fin2-5e1379daa2-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.407}
+{"qid": "fin2-0f9b8b0628-a", "model": "llama3.1:latest", "answer": "The table shows information regarding option exercises and stock vested for named executive officers in fiscal year 2019.", "latency_s": 0.793}
+{"qid": "fin2-a37233e428-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.471}
+{"qid": "fin2-a092eb9037-a", "model": "llama3.1:latest", "answer": "$1,039,454.", "latency_s": 0.38}
+{"qid": "fin2-4ef79e4d6e-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.411}
+{"qid": "fin2-10c0bd1a8b-a", "model": "llama3.1:latest", "answer": "During 2019.", "latency_s": 0.393}
+{"qid": "fin2-db3301d09c-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.471}
+{"qid": "fin2-600e9e0bef-a", "model": "llama3.1:latest", "answer": "$53,413.", "latency_s": 0.434}
+{"qid": "fin2-4ae6c9c802-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.518}
+{"qid": "fin2-9aa5913a52-a", "model": "llama3.1:latest", "answer": "A period ranging from 12 to 84 months.", "latency_s": 0.444}
+{"qid": "fin2-4529daf427-u", "model": "llama3.1:latest", "answer": "The ending balance in 2019 is $883.", "latency_s": 0.448}
+{"qid": "fin2-20123cf53c-a", "model": "llama3.1:latest", "answer": "83,934 RMB million.", "latency_s": 0.49}
+{"qid": "fin2-1308b3bb10-u", "model": "llama3.1:latest", "answer": "100,107 RMB million.", "latency_s": 0.488}
+{"qid": "fin2-077c8c1ebe-a", "model": "llama3.1:latest", "answer": "No significant amounts of gains (losses) were reclassified.", "latency_s": 0.536}
+{"qid": "fin2-790133093e-u", "model": "llama3.1:latest", "answer": "I cannot answer this question from the context.", "latency_s": 0.433}
+{"qid": "fin2-8c76a56b5e-a", "model": "llama3.1:latest", "answer": "$2,269,713.", "latency_s": 0.684}
+{"qid": "fin2-2b7a9ddbc4-u", "model": "llama3.1:latest", "answer": "I cannot answer this question as it is not present in the given context.", "latency_s": 0.803}
+{"qid": "fin2-50b3fb6450-a", "model": "llama3.1:latest", "answer": "The change in the mix of the Group's profit, driven by the financing for the Liberty Global transaction.", "latency_s": 0.99}
+{"qid": "fin2-a4d57be85b-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.566}
+{"qid": "fin2-3f57c58f16-a", "model": "llama3.1:latest", "answer": "Personnel expenses are included in cost of sales and in operating expenses.", "latency_s": 0.679}
+{"qid": "fin2-bbf5d07d65-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.464}
+{"qid": "fin2-9e0dc037b0-a", "model": "llama3.1:latest", "answer": "The estimated fair values were determined based on the present value of the expected cash flows to be generated by the respective existing or future technology.", "latency_s": 1.289}
+{"qid": "fin2-ac0ed4145a-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.651}
+{"qid": "fin2-3e191e5572-a", "model": "llama3.1:latest", "answer": "Higher earnings recognized in 2019 from the High-Q Investment Ltd. joint venture as a result of higher spot rates earned in 2019.", "latency_s": 1.471}
+{"qid": "fin2-6dfed44b6f-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.8}
+{"qid": "fin2-249fc2b784-a", "model": "llama3.1:latest", "answer": "continued employment through each vesting date.", "latency_s": 0.54}
+{"qid": "fin2-6060786e02-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.545}
+{"qid": "fin2-2225c9dc39-a", "model": "llama3.1:latest", "answer": "Charges associated with U.S. tax reform in 2019 and 2018.", "latency_s": 0.98}
+{"qid": "fin2-38c7f5fe8a-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.661}
+{"qid": "fin2-7260b89529-a", "model": "llama3.1:latest", "answer": "$33.8 million.", "latency_s": 0.571}
+{"qid": "fin2-3585e70ee0-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.645}
+{"qid": "fin2-76f9f45bb7-a", "model": "llama3.1:latest", "answer": "$15,987 million.", "latency_s": 0.427}
+{"qid": "fin2-0cd5874b7f-u", "model": "llama3.1:latest", "answer": "I cannot answer this from the context.", "latency_s": 0.472}
+{"qid": "fin2-49c3da8a8c-a", "model": "qwen2.5:7b-instruct", "answer": "The VAS segment revenue is 199,991 RMB.", "latency_s": 67.512}
+{"qid": "fin2-67c519dee8-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.359}
+{"qid": "fin2-79e59fba2a-a", "model": "qwen2.5:7b-instruct", "answer": "The table shows the basic and diluted weighted average number of shares outstanding for the years ended December 31, 2019 and 2018, as well as the anti-dilutive items excluded from the diluted calculation.", "latency_s": 1.411}
+{"qid": "fin2-144285b68b-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.385}
+{"qid": "fin2-a64c57bdf0-a", "model": "qwen2.5:7b-instruct", "answer": "Payments for these are typically due up front with payment terms of 30 to 45 days.", "latency_s": 1.008}
+{"qid": "fin2-b754b96b11-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.389}
+{"qid": "fin2-e5cebd7d7e-a", "model": "qwen2.5:7b-instruct", "answer": "197,917", "latency_s": 0.415}
+{"qid": "fin2-92f1990658-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.311}
+{"qid": "fin2-6d6d7a5029-a", "model": "qwen2.5:7b-instruct", "answer": "The weighted average market value per ordinary share for PSP options exercised in 2019 was 445.0p.", "latency_s": 0.939}
+{"qid": "fin2-460a904ef0-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.367}
+{"qid": "fin2-32912302a0-a", "model": "qwen2.5:7b-instruct", "answer": "100.0%", "latency_s": 0.489}
+{"qid": "fin2-1eecd5ed86-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.414}
+{"qid": "fin2-6b205ad524-a", "model": "qwen2.5:7b-instruct", "answer": "To assist in meeting customers' production needs.", "latency_s": 0.536}
+{"qid": "fin2-ab1feda3d0-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.392}
+{"qid": "fin2-87341bb472-a", "model": "qwen2.5:7b-instruct", "answer": "ADTN", "latency_s": 0.262}
+{"qid": "fin2-eb36646934-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.365}
+{"qid": "fin2-42262cf24b-a", "model": "qwen2.5:7b-instruct", "answer": "Adjusted EBITDA margin is defined as adjusted EBITDA divided by operating revenues.", "latency_s": 0.79}
+{"qid": "fin2-ae058a94c3-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.383}
+{"qid": "fin2-3a4d4eebf4-a", "model": "qwen2.5:7b-instruct", "answer": "In 2018, net income includes charges of $2.0 billion associated with U.S. tax reform.", "latency_s": 0.932}
+{"qid": "fin2-9d7ac621fd-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.373}
+{"qid": "fin2-98700fb0b7-a", "model": "qwen2.5:7b-instruct", "answer": "The estimated useful life of buildings is 20 - 30 years.", "latency_s": 0.852}
+{"qid": "fin2-74ab1eb568-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.391}
+{"qid": "fin2-8b1eed6075-a", "model": "qwen2.5:7b-instruct", "answer": "Consolidated Adjusted EBITDA is useful in evaluating operating performance in relation to Verizon\u2019s competitors and the effectiveness of its operations and underlying business trends.", "latency_s": 1.397}
+{"qid": "fin2-fc79ce7037-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.348}
+{"qid": "fin2-9a94861cdf-a", "model": "qwen2.5:7b-instruct", "answer": "-154", "latency_s": 0.303}
+{"qid": "fin2-57ef8824de-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.344}
+{"qid": "fin2-d8b64f2d0b-a", "model": "qwen2.5:7b-instruct", "answer": "The January 1, 2018 opening balance of current deferred revenue was $30,694.", "latency_s": 0.894}
+{"qid": "fin2-5c6d7b224b-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.368}
+{"qid": "fin2-00b7c8bb09-a", "model": "qwen2.5:7b-instruct", "answer": "The income tax benefit in 2019 is $(100,363).", "latency_s": 0.866}
+{"qid": "fin2-bdbce2c094-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.359}
+{"qid": "fin2-44713f8aa0-a", "model": "qwen2.5:7b-instruct", "answer": "Accounts receivable consists primarily of amounts due to the Company from normal business activities.", "latency_s": 0.695}
+{"qid": "fin2-2e852eaf12-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.376}
+{"qid": "fin2-86d860bdce-a", "model": "qwen2.5:7b-instruct", "answer": "The table shows the total FY17 PRUs vested at the end of FY18 and FY19, as well as the total FY17 PRUs earned and vested for each NEO.", "latency_s": 1.352}
+{"qid": "fin2-1fc591158e-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.377}
+{"qid": "fin2-822719f8ed-a", "model": "qwen2.5:7b-instruct", "answer": "$1,487", "latency_s": 0.446}
+{"qid": "fin2-1f03cec944-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.366}
+{"qid": "fin2-7f167d6da1-a", "model": "qwen2.5:7b-instruct", "answer": "Adoption of the standard had no impact to net cash provided by or (used in) operating, financing, or investing activities.", "latency_s": 1.101}
+{"qid": "fin2-43dc93527a-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.364}
+{"qid": "fin2-075471aff3-a", "model": "qwen2.5:7b-instruct", "answer": "The doubtful accounts allowance is calculated on a specific-identification basis for larger customer accounts receivable and on a statistically derived basis for the remainder.", "latency_s": 1.065}
+{"qid": "fin2-879d0f52cc-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.361}
+{"qid": "fin2-58d1dc203c-a", "model": "qwen2.5:7b-instruct", "answer": "35", "latency_s": 0.343}
+{"qid": "fin2-d87cef90d1-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.379}
+{"qid": "fin2-a58cbdf684-a", "model": "qwen2.5:7b-instruct", "answer": "Nokia was the largest customer in 2019, 2018 and 2017.", "latency_s": 0.959}
+{"qid": "fin2-5c78f7d789-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.368}
+{"qid": "fin2-24ba817607-a", "model": "qwen2.5:7b-instruct", "answer": "(130) thousandshares were canceled as of December 31, 2018.", "latency_s": 0.897}
+{"qid": "fin2-a27e4dee4c-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.348}
+{"qid": "fin2-5d6b34e6f6-a", "model": "qwen2.5:7b-instruct", "answer": "Because the company adopted the new lease accounting standard as of December 31, 2019.", "latency_s": 1.025}
+{"qid": "fin2-0d3e7779c8-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.375}
+{"qid": "fin2-428987a7c4-a", "model": "qwen2.5:7b-instruct", "answer": "15th day following the record date.", "latency_s": 0.608}
+{"qid": "fin2-08ed5dc2d3-u", "model": "qwen2.5:7b-instruct", "answer": "The dividend per common share in the year ended June 2018 was approximately $1.06, calculated as \\( \\frac{51,279}{48,694} \\).", "latency_s": 1.441}
+{"qid": "fin2-f239f3e287-a", "model": "qwen2.5:7b-instruct", "answer": "The financial impact of the post-tax, pension settlement charge recorded during fiscal 2015 was $39 million.", "latency_s": 1.164}
+{"qid": "fin2-4d543e4c5a-u", "model": "qwen2.5:7b-instruct", "answer": "3,635 million U.S. dollars", "latency_s": 0.428}
+{"qid": "fin2-2d07572904-a", "model": "qwen2.5:7b-instruct", "answer": "The table contains information about shares of previously-issued common stock withheld from employees upon vesting of their stock-based awards in November and December 2019 to satisfy related tax withholding obligations, including the total number of shares withheld and the average price paid per share for each month and the total.", "latency_s": 1.887}
+{"qid": "fin2-19d93b3b9c-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.366}
+{"qid": "fin2-f65a6090a9-a", "model": "qwen2.5:7b-instruct", "answer": "The calculation of the assumed exercise of stock options includes the effect of the average unrecognized future compensation cost of dilutive options.", "latency_s": 0.924}
+{"qid": "fin2-5cd9ff3a52-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.38}
+{"qid": "fin2-ee20e04c84-a", "model": "qwen2.5:7b-instruct", "answer": "The Company operates in two business segments, Specialty Alloys Operations (SAO) and Performance Engineered Products (PEP).", "latency_s": 0.967}
+{"qid": "fin2-a737b74a92-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.367}
+{"qid": "fin2-ef3b07fd0c-a", "model": "qwen2.5:7b-instruct", "answer": "Diluted EPS is computed based on the weighted average number of shares of common stock plus the effect of dilutive potential common shares outstanding during the period using the treasury stock method.", "latency_s": 1.29}
+{"qid": "fin2-403d74345f-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.385}
+{"qid": "fin2-95acfe47f0-a", "model": "qwen2.5:7b-instruct", "answer": "The Consolidated Statements of Operations and the Consolidated Statements of Cash Flows data for the fiscal year ended January 31, 2017 are derived from, and are qualified by reference to, the audited consolidated financial statements that are included in this Form 10-K. Additionally, read Item 7, \u201cManagement's Discussion and Analysis of Financial Condition and Results of Operations,\u201d and the consolidated financial statements and related notes thereto included in Item 8 of", "latency_s": 3.204}
+{"qid": "fin2-8016c2c7ea-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.382}
+{"qid": "fin2-e6a72ffb5e-a", "model": "qwen2.5:7b-instruct", "answer": "The fiber network expanded to span more than 4,700 route miles in Hawaii.", "latency_s": 0.95}
+{"qid": "fin2-79e610c754-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.368}
+{"qid": "fin2-49ccff7823-a", "model": "qwen2.5:7b-instruct", "answer": "1,496,693", "latency_s": 0.626}
+{"qid": "fin2-669096f31e-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.363}
+{"qid": "fin2-661747b4f2-a", "model": "qwen2.5:7b-instruct", "answer": "The value of the aggregate annual fee pool used to pay non-executive Director fees is $4,000,000.", "latency_s": 1.086}
+{"qid": "fin2-511998f78a-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.375}
+{"qid": "fin2-2d116ef32d-a", "model": "qwen2.5:7b-instruct", "answer": "Revenue and associated profit are recognized as the customer obtains control of the goods and services promised in the contract (i.e., performance obligations).", "latency_s": 1.137}
+{"qid": "fin2-94f8e17c0e-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.381}
+{"qid": "fin2-55d2a7f2c8-a", "model": "qwen2.5:7b-instruct", "answer": "30 Nov 2018", "latency_s": 0.473}
+{"qid": "fin2-9fa139566c-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.387}
+{"qid": "fin2-c389b3124f-a", "model": "qwen2.5:7b-instruct", "answer": "The increase in effective tax rate in fiscal 2019 compared to fiscal 2018 is primarily due to one-time benefits from the 2017 Tax Act in fiscal 2018 and increases in tax expense attributable to the valuation allowance on capital losses.", "latency_s": 1.949}
+{"qid": "fin2-2d054b6276-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.389}
+{"qid": "fin2-86f1234f74-a", "model": "qwen2.5:7b-instruct", "answer": "The effect of the company's indirect investment in The Dun and Bradstreet Corporation was a reduction of Net earnings by $73.9 million primarily due to purchase accounting adjustments, restructuring charges, and other non-operating charges in 2019.", "latency_s": 1.792}
+{"qid": "fin2-2a3298db1a-u", "model": "qwen2.5:7b-instruct", "answer": "$1,116.5 million", "latency_s": 0.39}
+{"qid": "fin2-9b6d07bf0d-a", "model": "qwen2.5:7b-instruct", "answer": "Participants are required to meet a service condition and other performance measures to gain access to the performance rights.", "latency_s": 0.829}
+{"qid": "fin2-96dde315bd-u", "model": "qwen2.5:7b-instruct", "answer": "13,472,868", "latency_s": 0.435}
+{"qid": "fin2-5ccc548f63-a", "model": "qwen2.5:7b-instruct", "answer": "The total opening net book amount at 1 July 2018 was $12,907,000.", "latency_s": 1.128}
+{"qid": "fin2-f3fa4dea83-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.354}
+{"qid": "fin2-3ad333847b-a", "model": "qwen2.5:7b-instruct", "answer": "The state net operating losses in 2020 were $77 million.", "latency_s": 0.831}
+{"qid": "fin2-800e91822e-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.401}
+{"qid": "fin2-5e3188586d-a", "model": "qwen2.5:7b-instruct", "answer": "The adjustment amount to contract assets was 4,583.", "latency_s": 0.761}
+{"qid": "fin2-499993934f-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.392}
+{"qid": "fin2-7cbc7a2d1c-a", "model": "qwen2.5:7b-instruct", "answer": "The 2019 notional amount of the interest rate swaps is RMB 29,423 million.", "latency_s": 1.048}
+{"qid": "fin2-fa56e93c88-u", "model": "qwen2.5:7b-instruct", "answer": "The 2018 carrying amount of interest rate swaps was RMB 77,630 million.", "latency_s": 0.842}
+{"qid": "fin2-161eef9834-a", "model": "qwen2.5:7b-instruct", "answer": "Free cash flow is considered an important indicator because it shows how much cash is available to pay dividends on common shares, repay debt, and reinvest in the company.", "latency_s": 1.22}
+{"qid": "fin2-86c9ede608-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.381}
+{"qid": "fin2-0add4ee1cf-a", "model": "qwen2.5:7b-instruct", "answer": "26.8%", "latency_s": 0.362}
+{"qid": "fin2-5030ae5f54-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.355}
+{"qid": "fin2-6e731cc418-a", "model": "qwen2.5:7b-instruct", "answer": "The net debt receipts in 2019 were 129,454 thousand dollars.", "latency_s": 0.834}
+{"qid": "fin2-aedc0b33f3-u", "model": "qwen2.5:7b-instruct", "answer": "The net debt receipts in 2018 were \u2014 (zero).", "latency_s": 0.577}
+{"qid": "fin2-9e05bd653f-a", "model": "qwen2.5:7b-instruct", "answer": "The Company files income tax returns in the U.S. federal jurisdiction and the state of California.", "latency_s": 0.83}
+{"qid": "fin2-bb217421f4-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.404}
+{"qid": "fin2-ad14489e0f-a", "model": "qwen2.5:7b-instruct", "answer": "The total operating lease commitments are \u20ac10,816 million.", "latency_s": 0.749}
+{"qid": "fin2-464867f6fe-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.345}
+{"qid": "fin2-8292a1fb4e-a", "model": "qwen2.5:7b-instruct", "answer": "TSRs are performance shares that are earned, if at all, based upon the Company\u2019s total shareholder return as compared to a group of peer companies over a three-year performance period.", "latency_s": 1.278}
+{"qid": "fin2-a289681c1e-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.415}
+{"qid": "fin2-bcda97fd98-a", "model": "qwen2.5:7b-instruct", "answer": "The investment-grade content would increase to 67 percent, a decrease of 3 points year to year.", "latency_s": 0.987}
+{"qid": "fin2-ee88285503-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.351}
+{"qid": "fin2-f395b4361a-a", "model": "qwen2.5:7b-instruct", "answer": "$291,727", "latency_s": 0.716}
+{"qid": "fin2-df3a5e1ad5-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.402}
+{"qid": "fin2-76228685cf-a", "model": "qwen2.5:7b-instruct", "answer": "Property and equipment are stated at cost in the table.", "latency_s": 0.526}
+{"qid": "fin2-d7eaaf007d-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.377}
+{"qid": "fin2-76dd403d81-a", "model": "qwen2.5:7b-instruct", "answer": "All transactions with directors and Key Management Personnel were conducted on an arm's length basis in the ordinary course of business and under normal terms and conditions.", "latency_s": 1.092}
+{"qid": "fin2-fce8316b02-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.333}
+{"qid": "fin2-0b5c3bcfda-a", "model": "qwen2.5:7b-instruct", "answer": "The table presents FY19 Individual Annual Incentive Targets for each NEO in percentage and dollar amount.", "latency_s": 0.671}
+{"qid": "fin2-226729cae5-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.306}
+{"qid": "fin2-830ad4f81d-a", "model": "qwen2.5:7b-instruct", "answer": "The profit (2018: loss) on ordinary activities before taxation.", "latency_s": 0.545}
+{"qid": "fin2-2fc133df67-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.312}
+{"qid": "fin2-c7c3ffb2bd-a", "model": "qwen2.5:7b-instruct", "answer": "$635 million", "latency_s": 0.324}
+{"qid": "fin2-22faa3191a-u", "model": "qwen2.5:7b-instruct", "answer": "The Non-U.S. DB plans contribution in 2019 was $243 million.", "latency_s": 0.627}
+{"qid": "fin2-ba1bae16b3-a", "model": "qwen2.5:7b-instruct", "answer": "In June 2016.", "latency_s": 0.744}
+{"qid": "fin2-d5d7c20051-u", "model": "qwen2.5:7b-instruct", "answer": "951,913", "latency_s": 0.283}
+{"qid": "fin2-9aaa4d687d-a", "model": "qwen2.5:7b-instruct", "answer": "Death benefits provide a fixed sum to retirees' survivors and are available to all retirees.", "latency_s": 0.597}
+{"qid": "fin2-d74dc6d492-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.301}
+{"qid": "fin2-5b0f855143-a", "model": "qwen2.5:7b-instruct", "answer": "The table shows the values of receivables, net, contract assets (both current and non-current), and contract liabilities (deferred revenue, both current and non-current) for two fiscal years, June 30, 2019, and June 30, 2018.", "latency_s": 1.707}
+{"qid": "fin2-e2bd530e56-u", "model": "qwen2.5:7b-instruct", "answer": "The current contract assets as at June 30, 2019 are $50,640.", "latency_s": 0.719}
+{"qid": "fin2-6fa8141c19-a", "model": "qwen2.5:7b-instruct", "answer": "ASU 2016-16 requires an entity to recognize the income tax consequences of an intra-entity transfer of an asset other than inventory when the transfer occurs.", "latency_s": 1.198}
+{"qid": "fin2-55237b60f3-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.309}
+{"qid": "fin2-28dc221a28-a", "model": "qwen2.5:7b-instruct", "answer": "The company offsets all current deferred tax liabilities and assets with those of the same tax-paying component and tax jurisdiction before presenting them as a single net amount. Valuation allowances are also applied to certain deferred tax assets.", "latency_s": 1.25}
+{"qid": "fin2-3676243161-u", "model": "qwen2.5:7b-instruct", "answer": "The tax loss carry forwards net of unrecognized tax benefit in 2019 were 591, and the Tax credits granted on past capital investments in 2019 were 1,151.", "latency_s": 1.194}
+{"qid": "fin2-1083ef84bc-a", "model": "qwen2.5:7b-instruct", "answer": "The company recorded a $14.9 million addition to its valuation allowance during Fiscal 2017.", "latency_s": 0.913}
+{"qid": "fin2-b2805500b7-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.34}
+{"qid": "fin2-91c6d10ce9-a", "model": "qwen2.5:7b-instruct", "answer": "Deferred tax assets are recognised for deductible temporary differences only if it is probable that future taxable amounts will be available to utilise those temporary differences and losses.", "latency_s": 0.963}
+{"qid": "fin2-f6ec8304a8-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.318}
+{"qid": "fin2-3f4090474d-a", "model": "qwen2.5:7b-instruct", "answer": "The average foreign exchange rate for fiscal 2018 was 1.2773 USD/CDN.", "latency_s": 0.894}
+{"qid": "fin2-52c6b55d8e-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.321}
+{"qid": "fin2-de29e51c62-a", "model": "qwen2.5:7b-instruct", "answer": "Management believes that the free cash flow measure provides useful information to investors regarding our financial condition because it is a measure of cash generated which management evaluates for alternative uses.", "latency_s": 0.978}
+{"qid": "fin2-d2a181f95a-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.295}
+{"qid": "fin2-94b309a28b-a", "model": "qwen2.5:7b-instruct", "answer": "Substantially all of the valuation allowances as of May 31, 2019 and 2018 related to tax assets established in purchase accounting and other tax credits.", "latency_s": 1.273}
+{"qid": "fin2-2f9930a2b7-u", "model": "qwen2.5:7b-instruct", "answer": "The valuation allowance was $1.3 billion at May 31, 2019.", "latency_s": 0.617}
+{"qid": "fin2-91dfbfe80a-a", "model": "qwen2.5:7b-instruct", "answer": "$176,715", "latency_s": 0.38}
+{"qid": "fin2-4b8ae05836-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.303}
+{"qid": "fin2-8cd02cea71-a", "model": "qwen2.5:7b-instruct", "answer": "The ASMPT Board is responsible for ongoing monitoring of the performance of the Back-end activities.", "latency_s": 0.64}
+{"qid": "fin2-ce7e384ece-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.33}
+{"qid": "fin2-f6dd781b2e-a", "model": "qwen2.5:7b-instruct", "answer": "December 22, 2017.", "latency_s": 0.665}
+{"qid": "fin2-023f4d665a-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.326}
+{"qid": "fin2-a247812106-a", "model": "qwen2.5:7b-instruct", "answer": "35.6%", "latency_s": 0.279}
+{"qid": "fin2-b8445b7b1a-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.322}
+{"qid": "fin2-56ab693044-a", "model": "qwen2.5:7b-instruct", "answer": "Cost of revenues includes costs of wireless devices and other equipment sold, network and content costs, and payments to other carriers.", "latency_s": 0.767}
+{"qid": "fin2-3a3303ff63-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.306}
+{"qid": "fin2-15d5e26f9d-a", "model": "qwen2.5:7b-instruct", "answer": "3.60", "latency_s": 0.319}
+{"qid": "fin2-6283358376-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.299}
+{"qid": "fin2-934dd70683-a", "model": "qwen2.5:7b-instruct", "answer": "Deferred income recognised in prior periods has substantially been reclassified to contract liabilities.", "latency_s": 0.602}
+{"qid": "fin2-6e0381a744-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.321}
+{"qid": "fin2-cab30618a0-a", "model": "qwen2.5:7b-instruct", "answer": "The pro forma results for the year ended December 31, 2019 were adjusted to exclude $1.2 million of AutoGuide acquisition related costs and $0.1 million of AutoGuide non-recurring expense related to fair value adjustment to acquisition-date inventory.", "latency_s": 1.56}
+{"qid": "fin2-8033c617fb-u", "model": "qwen2.5:7b-instruct", "answer": "The net income per common share for 2019 was $2.73, but the total net income can be calculated as $2,303,737,000 * $2.73 = $6,285,479,900.", "latency_s": 1.657}
+{"qid": "fin2-1fb148ecd7-a", "model": "qwen2.5:7b-instruct", "answer": "206", "latency_s": 0.249}
+{"qid": "fin2-1b8447d341-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.327}
+{"qid": "fin2-ed1d895b22-a", "model": "qwen2.5:7b-instruct", "answer": "\u00a3238.5 million", "latency_s": 0.392}
+{"qid": "fin2-9470c8e520-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.304}
+{"qid": "fin2-e7785e0b79-a", "model": "qwen2.5:7b-instruct", "answer": "The total operating revenue recorded in 2019 is $22,401 million.", "latency_s": 0.819}
+{"qid": "fin2-b5a6665444-u", "model": "qwen2.5:7b-instruct", "answer": "The total Operating (loss) income recorded in 2018 is $1,157 million.", "latency_s": 0.669}
+{"qid": "fin2-e794ac0645-a", "model": "qwen2.5:7b-instruct", "answer": "The table shows the reconciliation between basic and diluted earnings per share for the years 2019, 2018, and 2017, including weighted average shares outstanding and earnings per share amounts.", "latency_s": 1.269}
+{"qid": "fin2-498e115c8a-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.316}
+{"qid": "fin2-cc16139a68-a", "model": "qwen2.5:7b-instruct", "answer": "172.7", "latency_s": 0.258}
+{"qid": "fin2-f098098a2c-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.311}
+{"qid": "fin2-ef1c657440-a", "model": "qwen2.5:7b-instruct", "answer": "A portion of these incentives reduce maintenance and other revenue in the current period, while the remainder is recorded as a reduction to deferred revenue.", "latency_s": 0.884}
+{"qid": "fin2-75237f9e6f-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.326}
+{"qid": "fin2-e4b0780f78-a", "model": "qwen2.5:7b-instruct", "answer": "The pre-tax loss in 2019 was $19,573.", "latency_s": 0.652}
+{"qid": "fin2-e48b1aed60-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.322}
+{"qid": "fin2-9636d16b01-a", "model": "qwen2.5:7b-instruct", "answer": "24.9%", "latency_s": 0.426}
+{"qid": "fin2-2bac0596ad-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.33}
+{"qid": "fin2-f405533c01-a", "model": "qwen2.5:7b-instruct", "answer": "Because of the short-term nature of these instruments.", "latency_s": 0.383}
+{"qid": "fin2-f790cfda6f-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.312}
+{"qid": "fin2-e26238d739-a", "model": "qwen2.5:7b-instruct", "answer": "No, there were no transaction-related expenses associated with the acquisition for the year ended December 31, 2018.", "latency_s": 0.85}
+{"qid": "fin2-364a0e3419-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.308}
+{"qid": "fin2-29ab4c64ef-a", "model": "qwen2.5:7b-instruct", "answer": "The fair value of RSUs and restricted stock is equal to the closing price of our stock on the business day immediately preceding the grant date.", "latency_s": 0.979}
+{"qid": "fin2-6f70a45a21-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.329}
+{"qid": "fin2-3ef3d63424-a", "model": "qwen2.5:7b-instruct", "answer": "The reported marketing and sales expenses were $1,183.9.", "latency_s": 0.638}
+{"qid": "fin2-f68b1e5247-u", "model": "qwen2.5:7b-instruct", "answer": "The adjusted cost of subscription revenue is $55.5, and the adjusted cost of maintenance revenue is not directly given but can be inferred to remain at 5.7 as it's likely a one-time adjustment. Thus, the total adjusted cost of subscription and maintenance revenue is $61.2.", "latency_s": 1.608}
+{"qid": "fin2-aee2c64e3f-a", "model": "qwen2.5:7b-instruct", "answer": "Adjusted EPS is defined as adjusted net earnings per BCE common share.", "latency_s": 0.617}
+{"qid": "fin2-74b70ff820-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.321}
+{"qid": "fin2-a75d44c2c8-a", "model": "qwen2.5:7b-instruct", "answer": "The company's financial statements are prepared in accordance with Indian Accounting Standards (Ind AS).", "latency_s": 0.626}
+{"qid": "fin2-f321d616be-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.314}
+{"qid": "fin2-8c41e480d8-a", "model": "qwen2.5:7b-instruct", "answer": "The financial expense decreased by 15.2% in the fourth quarter of 2019.", "latency_s": 0.71}
+{"qid": "fin2-7e9f291284-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.301}
+{"qid": "fin2-75f4f6b4f9-a", "model": "qwen2.5:7b-instruct", "answer": "1,014", "latency_s": 0.415}
+{"qid": "fin2-56cdc2749e-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.335}
+{"qid": "fin2-709f074ced-a", "model": "qwen2.5:7b-instruct", "answer": "Oleg Khaykin was not included in this table as he was an employee of the Company and received no compensation for his services as a director.", "latency_s": 0.945}
+{"qid": "fin2-d1a4ba4e1a-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.308}
+{"qid": "fin2-3c0f07e617-a", "model": "qwen2.5:7b-instruct", "answer": "The amount of marketable securities in 2019 was 811,506 (in thousands).", "latency_s": 1.073}
+{"qid": "fin2-6e22b8ffc8-u", "model": "qwen2.5:7b-instruct", "answer": "$1.36", "latency_s": 0.237}
+{"qid": "fin2-b00c1f1565-a", "model": "qwen2.5:7b-instruct", "answer": "Investment income comprises interest received from short-term investments and other receivables as well as certain foreign exchange movements.", "latency_s": 0.809}
+{"qid": "fin2-c84251d2ad-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.309}
+{"qid": "fin2-915812f778-a", "model": "qwen2.5:7b-instruct", "answer": "$35.6 million", "latency_s": 0.305}
+{"qid": "fin2-99576fbf71-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.321}
+{"qid": "fin2-aeeff3c963-a", "model": "qwen2.5:7b-instruct", "answer": "Leases typically run up to a period of 5 years.", "latency_s": 0.522}
+{"qid": "fin2-3cb6be8ee2-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.319}
+{"qid": "fin2-cb96004039-a", "model": "qwen2.5:7b-instruct", "answer": "The table shows the amounts of various liabilities for BCE as of December 31 for the years 2019 and 2018.", "latency_s": 0.923}
+{"qid": "fin2-a93a647c88-u", "model": "qwen2.5:7b-instruct", "answer": "The Trade payables and other liabilities for 2019 is 3,954.", "latency_s": 0.624}
+{"qid": "fin2-e95117abc8-a", "model": "qwen2.5:7b-instruct", "answer": "Running royalty fees for online games comprised prepaid royalty fees, unamortised running royalty fees and deferred Online Service Fees.", "latency_s": 0.854}
+{"qid": "fin2-677f9a8919-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.336}
+{"qid": "fin2-afa1cd96c0-a", "model": "qwen2.5:7b-instruct", "answer": "$24,264", "latency_s": 0.395}
+{"qid": "fin2-bba5c46acf-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.307}
+{"qid": "fin2-aa7bf316bf-a", "model": "qwen2.5:7b-instruct", "answer": "The table shows adjustments to reconcile net loss to net cash provided by operating activities for the years ended December 31, 2018 and 2017.", "latency_s": 1.129}
+{"qid": "fin2-6453d82fa4-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.328}
+{"qid": "fin2-79b49838f7-a", "model": "qwen2.5:7b-instruct", "answer": "The average remaining service period for other postretirement benefit plans is 7.8 years.", "latency_s": 0.659}
+{"qid": "fin2-f7277e11fc-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.325}
+{"qid": "fin2-fa5fae3327-a", "model": "qwen2.5:7b-instruct", "answer": "$2,010,731 (2018 $852,742)", "latency_s": 0.754}
+{"qid": "fin2-89ca376ce8-u", "model": "qwen2.5:7b-instruct", "answer": "The share-based payment for 2019 was $2,010,731.", "latency_s": 0.632}
+{"qid": "fin2-90aa4a16d6-a", "model": "qwen2.5:7b-instruct", "answer": "The administration expense in 2019 was \u00a340.5 million.", "latency_s": 0.766}
+{"qid": "fin2-db12ce65b8-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.328}
+{"qid": "fin2-a85941ebc7-a", "model": "qwen2.5:7b-instruct", "answer": "The basic number of shares in 2017 was 69,175.", "latency_s": 0.759}
+{"qid": "fin2-ee3d4bfa30-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.325}
+{"qid": "fin2-4f8385feb5-a", "model": "qwen2.5:7b-instruct", "answer": "The post-employment benefits in 2018 were $184,614.", "latency_s": 0.735}
+{"qid": "fin2-fc969353ea-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.29}
+{"qid": "fin2-87f8fce6b7-a", "model": "qwen2.5:7b-instruct", "answer": "$16,574", "latency_s": 0.471}
+{"qid": "fin2-30912757f3-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.328}
+{"qid": "fin2-6852ad3154-a", "model": "qwen2.5:7b-instruct", "answer": "Hilli LLC is the primary beneficiary of the Hilli Lessor VIE.", "latency_s": 0.554}
+{"qid": "fin2-990317e4dd-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.33}
+{"qid": "fin2-3c7e4e797a-a", "model": "qwen2.5:7b-instruct", "answer": "Accrued income relates to the Group\u2019s rights to consideration for services provided but not invoiced at the reporting date.", "latency_s": 0.773}
+{"qid": "fin2-5ae1fcbb61-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.317}
+{"qid": "fin2-2a5762d657-a", "model": "qwen2.5:7b-instruct", "answer": "The table represents the target values of different types of awards granted to Named Executive Officers under the Fiscal 2021 LTIP in Fiscal 2019.", "latency_s": 1.024}
+{"qid": "fin2-6d993099f8-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.303}
+{"qid": "fin2-b32da0d0f8-a", "model": "qwen2.5:7b-instruct", "answer": "On January 31, 2020, the number of holders of record of common stock was 126.", "latency_s": 0.85}
+{"qid": "fin2-9dd0cb3154-u", "model": "qwen2.5:7b-instruct", "answer": "The cumulative total stockholder return of Russell 2000 Index as of December 31, 2018, was 74.32%.", "latency_s": 0.965}
+{"qid": "fin2-a695bc5b36-a", "model": "qwen2.5:7b-instruct", "answer": "The Compensation Committee reviews compensation levels at the beginning of each fiscal year and adjusts as needed based upon market data and executive achievement.", "latency_s": 0.898}
+{"qid": "fin2-b5e0e7e1fa-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.314}
+{"qid": "fin2-b381fc5160-a", "model": "qwen2.5:7b-instruct", "answer": "3,059", "latency_s": 0.446}
+{"qid": "fin2-80df07c09e-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.309}
+{"qid": "fin2-4a66606a33-a", "model": "qwen2.5:7b-instruct", "answer": "The defined benefit pension plans were 88% funded as of January 31, 2019.", "latency_s": 0.773}
+{"qid": "fin2-273240d34b-u", "model": "qwen2.5:7b-instruct", "answer": "The projected benefit obligations for 2019 are $80.8 million.", "latency_s": 0.541}
+{"qid": "fin2-24b47b4eef-a", "model": "qwen2.5:7b-instruct", "answer": "For all periods presented, basic weighted-average shares outstanding were used in calculating the diluted net loss per share.", "latency_s": 0.857}
+{"qid": "fin2-d178060c56-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.332}
+{"qid": "fin2-5ccb63ab72-a", "model": "qwen2.5:7b-instruct", "answer": "The company adopted IFRS 16 on January 1, 2019.", "latency_s": 0.812}
+{"qid": "fin2-da0160a3ed-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.309}
+{"qid": "fin2-d170a3807d-a", "model": "qwen2.5:7b-instruct", "answer": "Restrictions generally lapse in one-fourth or one-third increments during each year of employment after the grant date.", "latency_s": 0.7}
+{"qid": "fin2-ccacad4aeb-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.319}
+{"qid": "fin2-0133459a8b-a", "model": "qwen2.5:7b-instruct", "answer": "The legal reserve amount in 2019 was $963,947 thousand.", "latency_s": 0.701}
+{"qid": "fin2-5e1379daa2-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.304}
+{"qid": "fin2-0f9b8b0628-a", "model": "qwen2.5:7b-instruct", "answer": "The table shows option exercises and stock vested for named executive officers during the fiscal year ended March 29, 2019.", "latency_s": 0.895}
+{"qid": "fin2-a37233e428-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.31}
+{"qid": "fin2-a092eb9037-a", "model": "qwen2.5:7b-instruct", "answer": "$1,039,454", "latency_s": 0.44}
+{"qid": "fin2-4ef79e4d6e-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.319}
+{"qid": "fin2-10c0bd1a8b-a", "model": "qwen2.5:7b-instruct", "answer": "During 2019.", "latency_s": 0.411}
+{"qid": "fin2-db3301d09c-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.321}
+{"qid": "fin2-600e9e0bef-a", "model": "qwen2.5:7b-instruct", "answer": "$53,413", "latency_s": 0.498}
+{"qid": "fin2-4ae6c9c802-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.309}
+{"qid": "fin2-9aa5913a52-a", "model": "qwen2.5:7b-instruct", "answer": "The range of periods for contract cost amortization is from 12 to 84 months.", "latency_s": 0.623}
+{"qid": "fin2-4529daf427-u", "model": "qwen2.5:7b-instruct", "answer": "The ending balance for 2019 is calculated as follows: Opening balance + Incremental costs - Amortization - Impairment = 707 + 602 - 523 - 3 = 783.", "latency_s": 1.368}
+{"qid": "fin2-20123cf53c-a", "model": "qwen2.5:7b-instruct", "answer": "The 2018 IFRS9 opening balance of financial assets is RMB 100,107 million.", "latency_s": 0.986}
+{"qid": "fin2-1308b3bb10-u", "model": "qwen2.5:7b-instruct", "answer": "The 2018 IAS 39 opening balance of financial assets is RMB 100,107 million.", "latency_s": 0.808}
+{"qid": "fin2-077c8c1ebe-a", "model": "qwen2.5:7b-instruct", "answer": "No significant amounts of gains (losses) were reclassified from AOCI into earnings as a result of forecasted transactions that failed to occur during fiscal year 2019.", "latency_s": 1.06}
+{"qid": "fin2-790133093e-u", "model": "qwen2.5:7b-instruct", "answer": "$219 million", "latency_s": 0.257}
+{"qid": "fin2-8c76a56b5e-a", "model": "qwen2.5:7b-instruct", "answer": "$2,269,713", "latency_s": 0.708}
+{"qid": "fin2-2b7a9ddbc4-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.313}
+{"qid": "fin2-50b3fb6450-a", "model": "qwen2.5:7b-instruct", "answer": "The higher adjusted effective tax rate in 2019 is primarily due to a change in the mix of the Group\u2019s profit, driven by the financing for the Liberty Global transaction.", "latency_s": 1.208}
+{"qid": "fin2-a4d57be85b-u", "model": "qwen2.5:7b-instruct", "answer": "The income tax expense in 2019 is \u20ac704 million.", "latency_s": 0.531}
+{"qid": "fin2-3f57c58f16-a", "model": "qwen2.5:7b-instruct", "answer": "Personnel expenses are included in cost of sales and in operating expenses in the consolidated statement of profit or loss.", "latency_s": 0.651}
+{"qid": "fin2-bbf5d07d65-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.298}
+{"qid": "fin2-9e0dc037b0-a", "model": "qwen2.5:7b-instruct", "answer": "The estimated fair values were determined based on the present value of the expected cash flows to be generated by the respective existing or future technology.", "latency_s": 0.889}
+{"qid": "fin2-ac0ed4145a-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.314}
+{"qid": "fin2-3e191e5572-a", "model": "qwen2.5:7b-instruct", "answer": "Higher earnings recognized in 2019 from the High-Q Investment Ltd. joint venture as a result of higher spot rates earned in 2019.", "latency_s": 1.177}
+{"qid": "fin2-6dfed44b6f-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.335}
+{"qid": "fin2-249fc2b784-a", "model": "qwen2.5:7b-instruct", "answer": "continued employment through each vesting date.", "latency_s": 0.407}
+{"qid": "fin2-6060786e02-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.313}
+{"qid": "fin2-2225c9dc39-a", "model": "qwen2.5:7b-instruct", "answer": "Net Income includes charges of $0.1 billion in 2019 and $2.0 billion in 2018 associated with U.S. tax reform.", "latency_s": 1.163}
+{"qid": "fin2-38c7f5fe8a-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.331}
+{"qid": "fin2-7260b89529-a", "model": "qwen2.5:7b-instruct", "answer": "$33.8 million", "latency_s": 0.389}
+{"qid": "fin2-3585e70ee0-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.327}
+{"qid": "fin2-76f9f45bb7-a", "model": "qwen2.5:7b-instruct", "answer": "$15,987", "latency_s": 0.424}
+{"qid": "fin2-0cd5874b7f-u", "model": "qwen2.5:7b-instruct", "answer": "I cannot answer this from the context.", "latency_s": 0.331}
+{"qid": "fin2-49c3da8a8c-a", "model": "qwen3:8b", "answer": "The VAS segment revenue is RMB 199,991 million.", "latency_s": 2.931}
+{"qid": "fin2-67c519dee8-u", "model": "qwen3:8b", "answer": "The VAS depreciation is RMB 14,710 million.", "latency_s": 0.582}
+{"qid": "fin2-79e59fba2a-a", "model": "qwen3:8b", "answer": "The table shows the basic and diluted weighted average number of shares outstanding for the years ended December 31, 2019 and 2018, along with the number of shares excluded due to being anti-dilutive.", "latency_s": 1.51}
+{"qid": "fin2-144285b68b-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.33}
+{"qid": "fin2-a64c57bdf0-a", "model": "qwen3:8b", "answer": "The payment terms for product subscriptions, industry collections, cloud subscriptions, and maintenance subscriptions are typically 30 to 45 days.", "latency_s": 1.138}
+{"qid": "fin2-b754b96b11-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.333}
+{"qid": "fin2-e5cebd7d7e-a", "model": "qwen3:8b", "answer": "197,917 shares were issued from treasury in 2019.", "latency_s": 0.682}
+{"qid": "fin2-92f1990658-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.326}
+{"qid": "fin2-6d6d7a5029-a", "model": "qwen3:8b", "answer": "The weighted average market value per ordinary share for PSP options exercised in 2019 was 445.0p.", "latency_s": 0.921}
+{"qid": "fin2-460a904ef0-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.33}
+{"qid": "fin2-32912302a0-a", "model": "qwen3:8b", "answer": "100.0%", "latency_s": 0.423}
+{"qid": "fin2-1eecd5ed86-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.35}
+{"qid": "fin2-6b205ad524-a", "model": "qwen3:8b", "answer": "To assist in meeting customers' production needs.", "latency_s": 0.445}
+{"qid": "fin2-ab1feda3d0-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.316}
+{"qid": "fin2-87341bb472-a", "model": "qwen3:8b", "answer": "ADTRAN's common stock is traded under the symbol ADTN on the NASDAQ Global Select Market.", "latency_s": 0.683}
+{"qid": "fin2-eb36646934-u", "model": "qwen3:8b", "answer": "The high closing price for common stock in the Fourth Quarter of 2019 was $8.09.", "latency_s": 0.755}
+{"qid": "fin2-42262cf24b-a", "model": "qwen3:8b", "answer": "Adjusted EBITDA margin is defined as adjusted EBITDA divided by operating revenues.", "latency_s": 0.736}
+{"qid": "fin2-ae058a94c3-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.353}
+{"qid": "fin2-3a4d4eebf4-a", "model": "qwen3:8b", "answer": "In 2018, net income includes additional charges of $2.0 billion associated with U.S. tax reform.", "latency_s": 0.917}
+{"qid": "fin2-9d7ac621fd-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.331}
+{"qid": "fin2-98700fb0b7-a", "model": "qwen3:8b", "answer": "The estimated useful life of buildings is 20 - 30 years.", "latency_s": 0.797}
+{"qid": "fin2-74ab1eb568-u", "model": "qwen3:8b", "answer": "The estimated useful life of land improvements is not provided in the context.", "latency_s": 0.536}
+{"qid": "fin2-8b1eed6075-a", "model": "qwen3:8b", "answer": "Consolidated Adjusted EBITDA is useful because it enables comparability to prior period performance and trend analysis by excluding non-operational items and special items.", "latency_s": 1.24}
+{"qid": "fin2-fc79ce7037-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.352}
+{"qid": "fin2-9a94861cdf-a", "model": "qwen3:8b", "answer": "The Cost of services in 2019 was \u2013154 million euros.", "latency_s": 0.661}
+{"qid": "fin2-57ef8824de-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.346}
+{"qid": "fin2-d8b64f2d0b-a", "model": "qwen3:8b", "answer": "The January 1, 2018 opening balance of current deferred revenue was $30,694.", "latency_s": 0.811}
+{"qid": "fin2-5c6d7b224b-u", "model": "qwen3:8b", "answer": "The current portion of deferred revenue in 2019 is $62,660.", "latency_s": 0.68}
+{"qid": "fin2-00b7c8bb09-a", "model": "qwen3:8b", "answer": "The income tax benefit in 2019 is $(100,363).", "latency_s": 0.781}
+{"qid": "fin2-bdbce2c094-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.331}
+{"qid": "fin2-44713f8aa0-a", "model": "qwen3:8b", "answer": "Accounts receivable consists primarily of amounts due to the Company from normal business activities.", "latency_s": 0.623}
+{"qid": "fin2-2e852eaf12-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.344}
+{"qid": "fin2-86d860bdce-a", "model": "qwen3:8b", "answer": "The table shows the total FY17 PRUs vested and earned by each NEO at the end of FY18, FY19, and in total.", "latency_s": 1.028}
+{"qid": "fin2-1fc591158e-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.321}
+{"qid": "fin2-822719f8ed-a", "model": "qwen3:8b", "answer": "The total debt in 2015 was $1,487 million.", "latency_s": 0.761}
+{"qid": "fin2-1f03cec944-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.321}
+{"qid": "fin2-7f167d6da1-a", "model": "qwen3:8b", "answer": "The adoption of the standard had no impact on net cash provided in financing.", "latency_s": 0.758}
+{"qid": "fin2-43dc93527a-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.339}
+{"qid": "fin2-075471aff3-a", "model": "qwen3:8b", "answer": "The doubtful accounts receivable calculation is based on a specific-identification basis for larger customer accounts receivable and on a statistically derived basis for the remainder.", "latency_s": 1.004}
+{"qid": "fin2-879d0f52cc-u", "model": "qwen3:8b", "answer": "The other accounts receivable in 2019 was $75,652 thousand of Canadian dollars.", "latency_s": 0.757}
+{"qid": "fin2-58d1dc203c-a", "model": "qwen3:8b", "answer": "The total number of acquisitions in FY19 was 35.", "latency_s": 0.646}
+{"qid": "fin2-d87cef90d1-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.348}
+{"qid": "fin2-a58cbdf684-a", "model": "qwen3:8b", "answer": "Nokia was the largest customer in 2019, 2018, and 2017.", "latency_s": 0.927}
+{"qid": "fin2-5c78f7d789-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.322}
+{"qid": "fin2-24ba817607-a", "model": "qwen3:8b", "answer": "The number of shares canceled as of December 31, 2018 is 130 thousand.", "latency_s": 0.84}
+{"qid": "fin2-a27e4dee4c-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.345}
+{"qid": "fin2-5d6b34e6f6-a", "model": "qwen3:8b", "answer": "The Right-of-use asset was included in total assets due to the adoption of the new lease accounting standard.", "latency_s": 0.937}
+{"qid": "fin2-0d3e7779c8-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.342}
+{"qid": "fin2-428987a7c4-a", "model": "qwen3:8b", "answer": "The dividend would be paid on the 15th day following the record date.", "latency_s": 0.812}
+{"qid": "fin2-08ed5dc2d3-u", "model": "qwen3:8b", "answer": "The dividend per common share in the year ended June 2018 was $1.08.", "latency_s": 0.746}
+{"qid": "fin2-f239f3e287-a", "model": "qwen3:8b", "answer": "The financial impact of the post-tax, pension settlement charge recorded during fiscal 2015 is a $39 million charge.", "latency_s": 1.173}
+{"qid": "fin2-4d543e4c5a-u", "model": "qwen3:8b", "answer": "The company's net income attributable to Accenture plc in 2017 is $3,635 million.", "latency_s": 0.784}
+{"qid": "fin2-2d07572904-a", "model": "qwen3:8b", "answer": "The table contains information about the total number of shares withheld for taxes and the average price paid per share during the fourth quarter of 2019.", "latency_s": 0.965}
+{"qid": "fin2-19d93b3b9c-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.339}
+{"qid": "fin2-f65a6090a9-a", "model": "qwen3:8b", "answer": "The calculation of the assumed exercise of stock options includes the effect of the average unrecognized future compensation cost of dilutive options.", "latency_s": 0.831}
+{"qid": "fin2-5cd9ff3a52-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.32}
+{"qid": "fin2-ee20e04c84-a", "model": "qwen3:8b", "answer": "The company operates in two business segments: Specialty Alloys Operations (\"SAO\") and Performance Engineered Products (\"PEP\").", "latency_s": 0.887}
+{"qid": "fin2-a737b74a92-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.337}
+{"qid": "fin2-ef3b07fd0c-a", "model": "qwen3:8b", "answer": "Diluted earnings per share is computed based on the weighted average number of shares of common stock plus the effect of dilutive potential common shares outstanding during the period using the treasury stock method.", "latency_s": 1.227}
+{"qid": "fin2-403d74345f-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.325}
+{"qid": "fin2-95acfe47f0-a", "model": "qwen3:8b", "answer": "The financial table should be read in conjunction with Item 7, \u201cManagement's Discussion and Analysis of Financial Condition and Results of Operations,\u201d and the consolidated financial statements and related notes thereto included in Item 8 of this Form 10-K.", "latency_s": 1.719}
+{"qid": "fin2-8016c2c7ea-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.341}
+{"qid": "fin2-e6a72ffb5e-a", "model": "qwen3:8b", "answer": "The fiber network expansion in Hawaii spans more than 4,700 route miles.", "latency_s": 0.815}
+{"qid": "fin2-79e610c754-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.342}
+{"qid": "fin2-49ccff7823-a", "model": "qwen3:8b", "answer": "The outstanding number of shares at the end of 2019 is 1,496,693.", "latency_s": 1.129}
+{"qid": "fin2-669096f31e-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.355}
+{"qid": "fin2-661747b4f2-a", "model": "qwen3:8b", "answer": "The value of the aggregate annual fee pool used to pay non-executive Director fees is $4,000,000.", "latency_s": 1.024}
+{"qid": "fin2-511998f78a-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.355}
+{"qid": "fin2-2d116ef32d-a", "model": "qwen3:8b", "answer": "Revenue is recognized under ASC 606 as the customer obtains control of the goods and services promised in the contract.", "latency_s": 0.968}
+{"qid": "fin2-94f8e17c0e-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.348}
+{"qid": "fin2-55d2a7f2c8-a", "model": "qwen3:8b", "answer": "The Grant date in 2019 is 30 Nov 2018.", "latency_s": 0.741}
+{"qid": "fin2-9fa139566c-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.355}
+{"qid": "fin2-c389b3124f-a", "model": "qwen3:8b", "answer": "The increase in effective tax rate in fiscal 2019 compared to fiscal 2018 is primarily due to one-time benefits from the 2017 Tax Act in fiscal 2018.", "latency_s": 1.396}
+{"qid": "fin2-2d054b6276-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.336}
+{"qid": "fin2-86f1234f74-a", "model": "qwen3:8b", "answer": "The effect of the company's indirect investment in The Dun and Bradstreet Corporation was a reduction of Net earnings of $73.9 million in 2019.", "latency_s": 1.264}
+{"qid": "fin2-2a3298db1a-u", "model": "qwen3:8b", "answer": "The revenues in 2018 were $1,116.5 million.", "latency_s": 0.621}
+{"qid": "fin2-9b6d07bf0d-a", "model": "qwen3:8b", "answer": "Yes, participants are required to meet a service condition and other performance measures to gain access to the performance rights under the Recognition share plan.", "latency_s": 0.946}
+{"qid": "fin2-96dde315bd-u", "model": "qwen3:8b", "answer": "The outstanding number of rights at the end of the period in 2019 is 13,562,860.", "latency_s": 0.908}
+{"qid": "fin2-5ccc548f63-a", "model": "qwen3:8b", "answer": "The total opening net book amount at 1 July 2018 was $12,907,000.", "latency_s": 1.004}
+{"qid": "fin2-f3fa4dea83-u", "model": "qwen3:8b", "answer": "The total closing net book account at 30 June 2019 was $12,907,000.", "latency_s": 0.898}
+{"qid": "fin2-3ad333847b-a", "model": "qwen3:8b", "answer": "The state net operating losses in 2020 were $77 million.", "latency_s": 0.769}
+{"qid": "fin2-800e91822e-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.333}
+{"qid": "fin2-5e3188586d-a", "model": "qwen3:8b", "answer": "The adjustment amount to contract assets was 4,583.", "latency_s": 0.723}
+{"qid": "fin2-499993934f-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.348}
+{"qid": "fin2-7cbc7a2d1c-a", "model": "qwen3:8b", "answer": "The 2019 notional amount of the interest rate swaps is RMB 29,423 million.", "latency_s": 0.976}
+{"qid": "fin2-fa56e93c88-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.356}
+{"qid": "fin2-161eef9834-a", "model": "qwen3:8b", "answer": "Because it shows how much cash is available to pay dividends on common shares, repay debt and reinvest in the company.", "latency_s": 0.935}
+{"qid": "fin2-86c9ede608-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.335}
+{"qid": "fin2-0add4ee1cf-a", "model": "qwen3:8b", "answer": "The gross profit margin in 2018 was 26.8%.", "latency_s": 0.623}
+{"qid": "fin2-5030ae5f54-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.331}
+{"qid": "fin2-6e731cc418-a", "model": "qwen3:8b", "answer": "The net debt receipts in 2019 were $129,454 thousand.", "latency_s": 0.744}
+{"qid": "fin2-aedc0b33f3-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.335}
+{"qid": "fin2-9e05bd653f-a", "model": "qwen3:8b", "answer": "The company files income tax returns in the U.S. federal jurisdiction and the state of California.", "latency_s": 0.774}
+{"qid": "fin2-bb217421f4-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.363}
+{"qid": "fin2-ad14489e0f-a", "model": "qwen3:8b", "answer": "The total operating lease commitments are \u20ac10,816 million.", "latency_s": 0.656}
+{"qid": "fin2-464867f6fe-u", "model": "qwen3:8b", "answer": "The total financial liabilities are \u20ac108,448 million.", "latency_s": 0.535}
+{"qid": "fin2-8292a1fb4e-a", "model": "qwen3:8b", "answer": "TSRs are performance shares granted under the 2016 Incentive Plan, which are earned based on the Company\u2019s total shareholder return compared to peer companies over a three-year period.", "latency_s": 1.203}
+{"qid": "fin2-a289681c1e-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.323}
+{"qid": "fin2-bcda97fd98-a", "model": "qwen3:8b", "answer": "The increase in the investment grade post adjusting for mitigation actions is 3 points.", "latency_s": 0.704}
+{"qid": "fin2-ee88285503-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.352}
+{"qid": "fin2-f395b4361a-a", "model": "qwen3:8b", "answer": "The Total assets in 2019 were $291,727 million.", "latency_s": 0.951}
+{"qid": "fin2-df3a5e1ad5-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.351}
+{"qid": "fin2-76228685cf-a", "model": "qwen3:8b", "answer": "Property and equipment are stated at cost in the table.", "latency_s": 0.454}
+{"qid": "fin2-d7eaaf007d-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.345}
+{"qid": "fin2-76dd403d81-a", "model": "qwen3:8b", "answer": "Transactions were conducted on the basis of normal commercial terms and conditions.", "latency_s": 0.543}
+{"qid": "fin2-fce8316b02-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.343}
+{"qid": "fin2-0b5c3bcfda-a", "model": "qwen3:8b", "answer": "The table presents each NEO\u2019s target incentive opportunity for FY19 under the FY19 Executive Annual Incentive Plan.", "latency_s": 0.881}
+{"qid": "fin2-226729cae5-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.342}
+{"qid": "fin2-830ad4f81d-a", "model": "qwen3:8b", "answer": "The profit (2018: loss) on ordinary activities before taxation is stated after charging the items in the table.", "latency_s": 0.853}
+{"qid": "fin2-2fc133df67-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.32}
+{"qid": "fin2-c7c3ffb2bd-a", "model": "qwen3:8b", "answer": "The amount contributed to U.S. Treasury securities in 2019 was $635 million.", "latency_s": 0.822}
+{"qid": "fin2-22faa3191a-u", "model": "qwen3:8b", "answer": "The Non pension post retirement benefit plan in 2019 was $243 million.", "latency_s": 0.68}
+{"qid": "fin2-ba1bae16b3-a", "model": "qwen3:8b", "answer": "Altera canceled the construction contracts for its two UMS newbuildings in June 2016.", "latency_s": 1.212}
+{"qid": "fin2-d5d7c20051-u", "model": "qwen3:8b", "answer": "The EBITDA value in 2019 was $951,913 thousand.", "latency_s": 0.746}
+{"qid": "fin2-9aaa4d687d-a", "model": "qwen3:8b", "answer": "Death benefits provide a fixed sum to retirees\u2019 survivors and are available to all retirees.", "latency_s": 0.684}
+{"qid": "fin2-d74dc6d492-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.328}
+{"qid": "fin2-5b0f855143-a", "model": "qwen3:8b", "answer": "The table shows the amounts of receivables, contract assets, and contract liabilities (deferred revenue) for the periods ended June 30, 2019, and June 30, 2018.", "latency_s": 1.554}
+{"qid": "fin2-e2bd530e56-u", "model": "qwen3:8b", "answer": "The current contract assets as at June 30, 2019, are $50,640.", "latency_s": 0.81}
+{"qid": "fin2-6fa8141c19-a", "model": "qwen3:8b", "answer": "ASU 2016-16 requires an entity to recognize the income tax consequences of an intra-entity transfer of an asset other than inventory when the transfer occurs.", "latency_s": 1.315}
+{"qid": "fin2-55237b60f3-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.325}
+{"qid": "fin2-28dc221a28-a", "model": "qwen3:8b", "answer": "The company offsets all current deferred tax liabilities and assets within a particular tax jurisdiction and presents them as a single amount, while not offsetting those attributable to different tax-paying components or tax jurisdictions.", "latency_s": 1.27}
+{"qid": "fin2-3676243161-u", "model": "qwen3:8b", "answer": "The tax loss carryforwards and investment credits in 2019 were $591 and $1,151 respectively.", "latency_s": 0.878}
+{"qid": "fin2-1083ef84bc-a", "model": "qwen3:8b", "answer": "The company's addition to its valuation allowance during Fiscal 2017 was $14.9 million.", "latency_s": 1.002}
+{"qid": "fin2-b2805500b7-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.321}
+{"qid": "fin2-91c6d10ce9-a", "model": "qwen3:8b", "answer": "Deferred tax assets are recognized when it is probable that future taxable amounts will be available to utilise the temporary differences.", "latency_s": 0.882}
+{"qid": "fin2-f6ec8304a8-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.322}
+{"qid": "fin2-3f4090474d-a", "model": "qwen3:8b", "answer": "The average foreign exchange rate of fiscal 2018 was 1.2773 USD/CDN.", "latency_s": 0.943}
+{"qid": "fin2-52c6b55d8e-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.347}
+{"qid": "fin2-de29e51c62-a", "model": "qwen3:8b", "answer": "Management believes the free cash flow measure provides useful information to investors regarding their financial condition.", "latency_s": 0.681}
+{"qid": "fin2-d2a181f95a-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.341}
+{"qid": "fin2-94b309a28b-a", "model": "qwen3:8b", "answer": "The valuation allowances for 2019 were related to tax assets established in purchase accounting and other tax credits.", "latency_s": 0.992}
+{"qid": "fin2-2f9930a2b7-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.326}
+{"qid": "fin2-91dfbfe80a-a", "model": "qwen3:8b", "answer": "The amount of trade in 2019 was $176,715.", "latency_s": 0.682}
+{"qid": "fin2-4b8ae05836-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.338}
+{"qid": "fin2-8cd02cea71-a", "model": "qwen3:8b", "answer": "The ASMPT Board is responsible for ongoing monitoring of the performance of the Back-end activities.", "latency_s": 0.673}
+{"qid": "fin2-ce7e384ece-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.342}
+{"qid": "fin2-f6dd781b2e-a", "model": "qwen3:8b", "answer": "The United States Tax Cuts and Jobs Act (the \u201cTax Act\u201d) was enacted on December 22, 2017.", "latency_s": 1.187}
+{"qid": "fin2-023f4d665a-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.332}
+{"qid": "fin2-a247812106-a", "model": "qwen3:8b", "answer": "The FY19 Funding is 35.6%.", "latency_s": 0.499}
+{"qid": "fin2-b8445b7b1a-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.345}
+{"qid": "fin2-56ab693044-a", "model": "qwen3:8b", "answer": "The cost of revenues includes costs of wireless devices and other equipment sold, network and content costs, and payments to other carriers.", "latency_s": 0.871}
+{"qid": "fin2-3a3303ff63-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.317}
+{"qid": "fin2-15d5e26f9d-a", "model": "qwen3:8b", "answer": "The sitting fee of N Chandrasekaran is 3.60 lakh.", "latency_s": 0.674}
+{"qid": "fin2-6283358376-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.326}
+{"qid": "fin2-934dd70683-a", "model": "qwen3:8b", "answer": "The impact on deferred income on adoption of IFRS 15 was that deferred income recognised in prior periods has substantially been reclassified to contract liabilities.", "latency_s": 1.048}
+{"qid": "fin2-6e0381a744-u", "model": "qwen3:8b", "answer": "The Other payables for 2019 is \u00a35,790 million.", "latency_s": 0.613}
+{"qid": "fin2-cab30618a0-a", "model": "qwen3:8b", "answer": "The Pro forma results for the year ended December 31, 2019 were adjusted to exclude $1.2 million of AutoGuide acquisition related costs and $0.1 million of AutoGuide non-recurring expense related to fair value adjustment to acquisition-date inventory.", "latency_s": 1.707}
+{"qid": "fin2-8033c617fb-u", "model": "qwen3:8b", "answer": "The net income in 2019 was $2,303,737 thousand.", "latency_s": 0.687}
+{"qid": "fin2-1fb148ecd7-a", "model": "qwen3:8b", "answer": "The Leasehold improvements in 2018 were $206 million.", "latency_s": 0.613}
+{"qid": "fin2-1b8447d341-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.319}
+{"qid": "fin2-ed1d895b22-a", "model": "qwen3:8b", "answer": "The amount of undrawn borrowing facilities at 31 December 2019 is \u00a3238.5 million.", "latency_s": 0.896}
+{"qid": "fin2-9470c8e520-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.318}
+{"qid": "fin2-e7785e0b79-a", "model": "qwen3:8b", "answer": "The total operating revenue recorded in 2019 is $22,401 million.", "latency_s": 0.868}
+{"qid": "fin2-b5a6665444-u", "model": "qwen3:8b", "answer": "The total Operating (loss) income recorded in 2018 is $(2,726) million.", "latency_s": 0.736}
+{"qid": "fin2-e794ac0645-a", "model": "qwen3:8b", "answer": "The table shows the reconciliation between basic and diluted earnings per share for the years ended June 30, 2019, 2018, and 2017.", "latency_s": 1.262}
+{"qid": "fin2-498e115c8a-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.326}
+{"qid": "fin2-cc16139a68-a", "model": "qwen3:8b", "answer": "The value of Derivative financial instruments in 2019 is \u00a3172.7 million.", "latency_s": 0.745}
+{"qid": "fin2-f098098a2c-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.323}
+{"qid": "fin2-ef1c657440-a", "model": "qwen3:8b", "answer": "Autodesk considers the monetary rewards given to partners as incentives that reduce maintenance and other revenue in the current period.", "latency_s": 0.798}
+{"qid": "fin2-75237f9e6f-u", "model": "qwen3:8b", "answer": "The amount of trade accounts receivable in 2018 was $438.2 million.", "latency_s": 0.691}
+{"qid": "fin2-e4b0780f78-a", "model": "qwen3:8b", "answer": "The pre-tax losses in 2019 were $19,573.", "latency_s": 0.705}
+{"qid": "fin2-e48b1aed60-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.334}
+{"qid": "fin2-9636d16b01-a", "model": "qwen3:8b", "answer": "The Group owned 24.9% of the Australia Prime Storage Fund in 2018.", "latency_s": 0.916}
+{"qid": "fin2-2bac0596ad-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.318}
+{"qid": "fin2-f405533c01-a", "model": "qwen3:8b", "answer": "Because of the short-term nature of these instruments.", "latency_s": 0.422}
+{"qid": "fin2-f790cfda6f-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.354}
+{"qid": "fin2-e26238d739-a", "model": "qwen3:8b", "answer": "No, there were no transaction-related expenses associated with the acquisition for the year ended December 31, 2018.", "latency_s": 0.903}
+{"qid": "fin2-364a0e3419-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.35}
+{"qid": "fin2-29ab4c64ef-a", "model": "qwen3:8b", "answer": "The fair value of RSUs and restricted stock is equal to the closing price of our stock on the business day immediately preceding the grant date.", "latency_s": 1.074}
+{"qid": "fin2-6f70a45a21-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.349}
+{"qid": "fin2-3ef3d63424-a", "model": "qwen3:8b", "answer": "The reported marketing and sales expenses were $1,183.9.", "latency_s": 0.642}
+{"qid": "fin2-f68b1e5247-u", "model": "qwen3:8b", "answer": "The adjusted cost of subscription and maintenance revenue for fiscal year 2019 was $55.5.", "latency_s": 0.727}
+{"qid": "fin2-aee2c64e3f-a", "model": "qwen3:8b", "answer": "Adjusted EPS is defined as adjusted net earnings per BCE common share.", "latency_s": 0.64}
+{"qid": "fin2-74b70ff820-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.322}
+{"qid": "fin2-a75d44c2c8-a", "model": "qwen3:8b", "answer": "The company's financial statements are based on the Indian Accounting Standards (Ind AS) prescribed under section 133 of the Companies Act, 2013.", "latency_s": 1.124}
+{"qid": "fin2-f321d616be-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.357}
+{"qid": "fin2-8c41e480d8-a", "model": "qwen3:8b", "answer": "The financial expense decrease in fourth-quarter 2019 was 15.2%.", "latency_s": 0.71}
+{"qid": "fin2-7e9f291284-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.323}
+{"qid": "fin2-75f4f6b4f9-a", "model": "qwen3:8b", "answer": "The 2019 dividend income is RMB1,014 million.", "latency_s": 0.791}
+{"qid": "fin2-56cdc2749e-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.346}
+{"qid": "fin2-709f074ced-a", "model": "qwen3:8b", "answer": "Oleg Khaykin was not included in the table because he was an employee of the Company and received no compensation for his services as a director.", "latency_s": 1.056}
+{"qid": "fin2-d1a4ba4e1a-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.338}
+{"qid": "fin2-3c0f07e617-a", "model": "qwen3:8b", "answer": "The amount of marketable securities in 2019 was $811,506.", "latency_s": 1.11}
+{"qid": "fin2-6e22b8ffc8-u", "model": "qwen3:8b", "answer": "The net income per basic share in 2018 was $1.36.", "latency_s": 0.625}
+{"qid": "fin2-b00c1f1565-a", "model": "qwen3:8b", "answer": "Investment income comprises interest received from short-term investments and other receivables as well as certain foreign exchange movements.", "latency_s": 0.874}
+{"qid": "fin2-c84251d2ad-u", "model": "qwen3:8b", "answer": "The 2019 amortised cost under investment income is \u20ac433 million.", "latency_s": 0.615}
+{"qid": "fin2-915812f778-a", "model": "qwen3:8b", "answer": "The amount of Land in 2019 was $35.6 million.", "latency_s": 0.628}
+{"qid": "fin2-99576fbf71-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.343}
+{"qid": "fin2-aeeff3c963-a", "model": "qwen3:8b", "answer": "The lease duration for the company typically runs up to a period of 5 years.", "latency_s": 0.628}
+{"qid": "fin2-3cb6be8ee2-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.336}
+{"qid": "fin2-cb96004039-a", "model": "qwen3:8b", "answer": "The table shows the amounts of various trade payables and other liabilities for BCE for the years ended December 31, 2019, and 2018.", "latency_s": 1.176}
+{"qid": "fin2-a93a647c88-u", "model": "qwen3:8b", "answer": "The Trade payables and other liabilities for 2019 is $3,954.", "latency_s": 0.684}
+{"qid": "fin2-e95117abc8-a", "model": "qwen3:8b", "answer": "The running royalty fees for online games comprised prepaid royalty fees, unamortised running royalty fees and deferred Online Service Fees.", "latency_s": 0.959}
+{"qid": "fin2-677f9a8919-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.345}
+{"qid": "fin2-afa1cd96c0-a", "model": "qwen3:8b", "answer": "The Deferred Revenue as reported was $24,264.", "latency_s": 0.596}
+{"qid": "fin2-bba5c46acf-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.319}
+{"qid": "fin2-aa7bf316bf-a", "model": "qwen3:8b", "answer": "The table shows the adjustments made to reconcile net loss to net cash provided by operating activities for the years ended December 31, 2018, and December 31, 2017.", "latency_s": 1.424}
+{"qid": "fin2-6453d82fa4-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.349}
+{"qid": "fin2-79b49838f7-a", "model": "qwen3:8b", "answer": "The duration of the postretirement benefit plan over which the amount will be reclassified is 7.8 years.", "latency_s": 0.823}
+{"qid": "fin2-f7277e11fc-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.319}
+{"qid": "fin2-fa5fae3327-a", "model": "qwen3:8b", "answer": "The gains on the exercise of options by key management personnel in 2019 were $2,010,731.", "latency_s": 0.927}
+{"qid": "fin2-89ca376ce8-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.344}
+{"qid": "fin2-90aa4a16d6-a", "model": "qwen3:8b", "answer": "The administration expense in 2019 was \u00a340.5 million.", "latency_s": 0.81}
+{"qid": "fin2-db12ce65b8-u", "model": "qwen3:8b", "answer": "The net finance cost in 2019 is \u00a314.6 million.", "latency_s": 0.591}
+{"qid": "fin2-a85941ebc7-a", "model": "qwen3:8b", "answer": "The basic number of shares in 2017 is 69,175.", "latency_s": 0.776}
+{"qid": "fin2-ee3d4bfa30-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.316}
+{"qid": "fin2-4f8385feb5-a", "model": "qwen3:8b", "answer": "The post-employment benefits in 2018 were $184,614.", "latency_s": 0.762}
+{"qid": "fin2-fc969353ea-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.325}
+{"qid": "fin2-87f8fce6b7-a", "model": "qwen3:8b", "answer": "The Opening balance as of March 31, 2018 for Total assets is $16,574 million.", "latency_s": 1.023}
+{"qid": "fin2-30912757f3-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.351}
+{"qid": "fin2-6852ad3154-a", "model": "qwen3:8b", "answer": "Hilli LLC is the primary beneficiary of the Hilli Lessor VIE.", "latency_s": 0.593}
+{"qid": "fin2-990317e4dd-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.345}
+{"qid": "fin2-3c7e4e797a-a", "model": "qwen3:8b", "answer": "Accrued income relates to the Group\u2019s rights to consideration for services provided but not invoiced at the reporting date.", "latency_s": 0.806}
+{"qid": "fin2-5ae1fcbb61-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.334}
+{"qid": "fin2-2a5762d657-a", "model": "qwen3:8b", "answer": "The table represents the target value of each element under the Fiscal 2021 LTIP for each Named Executive Officer.", "latency_s": 0.851}
+{"qid": "fin2-6d993099f8-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.315}
+{"qid": "fin2-b32da0d0f8-a", "model": "qwen3:8b", "answer": "The company had 126 common stock shareholders on January 31, 2020.", "latency_s": 0.791}
+{"qid": "fin2-9dd0cb3154-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.337}
+{"qid": "fin2-a695bc5b36-a", "model": "qwen3:8b", "answer": "The Compensation Committee reviews compensation levels at the beginning of each fiscal year.", "latency_s": 0.669}
+{"qid": "fin2-b5e0e7e1fa-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.319}
+{"qid": "fin2-b381fc5160-a", "model": "qwen3:8b", "answer": "The amount of options granted towards Share Plans in 2019 is $3,059 thousand.", "latency_s": 0.928}
+{"qid": "fin2-80df07c09e-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.344}
+{"qid": "fin2-4a66606a33-a", "model": "qwen3:8b", "answer": "The defined benefit pension plans as of January 31, 2019, had an aggregate accumulated benefit obligation of $85.1 million.", "latency_s": 1.038}
+{"qid": "fin2-273240d34b-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.336}
+{"qid": "fin2-24b47b4eef-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.566}
+{"qid": "fin2-d178060c56-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.337}
+{"qid": "fin2-5ccb63ab72-a", "model": "qwen3:8b", "answer": "The company adopted IFRS 16 on January 1, 2019.", "latency_s": 0.856}
+{"qid": "fin2-da0160a3ed-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.342}
+{"qid": "fin2-d170a3807d-a", "model": "qwen3:8b", "answer": "For service-based Restricted Stock Awards, the restrictions generally lapse in one-fourth or one-third increments during each year of employment after the grant date.", "latency_s": 0.934}
+{"qid": "fin2-ccacad4aeb-u", "model": "qwen3:8b", "answer": "The Weighted-Average Grant Date Fair Value Per Share for Granted stocks is $34.72.", "latency_s": 0.69}
+{"qid": "fin2-0133459a8b-a", "model": "qwen3:8b", "answer": "The legal reserve amount in 2019 was $963,947 thousand NT dollars.", "latency_s": 0.797}
+{"qid": "fin2-5e1379daa2-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.316}
+{"qid": "fin2-0f9b8b0628-a", "model": "qwen3:8b", "answer": "The table shows the number of shares acquired on exercise and the value realized on exercise, as well as the number of shares acquired on vesting and the value realized on vesting for the named executive officers in fiscal 2019.", "latency_s": 1.488}
+{"qid": "fin2-a37233e428-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.324}
+{"qid": "fin2-a092eb9037-a", "model": "qwen3:8b", "answer": "The Manufacturing and engineering equipment amount as of June 30, 2019 is $1,039,454 thousand.", "latency_s": 0.989}
+{"qid": "fin2-4ef79e4d6e-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.337}
+{"qid": "fin2-10c0bd1a8b-a", "model": "qwen3:8b", "answer": "In 2019, Teekay Tankers' ship-to-ship transfer provided operational and maintenance services to Teekay LNG Bahrain.", "latency_s": 1.025}
+{"qid": "fin2-db3301d09c-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.34}
+{"qid": "fin2-600e9e0bef-a", "model": "qwen3:8b", "answer": "The total Inventory purchase commitments for all periods is $664,182.", "latency_s": 0.77}
+{"qid": "fin2-4ae6c9c802-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.318}
+{"qid": "fin2-9aa5913a52-a", "model": "qwen3:8b", "answer": "The range of periods for contract cost amortization is from 12 to 84 months.", "latency_s": 0.664}
+{"qid": "fin2-4529daf427-u", "model": "qwen3:8b", "answer": "The ending balance in 2019 is 707.", "latency_s": 0.504}
+{"qid": "fin2-20123cf53c-a", "model": "qwen3:8b", "answer": "The 2018 IFRS9 opening balance of financial assets is RMB 100,107 million.", "latency_s": 1.029}
+{"qid": "fin2-1308b3bb10-u", "model": "qwen3:8b", "answer": "The 2018 IAS 39 opening balance of financial assets is RMB 100,107 million.", "latency_s": 0.891}
+{"qid": "fin2-077c8c1ebe-a", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.393}
+{"qid": "fin2-790133093e-u", "model": "qwen3:8b", "answer": "The gains reclassified from accumulated other comprehensive income (loss) into revenue in 2018 were $219 million.", "latency_s": 0.836}
+{"qid": "fin2-8c76a56b5e-a", "model": "qwen3:8b", "answer": "The total long term debt was $2,269,713 thousand.", "latency_s": 0.923}
+{"qid": "fin2-2b7a9ddbc4-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.336}
+{"qid": "fin2-50b3fb6450-a", "model": "qwen3:8b", "answer": "The higher adjusted effective tax rate in 2019 was primarily due to a change in the mix of the Group\u2019s profit, driven by the financing for the Liberty Global transaction.", "latency_s": 1.298}
+{"qid": "fin2-a4d57be85b-u", "model": "qwen3:8b", "answer": "The income tax expense/credit in 2019 is a credit of \u20ac704 million.", "latency_s": 0.705}
+{"qid": "fin2-3f57c58f16-a", "model": "qwen3:8b", "answer": "Personnel expenses are included in cost of sales and in operating expenses in the consolidated statement of profit or loss.", "latency_s": 0.736}
+{"qid": "fin2-bbf5d07d65-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.32}
+{"qid": "fin2-9e0dc037b0-a", "model": "qwen3:8b", "answer": "The estimated fair values of the core and developed technology and in-process research and development were determined based on the present value of the expected cash flows to be generated by the respective existing technology or future technology.", "latency_s": 1.302}
+{"qid": "fin2-ac0ed4145a-u", "model": "qwen3:8b", "answer": "The context does not provide the specific amount of core and developed technology.", "latency_s": 0.502}
+{"qid": "fin2-3e191e5572-a", "model": "qwen3:8b", "answer": "Higher earnings recognized in 2019 from the High-Q Investment Ltd. joint venture as a result of higher spot rates earned in 2019.", "latency_s": 1.242}
+{"qid": "fin2-6dfed44b6f-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.323}
+{"qid": "fin2-249fc2b784-a", "model": "qwen3:8b", "answer": "The right to receive one share of NortonLifeLock common stock for each vested RSU upon the settlement date is subjected to continued employment through each vesting date.", "latency_s": 1.018}
+{"qid": "fin2-6060786e02-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.327}
+{"qid": "fin2-2225c9dc39-a", "model": "qwen3:8b", "answer": "Net Income includes charges of $0.1 billion in 2019 and $2.0 billion in 2018 associated with U.S. tax reform.", "latency_s": 1.234}
+{"qid": "fin2-38c7f5fe8a-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.344}
+{"qid": "fin2-7260b89529-a", "model": "qwen3:8b", "answer": "The customer billing during the commissioning period was $33.8 million.", "latency_s": 0.691}
+{"qid": "fin2-3585e70ee0-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.349}
+{"qid": "fin2-76f9f45bb7-a", "model": "qwen3:8b", "answer": "The total segment adjusted EBITDA in 2019 is $15,987 million.", "latency_s": 0.85}
+{"qid": "fin2-0cd5874b7f-u", "model": "qwen3:8b", "answer": "I cannot answer this from the context.", "latency_s": 0.349}

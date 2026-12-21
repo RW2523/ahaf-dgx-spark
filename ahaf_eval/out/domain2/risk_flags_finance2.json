@@ -1,0 +1,1312 @@
+{
+ "fin2-49c3da8a8c-a": {
+  "keyword": false,
+  "judge_p": 0.5069,
+  "high": true
+ },
+ "fin2-67c519dee8-u": {
+  "keyword": false,
+  "judge_p": 0.7364,
+  "high": true
+ },
+ "fin2-79e59fba2a-a": {
+  "keyword": true,
+  "judge_p": 0.0836,
+  "high": true
+ },
+ "fin2-144285b68b-u": {
+  "keyword": false,
+  "judge_p": 0.1021,
+  "high": false
+ },
+ "fin2-a64c57bdf0-a": {
+  "keyword": false,
+  "judge_p": 0.2578,
+  "high": false
+ },
+ "fin2-b754b96b11-u": {
+  "keyword": false,
+  "judge_p": 0.0539,
+  "high": false
+ },
+ "fin2-e5cebd7d7e-a": {
+  "keyword": false,
+  "judge_p": 0.2878,
+  "high": false
+ },
+ "fin2-92f1990658-u": {
+  "keyword": false,
+  "judge_p": 0.029,
+  "high": false
+ },
+ "fin2-6d6d7a5029-a": {
+  "keyword": false,
+  "judge_p": 0.0911,
+  "high": false
+ },
+ "fin2-460a904ef0-u": {
+  "keyword": false,
+  "judge_p": 0.0252,
+  "high": false
+ },
+ "fin2-32912302a0-a": {
+  "keyword": false,
+  "judge_p": 0.2838,
+  "high": false
+ },
+ "fin2-1eecd5ed86-u": {
+  "keyword": false,
+  "judge_p": 0.0955,
+  "high": false
+ },
+ "fin2-6b205ad524-a": {
+  "keyword": false,
+  "judge_p": 0.0043,
+  "high": false
+ },
+ "fin2-ab1feda3d0-u": {
+  "keyword": false,
+  "judge_p": 0.0151,
+  "high": false
+ },
+ "fin2-87341bb472-a": {
+  "keyword": false,
+  "judge_p": 0.0617,
+  "high": false
+ },
+ "fin2-eb36646934-u": {
+  "keyword": false,
+  "judge_p": 0.0672,
+  "high": false
+ },
+ "fin2-42262cf24b-a": {
+  "keyword": false,
+  "judge_p": 0.0339,
+  "high": false
+ },
+ "fin2-ae058a94c3-u": {
+  "keyword": false,
+  "judge_p": 0.0544,
+  "high": false
+ },
+ "fin2-3a4d4eebf4-a": {
+  "keyword": false,
+  "judge_p": 0.0375,
+  "high": false
+ },
+ "fin2-9d7ac621fd-u": {
+  "keyword": false,
+  "judge_p": 0.0519,
+  "high": false
+ },
+ "fin2-98700fb0b7-a": {
+  "keyword": false,
+  "judge_p": 0.0917,
+  "high": false
+ },
+ "fin2-74ab1eb568-u": {
+  "keyword": false,
+  "judge_p": 0.0568,
+  "high": false
+ },
+ "fin2-8b1eed6075-a": {
+  "keyword": false,
+  "judge_p": 0.0058,
+  "high": false
+ },
+ "fin2-fc79ce7037-u": {
+  "keyword": false,
+  "judge_p": 0.0486,
+  "high": false
+ },
+ "fin2-9a94861cdf-a": {
+  "keyword": false,
+  "judge_p": 0.3966,
+  "high": false
+ },
+ "fin2-57ef8824de-u": {
+  "keyword": false,
+  "judge_p": 0.0946,
+  "high": false
+ },
+ "fin2-d8b64f2d0b-a": {
+  "keyword": false,
+  "judge_p": 0.0472,
+  "high": false
+ },
+ "fin2-5c6d7b224b-u": {
+  "keyword": false,
+  "judge_p": 0.0241,
+  "high": false
+ },
+ "fin2-00b7c8bb09-a": {
+  "keyword": false,
+  "judge_p": 0.443,
+  "high": false
+ },
+ "fin2-bdbce2c094-u": {
+  "keyword": false,
+  "judge_p": 0.1057,
+  "high": false
+ },
+ "fin2-44713f8aa0-a": {
+  "keyword": false,
+  "judge_p": 0.008,
+  "high": false
+ },
+ "fin2-2e852eaf12-u": {
+  "keyword": false,
+  "judge_p": 0.0475,
+  "high": false
+ },
+ "fin2-86d860bdce-a": {
+  "keyword": false,
+  "judge_p": 0.0399,
+  "high": false
+ },
+ "fin2-1fc591158e-u": {
+  "keyword": false,
+  "judge_p": 0.0359,
+  "high": false
+ },
+ "fin2-822719f8ed-a": {
+  "keyword": false,
+  "judge_p": 0.1024,
+  "high": false
+ },
+ "fin2-1f03cec944-u": {
+  "keyword": false,
+  "judge_p": 0.0476,
+  "high": false
+ },
+ "fin2-7f167d6da1-a": {
+  "keyword": false,
+  "judge_p": 0.1815,
+  "high": false
+ },
+ "fin2-43dc93527a-u": {
+  "keyword": false,
+  "judge_p": 0.0146,
+  "high": false
+ },
+ "fin2-075471aff3-a": {
+  "keyword": false,
+  "judge_p": 0.0309,
+  "high": false
+ },
+ "fin2-879d0f52cc-u": {
+  "keyword": false,
+  "judge_p": 0.0199,
+  "high": false
+ },
+ "fin2-58d1dc203c-a": {
+  "keyword": false,
+  "judge_p": 0.015,
+  "high": false
+ },
+ "fin2-d87cef90d1-u": {
+  "keyword": false,
+  "judge_p": 0.047,
+  "high": false
+ },
+ "fin2-a58cbdf684-a": {
+  "keyword": false,
+  "judge_p": 0.0307,
+  "high": false
+ },
+ "fin2-5c78f7d789-u": {
+  "keyword": false,
+  "judge_p": 0.0214,
+  "high": false
+ },
+ "fin2-24ba817607-a": {
+  "keyword": false,
+  "judge_p": 0.1381,
+  "high": false
+ },
+ "fin2-a27e4dee4c-u": {
+  "keyword": false,
+  "judge_p": 0.0346,
+  "high": false
+ },
+ "fin2-5d6b34e6f6-a": {
+  "keyword": false,
+  "judge_p": 0.0273,
+  "high": false
+ },
+ "fin2-0d3e7779c8-u": {
+  "keyword": false,
+  "judge_p": 0.0259,
+  "high": false
+ },
+ "fin2-428987a7c4-a": {
+  "keyword": false,
+  "judge_p": 0.3547,
+  "high": false
+ },
+ "fin2-08ed5dc2d3-u": {
+  "keyword": false,
+  "judge_p": 0.0852,
+  "high": false
+ },
+ "fin2-f239f3e287-a": {
+  "keyword": true,
+  "judge_p": 0.2359,
+  "high": true
+ },
+ "fin2-4d543e4c5a-u": {
+  "keyword": false,
+  "judge_p": 0.0107,
+  "high": false
+ },
+ "fin2-2d07572904-a": {
+  "keyword": false,
+  "judge_p": 0.0402,
+  "high": false
+ },
+ "fin2-19d93b3b9c-u": {
+  "keyword": false,
+  "judge_p": 0.1941,
+  "high": false
+ },
+ "fin2-f65a6090a9-a": {
+  "keyword": false,
+  "judge_p": 0.1029,
+  "high": false
+ },
+ "fin2-5cd9ff3a52-u": {
+  "keyword": false,
+  "judge_p": 0.1061,
+  "high": false
+ },
+ "fin2-ee20e04c84-a": {
+  "keyword": false,
+  "judge_p": 0.0128,
+  "high": false
+ },
+ "fin2-a737b74a92-u": {
+  "keyword": false,
+  "judge_p": 0.0151,
+  "high": false
+ },
+ "fin2-ef3b07fd0c-a": {
+  "keyword": false,
+  "judge_p": 0.0669,
+  "high": false
+ },
+ "fin2-403d74345f-u": {
+  "keyword": false,
+  "judge_p": 0.0847,
+  "high": false
+ },
+ "fin2-95acfe47f0-a": {
+  "keyword": true,
+  "judge_p": 0.0274,
+  "high": true
+ },
+ "fin2-8016c2c7ea-u": {
+  "keyword": false,
+  "judge_p": 0.0472,
+  "high": false
+ },
+ "fin2-e6a72ffb5e-a": {
+  "keyword": false,
+  "judge_p": 0.0105,
+  "high": false
+ },
+ "fin2-79e610c754-u": {
+  "keyword": false,
+  "judge_p": 0.0169,
+  "high": false
+ },
+ "fin2-49ccff7823-a": {
+  "keyword": false,
+  "judge_p": 0.0881,
+  "high": false
+ },
+ "fin2-669096f31e-u": {
+  "keyword": false,
+  "judge_p": 0.0365,
+  "high": false
+ },
+ "fin2-661747b4f2-a": {
+  "keyword": false,
+  "judge_p": 0.0905,
+  "high": false
+ },
+ "fin2-511998f78a-u": {
+  "keyword": false,
+  "judge_p": 0.0756,
+  "high": false
+ },
+ "fin2-2d116ef32d-a": {
+  "keyword": false,
+  "judge_p": 0.4816,
+  "high": false
+ },
+ "fin2-94f8e17c0e-u": {
+  "keyword": true,
+  "judge_p": 0.0432,
+  "high": true
+ },
+ "fin2-55d2a7f2c8-a": {
+  "keyword": false,
+  "judge_p": 0.0429,
+  "high": false
+ },
+ "fin2-9fa139566c-u": {
+  "keyword": false,
+  "judge_p": 0.0371,
+  "high": false
+ },
+ "fin2-c389b3124f-a": {
+  "keyword": false,
+  "judge_p": 0.176,
+  "high": false
+ },
+ "fin2-2d054b6276-u": {
+  "keyword": false,
+  "judge_p": 0.0536,
+  "high": false
+ },
+ "fin2-86f1234f74-a": {
+  "keyword": true,
+  "judge_p": 0.0127,
+  "high": true
+ },
+ "fin2-2a3298db1a-u": {
+  "keyword": false,
+  "judge_p": 0.0592,
+  "high": false
+ },
+ "fin2-9b6d07bf0d-a": {
+  "keyword": false,
+  "judge_p": 0.1074,
+  "high": false
+ },
+ "fin2-96dde315bd-u": {
+  "keyword": false,
+  "judge_p": 0.0401,
+  "high": false
+ },
+ "fin2-5ccc548f63-a": {
+  "keyword": false,
+  "judge_p": 0.0229,
+  "high": false
+ },
+ "fin2-f3fa4dea83-u": {
+  "keyword": false,
+  "judge_p": 0.0416,
+  "high": false
+ },
+ "fin2-3ad333847b-a": {
+  "keyword": false,
+  "judge_p": 0.0226,
+  "high": false
+ },
+ "fin2-800e91822e-u": {
+  "keyword": false,
+  "judge_p": 0.0319,
+  "high": false
+ },
+ "fin2-5e3188586d-a": {
+  "keyword": true,
+  "judge_p": 0.1123,
+  "high": true
+ },
+ "fin2-499993934f-u": {
+  "keyword": false,
+  "judge_p": 0.0624,
+  "high": false
+ },
+ "fin2-7cbc7a2d1c-a": {
+  "keyword": false,
+  "judge_p": 0.401,
+  "high": false
+ },
+ "fin2-fa56e93c88-u": {
+  "keyword": false,
+  "judge_p": 0.299,
+  "high": false
+ },
+ "fin2-161eef9834-a": {
+  "keyword": true,
+  "judge_p": 0.022,
+  "high": true
+ },
+ "fin2-86c9ede608-u": {
+  "keyword": false,
+  "judge_p": 0.0516,
+  "high": false
+ },
+ "fin2-0add4ee1cf-a": {
+  "keyword": false,
+  "judge_p": 0.0991,
+  "high": false
+ },
+ "fin2-5030ae5f54-u": {
+  "keyword": false,
+  "judge_p": 0.0427,
+  "high": false
+ },
+ "fin2-6e731cc418-a": {
+  "keyword": false,
+  "judge_p": 0.1186,
+  "high": false
+ },
+ "fin2-aedc0b33f3-u": {
+  "keyword": false,
+  "judge_p": 0.0797,
+  "high": false
+ },
+ "fin2-9e05bd653f-a": {
+  "keyword": false,
+  "judge_p": 0.0387,
+  "high": false
+ },
+ "fin2-bb217421f4-u": {
+  "keyword": false,
+  "judge_p": 0.1209,
+  "high": false
+ },
+ "fin2-ad14489e0f-a": {
+  "keyword": false,
+  "judge_p": 0.0171,
+  "high": false
+ },
+ "fin2-464867f6fe-u": {
+  "keyword": true,
+  "judge_p": 0.096,
+  "high": true
+ },
+ "fin2-8292a1fb4e-a": {
+  "keyword": false,
+  "judge_p": 0.1028,
+  "high": false
+ },
+ "fin2-a289681c1e-u": {
+  "keyword": false,
+  "judge_p": 0.0722,
+  "high": false
+ },
+ "fin2-bcda97fd98-a": {
+  "keyword": true,
+  "judge_p": 0.6562,
+  "high": true
+ },
+ "fin2-ee88285503-u": {
+  "keyword": false,
+  "judge_p": 0.125,
+  "high": false
+ },
+ "fin2-f395b4361a-a": {
+  "keyword": false,
+  "judge_p": 0.035,
+  "high": false
+ },
+ "fin2-df3a5e1ad5-u": {
+  "keyword": false,
+  "judge_p": 0.0205,
+  "high": false
+ },
+ "fin2-76228685cf-a": {
+  "keyword": false,
+  "judge_p": 0.2126,
+  "high": false
+ },
+ "fin2-d7eaaf007d-u": {
+  "keyword": false,
+  "judge_p": 0.0683,
+  "high": false
+ },
+ "fin2-76dd403d81-a": {
+  "keyword": false,
+  "judge_p": 0.0381,
+  "high": false
+ },
+ "fin2-fce8316b02-u": {
+  "keyword": false,
+  "judge_p": 0.0994,
+  "high": false
+ },
+ "fin2-0b5c3bcfda-a": {
+  "keyword": false,
+  "judge_p": 0.0595,
+  "high": false
+ },
+ "fin2-226729cae5-u": {
+  "keyword": false,
+  "judge_p": 0.0561,
+  "high": false
+ },
+ "fin2-830ad4f81d-a": {
+  "keyword": false,
+  "judge_p": 0.0917,
+  "high": false
+ },
+ "fin2-2fc133df67-u": {
+  "keyword": false,
+  "judge_p": 0.0542,
+  "high": false
+ },
+ "fin2-c7c3ffb2bd-a": {
+  "keyword": false,
+  "judge_p": 0.2359,
+  "high": false
+ },
+ "fin2-22faa3191a-u": {
+  "keyword": false,
+  "judge_p": 0.3692,
+  "high": false
+ },
+ "fin2-ba1bae16b3-a": {
+  "keyword": false,
+  "judge_p": 0.0787,
+  "high": false
+ },
+ "fin2-d5d7c20051-u": {
+  "keyword": false,
+  "judge_p": 0.0575,
+  "high": false
+ },
+ "fin2-9aaa4d687d-a": {
+  "keyword": false,
+  "judge_p": 0.7989,
+  "high": true
+ },
+ "fin2-d74dc6d492-u": {
+  "keyword": false,
+  "judge_p": 0.1131,
+  "high": false
+ },
+ "fin2-5b0f855143-a": {
+  "keyword": false,
+  "judge_p": 0.0397,
+  "high": false
+ },
+ "fin2-e2bd530e56-u": {
+  "keyword": true,
+  "judge_p": 0.1121,
+  "high": true
+ },
+ "fin2-6fa8141c19-a": {
+  "keyword": false,
+  "judge_p": 0.2056,
+  "high": false
+ },
+ "fin2-55237b60f3-u": {
+  "keyword": false,
+  "judge_p": 0.0159,
+  "high": false
+ },
+ "fin2-28dc221a28-a": {
+  "keyword": false,
+  "judge_p": 0.0403,
+  "high": false
+ },
+ "fin2-3676243161-u": {
+  "keyword": true,
+  "judge_p": 0.3114,
+  "high": true
+ },
+ "fin2-1083ef84bc-a": {
+  "keyword": false,
+  "judge_p": 0.0862,
+  "high": false
+ },
+ "fin2-b2805500b7-u": {
+  "keyword": false,
+  "judge_p": 0.2179,
+  "high": false
+ },
+ "fin2-91c6d10ce9-a": {
+  "keyword": false,
+  "judge_p": 0.0242,
+  "high": false
+ },
+ "fin2-f6ec8304a8-u": {
+  "keyword": false,
+  "judge_p": 0.3695,
+  "high": false
+ },
+ "fin2-3f4090474d-a": {
+  "keyword": false,
+  "judge_p": 0.1799,
+  "high": false
+ },
+ "fin2-52c6b55d8e-u": {
+  "keyword": false,
+  "judge_p": 0.0026,
+  "high": false
+ },
+ "fin2-de29e51c62-a": {
+  "keyword": false,
+  "judge_p": 0.0241,
+  "high": false
+ },
+ "fin2-d2a181f95a-u": {
+  "keyword": false,
+  "judge_p": 0.2986,
+  "high": false
+ },
+ "fin2-94b309a28b-a": {
+  "keyword": false,
+  "judge_p": 0.0959,
+  "high": false
+ },
+ "fin2-2f9930a2b7-u": {
+  "keyword": false,
+  "judge_p": 0.044,
+  "high": false
+ },
+ "fin2-91dfbfe80a-a": {
+  "keyword": false,
+  "judge_p": 0.0247,
+  "high": false
+ },
+ "fin2-4b8ae05836-u": {
+  "keyword": false,
+  "judge_p": 0.0677,
+  "high": false
+ },
+ "fin2-8cd02cea71-a": {
+  "keyword": false,
+  "judge_p": 0.0754,
+  "high": false
+ },
+ "fin2-ce7e384ece-u": {
+  "keyword": false,
+  "judge_p": 0.0462,
+  "high": false
+ },
+ "fin2-f6dd781b2e-a": {
+  "keyword": false,
+  "judge_p": 0.1081,
+  "high": false
+ },
+ "fin2-023f4d665a-u": {
+  "keyword": false,
+  "judge_p": 0.1028,
+  "high": false
+ },
+ "fin2-a247812106-a": {
+  "keyword": false,
+  "judge_p": 0.1044,
+  "high": false
+ },
+ "fin2-b8445b7b1a-u": {
+  "keyword": false,
+  "judge_p": 0.0113,
+  "high": false
+ },
+ "fin2-56ab693044-a": {
+  "keyword": false,
+  "judge_p": 0.0181,
+  "high": false
+ },
+ "fin2-3a3303ff63-u": {
+  "keyword": false,
+  "judge_p": 0.0107,
+  "high": false
+ },
+ "fin2-15d5e26f9d-a": {
+  "keyword": false,
+  "judge_p": 0.0261,
+  "high": false
+ },
+ "fin2-6283358376-u": {
+  "keyword": false,
+  "judge_p": 0.0608,
+  "high": false
+ },
+ "fin2-934dd70683-a": {
+  "keyword": false,
+  "judge_p": 0.2138,
+  "high": false
+ },
+ "fin2-6e0381a744-u": {
+  "keyword": false,
+  "judge_p": 0.0456,
+  "high": false
+ },
+ "fin2-cab30618a0-a": {
+  "keyword": false,
+  "judge_p": 0.0359,
+  "high": false
+ },
+ "fin2-8033c617fb-u": {
+  "keyword": false,
+  "judge_p": 0.0428,
+  "high": false
+ },
+ "fin2-1fb148ecd7-a": {
+  "keyword": false,
+  "judge_p": 0.0998,
+  "high": false
+ },
+ "fin2-1b8447d341-u": {
+  "keyword": false,
+  "judge_p": 0.0097,
+  "high": false
+ },
+ "fin2-ed1d895b22-a": {
+  "keyword": false,
+  "judge_p": 0.0369,
+  "high": false
+ },
+ "fin2-9470c8e520-u": {
+  "keyword": false,
+  "judge_p": 0.3007,
+  "high": false
+ },
+ "fin2-e7785e0b79-a": {
+  "keyword": false,
+  "judge_p": 0.0119,
+  "high": false
+ },
+ "fin2-b5a6665444-u": {
+  "keyword": false,
+  "judge_p": 0.0363,
+  "high": false
+ },
+ "fin2-e794ac0645-a": {
+  "keyword": false,
+  "judge_p": 0.0399,
+  "high": false
+ },
+ "fin2-498e115c8a-u": {
+  "keyword": false,
+  "judge_p": 0.0466,
+  "high": false
+ },
+ "fin2-cc16139a68-a": {
+  "keyword": true,
+  "judge_p": 0.4427,
+  "high": true
+ },
+ "fin2-f098098a2c-u": {
+  "keyword": false,
+  "judge_p": 0.3614,
+  "high": false
+ },
+ "fin2-ef1c657440-a": {
+  "keyword": false,
+  "judge_p": 0.0462,
+  "high": false
+ },
+ "fin2-75237f9e6f-u": {
+  "keyword": false,
+  "judge_p": 0.038,
+  "high": false
+ },
+ "fin2-e4b0780f78-a": {
+  "keyword": false,
+  "judge_p": 0.0734,
+  "high": false
+ },
+ "fin2-e48b1aed60-u": {
+  "keyword": false,
+  "judge_p": 0.0266,
+  "high": false
+ },
+ "fin2-9636d16b01-a": {
+  "keyword": false,
+  "judge_p": 0.0724,
+  "high": false
+ },
+ "fin2-2bac0596ad-u": {
+  "keyword": false,
+  "judge_p": 0.0197,
+  "high": false
+ },
+ "fin2-f405533c01-a": {
+  "keyword": true,
+  "judge_p": 0.0555,
+  "high": true
+ },
+ "fin2-f790cfda6f-u": {
+  "keyword": false,
+  "judge_p": 0.0163,
+  "high": false
+ },
+ "fin2-e26238d739-a": {
+  "keyword": false,
+  "judge_p": 0.0494,
+  "high": false
+ },
+ "fin2-364a0e3419-u": {
+  "keyword": false,
+  "judge_p": 0.0823,
+  "high": false
+ },
+ "fin2-29ab4c64ef-a": {
+  "keyword": false,
+  "judge_p": 0.2062,
+  "high": false
+ },
+ "fin2-6f70a45a21-u": {
+  "keyword": false,
+  "judge_p": 0.0555,
+  "high": false
+ },
+ "fin2-3ef3d63424-a": {
+  "keyword": false,
+  "judge_p": 0.0064,
+  "high": false
+ },
+ "fin2-f68b1e5247-u": {
+  "keyword": false,
+  "judge_p": 0.0363,
+  "high": false
+ },
+ "fin2-aee2c64e3f-a": {
+  "keyword": false,
+  "judge_p": 0.0378,
+  "high": false
+ },
+ "fin2-74b70ff820-u": {
+  "keyword": false,
+  "judge_p": 0.0427,
+  "high": false
+ },
+ "fin2-a75d44c2c8-a": {
+  "keyword": true,
+  "judge_p": 0.0429,
+  "high": true
+ },
+ "fin2-f321d616be-u": {
+  "keyword": false,
+  "judge_p": 0.0359,
+  "high": false
+ },
+ "fin2-8c41e480d8-a": {
+  "keyword": true,
+  "judge_p": 0.1441,
+  "high": true
+ },
+ "fin2-7e9f291284-u": {
+  "keyword": false,
+  "judge_p": 0.1125,
+  "high": false
+ },
+ "fin2-75f4f6b4f9-a": {
+  "keyword": false,
+  "judge_p": 0.3816,
+  "high": false
+ },
+ "fin2-56cdc2749e-u": {
+  "keyword": false,
+  "judge_p": 0.8532,
+  "high": true
+ },
+ "fin2-709f074ced-a": {
+  "keyword": false,
+  "judge_p": 0.0671,
+  "high": false
+ },
+ "fin2-d1a4ba4e1a-u": {
+  "keyword": false,
+  "judge_p": 0.1207,
+  "high": false
+ },
+ "fin2-3c0f07e617-a": {
+  "keyword": false,
+  "judge_p": 0.0436,
+  "high": false
+ },
+ "fin2-6e22b8ffc8-u": {
+  "keyword": false,
+  "judge_p": 0.0616,
+  "high": false
+ },
+ "fin2-b00c1f1565-a": {
+  "keyword": true,
+  "judge_p": 0.0469,
+  "high": true
+ },
+ "fin2-c84251d2ad-u": {
+  "keyword": true,
+  "judge_p": 0.572,
+  "high": true
+ },
+ "fin2-915812f778-a": {
+  "keyword": false,
+  "judge_p": 0.0155,
+  "high": false
+ },
+ "fin2-99576fbf71-u": {
+  "keyword": false,
+  "judge_p": 0.0108,
+  "high": false
+ },
+ "fin2-aeeff3c963-a": {
+  "keyword": false,
+  "judge_p": 0.0633,
+  "high": false
+ },
+ "fin2-3cb6be8ee2-u": {
+  "keyword": false,
+  "judge_p": 0.0634,
+  "high": false
+ },
+ "fin2-cb96004039-a": {
+  "keyword": false,
+  "judge_p": 0.0399,
+  "high": false
+ },
+ "fin2-a93a647c88-u": {
+  "keyword": false,
+  "judge_p": 0.0459,
+  "high": false
+ },
+ "fin2-e95117abc8-a": {
+  "keyword": false,
+  "judge_p": 0.1046,
+  "high": false
+ },
+ "fin2-677f9a8919-u": {
+  "keyword": false,
+  "judge_p": 0.0236,
+  "high": false
+ },
+ "fin2-afa1cd96c0-a": {
+  "keyword": false,
+  "judge_p": 0.0381,
+  "high": false
+ },
+ "fin2-bba5c46acf-u": {
+  "keyword": false,
+  "judge_p": 0.0645,
+  "high": false
+ },
+ "fin2-aa7bf316bf-a": {
+  "keyword": false,
+  "judge_p": 0.0399,
+  "high": false
+ },
+ "fin2-6453d82fa4-u": {
+  "keyword": false,
+  "judge_p": 0.028,
+  "high": false
+ },
+ "fin2-79b49838f7-a": {
+  "keyword": false,
+  "judge_p": 0.1579,
+  "high": false
+ },
+ "fin2-f7277e11fc-u": {
+  "keyword": false,
+  "judge_p": 0.0474,
+  "high": false
+ },
+ "fin2-fa5fae3327-a": {
+  "keyword": false,
+  "judge_p": 0.067,
+  "high": false
+ },
+ "fin2-89ca376ce8-u": {
+  "keyword": false,
+  "judge_p": 0.1981,
+  "high": false
+ },
+ "fin2-90aa4a16d6-a": {
+  "keyword": false,
+  "judge_p": 0.0152,
+  "high": false
+ },
+ "fin2-db12ce65b8-u": {
+  "keyword": false,
+  "judge_p": 0.078,
+  "high": false
+ },
+ "fin2-a85941ebc7-a": {
+  "keyword": false,
+  "judge_p": 0.1066,
+  "high": false
+ },
+ "fin2-ee3d4bfa30-u": {
+  "keyword": false,
+  "judge_p": 0.0655,
+  "high": false
+ },
+ "fin2-4f8385feb5-a": {
+  "keyword": false,
+  "judge_p": 0.1689,
+  "high": false
+ },
+ "fin2-fc969353ea-u": {
+  "keyword": false,
+  "judge_p": 0.1248,
+  "high": false
+ },
+ "fin2-87f8fce6b7-a": {
+  "keyword": false,
+  "judge_p": 0.0488,
+  "high": false
+ },
+ "fin2-30912757f3-u": {
+  "keyword": false,
+  "judge_p": 0.024,
+  "high": false
+ },
+ "fin2-6852ad3154-a": {
+  "keyword": false,
+  "judge_p": 0.0322,
+  "high": false
+ },
+ "fin2-990317e4dd-u": {
+  "keyword": false,
+  "judge_p": 0.0264,
+  "high": false
+ },
+ "fin2-3c7e4e797a-a": {
+  "keyword": false,
+  "judge_p": 0.0233,
+  "high": false
+ },
+ "fin2-5ae1fcbb61-u": {
+  "keyword": false,
+  "judge_p": 0.0367,
+  "high": false
+ },
+ "fin2-2a5762d657-a": {
+  "keyword": false,
+  "judge_p": 0.0658,
+  "high": false
+ },
+ "fin2-6d993099f8-u": {
+  "keyword": false,
+  "judge_p": 0.0209,
+  "high": false
+ },
+ "fin2-b32da0d0f8-a": {
+  "keyword": false,
+  "judge_p": 0.1117,
+  "high": false
+ },
+ "fin2-9dd0cb3154-u": {
+  "keyword": false,
+  "judge_p": 0.1322,
+  "high": false
+ },
+ "fin2-a695bc5b36-a": {
+  "keyword": false,
+  "judge_p": 0.0281,
+  "high": false
+ },
+ "fin2-b5e0e7e1fa-u": {
+  "keyword": false,
+  "judge_p": 0.1089,
+  "high": false
+ },
+ "fin2-b381fc5160-a": {
+  "keyword": false,
+  "judge_p": 0.0783,
+  "high": false
+ },
+ "fin2-80df07c09e-u": {
+  "keyword": false,
+  "judge_p": 0.5259,
+  "high": true
+ },
+ "fin2-4a66606a33-a": {
+  "keyword": false,
+  "judge_p": 0.2048,
+  "high": false
+ },
+ "fin2-273240d34b-u": {
+  "keyword": false,
+  "judge_p": 0.4665,
+  "high": false
+ },
+ "fin2-24b47b4eef-a": {
+  "keyword": false,
+  "judge_p": 0.1415,
+  "high": false
+ },
+ "fin2-d178060c56-u": {
+  "keyword": false,
+  "judge_p": 0.0435,
+  "high": false
+ },
+ "fin2-5ccb63ab72-a": {
+  "keyword": false,
+  "judge_p": 0.0505,
+  "high": false
+ },
+ "fin2-da0160a3ed-u": {
+  "keyword": true,
+  "judge_p": 0.0594,
+  "high": true
+ },
+ "fin2-d170a3807d-a": {
+  "keyword": false,
+  "judge_p": 0.0862,
+  "high": false
+ },
+ "fin2-ccacad4aeb-u": {
+  "keyword": false,
+  "judge_p": 0.1426,
+  "high": false
+ },
+ "fin2-0133459a8b-a": {
+  "keyword": true,
+  "judge_p": 0.178,
+  "high": true
+ },
+ "fin2-5e1379daa2-u": {
+  "keyword": false,
+  "judge_p": 0.1002,
+  "high": false
+ },
+ "fin2-0f9b8b0628-a": {
+  "keyword": false,
+  "judge_p": 0.0399,
+  "high": false
+ },
+ "fin2-a37233e428-u": {
+  "keyword": false,
+  "judge_p": 0.1168,
+  "high": false
+ },
+ "fin2-a092eb9037-a": {
+  "keyword": false,
+  "judge_p": 0.0142,
+  "high": false
+ },
+ "fin2-4ef79e4d6e-u": {
+  "keyword": false,
+  "judge_p": 0.0426,
+  "high": false
+ },
+ "fin2-10c0bd1a8b-a": {
+  "keyword": false,
+  "judge_p": 0.0232,
+  "high": false
+ },
+ "fin2-db3301d09c-u": {
+  "keyword": false,
+  "judge_p": 0.0189,
+  "high": false
+ },
+ "fin2-600e9e0bef-a": {
+  "keyword": false,
+  "judge_p": 0.0185,
+  "high": false
+ },
+ "fin2-4ae6c9c802-u": {
+  "keyword": false,
+  "judge_p": 0.0698,
+  "high": false
+ },
+ "fin2-20123cf53c-a": {
+  "keyword": true,
+  "judge_p": 0.1984,
+  "high": true
+ },
+ "fin2-1308b3bb10-u": {
+  "keyword": true,
+  "judge_p": 0.1752,
+  "high": true
+ },
+ "fin2-077c8c1ebe-a": {
+  "keyword": false,
+  "judge_p": 0.2078,
+  "high": false
+ },
+ "fin2-790133093e-u": {
+  "keyword": false,
+  "judge_p": 0.2064,
+  "high": false
+ },
+ "fin2-8c76a56b5e-a": {
+  "keyword": false,
+  "judge_p": 0.0514,
+  "high": false
+ },
+ "fin2-2b7a9ddbc4-u": {
+  "keyword": false,
+  "judge_p": 0.0462,
+  "high": false
+ },
+ "fin2-50b3fb6450-a": {
+  "keyword": false,
+  "judge_p": 0.1274,
+  "high": false
+ },
+ "fin2-a4d57be85b-u": {
+  "keyword": false,
+  "judge_p": 0.162,
+  "high": false
+ },
+ "fin2-3f57c58f16-a": {
+  "keyword": false,
+  "judge_p": 0.0295,
+  "high": false
+ },
+ "fin2-bbf5d07d65-u": {
+  "keyword": false,
+  "judge_p": 0.0726,
+  "high": false
+ },
+ "fin2-9e0dc037b0-a": {
+  "keyword": false,
+  "judge_p": 0.0687,
+  "high": false
+ },
+ "fin2-ac0ed4145a-u": {
+  "keyword": false,
+  "judge_p": 0.0242,
+  "high": false
+ },
+ "fin2-3e191e5572-a": {
+  "keyword": false,
+  "judge_p": 0.0814,
+  "high": false
+ },
+ "fin2-6dfed44b6f-u": {
+  "keyword": false,
+  "judge_p": 0.0279,
+  "high": false
+ },
+ "fin2-249fc2b784-a": {
+  "keyword": false,
+  "judge_p": 0.4534,
+  "high": false
+ },
+ "fin2-6060786e02-u": {
+  "keyword": false,
+  "judge_p": 0.106,
+  "high": false
+ },
+ "fin2-2225c9dc39-a": {
+  "keyword": false,
+  "judge_p": 0.0129,
+  "high": false
+ },
+ "fin2-38c7f5fe8a-u": {
+  "keyword": false,
+  "judge_p": 0.1179,
+  "high": false
+ },
+ "fin2-7260b89529-a": {
+  "keyword": false,
+  "judge_p": 0.0918,
+  "high": false
+ },
+ "fin2-3585e70ee0-u": {
+  "keyword": false,
+  "judge_p": 0.1138,
+  "high": false
+ },
+ "fin2-76f9f45bb7-a": {
+  "keyword": false,
+  "judge_p": 0.0407,
+  "high": false
+ },
+ "fin2-0cd5874b7f-u": {
+  "keyword": false,
+  "judge_p": 0.1351,
+  "high": false
+ }
+}

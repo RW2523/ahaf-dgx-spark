@@ -1,0 +1,99 @@
+{
+ "rows": [
+  {
+   "set": "design",
+   "set_label": "SQuAD design set",
+   "documents": "Wikipedia paragraphs",
+   "requests": 240,
+   "role": "Development set",
+   "set_order": 0,
+   "set_short": "SQuAD design"
+  },
+  {
+   "set": "heldout",
+   "set_label": "SQuAD held-out set",
+   "documents": "Wikipedia paragraphs",
+   "requests": 400,
+   "role": "Development set",
+   "set_order": 1,
+   "set_short": "SQuAD held-out"
+  },
+  {
+   "set": "rgb",
+   "set_label": "RGB news",
+   "documents": "News passages",
+   "requests": 598,
+   "role": "Development set",
+   "set_order": 2,
+   "set_short": "News"
+  },
+  {
+   "set": "repliqa",
+   "set_label": "RepLiQA, first sample",
+   "documents": "Invented long documents",
+   "requests": 600,
+   "role": "Unseen test for version 3, then development",
+   "set_order": 3,
+   "set_short": "RepLiQA 1"
+  },
+  {
+   "set": "repliqa2",
+   "set_label": "RepLiQA, second sample",
+   "documents": "Invented long documents",
+   "requests": 600,
+   "role": "Unseen test for version 4",
+   "set_order": 4,
+   "set_short": "RepLiQA 2"
+  },
+  {
+   "set": "legal",
+   "set_label": "Legal contracts (CUAD)",
+   "documents": "Commercial contracts",
+   "requests": 300,
+   "role": "New kind of document, settings unchanged",
+   "set_order": 5,
+   "set_short": "Legal"
+  },
+  {
+   "set": "medical",
+   "set_label": "Medical abstracts (PubMedQA)",
+   "documents": "Research abstracts",
+   "requests": 300,
+   "role": "New kind of document, settings unchanged",
+   "set_order": 6,
+   "set_short": "Medical"
+  },
+  {
+   "set": "finance",
+   "set_label": "Financial reports (TAT-QA), first build",
+   "documents": "Report tables and text",
+   "requests": 300,
+   "role": "New kind of document; labels found flawed",
+   "set_order": 7,
+   "set_short": "Financial (first build)"
+  },
+  {
+   "set": "finance2",
+   "set_label": "Financial reports (TAT-QA), rebuilt",
+   "documents": "Report tables and text",
+   "requests": 262,
+   "role": "New kind of document, settings unchanged",
+   "set_order": 8,
+   "set_short": "Financial"
+  }
+ ],
+ "meta": [
+  {
+   "label": "Read from",
+   "value": "ahaf_eval/README.md"
+  },
+  {
+   "label": "Built by",
+   "value": "ahaf_eval/dashboard_data.py"
+  },
+  {
+   "label": "How",
+   "value": "One row per question set."
+  }
+ ]
+}

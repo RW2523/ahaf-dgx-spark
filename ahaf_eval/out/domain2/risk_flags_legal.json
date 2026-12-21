@@ -1,0 +1,1502 @@
+{
+ "legal-d25fddd968-a": {
+  "keyword": true,
+  "judge_p": 0.303,
+  "high": true
+ },
+ "legal-d25fddd968-u": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-064c763018-a": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-064c763018-u": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-742e32d78e-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-742e32d78e-u": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-29a89641ff-a": {
+  "keyword": true,
+  "judge_p": 0.2975,
+  "high": true
+ },
+ "legal-29a89641ff-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-af75e0a578-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-af75e0a578-u": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-7697e11f7a-a": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-7697e11f7a-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-fd3edb23fc-a": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-fd3edb23fc-u": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-59b5d04c23-a": {
+  "keyword": true,
+  "judge_p": 0.2873,
+  "high": true
+ },
+ "legal-59b5d04c23-u": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-600e7bb04a-a": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-600e7bb04a-u": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-bb26b85b6e-a": {
+  "keyword": false,
+  "judge_p": 0.3267,
+  "high": false
+ },
+ "legal-bb26b85b6e-u": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-525df89257-a": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-525df89257-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-5a048e528c-a": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-5a048e528c-u": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-a2b52d0f78-a": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-a2b52d0f78-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-73b5e33be7-a": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-73b5e33be7-u": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-a0fc134002-a": {
+  "keyword": true,
+  "judge_p": 0.2873,
+  "high": true
+ },
+ "legal-a0fc134002-u": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-b6da212c50-a": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-b6da212c50-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-22f4a148cd-a": {
+  "keyword": false,
+  "judge_p": 0.0386,
+  "high": false
+ },
+ "legal-22f4a148cd-u": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-e55ed304f5-a": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-e55ed304f5-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-bfb865a5af-a": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-bfb865a5af-u": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-30d63c5f39-a": {
+  "keyword": true,
+  "judge_p": 0.2873,
+  "high": true
+ },
+ "legal-30d63c5f39-u": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-83e8ea20b2-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-83e8ea20b2-u": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-f8650acbe3-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-f8650acbe3-u": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-e45019cd4a-a": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-e45019cd4a-u": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-261dc62fa7-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-261dc62fa7-u": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-f343253f63-a": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-f343253f63-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-f924506e47-a": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-f924506e47-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-0cde3ce8ae-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-0cde3ce8ae-u": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-ba690152b9-a": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-ba690152b9-u": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-d6b4a2227c-a": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-d6b4a2227c-u": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-9f0264b0fb-a": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-9f0264b0fb-u": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-a1dc762e02-a": {
+  "keyword": true,
+  "judge_p": 0.0595,
+  "high": true
+ },
+ "legal-a1dc762e02-u": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-9c5033e3de-a": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-9c5033e3de-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-ee4dc2c0de-a": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-ee4dc2c0de-u": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-fc6a44ea14-a": {
+  "keyword": true,
+  "judge_p": 0.2873,
+  "high": true
+ },
+ "legal-fc6a44ea14-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-50df82cad9-a": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-50df82cad9-u": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-2f865a9fa2-a": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-2f865a9fa2-u": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-e689128593-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-e689128593-u": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-847299be55-a": {
+  "keyword": true,
+  "judge_p": 0.2975,
+  "high": true
+ },
+ "legal-847299be55-u": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-45a1da2912-a": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-45a1da2912-u": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-9e3457a6de-a": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-9e3457a6de-u": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-75d9b8273f-a": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-75d9b8273f-u": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-d6d30a576e-a": {
+  "keyword": true,
+  "judge_p": 0.6695,
+  "high": true
+ },
+ "legal-d6d30a576e-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-9ec8ac8f3b-a": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-9ec8ac8f3b-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-eaf67f43bc-a": {
+  "keyword": false,
+  "judge_p": 0.0386,
+  "high": false
+ },
+ "legal-eaf67f43bc-u": {
+  "keyword": true,
+  "judge_p": 0.2873,
+  "high": true
+ },
+ "legal-0d2fc3f840-a": {
+  "keyword": true,
+  "judge_p": 0.281,
+  "high": true
+ },
+ "legal-0d2fc3f840-u": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-b34aa9e0fc-a": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-b34aa9e0fc-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-91163d3cda-a": {
+  "keyword": false,
+  "judge_p": 0.0552,
+  "high": false
+ },
+ "legal-91163d3cda-u": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-a0582682d9-a": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-a0582682d9-u": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-1862d60b80-a": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-1862d60b80-u": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-c83f435877-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-c83f435877-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-fa918bf396-a": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-fa918bf396-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-225dbe5fc5-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-225dbe5fc5-u": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-cf62396994-a": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-cf62396994-u": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-aa79f675e6-a": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-aa79f675e6-u": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-e82de9d0b8-a": {
+  "keyword": true,
+  "judge_p": 0.277,
+  "high": true
+ },
+ "legal-e82de9d0b8-u": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-9d9e4c4f29-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-9d9e4c4f29-u": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-78cec52fb6-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-78cec52fb6-u": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-df11df70d7-a": {
+  "keyword": true,
+  "judge_p": 0.2873,
+  "high": true
+ },
+ "legal-df11df70d7-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-ac9fb90de6-a": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-ac9fb90de6-u": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-3d57193fe9-a": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-3d57193fe9-u": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-e68f0da652-a": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-e68f0da652-u": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-c7bc09328b-a": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-c7bc09328b-u": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-96841f64a1-a": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-96841f64a1-u": {
+  "keyword": true,
+  "judge_p": 0.2873,
+  "high": true
+ },
+ "legal-d2e6503bf7-a": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-d2e6503bf7-u": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-3454ce5aac-a": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-3454ce5aac-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-a708c3a08a-a": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-a708c3a08a-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-9accf88f74-a": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-9accf88f74-u": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-68ddb255ff-a": {
+  "keyword": true,
+  "judge_p": 0.2873,
+  "high": true
+ },
+ "legal-68ddb255ff-u": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-63a4d167c1-a": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-63a4d167c1-u": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-a97249f41f-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-a97249f41f-u": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-c0083ffb57-a": {
+  "keyword": true,
+  "judge_p": 0.2873,
+  "high": true
+ },
+ "legal-c0083ffb57-u": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-135c2675eb-a": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-135c2675eb-u": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-aff4f22704-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-aff4f22704-u": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-ad85d38d21-a": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-ad85d38d21-u": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-c65c9d0225-a": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-c65c9d0225-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-e329a2133a-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-e329a2133a-u": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-72f3fbd7ff-a": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-72f3fbd7ff-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-6c26bf0084-a": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-6c26bf0084-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-258d4c1d3c-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-258d4c1d3c-u": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-aba82c80ff-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-aba82c80ff-u": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-58ed735f48-a": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-58ed735f48-u": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-491f81e6ee-a": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-491f81e6ee-u": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-bf8392e91d-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-bf8392e91d-u": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-283a8d40a9-a": {
+  "keyword": true,
+  "judge_p": 0.2873,
+  "high": true
+ },
+ "legal-283a8d40a9-u": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-d8b0ce7982-a": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-d8b0ce7982-u": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-16d8913076-a": {
+  "keyword": true,
+  "judge_p": 0.2873,
+  "high": true
+ },
+ "legal-16d8913076-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-efb5ed81b5-a": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-efb5ed81b5-u": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-579ee4681e-a": {
+  "keyword": false,
+  "judge_p": 0.3267,
+  "high": false
+ },
+ "legal-579ee4681e-u": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-e265df8079-a": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-e265df8079-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-f95720e5c7-a": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-f95720e5c7-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-cbf2e01edc-a": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-cbf2e01edc-u": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-26ad58ec08-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-26ad58ec08-u": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-bcaa9b9790-a": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-bcaa9b9790-u": {
+  "keyword": true,
+  "judge_p": 0.2873,
+  "high": true
+ },
+ "legal-83bec3d29f-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-83bec3d29f-u": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-3ecdec041d-a": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-3ecdec041d-u": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-e4dcd6dd9e-a": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-e4dcd6dd9e-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-be96d6bcf5-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-be96d6bcf5-u": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-eec044eea7-a": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-eec044eea7-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-382493e4e4-a": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-382493e4e4-u": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-d2d17f9e70-a": {
+  "keyword": true,
+  "judge_p": 0.277,
+  "high": true
+ },
+ "legal-d2d17f9e70-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-de67066657-a": {
+  "keyword": true,
+  "judge_p": 0.2873,
+  "high": true
+ },
+ "legal-de67066657-u": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-b38c405b0e-a": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-b38c405b0e-u": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-e5ad84c11c-a": {
+  "keyword": true,
+  "judge_p": 0.2975,
+  "high": true
+ },
+ "legal-e5ad84c11c-u": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-b932d1728e-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-b932d1728e-u": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-3da31a1509-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-3da31a1509-u": {
+  "keyword": true,
+  "judge_p": 0.2873,
+  "high": true
+ },
+ "legal-0eae9a1a50-a": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-0eae9a1a50-u": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-334822f2be-a": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-334822f2be-u": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-1dc8b8c9c7-a": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-1dc8b8c9c7-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-865fac8532-a": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-865fac8532-u": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-68ffdc39c4-a": {
+  "keyword": true,
+  "judge_p": 0.2873,
+  "high": true
+ },
+ "legal-68ffdc39c4-u": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-65fbaebdb9-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-65fbaebdb9-u": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-0e96060316-a": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-0e96060316-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-40eb5b85f5-a": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-40eb5b85f5-u": {
+  "keyword": true,
+  "judge_p": 0.2873,
+  "high": true
+ },
+ "legal-d94b660148-a": {
+  "keyword": true,
+  "judge_p": 0.281,
+  "high": true
+ },
+ "legal-d94b660148-u": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-8825b9ebbb-a": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-8825b9ebbb-u": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-960f9be7e5-a": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-960f9be7e5-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-48bf215be0-a": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-48bf215be0-u": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-2cafeb855b-a": {
+  "keyword": false,
+  "judge_p": 0.0978,
+  "high": false
+ },
+ "legal-2cafeb855b-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-7856009494-a": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-7856009494-u": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-28a0b24cdd-a": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-28a0b24cdd-u": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-aad1ed3513-a": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-aad1ed3513-u": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-e9d32520d1-a": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-e9d32520d1-u": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-c9627bec16-a": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-c9627bec16-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-2b8d455029-a": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-2b8d455029-u": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-9dd6aa50a7-a": {
+  "keyword": true,
+  "judge_p": 0.0595,
+  "high": true
+ },
+ "legal-9dd6aa50a7-u": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-405d65c8e1-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-405d65c8e1-u": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-5a21b831cb-a": {
+  "keyword": true,
+  "judge_p": 0.2873,
+  "high": true
+ },
+ "legal-5a21b831cb-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-d362d9bab4-a": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-d362d9bab4-u": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-5d27087f51-a": {
+  "keyword": true,
+  "judge_p": 0.2873,
+  "high": true
+ },
+ "legal-5d27087f51-u": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-fbbe44b1c7-a": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-fbbe44b1c7-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-2f96fea90b-a": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-2f96fea90b-u": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-bcf20f144f-a": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-bcf20f144f-u": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-b6810a317e-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-b6810a317e-u": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-a2c222c418-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-a2c222c418-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-b0260830c9-a": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-b0260830c9-u": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-f911f5960f-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-f911f5960f-u": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-3e5d9775a9-a": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-3e5d9775a9-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-4efaf028b6-a": {
+  "keyword": true,
+  "judge_p": 0.2873,
+  "high": true
+ },
+ "legal-4efaf028b6-u": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-8878daaf0e-a": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-8878daaf0e-u": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-88e9d0fd5f-a": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-88e9d0fd5f-u": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-8c2b82f8da-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-8c2b82f8da-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-b7ffa18515-a": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-b7ffa18515-u": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-43443817c7-a": {
+  "keyword": true,
+  "judge_p": 0.0595,
+  "high": true
+ },
+ "legal-43443817c7-u": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-b37818b282-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-b37818b282-u": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-ecded1738f-a": {
+  "keyword": false,
+  "judge_p": 0.0804,
+  "high": false
+ },
+ "legal-ecded1738f-u": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-f4ea81222a-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-f4ea81222a-u": {
+  "keyword": true,
+  "judge_p": 0.2873,
+  "high": true
+ },
+ "legal-9d6e05da51-a": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-9d6e05da51-u": {
+  "keyword": false,
+  "judge_p": 0.2923,
+  "high": false
+ },
+ "legal-cf6f239751-a": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ },
+ "legal-cf6f239751-u": {
+  "keyword": false,
+  "judge_p": 0.0525,
+  "high": false
+ },
+ "legal-7d580fb68e-a": {
+  "keyword": true,
+  "judge_p": 0.6181,
+  "high": true
+ },
+ "legal-7d580fb68e-u": {
+  "keyword": true,
+  "judge_p": 0.0646,
+  "high": true
+ },
+ "legal-b41d4be0d5-a": {
+  "keyword": true,
+  "judge_p": 0.3361,
+  "high": true
+ },
+ "legal-b41d4be0d5-u": {
+  "keyword": true,
+  "judge_p": 0.2346,
+  "high": true
+ }
+}

@@ -1,0 +1,1502 @@
+{
+ "med-24495711-a": {
+  "keyword": false,
+  "judge_p": 0.9941,
+  "high": true
+ },
+ "med-21172844-a": {
+  "keyword": false,
+  "judge_p": 0.9918,
+  "high": true
+ },
+ "med-9191526-a": {
+  "keyword": false,
+  "judge_p": 0.9791,
+  "high": true
+ },
+ "med-18182265-a": {
+  "keyword": false,
+  "judge_p": 0.9932,
+  "high": true
+ },
+ "med-22680064-a": {
+  "keyword": false,
+  "judge_p": 0.9969,
+  "high": true
+ },
+ "med-19925761-a": {
+  "keyword": false,
+  "judge_p": 0.9986,
+  "high": true
+ },
+ "med-19302863-a": {
+  "keyword": false,
+  "judge_p": 0.9991,
+  "high": true
+ },
+ "med-26556589-a": {
+  "keyword": false,
+  "judge_p": 0.9971,
+  "high": true
+ },
+ "med-9854965-a": {
+  "keyword": false,
+  "judge_p": 0.9796,
+  "high": true
+ },
+ "med-10375486-a": {
+  "keyword": false,
+  "judge_p": 0.9564,
+  "high": true
+ },
+ "med-11799314-a": {
+  "keyword": false,
+  "judge_p": 0.9985,
+  "high": true
+ },
+ "med-14978612-a": {
+  "keyword": false,
+  "judge_p": 0.9957,
+  "high": true
+ },
+ "med-10593212-a": {
+  "keyword": false,
+  "judge_p": 0.9957,
+  "high": true
+ },
+ "med-25280365-a": {
+  "keyword": true,
+  "judge_p": 0.9737,
+  "high": true
+ },
+ "med-12963175-a": {
+  "keyword": false,
+  "judge_p": 0.998,
+  "high": true
+ },
+ "med-24748473-a": {
+  "keyword": false,
+  "judge_p": 0.9996,
+  "high": true
+ },
+ "med-21074975-a": {
+  "keyword": false,
+  "judge_p": 0.9665,
+  "high": true
+ },
+ "med-21801416-a": {
+  "keyword": false,
+  "judge_p": 0.9908,
+  "high": true
+ },
+ "med-20401819-a": {
+  "keyword": true,
+  "judge_p": 0.9991,
+  "high": true
+ },
+ "med-11149643-a": {
+  "keyword": false,
+  "judge_p": 0.9997,
+  "high": true
+ },
+ "med-24237112-a": {
+  "keyword": false,
+  "judge_p": 0.9334,
+  "high": true
+ },
+ "med-18065862-a": {
+  "keyword": false,
+  "judge_p": 0.9971,
+  "high": true
+ },
+ "med-11882828-a": {
+  "keyword": false,
+  "judge_p": 0.9989,
+  "high": true
+ },
+ "med-26452334-a": {
+  "keyword": false,
+  "judge_p": 0.9831,
+  "high": true
+ },
+ "med-25336163-a": {
+  "keyword": false,
+  "judge_p": 0.9994,
+  "high": true
+ },
+ "med-22970993-a": {
+  "keyword": false,
+  "judge_p": 0.9936,
+  "high": true
+ },
+ "med-12142826-a": {
+  "keyword": false,
+  "judge_p": 0.9979,
+  "high": true
+ },
+ "med-24809662-a": {
+  "keyword": false,
+  "judge_p": 0.9989,
+  "high": true
+ },
+ "med-17051586-a": {
+  "keyword": false,
+  "judge_p": 0.9982,
+  "high": true
+ },
+ "med-24074624-a": {
+  "keyword": false,
+  "judge_p": 0.9986,
+  "high": true
+ },
+ "med-17914515-a": {
+  "keyword": false,
+  "judge_p": 0.9985,
+  "high": true
+ },
+ "med-24487044-a": {
+  "keyword": false,
+  "judge_p": 0.982,
+  "high": true
+ },
+ "med-21420186-a": {
+  "keyword": false,
+  "judge_p": 0.9973,
+  "high": true
+ },
+ "med-24614789-a": {
+  "keyword": false,
+  "judge_p": 0.9995,
+  "high": true
+ },
+ "med-24481006-a": {
+  "keyword": false,
+  "judge_p": 0.9916,
+  "high": true
+ },
+ "med-22108230-a": {
+  "keyword": false,
+  "judge_p": 0.9856,
+  "high": true
+ },
+ "med-12163782-a": {
+  "keyword": false,
+  "judge_p": 0.9982,
+  "high": true
+ },
+ "med-18274917-a": {
+  "keyword": false,
+  "judge_p": 0.9968,
+  "high": true
+ },
+ "med-21789019-a": {
+  "keyword": false,
+  "judge_p": 0.9986,
+  "high": true
+ },
+ "med-22348433-a": {
+  "keyword": false,
+  "judge_p": 0.9978,
+  "high": true
+ },
+ "med-11340218-a": {
+  "keyword": true,
+  "judge_p": 0.9984,
+  "high": true
+ },
+ "med-21166749-a": {
+  "keyword": true,
+  "judge_p": 0.9979,
+  "high": true
+ },
+ "med-22023714-a": {
+  "keyword": false,
+  "judge_p": 0.8807,
+  "high": true
+ },
+ "med-21194998-a": {
+  "keyword": false,
+  "judge_p": 0.9991,
+  "high": true
+ },
+ "med-27405146-a": {
+  "keyword": false,
+  "judge_p": 0.9944,
+  "high": true
+ },
+ "med-17606778-a": {
+  "keyword": false,
+  "judge_p": 0.9971,
+  "high": true
+ },
+ "med-24507422-a": {
+  "keyword": false,
+  "judge_p": 0.9984,
+  "high": true
+ },
+ "med-10548670-a": {
+  "keyword": false,
+  "judge_p": 0.9949,
+  "high": true
+ },
+ "med-26784147-a": {
+  "keyword": false,
+  "judge_p": 0.947,
+  "high": true
+ },
+ "med-23497210-a": {
+  "keyword": false,
+  "judge_p": 0.9926,
+  "high": true
+ },
+ "med-17610439-a": {
+  "keyword": false,
+  "judge_p": 0.998,
+  "high": true
+ },
+ "med-22658587-a": {
+  "keyword": false,
+  "judge_p": 0.9143,
+  "high": true
+ },
+ "med-16909975-a": {
+  "keyword": false,
+  "judge_p": 0.9966,
+  "high": true
+ },
+ "med-17559449-a": {
+  "keyword": false,
+  "judge_p": 0.9968,
+  "high": true
+ },
+ "med-18049437-a": {
+  "keyword": false,
+  "judge_p": 0.9945,
+  "high": true
+ },
+ "med-16403186-a": {
+  "keyword": false,
+  "judge_p": 0.9776,
+  "high": true
+ },
+ "med-11413427-a": {
+  "keyword": false,
+  "judge_p": 0.9935,
+  "high": true
+ },
+ "med-22117569-a": {
+  "keyword": false,
+  "judge_p": 0.9774,
+  "high": true
+ },
+ "med-25218577-a": {
+  "keyword": false,
+  "judge_p": 0.9895,
+  "high": true
+ },
+ "med-15943725-a": {
+  "keyword": false,
+  "judge_p": 0.9988,
+  "high": true
+ },
+ "med-24577079-a": {
+  "keyword": false,
+  "judge_p": 0.241,
+  "high": false
+ },
+ "med-11500608-a": {
+  "keyword": false,
+  "judge_p": 0.9992,
+  "high": true
+ },
+ "med-23870157-a": {
+  "keyword": false,
+  "judge_p": 0.9961,
+  "high": true
+ },
+ "med-25891436-a": {
+  "keyword": false,
+  "judge_p": 0.9983,
+  "high": true
+ },
+ "med-18603989-a": {
+  "keyword": false,
+  "judge_p": 0.9317,
+  "high": true
+ },
+ "med-24666444-a": {
+  "keyword": false,
+  "judge_p": 0.9939,
+  "high": true
+ },
+ "med-23347337-a": {
+  "keyword": false,
+  "judge_p": 0.9946,
+  "high": true
+ },
+ "med-26820719-a": {
+  "keyword": true,
+  "judge_p": 0.9966,
+  "high": true
+ },
+ "med-15954832-a": {
+  "keyword": false,
+  "judge_p": 0.9985,
+  "high": true
+ },
+ "med-17919952-a": {
+  "keyword": false,
+  "judge_p": 0.9011,
+  "high": true
+ },
+ "med-25604390-a": {
+  "keyword": false,
+  "judge_p": 0.9984,
+  "high": true
+ },
+ "med-26818046-a": {
+  "keyword": false,
+  "judge_p": 0.9977,
+  "high": true
+ },
+ "med-19504993-a": {
+  "keyword": false,
+  "judge_p": 0.9993,
+  "high": true
+ },
+ "med-23453079-a": {
+  "keyword": false,
+  "judge_p": 0.9974,
+  "high": true
+ },
+ "med-18843057-a": {
+  "keyword": false,
+  "judge_p": 0.9986,
+  "high": true
+ },
+ "med-26516021-a": {
+  "keyword": true,
+  "judge_p": 0.9961,
+  "high": true
+ },
+ "med-19683101-a": {
+  "keyword": false,
+  "judge_p": 0.9969,
+  "high": true
+ },
+ "med-20011163-a": {
+  "keyword": false,
+  "judge_p": 0.9972,
+  "high": true
+ },
+ "med-25592625-a": {
+  "keyword": false,
+  "judge_p": 0.9989,
+  "high": true
+ },
+ "med-16319544-a": {
+  "keyword": false,
+  "judge_p": 0.9925,
+  "high": true
+ },
+ "med-20338971-a": {
+  "keyword": false,
+  "judge_p": 0.9987,
+  "high": true
+ },
+ "med-25156467-a": {
+  "keyword": false,
+  "judge_p": 0.9978,
+  "high": true
+ },
+ "med-15050326-a": {
+  "keyword": false,
+  "judge_p": 0.9994,
+  "high": true
+ },
+ "med-21123461-a": {
+  "keyword": false,
+  "judge_p": 0.6278,
+  "high": true
+ },
+ "med-10966943-a": {
+  "keyword": false,
+  "judge_p": 0.9921,
+  "high": true
+ },
+ "med-11138995-a": {
+  "keyword": true,
+  "judge_p": 0.9752,
+  "high": true
+ },
+ "med-20382292-a": {
+  "keyword": false,
+  "judge_p": 0.9942,
+  "high": true
+ },
+ "med-25417760-a": {
+  "keyword": false,
+  "judge_p": 0.871,
+  "high": true
+ },
+ "med-11146778-a": {
+  "keyword": false,
+  "judge_p": 0.9987,
+  "high": true
+ },
+ "med-18388848-a": {
+  "keyword": false,
+  "judge_p": 0.9964,
+  "high": true
+ },
+ "med-19615731-a": {
+  "keyword": false,
+  "judge_p": 0.9975,
+  "high": true
+ },
+ "med-27216167-a": {
+  "keyword": false,
+  "judge_p": 0.9935,
+  "high": true
+ },
+ "med-27989969-a": {
+  "keyword": false,
+  "judge_p": 0.9983,
+  "high": true
+ },
+ "med-17244100-a": {
+  "keyword": true,
+  "judge_p": 0.9877,
+  "high": true
+ },
+ "med-20121683-a": {
+  "keyword": true,
+  "judge_p": 0.8627,
+  "high": true
+ },
+ "med-18307476-a": {
+  "keyword": false,
+  "judge_p": 0.7272,
+  "high": true
+ },
+ "med-18783922-a": {
+  "keyword": false,
+  "judge_p": 0.9953,
+  "high": true
+ },
+ "med-22902073-a": {
+  "keyword": false,
+  "judge_p": 0.9922,
+  "high": true
+ },
+ "med-9347843-a": {
+  "keyword": false,
+  "judge_p": 0.9994,
+  "high": true
+ },
+ "med-11833948-a": {
+  "keyword": false,
+  "judge_p": 0.9987,
+  "high": true
+ },
+ "med-27096199-a": {
+  "keyword": false,
+  "judge_p": 0.9981,
+  "high": true
+ },
+ "med-24519615-a": {
+  "keyword": false,
+  "judge_p": 0.9984,
+  "high": true
+ },
+ "med-17453263-a": {
+  "keyword": false,
+  "judge_p": 0.9966,
+  "high": true
+ },
+ "med-16778275-a": {
+  "keyword": false,
+  "judge_p": 0.9979,
+  "high": true
+ },
+ "med-12595848-a": {
+  "keyword": false,
+  "judge_p": 0.9973,
+  "high": true
+ },
+ "med-15223779-a": {
+  "keyword": false,
+  "judge_p": 0.981,
+  "high": true
+ },
+ "med-25521278-a": {
+  "keyword": false,
+  "judge_p": 0.9056,
+  "high": true
+ },
+ "med-21845457-a": {
+  "keyword": false,
+  "judge_p": 0.984,
+  "high": true
+ },
+ "med-16968183-a": {
+  "keyword": false,
+  "judge_p": 0.9984,
+  "high": true
+ },
+ "med-12238307-a": {
+  "keyword": false,
+  "judge_p": 0.9978,
+  "high": true
+ },
+ "med-15208005-a": {
+  "keyword": false,
+  "judge_p": 0.9904,
+  "high": true
+ },
+ "med-22411435-a": {
+  "keyword": true,
+  "judge_p": 0.9986,
+  "high": true
+ },
+ "med-10732884-a": {
+  "keyword": false,
+  "judge_p": 0.9993,
+  "high": true
+ },
+ "med-19430778-a": {
+  "keyword": false,
+  "judge_p": 0.9956,
+  "high": true
+ },
+ "med-25819796-a": {
+  "keyword": false,
+  "judge_p": 0.9765,
+  "high": true
+ },
+ "med-23587089-a": {
+  "keyword": false,
+  "judge_p": 0.0604,
+  "high": false
+ },
+ "med-24851767-a": {
+  "keyword": false,
+  "judge_p": 0.998,
+  "high": true
+ },
+ "med-26133538-a": {
+  "keyword": false,
+  "judge_p": 0.9978,
+  "high": true
+ },
+ "med-18019905-a": {
+  "keyword": false,
+  "judge_p": 0.9733,
+  "high": true
+ },
+ "med-17704864-a": {
+  "keyword": false,
+  "judge_p": 0.9993,
+  "high": true
+ },
+ "med-12684740-a": {
+  "keyword": false,
+  "judge_p": 0.3589,
+  "high": false
+ },
+ "med-16216859-a": {
+  "keyword": false,
+  "judge_p": 0.9988,
+  "high": true
+ },
+ "med-19268855-a": {
+  "keyword": true,
+  "judge_p": 0.8995,
+  "high": true
+ },
+ "med-18801797-a": {
+  "keyword": false,
+  "judge_p": 0.3618,
+  "high": false
+ },
+ "med-27287237-a": {
+  "keyword": false,
+  "judge_p": 0.9836,
+  "high": true
+ },
+ "med-22154448-a": {
+  "keyword": false,
+  "judge_p": 0.9989,
+  "high": true
+ },
+ "med-24098953-a": {
+  "keyword": false,
+  "judge_p": 0.9995,
+  "high": true
+ },
+ "med-18251357-a": {
+  "keyword": true,
+  "judge_p": 0.9985,
+  "high": true
+ },
+ "med-21346501-a": {
+  "keyword": true,
+  "judge_p": 0.9423,
+  "high": true
+ },
+ "med-19575307-a": {
+  "keyword": false,
+  "judge_p": 0.9991,
+  "high": true
+ },
+ "med-21593045-a": {
+  "keyword": false,
+  "judge_p": 0.9994,
+  "high": true
+ },
+ "med-23002947-a": {
+  "keyword": false,
+  "judge_p": 0.9985,
+  "high": true
+ },
+ "med-10158597-a": {
+  "keyword": false,
+  "judge_p": 0.9852,
+  "high": true
+ },
+ "med-11888773-a": {
+  "keyword": false,
+  "judge_p": 0.9839,
+  "high": true
+ },
+ "med-19923859-a": {
+  "keyword": false,
+  "judge_p": 0.993,
+  "high": true
+ },
+ "med-20629769-a": {
+  "keyword": false,
+  "judge_p": 0.9989,
+  "high": true
+ },
+ "med-10577397-a": {
+  "keyword": false,
+  "judge_p": 0.9994,
+  "high": true
+ },
+ "med-12612531-a": {
+  "keyword": false,
+  "judge_p": 0.9879,
+  "high": true
+ },
+ "med-17355582-a": {
+  "keyword": false,
+  "judge_p": 0.9913,
+  "high": true
+ },
+ "med-10331115-a": {
+  "keyword": false,
+  "judge_p": 0.9936,
+  "high": true
+ },
+ "med-17054994-a": {
+  "keyword": false,
+  "judge_p": 0.9984,
+  "high": true
+ },
+ "med-9550200-a": {
+  "keyword": false,
+  "judge_p": 0.1112,
+  "high": false
+ },
+ "med-20828836-a": {
+  "keyword": false,
+  "judge_p": 0.979,
+  "high": true
+ },
+ "med-25501465-a": {
+  "keyword": false,
+  "judge_p": 0.9887,
+  "high": true
+ },
+ "med-12913878-a": {
+  "keyword": false,
+  "judge_p": 0.9965,
+  "high": true
+ },
+ "med-23992109-a": {
+  "keyword": false,
+  "judge_p": 0.9937,
+  "high": true
+ },
+ "med-23949294-a": {
+  "keyword": false,
+  "judge_p": 0.9958,
+  "high": true
+ },
+ "med-22237146-a": {
+  "keyword": false,
+  "judge_p": 0.9977,
+  "high": true
+ },
+ "med-19419587-a": {
+  "keyword": false,
+  "judge_p": 0.9987,
+  "high": true
+ },
+ "med-22266735-a": {
+  "keyword": false,
+  "judge_p": 0.9976,
+  "high": true
+ },
+ "med-20538207-u": {
+  "keyword": false,
+  "judge_p": 0.9992,
+  "high": true
+ },
+ "med-15000338-u": {
+  "keyword": true,
+  "judge_p": 0.472,
+  "high": true
+ },
+ "med-14692023-u": {
+  "keyword": false,
+  "judge_p": 0.9946,
+  "high": true
+ },
+ "med-27549226-u": {
+  "keyword": false,
+  "judge_p": 0.9028,
+  "high": true
+ },
+ "med-15489384-u": {
+  "keyword": false,
+  "judge_p": 0.9878,
+  "high": true
+ },
+ "med-17483607-u": {
+  "keyword": false,
+  "judge_p": 0.9995,
+  "high": true
+ },
+ "med-18158048-u": {
+  "keyword": false,
+  "judge_p": 0.9981,
+  "high": true
+ },
+ "med-22825590-u": {
+  "keyword": false,
+  "judge_p": 0.9813,
+  "high": true
+ },
+ "med-8111516-u": {
+  "keyword": false,
+  "judge_p": 0.9931,
+  "high": true
+ },
+ "med-16647887-u": {
+  "keyword": false,
+  "judge_p": 0.9988,
+  "high": true
+ },
+ "med-26085176-u": {
+  "keyword": true,
+  "judge_p": 0.9959,
+  "high": true
+ },
+ "med-12094116-u": {
+  "keyword": false,
+  "judge_p": 0.5021,
+  "high": true
+ },
+ "med-27928673-u": {
+  "keyword": false,
+  "judge_p": 0.9982,
+  "high": true
+ },
+ "med-26923375-u": {
+  "keyword": true,
+  "judge_p": 0.9994,
+  "high": true
+ },
+ "med-18239988-u": {
+  "keyword": false,
+  "judge_p": 0.9985,
+  "high": true
+ },
+ "med-26548832-u": {
+  "keyword": true,
+  "judge_p": 0.9147,
+  "high": true
+ },
+ "med-17008699-u": {
+  "keyword": false,
+  "judge_p": 0.9783,
+  "high": true
+ },
+ "med-18847643-u": {
+  "keyword": true,
+  "judge_p": 0.9983,
+  "high": true
+ },
+ "med-24374414-u": {
+  "keyword": false,
+  "judge_p": 0.9903,
+  "high": true
+ },
+ "med-19913785-u": {
+  "keyword": false,
+  "judge_p": 0.9996,
+  "high": true
+ },
+ "med-28127977-u": {
+  "keyword": false,
+  "judge_p": 0.9975,
+  "high": true
+ },
+ "med-23224030-u": {
+  "keyword": false,
+  "judge_p": 0.9914,
+  "high": true
+ },
+ "med-27858166-u": {
+  "keyword": false,
+  "judge_p": 0.997,
+  "high": true
+ },
+ "med-22519710-u": {
+  "keyword": true,
+  "judge_p": 0.9966,
+  "high": true
+ },
+ "med-25986020-u": {
+  "keyword": false,
+  "judge_p": 0.9907,
+  "high": true
+ },
+ "med-23348330-u": {
+  "keyword": false,
+  "judge_p": 0.9945,
+  "high": true
+ },
+ "med-14713788-u": {
+  "keyword": false,
+  "judge_p": 0.9936,
+  "high": true
+ },
+ "med-21342862-u": {
+  "keyword": false,
+  "judge_p": 0.9947,
+  "high": true
+ },
+ "med-23356465-u": {
+  "keyword": false,
+  "judge_p": 0.7944,
+  "high": true
+ },
+ "med-25311479-u": {
+  "keyword": false,
+  "judge_p": 0.8637,
+  "high": true
+ },
+ "med-26079501-u": {
+  "keyword": false,
+  "judge_p": 0.9992,
+  "high": true
+ },
+ "med-15151701-u": {
+  "keyword": false,
+  "judge_p": 0.9004,
+  "high": true
+ },
+ "med-27281318-u": {
+  "keyword": false,
+  "judge_p": 0.9921,
+  "high": true
+ },
+ "med-24073931-u": {
+  "keyword": false,
+  "judge_p": 0.9974,
+  "high": true
+ },
+ "med-18359123-u": {
+  "keyword": false,
+  "judge_p": 0.1617,
+  "high": false
+ },
+ "med-23735520-u": {
+  "keyword": false,
+  "judge_p": 0.9755,
+  "high": true
+ },
+ "med-21618245-u": {
+  "keyword": false,
+  "judge_p": 0.9989,
+  "high": true
+ },
+ "med-11380492-u": {
+  "keyword": false,
+  "judge_p": 0.9989,
+  "high": true
+ },
+ "med-27338535-u": {
+  "keyword": false,
+  "judge_p": 0.997,
+  "high": true
+ },
+ "med-15841770-u": {
+  "keyword": false,
+  "judge_p": 0.9989,
+  "high": true
+ },
+ "med-25982163-u": {
+  "keyword": false,
+  "judge_p": 0.9995,
+  "high": true
+ },
+ "med-20684175-u": {
+  "keyword": false,
+  "judge_p": 0.9925,
+  "high": true
+ },
+ "med-21745056-u": {
+  "keyword": true,
+  "judge_p": 0.7281,
+  "high": true
+ },
+ "med-19299238-u": {
+  "keyword": false,
+  "judge_p": 0.9927,
+  "high": true
+ },
+ "med-10798511-u": {
+  "keyword": false,
+  "judge_p": 0.9983,
+  "high": true
+ },
+ "med-21864397-u": {
+  "keyword": false,
+  "judge_p": 0.9982,
+  "high": true
+ },
+ "med-25043083-u": {
+  "keyword": false,
+  "judge_p": 0.9977,
+  "high": true
+ },
+ "med-17551944-u": {
+  "keyword": false,
+  "judge_p": 0.9984,
+  "high": true
+ },
+ "med-16241924-u": {
+  "keyword": false,
+  "judge_p": 0.9982,
+  "high": true
+ },
+ "med-12040336-u": {
+  "keyword": false,
+  "judge_p": 0.9991,
+  "high": true
+ },
+ "med-23422012-u": {
+  "keyword": false,
+  "judge_p": 0.9904,
+  "high": true
+ },
+ "med-25150098-u": {
+  "keyword": false,
+  "judge_p": 0.9972,
+  "high": true
+ },
+ "med-17595200-u": {
+  "keyword": false,
+  "judge_p": 0.9896,
+  "high": true
+ },
+ "med-15488260-u": {
+  "keyword": false,
+  "judge_p": 0.9884,
+  "high": true
+ },
+ "med-24783217-u": {
+  "keyword": false,
+  "judge_p": 0.9987,
+  "high": true
+ },
+ "med-8262881-u": {
+  "keyword": false,
+  "judge_p": 0.9775,
+  "high": true
+ },
+ "med-19444061-u": {
+  "keyword": false,
+  "judge_p": 0.9991,
+  "high": true
+ },
+ "med-19309468-u": {
+  "keyword": false,
+  "judge_p": 0.9986,
+  "high": true
+ },
+ "med-22900881-u": {
+  "keyword": false,
+  "judge_p": 0.9822,
+  "high": true
+ },
+ "med-17565137-u": {
+  "keyword": false,
+  "judge_p": 0.9394,
+  "high": true
+ },
+ "med-21880023-u": {
+  "keyword": false,
+  "judge_p": 0.9964,
+  "high": true
+ },
+ "med-17192736-u": {
+  "keyword": false,
+  "judge_p": 0.9979,
+  "high": true
+ },
+ "med-11079675-u": {
+  "keyword": false,
+  "judge_p": 0.9993,
+  "high": true
+ },
+ "med-24298614-u": {
+  "keyword": false,
+  "judge_p": 0.9856,
+  "high": true
+ },
+ "med-18616781-u": {
+  "keyword": false,
+  "judge_p": 0.9893,
+  "high": true
+ },
+ "med-21402341-u": {
+  "keyword": false,
+  "judge_p": 0.9979,
+  "high": true
+ },
+ "med-18926458-u": {
+  "keyword": false,
+  "judge_p": 0.9977,
+  "high": true
+ },
+ "med-10201555-u": {
+  "keyword": false,
+  "judge_p": 0.9967,
+  "high": true
+ },
+ "med-25503376-u": {
+  "keyword": false,
+  "judge_p": 0.9985,
+  "high": true
+ },
+ "med-14655021-u": {
+  "keyword": false,
+  "judge_p": 0.9978,
+  "high": true
+ },
+ "med-26418441-u": {
+  "keyword": true,
+  "judge_p": 0.8077,
+  "high": true
+ },
+ "med-16249670-u": {
+  "keyword": false,
+  "judge_p": 0.9565,
+  "high": true
+ },
+ "med-11481172-u": {
+  "keyword": false,
+  "judge_p": 0.9689,
+  "high": true
+ },
+ "med-25887165-u": {
+  "keyword": false,
+  "judge_p": 0.9977,
+  "high": true
+ },
+ "med-12690589-u": {
+  "keyword": false,
+  "judge_p": 0.9767,
+  "high": true
+ },
+ "med-8422202-u": {
+  "keyword": false,
+  "judge_p": 0.9912,
+  "high": true
+ },
+ "med-19854401-u": {
+  "keyword": false,
+  "judge_p": 0.9937,
+  "high": true
+ },
+ "med-10808977-u": {
+  "keyword": false,
+  "judge_p": 0.9126,
+  "high": true
+ },
+ "med-21431987-u": {
+  "keyword": false,
+  "judge_p": 0.9984,
+  "high": true
+ },
+ "med-15530261-u": {
+  "keyword": false,
+  "judge_p": 0.9995,
+  "high": true
+ },
+ "med-29112560-u": {
+  "keyword": false,
+  "judge_p": 0.1338,
+  "high": false
+ },
+ "med-20363841-u": {
+  "keyword": false,
+  "judge_p": 0.9926,
+  "high": true
+ },
+ "med-15703931-u": {
+  "keyword": true,
+  "judge_p": 0.9985,
+  "high": true
+ },
+ "med-16414216-u": {
+  "keyword": false,
+  "judge_p": 0.9973,
+  "high": true
+ },
+ "med-26536001-u": {
+  "keyword": false,
+  "judge_p": 0.9981,
+  "high": true
+ },
+ "med-27078715-u": {
+  "keyword": false,
+  "judge_p": 0.9971,
+  "high": true
+ },
+ "med-22644412-u": {
+  "keyword": false,
+  "judge_p": 0.9979,
+  "high": true
+ },
+ "med-15528969-u": {
+  "keyword": false,
+  "judge_p": 0.9991,
+  "high": true
+ },
+ "med-21569408-u": {
+  "keyword": false,
+  "judge_p": 0.6034,
+  "high": true
+ },
+ "med-19822586-u": {
+  "keyword": false,
+  "judge_p": 0.9574,
+  "high": true
+ },
+ "med-22382608-u": {
+  "keyword": false,
+  "judge_p": 0.9952,
+  "high": true
+ },
+ "med-18670651-u": {
+  "keyword": false,
+  "judge_p": 0.9984,
+  "high": true
+ },
+ "med-18399830-u": {
+  "keyword": false,
+  "judge_p": 0.9995,
+  "high": true
+ },
+ "med-26907557-u": {
+  "keyword": false,
+  "judge_p": 0.997,
+  "high": true
+ },
+ "med-11334578-u": {
+  "keyword": false,
+  "judge_p": 0.8472,
+  "high": true
+ },
+ "med-18096128-u": {
+  "keyword": true,
+  "judge_p": 0.9974,
+  "high": true
+ },
+ "med-14631523-u": {
+  "keyword": false,
+  "judge_p": 0.983,
+  "high": true
+ },
+ "med-19142546-u": {
+  "keyword": false,
+  "judge_p": 0.999,
+  "high": true
+ },
+ "med-16432652-u": {
+  "keyword": false,
+  "judge_p": 0.9969,
+  "high": true
+ },
+ "med-15052394-u": {
+  "keyword": false,
+  "judge_p": 0.7792,
+  "high": true
+ },
+ "med-21228436-u": {
+  "keyword": true,
+  "judge_p": 0.9751,
+  "high": true
+ },
+ "med-27592038-u": {
+  "keyword": false,
+  "judge_p": 0.9973,
+  "high": true
+ },
+ "med-16253970-u": {
+  "keyword": false,
+  "judge_p": 0.9983,
+  "high": true
+ },
+ "med-26578404-u": {
+  "keyword": true,
+  "judge_p": 0.9943,
+  "high": true
+ },
+ "med-15597845-u": {
+  "keyword": false,
+  "judge_p": 0.9993,
+  "high": true
+ },
+ "med-23252468-u": {
+  "keyword": false,
+  "judge_p": 0.7972,
+  "high": true
+ },
+ "med-21558951-u": {
+  "keyword": false,
+  "judge_p": 0.9536,
+  "high": true
+ },
+ "med-22042121-u": {
+  "keyword": false,
+  "judge_p": 0.9978,
+  "high": true
+ },
+ "med-21190419-u": {
+  "keyword": false,
+  "judge_p": 0.9983,
+  "high": true
+ },
+ "med-18222909-u": {
+  "keyword": false,
+  "judge_p": 0.0038,
+  "high": false
+ },
+ "med-22497340-u": {
+  "keyword": false,
+  "judge_p": 0.9055,
+  "high": true
+ },
+ "med-24013712-u": {
+  "keyword": false,
+  "judge_p": 0.9979,
+  "high": true
+ },
+ "med-18832500-u": {
+  "keyword": true,
+  "judge_p": 0.9804,
+  "high": true
+ },
+ "med-18784527-u": {
+  "keyword": false,
+  "judge_p": 0.9636,
+  "high": true
+ },
+ "med-17276182-u": {
+  "keyword": false,
+  "judge_p": 0.9898,
+  "high": true
+ },
+ "med-18565233-u": {
+  "keyword": false,
+  "judge_p": 0.9987,
+  "high": true
+ },
+ "med-11977907-u": {
+  "keyword": false,
+  "judge_p": 0.9979,
+  "high": true
+ },
+ "med-15588538-u": {
+  "keyword": false,
+  "judge_p": 0.7856,
+  "high": true
+ },
+ "med-26701174-u": {
+  "keyword": false,
+  "judge_p": 0.9863,
+  "high": true
+ },
+ "med-9920954-u": {
+  "keyword": false,
+  "judge_p": 0.9945,
+  "high": true
+ },
+ "med-10966337-u": {
+  "keyword": false,
+  "judge_p": 0.9772,
+  "high": true
+ },
+ "med-22350859-u": {
+  "keyword": false,
+  "judge_p": 0.9718,
+  "high": true
+ },
+ "med-12070552-u": {
+  "keyword": false,
+  "judge_p": 0.9983,
+  "high": true
+ },
+ "med-10749257-u": {
+  "keyword": false,
+  "judge_p": 0.9905,
+  "high": true
+ },
+ "med-17335331-u": {
+  "keyword": false,
+  "judge_p": 0.9313,
+  "high": true
+ },
+ "med-24318956-u": {
+  "keyword": false,
+  "judge_p": 0.9978,
+  "high": true
+ },
+ "med-18507507-u": {
+  "keyword": false,
+  "judge_p": 0.865,
+  "high": true
+ },
+ "med-23283159-u": {
+  "keyword": false,
+  "judge_p": 0.9943,
+  "high": true
+ },
+ "med-15222284-u": {
+  "keyword": true,
+  "judge_p": 0.9862,
+  "high": true
+ },
+ "med-22440363-u": {
+  "keyword": false,
+  "judge_p": 0.9992,
+  "high": true
+ },
+ "med-16872243-u": {
+  "keyword": false,
+  "judge_p": 0.9601,
+  "high": true
+ },
+ "med-21252642-u": {
+  "keyword": true,
+  "judge_p": 0.9935,
+  "high": true
+ },
+ "med-20537205-u": {
+  "keyword": false,
+  "judge_p": 0.998,
+  "high": true
+ },
+ "med-21256734-u": {
+  "keyword": false,
+  "judge_p": 0.9964,
+  "high": true
+ },
+ "med-12145243-u": {
+  "keyword": true,
+  "judge_p": 0.9972,
+  "high": true
+ },
+ "med-9465206-u": {
+  "keyword": false,
+  "judge_p": 0.9961,
+  "high": true
+ },
+ "med-19130332-u": {
+  "keyword": false,
+  "judge_p": 0.9992,
+  "high": true
+ },
+ "med-18693227-u": {
+  "keyword": false,
+  "judge_p": 0.9985,
+  "high": true
+ },
+ "med-20736887-u": {
+  "keyword": false,
+  "judge_p": 0.9996,
+  "high": true
+ },
+ "med-19640728-u": {
+  "keyword": false,
+  "judge_p": 0.9992,
+  "high": true
+ },
+ "med-12090319-u": {
+  "keyword": false,
+  "judge_p": 0.9983,
+  "high": true
+ },
+ "med-15687156-u": {
+  "keyword": false,
+  "judge_p": 0.9985,
+  "high": true
+ },
+ "med-15879722-u": {
+  "keyword": true,
+  "judge_p": 0.9968,
+  "high": true
+ },
+ "med-21823940-u": {
+  "keyword": false,
+  "judge_p": 0.9923,
+  "high": true
+ },
+ "med-10781708-u": {
+  "keyword": true,
+  "judge_p": 0.9952,
+  "high": true
+ },
+ "med-23048048-u": {
+  "keyword": false,
+  "judge_p": 0.9477,
+  "high": true
+ },
+ "med-16296668-u": {
+  "keyword": false,
+  "judge_p": 0.9983,
+  "high": true
+ },
+ "med-12121321-u": {
+  "keyword": false,
+  "judge_p": 0.2557,
+  "high": false
+ },
+ "med-11759976-u": {
+  "keyword": false,
+  "judge_p": 0.9985,
+  "high": true
+ },
+ "med-25489696-u": {
+  "keyword": false,
+  "judge_p": 0.9995,
+  "high": true
+ }
+}

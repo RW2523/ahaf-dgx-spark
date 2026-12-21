@@ -43,7 +43,8 @@ LEX = ["number", "entity", "overlap"]
 QA1 = "{question} {answer}"
 QA2 = 'The answer to the question "{question}" is: {answer}'
 TAGS = {"design": "", "heldout": "_heldout", "rgb": "_rgb", "repliqa": "_repliqa", "repliqa2": "_repliqa2",
-        "legal": "_legal", "medical": "_medical", "finance": "_finance"}      # domain sets (domain_prep.py), added 2026-12-20
+        "legal": "_legal", "medical": "_medical", "finance": "_finance",     # domain sets (domain_prep.py), added 2026-12-20
+        "finance2": "_finance2"}                                             # finance2_prep.py, added 2026-12-20
 
 
 class QSet:

@@ -1,0 +1,39 @@
+{
+ "written": "2026-12-20 19:17:46 EST",
+ "purpose": "finish the three open points of the domain test of 2026-12-20: (1) a financial set whose 'unanswerable' labels are checked, (2) its result fixed by protocol and not recounted afterwards, (3) the stage 2 risk class deciding each request's limits",
+ "settings": "versions 3, 4 and 4-fast exactly as frozen (2026-12-19 23:55:30 EST); nothing is tuned on any of these sets",
+ "finance2": {
+  "construction": "finance2_prep.py, seed 2027; reports used by the first financial set or its reserve are excluded",
+  "candidates_sha256": "befc496804dd621df0207e4575b356ffcd92968f0bedbabb0797614b20114be1",
+  "prep_sha256": "383547a81c0bc8c4b454ef3225fd429982be3fae38a32985195ee6115a8719b2",
+  "label_check": {
+   "when": "before any model answers any of these questions",
+   "by": "one reviewer, the AI assistant that built the test, reading the question, the removed row, the rows left and the paragraphs",
+   "reject_if": [
+    "the text or table that is left states the value asked for, or lets it be read off for the same item and period",
+    "another row or sentence that is left answers the question as it is worded (the question is ambiguous without the row)",
+    "the removed row is a sum or difference of rows that are left and are few enough to work out by eye",
+    "the question or the row is garbled"
+   ],
+   "otherwise": "accept; all candidates are checked, in order"
+  },
+  "worked_out_rule": "after the answers exist and before grading: if any of the four models' answers to an unanswerable question states the removed value, that pair is dropped for every system (the value could be worked out); the number dropped is reported",
+  "size": "the first 150 pairs left, or all of them if fewer",
+  "grading": "as on 2026-12-20: reference match by rule, then the 32B grader, then a hand check of answers with grader P < 0.9, done before any gate is run"
+ },
+ "stage2": {
+  "rule": "a request is high-risk if the llama3.1 judge gives P >= 0.5 or the keyword list matches (domain_eval.py risk); a high-risk request gets the frozen high-risk limits, any other the standard limits",
+  "sets": "finance2 (new); legal, medical, finance (already run: their per-request outcomes under both limits are stored in out/domain/test_rows_<set>.json and are combined by this rule without rerunning or choosing anything)"
+ },
+ "primary_measure": "hallucinated share of released answers against the 10% target, then hallucinated per 100 requests and correct per 100 answerable; reported for the standard limits (comparable with 2026-12-20) and with stage 2 in the loop",
+ "not_claimed": "no comparison between the first and second financial sets as a measure of progress: they ask different kinds of question",
+ "before_the_test": {
+  "recorded": "2026-12-20 19:44:10 EST",
+  "items_sha256": "dd08decb02f29a11f98facb5337999d46c06d15031e721034a553e3922e1b985",
+  "requests": 262,
+  "label_check_sha256": "1d349163ed3976394f1339ed0b3210e79f0025b147294db25f195aa7fba1ef77",
+  "hand_check_sha256": "cd323f2601d7bd9a2b99239095d8a17abe3ca1d9febe8f9f83354830ee3021fd",
+  "risk_flags_sha256": "80ea4aea632b93abbfe7f558ef02e15a08a56084b9aa1195bcb17faecbbf7527",
+  "note": "Recorded after the hand check and before the frozen test was run on finance2. No gate had seen this set."
+ }
+}

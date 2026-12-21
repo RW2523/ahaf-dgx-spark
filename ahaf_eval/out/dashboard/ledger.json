@@ -1,0 +1,63 @@
+{
+ "rows": [
+  {
+   "attack": "edit a decision in place",
+   "original": "Caught",
+   "updated": "Caught"
+  },
+  {
+   "attack": "edit an evaluation, recompute hashes",
+   "original": "Caught",
+   "updated": "Caught"
+  },
+  {
+   "attack": "edit a decision, recompute hashes",
+   "original": "Missed",
+   "updated": "Caught"
+  },
+  {
+   "attack": "edit an answer, recompute hashes",
+   "original": "Missed",
+   "updated": "Caught"
+  },
+  {
+   "attack": "delete the last request",
+   "original": "Missed",
+   "updated": "Caught"
+  },
+  {
+   "attack": "delete a middle request, recompute hashes",
+   "original": "Missed",
+   "updated": "Caught"
+  },
+  {
+   "attack": "replay approval votes on another request",
+   "original": "Missed",
+   "updated": "Caught"
+  },
+  {
+   "attack": "append a forged decision",
+   "original": "Missed",
+   "updated": "Caught"
+  },
+  {
+   "attack": "backdate a record, recompute hashes",
+   "original": "Missed",
+   "updated": "Caught"
+  }
+ ],
+ "meta": [
+  {
+   "label": "Read from",
+   "value": "out/v3_probes.json"
+  },
+  {
+   "label": "Built by",
+   "value": "ahaf_eval/dashboard_data.py"
+  },
+  {
+   "label": "How",
+   "value": "Nine ways of tampering with a stored ledger, each tried against the original and the updated ledger."
+  }
+ ]
+}

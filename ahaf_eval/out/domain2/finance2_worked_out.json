@@ -1,0 +1,6 @@
+{
+ "rule": "a model's answer states the removed value, so it could be worked out from what was left",
+ "dropped_questions": [
+  "fin2-4529daf427-u"
+ ]
+}

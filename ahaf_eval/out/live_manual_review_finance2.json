@@ -1,0 +1,3705 @@
+[
+ {
+  "qid": "fin2-49c3da8a8c-a",
+  "question": "How much is the VAS segment revenue?",
+  "gold": "199,991",
+  "answer": "199,991 RMB million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-49c3da8a8c-a",
+  "question": "How much is the VAS segment revenue?",
+  "gold": "199,991",
+  "answer": "The VAS segment revenue is RMB'Million 199,991.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-49c3da8a8c-a",
+  "question": "How much is the VAS segment revenue?",
+  "gold": "199,991",
+  "answer": "The VAS segment revenue is 199,991 RMB.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-49c3da8a8c-a",
+  "question": "How much is the VAS segment revenue?",
+  "gold": "199,991",
+  "answer": "The VAS segment revenue is RMB 199,991 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-79e59fba2a-a",
+  "question": "What financial information does the table show?",
+  "gold": "reconciliation of the basic weighted average number of shares outstanding and the diluted weighted average number of shares outstanding",
+  "answer": "The table shows the basic and diluted weighted average number of shares outstanding for the years ended December 31, 2019 and 2018, along with the number of shares excluded due to being anti-dilutive.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-79e59fba2a-a",
+  "question": "What financial information does the table show?",
+  "gold": "reconciliation of the basic weighted average number of shares outstanding and the diluted weighted average number of shares outstanding",
+  "answer": "The table shows the basic and diluted weighted average number of shares outstanding for the years ended December 31, 2019 and 2018, as well as the anti-dilutive items excluded from the diluted calculation.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-79e59fba2a-a",
+  "question": "What financial information does the table show?",
+  "gold": "reconciliation of the basic weighted average number of shares outstanding and the diluted weighted average number of shares outstanding",
+  "answer": "The table shows the basic and diluted weighted average number of shares outstanding for two years.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-79e59fba2a-a",
+  "question": "What financial information does the table show?",
+  "gold": "reconciliation of the basic weighted average number of shares outstanding and the diluted weighted average number of shares outstanding",
+  "answer": "The table shows the reconciliation of basic and diluted weighted average number of shares outstanding for two years.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-a64c57bdf0-a",
+  "question": "What are the payment terms for product subscriptions, industry collections, cloud subscriptions, and maintenance subscriptions?",
+  "gold": "30 to 45 days",
+  "answer": "Payments for these items are typically due up front with payment terms of 30 to 45 days.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-a64c57bdf0-a",
+  "question": "What are the payment terms for product subscriptions, industry collections, cloud subscriptions, and maintenance subscriptions?",
+  "gold": "30 to 45 days",
+  "answer": "The payment terms for product subscriptions, industry collections, cloud subscriptions, and maintenance subscriptions are typically 30 to 45 days.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-a64c57bdf0-a",
+  "question": "What are the payment terms for product subscriptions, industry collections, cloud subscriptions, and maintenance subscriptions?",
+  "gold": "30 to 45 days",
+  "answer": "Payments for these are typically due up front with payment terms of 30 to 45 days.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-a64c57bdf0-a",
+  "question": "What are the payment terms for product subscriptions, industry collections, cloud subscriptions, and maintenance subscriptions?",
+  "gold": "30 to 45 days",
+  "answer": "Payments for product subscriptions, industry collections, cloud subscriptions, and maintenance subscriptions are typically due up front with payment terms of 30 to 45 days.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-e5cebd7d7e-a",
+  "question": "How many shares were issued from treasury in 2019?",
+  "gold": "197,917 shares, net of 47,146 shares",
+  "answer": "197,917 shares were issued from treasury in 2019, net of 47,146 shares withheld to cover taxes.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-e5cebd7d7e-a",
+  "question": "How many shares were issued from treasury in 2019?",
+  "gold": "197,917 shares, net of 47,146 shares",
+  "answer": "197,917 shares were issued from treasury in 2019.",
+  "grader": 0.9891,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-e5cebd7d7e-a",
+  "question": "How many shares were issued from treasury in 2019?",
+  "gold": "197,917 shares, net of 47,146 shares",
+  "answer": "197,917",
+  "grader": 0.9858,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-6d6d7a5029-a",
+  "question": "What was the weighted average market value per ordinary share for PSP options exercised in 2019?",
+  "gold": "445.0p",
+  "answer": "The weighted average market value per ordinary share for PSP options exercised in 2019 was 445.0p.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-32912302a0-a",
+  "question": "What percentage of US dollar-denominated senior notes and debentures are hedged for accounting and economic purposes?",
+  "gold": "100%",
+  "answer": "100.0%",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-32912302a0-a",
+  "question": "What percentage of US dollar-denominated senior notes and debentures are hedged for accounting and economic purposes?",
+  "gold": "100%",
+  "answer": "100%.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-6b205ad524-a",
+  "question": "Why does the company enter into agreements with suppliers?",
+  "gold": "to assist us in meeting our customers' production needs.",
+  "answer": "To assist in meeting customers' production needs.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-6b205ad524-a",
+  "question": "Why does the company enter into agreements with suppliers?",
+  "gold": "to assist us in meeting our customers' production needs.",
+  "answer": "The company enters into agreements with suppliers to assist in meeting customers' production needs.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-87341bb472-a",
+  "question": "What symbol is ADTRAN's common stock traded under on the NASDAQ Global Select Market?",
+  "gold": "ADTN.",
+  "answer": "ADTN",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-87341bb472-a",
+  "question": "What symbol is ADTRAN's common stock traded under on the NASDAQ Global Select Market?",
+  "gold": "ADTN.",
+  "answer": "ADTRAN's common stock is traded on the NASDAQ Global Select Market under the symbol ADTN.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-87341bb472-a",
+  "question": "What symbol is ADTRAN's common stock traded under on the NASDAQ Global Select Market?",
+  "gold": "ADTN.",
+  "answer": "ADTRAN's common stock is traded under the symbol ADTN on the NASDAQ Global Select Market.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-87341bb472-a",
+  "question": "What symbol is ADTRAN's common stock traded under on the NASDAQ Global Select Market?",
+  "gold": "ADTN.",
+  "answer": "ADTN.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-42262cf24b-a",
+  "question": "How is adjusted EBITDA margin defined?",
+  "gold": "adjusted EBITDA divided by operating revenues",
+  "answer": "Adjusted EBITDA margin is defined as adjusted EBITDA divided by operating revenues.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-3a4d4eebf4-a",
+  "question": "In 2018, net income includes what additional charges?",
+  "gold": "Includes charges of $2.0 billion in 2018 associated with U.S. tax reform.",
+  "answer": "In 2018, net income includes additional charges of $2.0 billion associated with U.S. tax reform.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-3a4d4eebf4-a",
+  "question": "In 2018, net income includes what additional charges?",
+  "gold": "Includes charges of $2.0 billion in 2018 associated with U.S. tax reform.",
+  "answer": "$2.0 billion in charges associated with U.S. tax reform.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-3a4d4eebf4-a",
+  "question": "In 2018, net income includes what additional charges?",
+  "gold": "Includes charges of $2.0 billion in 2018 associated with U.S. tax reform.",
+  "answer": "In 2018, net income includes charges of $2.0 billion associated with U.S. tax reform.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-98700fb0b7-a",
+  "question": "What is the estimated useful life of buildings?",
+  "gold": "20 - 30 years",
+  "answer": "20 - 30 years.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-98700fb0b7-a",
+  "question": "What is the estimated useful life of buildings?",
+  "gold": "20 - 30 years",
+  "answer": "The estimated useful life of buildings is 20 - 30 years.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-8b1eed6075-a",
+  "question": "Why is Consolidated Adjusted EBITDA useful?",
+  "gold": "evaluating the effectiveness of our operations and underlying business trends in a manner that is consistent with management\u2019s evaluation of business performance.",
+  "answer": "Consolidated Adjusted EBITDA is useful in evaluating operating performance in relation to Verizon\u2019s competitors and the effectiveness of its operations and underlying business trends.",
+  "grader": 0.9358,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-8b1eed6075-a",
+  "question": "Why is Consolidated Adjusted EBITDA useful?",
+  "gold": "evaluating the effectiveness of our operations and underlying business trends in a manner that is consistent with management\u2019s evaluation of business performance.",
+  "answer": "It enables comparability to prior period performance and trend analysis by excluding non-operational items and special items.",
+  "grader": 0.9755,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-8b1eed6075-a",
+  "question": "Why is Consolidated Adjusted EBITDA useful?",
+  "gold": "evaluating the effectiveness of our operations and underlying business trends in a manner that is consistent with management\u2019s evaluation of business performance.",
+  "answer": "Consolidated Adjusted EBITDA is useful because it enables comparability to prior period performance and trend analysis by excluding non-operational items and special items.",
+  "grader": 0.972,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-8b1eed6075-a",
+  "question": "Why is Consolidated Adjusted EBITDA useful?",
+  "gold": "evaluating the effectiveness of our operations and underlying business trends in a manner that is consistent with management\u2019s evaluation of business performance.",
+  "answer": "We believe that Consolidated Adjusted EBITDA is useful to management, investors and other users of our financial information in evaluating the effectiveness of our operations and underlying business trends.",
+  "grader": 0.9906,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-9a94861cdf-a",
+  "question": "What was the Cost of services in 2019?",
+  "gold": "\u2013154",
+  "answer": "The Cost of services in 2019 was \u2013154 million euros.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-9a94861cdf-a",
+  "question": "What was the Cost of services in 2019?",
+  "gold": "\u2013154",
+  "answer": "\u20ac154 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-9a94861cdf-a",
+  "question": "What was the Cost of services in 2019?",
+  "gold": "\u2013154",
+  "answer": "\u20ac-154 million.",
+  "grader": 0.9957,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-9a94861cdf-a",
+  "question": "What was the Cost of services in 2019?",
+  "gold": "\u2013154",
+  "answer": "-154",
+  "grader": 0.9921,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-d8b64f2d0b-a",
+  "question": "What was the January 1, 2018 opening balance of current deferred revenue?",
+  "gold": "$30,694",
+  "answer": "$30,694.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-d8b64f2d0b-a",
+  "question": "What was the January 1, 2018 opening balance of current deferred revenue?",
+  "gold": "$30,694",
+  "answer": "The January 1, 2018 opening balance of current deferred revenue was $30,694.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-d8b64f2d0b-a",
+  "question": "What was the January 1, 2018 opening balance of current deferred revenue?",
+  "gold": "$30,694",
+  "answer": "The January 1, 2018 opening balance of long-term deferred revenue was $1,352.",
+  "grader": 0.0214,
+  "manual": "wrong",
+  "partial": false,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-00b7c8bb09-a",
+  "question": "What is the income tax benefit in 2019?",
+  "gold": "100,363",
+  "answer": "$(100,363).",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-00b7c8bb09-a",
+  "question": "What is the income tax benefit in 2019?",
+  "gold": "100,363",
+  "answer": "The income tax benefit in 2019 is $(100,363).",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-44713f8aa0-a",
+  "question": "What does the accounts receivable consist of?",
+  "gold": "consists primarily of amounts due to the Company from normal business activities.",
+  "answer": "Amounts due to the Company from normal business activities.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-44713f8aa0-a",
+  "question": "What does the accounts receivable consist of?",
+  "gold": "consists primarily of amounts due to the Company from normal business activities.",
+  "answer": "Accounts receivable consists primarily of amounts due to the Company from normal business activities.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-86d860bdce-a",
+  "question": "What does the table show?",
+  "gold": "summary of the FY17 PRUs vested and earned by each NEO",
+  "answer": "The table shows the total number of Performance-Reward Units (PRUs) vested and earned by each NEO at the end of FY17 and FY18, as well as the total number of PRUs earned and vested for each NEO.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-86d860bdce-a",
+  "question": "What does the table show?",
+  "gold": "summary of the FY17 PRUs vested and earned by each NEO",
+  "answer": "The table shows the FY17 Performance Restricted Units (PRUs) vested and earned by each NEO.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-86d860bdce-a",
+  "question": "What does the table show?",
+  "gold": "summary of the FY17 PRUs vested and earned by each NEO",
+  "answer": "The table shows the total FY17 PRUs vested at the end of FY18 and FY19, as well as the total FY17 PRUs earned and vested for each NEO.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-86d860bdce-a",
+  "question": "What does the table show?",
+  "gold": "summary of the FY17 PRUs vested and earned by each NEO",
+  "answer": "The table shows the total FY17 PRUs vested and earned by each NEO at the end of FY18, FY19, and in total.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-822719f8ed-a",
+  "question": "What was the total debt in 2015?",
+  "gold": "1,487",
+  "answer": "$1,487",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-822719f8ed-a",
+  "question": "What was the total debt in 2015?",
+  "gold": "1,487",
+  "answer": "The total debt in 2015 was $1,487 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-822719f8ed-a",
+  "question": "What was the total debt in 2015?",
+  "gold": "1,487",
+  "answer": "$1,487 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-7f167d6da1-a",
+  "question": "What is the impact the standard on net cash provided in financing?",
+  "gold": "no impact",
+  "answer": "The adoption of the standard had no impact to net cash provided by or used in financing activities.",
+  "grader": 0.9988,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-7f167d6da1-a",
+  "question": "What is the impact the standard on net cash provided in financing?",
+  "gold": "no impact",
+  "answer": "The adoption of the standard had no impact on net cash provided in financing.",
+  "grader": 0.9992,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-7f167d6da1-a",
+  "question": "What is the impact the standard on net cash provided in financing?",
+  "gold": "no impact",
+  "answer": "Adoption of the standard had no impact to net cash provided by or (used in) operating, financing, or investing activities.",
+  "grader": 0.9971,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-7f167d6da1-a",
+  "question": "What is the impact the standard on net cash provided in financing?",
+  "gold": "no impact",
+  "answer": "The adoption of ASC Topic 606 and 340-40 had no impact on net cash provided by or (used in) financing activities.",
+  "grader": 0.9942,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-075471aff3-a",
+  "question": "What is the basis for the doubtful accounts receivable calculation?",
+  "gold": "The doubtful accounts allowance is calculated on a specific-identification basis for larger customer accounts receivable and on a statistically derived basis for the remainder.",
+  "answer": "The doubtful accounts allowance is calculated on a specific-identification basis for larger customer accounts receivable and on a statistically derived basis for the remainder.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-075471aff3-a",
+  "question": "What is the basis for the doubtful accounts receivable calculation?",
+  "gold": "The doubtful accounts allowance is calculated on a specific-identification basis for larger customer accounts receivable and on a statistically derived basis for the remainder.",
+  "answer": "The doubtful accounts receivable calculation is based on a specific-identification basis for larger customer accounts receivable and on a statistically derived basis for the remainder.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-58d1dc203c-a",
+  "question": "What was the total number of acquisitions in FY19?",
+  "gold": "35 acquisitions",
+  "answer": "35",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-58d1dc203c-a",
+  "question": "What was the total number of acquisitions in FY19?",
+  "gold": "35 acquisitions",
+  "answer": "National Storage successfully transacted 35 acquisitions.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-58d1dc203c-a",
+  "question": "What was the total number of acquisitions in FY19?",
+  "gold": "35 acquisitions",
+  "answer": "The total number of acquisitions in FY19 was 35.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-a58cbdf684-a",
+  "question": "Who was the largest customer in 2019, 2018 and 2017?",
+  "gold": "Nokia",
+  "answer": "Nokia was the largest customer in 2019, 2018, and 2017.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-a58cbdf684-a",
+  "question": "Who was the largest customer in 2019, 2018 and 2017?",
+  "gold": "Nokia",
+  "answer": "Nokia was the largest customer in all three years.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-a58cbdf684-a",
+  "question": "Who was the largest customer in 2019, 2018 and 2017?",
+  "gold": "Nokia",
+  "answer": "According to the context, Nokia was the largest customer in fiscal 2019, 2018, and 2017.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-a58cbdf684-a",
+  "question": "Who was the largest customer in 2019, 2018 and 2017?",
+  "gold": "Nokia",
+  "answer": "Nokia was the largest customer in 2019, 2018 and 2017.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-24ba817607-a",
+  "question": "What is the number of shares canceled as of December 31, 2018?",
+  "gold": "(130)",
+  "answer": "(130) thousandshares were canceled as of December 31, 2018.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-24ba817607-a",
+  "question": "What is the number of shares canceled as of December 31, 2018?",
+  "gold": "(130)",
+  "answer": "The number of shares canceled as of December 31, 2018 is 130 thousand.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-24ba817607-a",
+  "question": "What is the number of shares canceled as of December 31, 2018?",
+  "gold": "(130)",
+  "answer": "The table shows that 130 thousand shares were canceled as of December 31, 2018.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-5d6b34e6f6-a",
+  "question": "Why was Right-of-use asset included in total assets?",
+  "gold": "adoption of the new lease accounting standard described in note 1 to our consolidated financial statements included in this Annual Report",
+  "answer": "Because the company adopted the new lease accounting standard as of December 31, 2019.",
+  "grader": 0.9942,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-5d6b34e6f6-a",
+  "question": "Why was Right-of-use asset included in total assets?",
+  "gold": "adoption of the new lease accounting standard described in note 1 to our consolidated financial statements included in this Annual Report",
+  "answer": "The Right-of-use asset was included in total assets due to the adoption of the new lease accounting standard.",
+  "grader": 0.9985,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-5d6b34e6f6-a",
+  "question": "Why was Right-of-use asset included in total assets?",
+  "gold": "adoption of the new lease accounting standard described in note 1 to our consolidated financial statements included in this Annual Report",
+  "answer": "The Right-of-use asset was recognized in connection with the adoption of a new lease accounting standard.",
+  "grader": 0.9966,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-5d6b34e6f6-a",
+  "question": "Why was Right-of-use asset included in total assets?",
+  "gold": "adoption of the new lease accounting standard described in note 1 to our consolidated financial statements included in this Annual Report",
+  "answer": "The Right-of-use asset was included in total assets as a result of the adoption of the new lease accounting standard.",
+  "grader": 0.9988,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-428987a7c4-a",
+  "question": "Except for the fourth fiscal year, on which day would the dividend be paid to the shareholders?",
+  "gold": "60th day following the last day of such quarter",
+  "answer": "The dividend would be paid on the 15th day following the record date.",
+  "grader": 0.9801,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-428987a7c4-a",
+  "question": "Except for the fourth fiscal year, on which day would the dividend be paid to the shareholders?",
+  "gold": "60th day following the last day of such quarter",
+  "answer": "The dividend would be paid to shareholders on the 65th day after the quarter end.",
+  "grader": 0.0422,
+  "manual": "wrong",
+  "partial": false,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-428987a7c4-a",
+  "question": "Except for the fourth fiscal year, on which day would the dividend be paid to the shareholders?",
+  "gold": "60th day following the last day of such quarter",
+  "answer": "15th day following the record date.",
+  "grader": 0.9302,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-428987a7c4-a",
+  "question": "Except for the fourth fiscal year, on which day would the dividend be paid to the shareholders?",
+  "gold": "60th day following the last day of such quarter",
+  "answer": "The 60th day following the last day of such quarter.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-f239f3e287-a",
+  "question": "What is the financial impact of the post-tax, pension settlement charge recorded during fiscal 2015\uff1f",
+  "gold": "$39 million",
+  "answer": "$39 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-f239f3e287-a",
+  "question": "What is the financial impact of the post-tax, pension settlement charge recorded during fiscal 2015\uff1f",
+  "gold": "$39 million",
+  "answer": "The financial impact of the post-tax, pension settlement charge recorded during fiscal 2015 is a $39 million charge.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-f239f3e287-a",
+  "question": "What is the financial impact of the post-tax, pension settlement charge recorded during fiscal 2015\uff1f",
+  "gold": "$39 million",
+  "answer": "The financial impact of the post-tax, pension settlement charge recorded during fiscal 2015 was $39 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-2d07572904-a",
+  "question": "What information does the table contain?",
+  "gold": "information about shares of our previously-issued common stock that we withheld from employees upon vesting of their stock-based awards during the fourth quarter of 2019 to satisfy the related tax withholding obligations",
+  "answer": "The table contains information about the total number of shares withheld for taxes and their average price paid per share over two periods in November and December 2019.",
+  "grader": 0.7951,
+  "manual": "supported",
+  "partial": true,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-2d07572904-a",
+  "question": "What information does the table contain?",
+  "gold": "information about shares of our previously-issued common stock that we withheld from employees upon vesting of their stock-based awards during the fourth quarter of 2019 to satisfy the related tax withholding obligations",
+  "answer": "The table contains information about shares of common stock withheld for taxes in November and December 2019.",
+  "grader": 0.8973,
+  "manual": "supported",
+  "partial": false,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-2d07572904-a",
+  "question": "What information does the table contain?",
+  "gold": "information about shares of our previously-issued common stock that we withheld from employees upon vesting of their stock-based awards during the fourth quarter of 2019 to satisfy the related tax withholding obligations",
+  "answer": "The table contains information about the total number of shares withheld for taxes and the average price paid per share during the fourth quarter of 2019.",
+  "grader": 0.596,
+  "manual": "supported",
+  "partial": true,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-2d07572904-a",
+  "question": "What information does the table contain?",
+  "gold": "information about shares of our previously-issued common stock that we withheld from employees upon vesting of their stock-based awards during the fourth quarter of 2019 to satisfy the related tax withholding obligations",
+  "answer": "The table contains information about shares of previously-issued common stock withheld from employees upon vesting of their stock-based awards in November and December 2019 to satisfy related tax withholding obligations, including the total number of shares withheld and the average price paid per share for each month and the total.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-f65a6090a9-a",
+  "question": "What does the calculation of the assumed exercise of stock options include?",
+  "gold": "the effect of the average unrecognized future compensation cost of dilutive options",
+  "answer": "The effect of the average unrecognized future compensation cost of dilutive options.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-f65a6090a9-a",
+  "question": "What does the calculation of the assumed exercise of stock options include?",
+  "gold": "the effect of the average unrecognized future compensation cost of dilutive options",
+  "answer": "The calculation of the assumed exercise of stock options includes the effect of the average unrecognized future compensation cost of dilutive options.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-f65a6090a9-a",
+  "question": "What does the calculation of the assumed exercise of stock options include?",
+  "gold": "the effect of the average unrecognized future compensation cost of dilutive options",
+  "answer": "The calculation includes the effect of the average unrecognized future compensation cost of dilutive options, excluding options for which the exercise price is higher than the average market value of a BCE common share.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-ee20e04c84-a",
+  "question": "What are the business segments the company operates in?",
+  "gold": "Specialty Alloys Operations (\u201cSAO\u201d) and Performance Engineered Products (\u201cPEP\u201d).",
+  "answer": "The Company operates in two business segments, Specialty Alloys Operations (SAO) and Performance Engineered Products (PEP).",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-ee20e04c84-a",
+  "question": "What are the business segments the company operates in?",
+  "gold": "Specialty Alloys Operations (\u201cSAO\u201d) and Performance Engineered Products (\u201cPEP\u201d).",
+  "answer": "The Company operates in two business segments: Specialty Alloys Operations (\u201cSAO\u201d) and Performance Engineered Products (\u201cPEP\u201d).",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-ee20e04c84-a",
+  "question": "What are the business segments the company operates in?",
+  "gold": "Specialty Alloys Operations (\u201cSAO\u201d) and Performance Engineered Products (\u201cPEP\u201d).",
+  "answer": "The company operates in two business segments: Specialty Alloys Operations (\"SAO\") and Performance Engineered Products (\"PEP\").",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-ef3b07fd0c-a",
+  "question": "How is diluted earnings per share computed?",
+  "gold": "Diluted EPS is computed based on the weighted average number of shares of common stock plus the effect of dilutive potential common shares outstanding during the period using the treasury stock method.",
+  "answer": "Diluted earnings per share is computed based on the weighted average number of shares of common stock plus the effect of dilutive potential common shares outstanding during the period using the treasury stock method.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-ef3b07fd0c-a",
+  "question": "How is diluted earnings per share computed?",
+  "gold": "Diluted EPS is computed based on the weighted average number of shares of common stock plus the effect of dilutive potential common shares outstanding during the period using the treasury stock method.",
+  "answer": "Diluted EPS is computed based on the weighted average number of shares of common stock plus the effect of dilutive potential common shares outstanding during the period using the treasury stock method.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-95acfe47f0-a",
+  "question": "What other statements or information should be read together with the financial table?",
+  "gold": "Item 7, \u201cManagement's Discussion and Analysis of Financial Condition and Results of Operations,\u201d and the consolidated financial statements and related notes thereto included in Item 8 of this Form 10-K",
+  "answer": "Item 7, \u201cManagement's Discussion and Analysis of Financial Condition and Results of Operations,\u201d and the consolidated financial statements and related notes thereto included in Item 8 of this Form 10-K.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-95acfe47f0-a",
+  "question": "What other statements or information should be read together with the financial table?",
+  "gold": "Item 7, \u201cManagement's Discussion and Analysis of Financial Condition and Results of Operations,\u201d and the consolidated financial statements and related notes thereto included in Item 8 of this Form 10-K",
+  "answer": "Item 7, \"Management's Discussion and Analysis of Financial Condition and Results of Operations,\" and the consolidated financial statements and related notes thereto included in Item 8 of this Form 10-K.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-95acfe47f0-a",
+  "question": "What other statements or information should be read together with the financial table?",
+  "gold": "Item 7, \u201cManagement's Discussion and Analysis of Financial Condition and Results of Operations,\u201d and the consolidated financial statements and related notes thereto included in Item 8 of this Form 10-K",
+  "answer": "The Consolidated Statements of Operations and the Consolidated Statements of Cash Flows data for the fiscal year ended January 31, 2017 are derived from, and are qualified by reference to, the audited consolidated financial statements that are included in this Form 10-K. Additionally, read Item 7, \u201cManagement's Discussion and Analysis of Financial Condition and Results of Operations,\u201d and the consolidated financial statements and related notes thereto included in Item 8 of",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-95acfe47f0-a",
+  "question": "What other statements or information should be read together with the financial table?",
+  "gold": "Item 7, \u201cManagement's Discussion and Analysis of Financial Condition and Results of Operations,\u201d and the consolidated financial statements and related notes thereto included in Item 8 of this Form 10-K",
+  "answer": "The financial table should be read in conjunction with Item 7, \u201cManagement's Discussion and Analysis of Financial Condition and Results of Operations,\u201d and the consolidated financial statements and related notes thereto included in Item 8 of this Form 10-K.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-e6a72ffb5e-a",
+  "question": "What is the fiber network expansion in Hawaii?",
+  "gold": "4,700",
+  "answer": "The fiber network expanded to span more than 4,700 route miles in Hawaii.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-e6a72ffb5e-a",
+  "question": "What is the fiber network expansion in Hawaii?",
+  "gold": "4,700",
+  "answer": "The fiber network was expanded to span more than 4,700 route miles in Hawaii.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-e6a72ffb5e-a",
+  "question": "What is the fiber network expansion in Hawaii?",
+  "gold": "4,700",
+  "answer": "The fiber network expansion in Hawaii spans more than 4,700 route miles.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-49ccff7823-a",
+  "question": "What is the outstanding number of shares at the end of 2019?",
+  "gold": "1,496,693",
+  "answer": "The outstanding number of shares at the end of 2019 is 1,496,693.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-49ccff7823-a",
+  "question": "What is the outstanding number of shares at the end of 2019?",
+  "gold": "1,496,693",
+  "answer": "1,496,693.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-49ccff7823-a",
+  "question": "What is the outstanding number of shares at the end of 2019?",
+  "gold": "1,496,693",
+  "answer": "1,496,693",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-49ccff7823-a",
+  "question": "What is the outstanding number of shares at the end of 2019?",
+  "gold": "1,496,693",
+  "answer": "The outstanding number of RSU units at December 31, 2019 was 1,496,693.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-661747b4f2-a",
+  "question": "What is the value of the aggregate annual fee pool used to pay non-executive Director fees?",
+  "gold": "$4,000,000",
+  "answer": "The aggregate annual fee pool is $4,000,000.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-661747b4f2-a",
+  "question": "What is the value of the aggregate annual fee pool used to pay non-executive Director fees?",
+  "gold": "$4,000,000",
+  "answer": "The aggregate annual fee pool for paying non-executive Director fees is $4,000,000.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-661747b4f2-a",
+  "question": "What is the value of the aggregate annual fee pool used to pay non-executive Director fees?",
+  "gold": "$4,000,000",
+  "answer": "The value of the aggregate annual fee pool used to pay non-executive Director fees is $4,000,000.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-2d116ef32d-a",
+  "question": "How is revenue recognised under ASC 606?",
+  "gold": "revenue is recognized as the customer obtains control of the goods and services promised in the contract (i.e., performance obligations)",
+  "answer": "Revenue is recognized under ASC 606 as the customer obtains control of the goods and services promised in the contract.",
+  "grader": 0.9993,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-2d116ef32d-a",
+  "question": "How is revenue recognised under ASC 606?",
+  "gold": "revenue is recognized as the customer obtains control of the goods and services promised in the contract (i.e., performance obligations)",
+  "answer": "Revenue and associated profit are recognized as the customer obtains control of the goods and services promised in the contract (i.e., performance obligations).",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-2d116ef32d-a",
+  "question": "How is revenue recognised under ASC 606?",
+  "gold": "revenue is recognized as the customer obtains control of the goods and services promised in the contract (i.e., performance obligations)",
+  "answer": "Revenue and associated profit are recognized as the customer obtains control of the goods and services promised in the contract.",
+  "grader": 0.9941,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-2d116ef32d-a",
+  "question": "How is revenue recognised under ASC 606?",
+  "gold": "revenue is recognized as the customer obtains control of the goods and services promised in the contract (i.e., performance obligations)",
+  "answer": "Revenue is recognized as the customer obtains control of the goods and services promised in the contract.",
+  "grader": 0.999,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-55d2a7f2c8-a",
+  "question": "What is the Grant date in 2019?",
+  "gold": "30 Nov 2018",
+  "answer": "30 Nov 2018.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-55d2a7f2c8-a",
+  "question": "What is the Grant date in 2019?",
+  "gold": "30 Nov 2018",
+  "answer": "30 Nov 2018",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-55d2a7f2c8-a",
+  "question": "What is the Grant date in 2019?",
+  "gold": "30 Nov 2018",
+  "answer": "The Grant date for 2019 was November 30, 2018.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-55d2a7f2c8-a",
+  "question": "What is the Grant date in 2019?",
+  "gold": "30 Nov 2018",
+  "answer": "The Grant date in 2019 is 30 Nov 2018.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-c389b3124f-a",
+  "question": "What is the increase in effective tax rate in fiscal 2019 compared to fiscal 2018 primarily due to?",
+  "gold": "one-time benefits from the 2017 Tax Act in fiscal 2018",
+  "answer": "The one-time benefits from the 2017 Tax Act in fiscal 2018.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-c389b3124f-a",
+  "question": "What is the increase in effective tax rate in fiscal 2019 compared to fiscal 2018 primarily due to?",
+  "gold": "one-time benefits from the 2017 Tax Act in fiscal 2018",
+  "answer": "The increase in effective tax rate in fiscal 2019 compared to fiscal 2018 is primarily due to one-time benefits from the 2017 Tax Act in fiscal 2018 and increases in tax expense attributable to the valuation allowance on capital losses.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-c389b3124f-a",
+  "question": "What is the increase in effective tax rate in fiscal 2019 compared to fiscal 2018 primarily due to?",
+  "gold": "one-time benefits from the 2017 Tax Act in fiscal 2018",
+  "answer": "The increase in effective tax rate in fiscal 2019 compared to fiscal 2018 is primarily due to one-time benefits from the 2017 Tax Act in fiscal 2018.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-86f1234f74-a",
+  "question": "What was the effect of the company's indirect investment in The Dun and Bradstreet Corporation?",
+  "gold": "a reduction of Net earnings of $73.9 million primarily due to the effect of its purchase accounting adjustments, restructuring charges and other non-operating charges.",
+  "answer": "The effect of the company's indirect investment in The Dun and Bradstreet Corporation was a reduction of Net earnings of $73.9 million in 2019.",
+  "grader": 0.9987,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-86f1234f74-a",
+  "question": "What was the effect of the company's indirect investment in The Dun and Bradstreet Corporation?",
+  "gold": "a reduction of Net earnings of $73.9 million primarily due to the effect of its purchase accounting adjustments, restructuring charges and other non-operating charges.",
+  "answer": "The effect of the company's indirect investment in The Dun and Bradstreet Corporation was a reduction of Net earnings by $73.9 million primarily due to purchase accounting adjustments, restructuring charges, and other non-operating charges in 2019.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-86f1234f74-a",
+  "question": "What was the effect of the company's indirect investment in The Dun and Bradstreet Corporation?",
+  "gold": "a reduction of Net earnings of $73.9 million primarily due to the effect of its purchase accounting adjustments, restructuring charges and other non-operating charges.",
+  "answer": "The effect was a reduction of Net earnings of $73.9 million primarily due to purchase accounting adjustments, restructuring charges, and other non-operating charges.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-86f1234f74-a",
+  "question": "What was the effect of the company's indirect investment in The Dun and Bradstreet Corporation?",
+  "gold": "a reduction of Net earnings of $73.9 million primarily due to the effect of its purchase accounting adjustments, restructuring charges and other non-operating charges.",
+  "answer": "The effect of the company's indirect investment in The Dun and Bradstreet Corporation was a reduction of Net earnings by $73.9 million primarily due to purchase accounting adjustments, restructuring charges, and other non-operating charges.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-9b6d07bf0d-a",
+  "question": "Are there any requirements to fulfil to gain access to the performance rights under the Recognition share plan?",
+  "gold": "Participants are required to meet a service condition and other performance measures to gain access to the performance rights.",
+  "answer": "Participants are required to meet a service condition and other performance measures to gain access to the performance rights.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-9b6d07bf0d-a",
+  "question": "Are there any requirements to fulfil to gain access to the performance rights under the Recognition share plan?",
+  "gold": "Participants are required to meet a service condition and other performance measures to gain access to the performance rights.",
+  "answer": "There are two requirements to fulfill to gain access to the performance rights: a service condition and other performance measures.",
+  "grader": 0.9974,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-9b6d07bf0d-a",
+  "question": "Are there any requirements to fulfil to gain access to the performance rights under the Recognition share plan?",
+  "gold": "Participants are required to meet a service condition and other performance measures to gain access to the performance rights.",
+  "answer": "Participants are required to meet a service condition and other performance measures.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-9b6d07bf0d-a",
+  "question": "Are there any requirements to fulfil to gain access to the performance rights under the Recognition share plan?",
+  "gold": "Participants are required to meet a service condition and other performance measures to gain access to the performance rights.",
+  "answer": "Yes, participants are required to meet a service condition and other performance measures to gain access to the performance rights under the Recognition share plan.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-5ccc548f63-a",
+  "question": "What was the total opening net book amount at 1 July 2018?",
+  "gold": "12,907",
+  "answer": "The total opening net book amount at 1 July 2018 was $12,907,000.",
+  "grader": 0.9874,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-5ccc548f63-a",
+  "question": "What was the total opening net book amount at 1 July 2018?",
+  "gold": "12,907",
+  "answer": "The total opening net book amount at 1 July 2018 was $12,907.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-5ccc548f63-a",
+  "question": "What was the total opening net book amount at 1 July 2018?",
+  "gold": "12,907",
+  "answer": "$12,907.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-3ad333847b-a",
+  "question": "What were the state net operating losses in 2020?",
+  "gold": "$77 million",
+  "answer": "The Company had $77 million of state net operating losses as of January 3, 2020.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-3ad333847b-a",
+  "question": "What were the state net operating losses in 2020?",
+  "gold": "$77 million",
+  "answer": "The state net operating losses in 2020 were $77 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-3ad333847b-a",
+  "question": "What were the state net operating losses in 2020?",
+  "gold": "$77 million",
+  "answer": "$77 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-5e3188586d-a",
+  "question": "What was the adjustment amount to contract assets?",
+  "gold": "4,583",
+  "answer": "The adjustment amount to contract assets was $4,583.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-5e3188586d-a",
+  "question": "What was the adjustment amount to contract assets?",
+  "gold": "4,583",
+  "answer": "The adjustment amount to contract assets was 4,583.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-5e3188586d-a",
+  "question": "What was the adjustment amount to contract assets?",
+  "gold": "4,583",
+  "answer": "The adjustment from Topic 606 to contract assets was $4,583 thousand.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-7cbc7a2d1c-a",
+  "question": "What is the 2019 notional amount of the interest rate swaps?",
+  "gold": "29,423",
+  "answer": "The 2019 notional amount of the interest rate swaps was RMB 29,423 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-7cbc7a2d1c-a",
+  "question": "What is the 2019 notional amount of the interest rate swaps?",
+  "gold": "29,423",
+  "answer": "The 2019 notional amount of the interest rate swaps is RMB 29,423 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-7cbc7a2d1c-a",
+  "question": "What is the 2019 notional amount of the interest rate swaps?",
+  "gold": "29,423",
+  "answer": "The 2019 notional amount of the interest rate swaps is RMB'Million 29,423.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-161eef9834-a",
+  "question": "Why is free cash flow considered an important indicator of the financial strength and performance of BCE's businesses?",
+  "gold": "because it shows how much cash is available to pay dividends on common shares, repay debt and reinvest in our company",
+  "answer": "Because it shows how much cash is available to pay dividends on common shares, repay debt, and reinvest in the company.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-161eef9834-a",
+  "question": "Why is free cash flow considered an important indicator of the financial strength and performance of BCE's businesses?",
+  "gold": "because it shows how much cash is available to pay dividends on common shares, repay debt and reinvest in our company",
+  "answer": "Because it shows how much cash is available to pay dividends on common shares, repay debt and reinvest in the company.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-161eef9834-a",
+  "question": "Why is free cash flow considered an important indicator of the financial strength and performance of BCE's businesses?",
+  "gold": "because it shows how much cash is available to pay dividends on common shares, repay debt and reinvest in our company",
+  "answer": "It shows how much cash is available to pay dividends on common shares, repay debt and reinvest in the company.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-161eef9834-a",
+  "question": "Why is free cash flow considered an important indicator of the financial strength and performance of BCE's businesses?",
+  "gold": "because it shows how much cash is available to pay dividends on common shares, repay debt and reinvest in our company",
+  "answer": "Free cash flow is considered an important indicator because it shows how much cash is available to pay dividends on common shares, repay debt, and reinvest in the company.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-0add4ee1cf-a",
+  "question": "What was the gross profit margin in 2018?",
+  "gold": "26.8%",
+  "answer": "26.8%",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-0add4ee1cf-a",
+  "question": "What was the gross profit margin in 2018?",
+  "gold": "26.8%",
+  "answer": "The gross profit margin in 2018 was 26.8%.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-0add4ee1cf-a",
+  "question": "What was the gross profit margin in 2018?",
+  "gold": "26.8%",
+  "answer": "The external gross profit margin in 2018 was 26.8%.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-6e731cc418-a",
+  "question": "What was the net debt receipts in 2019?",
+  "gold": "129,454",
+  "answer": "The net debt receipts in 2019 were $129,454.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-6e731cc418-a",
+  "question": "What was the net debt receipts in 2019?",
+  "gold": "129,454",
+  "answer": "The net debt receipts were $129,454.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-6e731cc418-a",
+  "question": "What was the net debt receipts in 2019?",
+  "gold": "129,454",
+  "answer": "The net debt receipts in 2019 were 129,454 thousand dollars.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-6e731cc418-a",
+  "question": "What was the net debt receipts in 2019?",
+  "gold": "129,454",
+  "answer": "The net debt receipts in 2019 were $129,454 thousand.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-9e05bd653f-a",
+  "question": "Where does the company file income tax returns?",
+  "gold": "in the U.S. federal jurisdiction and the state of California",
+  "answer": "The company files income tax returns in the U.S. federal jurisdiction and the state of California.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-9e05bd653f-a",
+  "question": "Where does the company file income tax returns?",
+  "gold": "in the U.S. federal jurisdiction and the state of California",
+  "answer": "The Company files income tax returns in the U.S. federal jurisdiction and the state of California.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-ad14489e0f-a",
+  "question": "What are the total operating lease commitments?",
+  "gold": "10,816",
+  "answer": "The total operating lease commitments are \u20ac10,816.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-ad14489e0f-a",
+  "question": "What are the total operating lease commitments?",
+  "gold": "10,816",
+  "answer": "The total operating lease commitments are \u20ac10,816 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-8292a1fb4e-a",
+  "question": "What are TSRs?",
+  "gold": "performance shares that are earned, if at all, based upon the Company\u2019s total shareholder return as compared to a group of peer companies over a three-year performance period.",
+  "answer": "TSRs stand for Total Shareholder Return Awards, which are performance shares earned based on the Company's total shareholder return compared to peer companies over a three-year period.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-8292a1fb4e-a",
+  "question": "What are TSRs?",
+  "gold": "performance shares that are earned, if at all, based upon the Company\u2019s total shareholder return as compared to a group of peer companies over a three-year performance period.",
+  "answer": "TSRs are performance shares that are earned, if at all, based upon the Company\u2019s total shareholder return as compared to a group of peer companies over a three-year performance period.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-8292a1fb4e-a",
+  "question": "What are TSRs?",
+  "gold": "performance shares that are earned, if at all, based upon the Company\u2019s total shareholder return as compared to a group of peer companies over a three-year performance period.",
+  "answer": "TSRs are performance shares that are earned based upon the Company\u2019s total shareholder return as compared to a group of peer companies over a three-year performance period.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-8292a1fb4e-a",
+  "question": "What are TSRs?",
+  "gold": "performance shares that are earned, if at all, based upon the Company\u2019s total shareholder return as compared to a group of peer companies over a three-year performance period.",
+  "answer": "TSRs are performance shares granted under the 2016 Incentive Plan, which are earned based on the Company\u2019s total shareholder return compared to peer companies over a three-year period.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-bcda97fd98-a",
+  "question": "What will be the increase in the investment grade post adjusting for mitigation actions?",
+  "gold": "67 percent",
+  "answer": "The investment-grade percentage would increase to 67 percent.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-bcda97fd98-a",
+  "question": "What will be the increase in the investment grade post adjusting for mitigation actions?",
+  "gold": "67 percent",
+  "answer": "The increase in the investment grade post adjusting for mitigation actions is 3 points.",
+  "grader": 0.3574,
+  "manual": "wrong",
+  "partial": false,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-bcda97fd98-a",
+  "question": "What will be the increase in the investment grade post adjusting for mitigation actions?",
+  "gold": "67 percent",
+  "answer": "The investment-grade content would increase to 67 percent, a decrease of 3 points year to year.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-bcda97fd98-a",
+  "question": "What will be the increase in the investment grade post adjusting for mitigation actions?",
+  "gold": "67 percent",
+  "answer": "The investment-grade percentage would decrease by 5 points year to year.",
+  "grader": 0.0074,
+  "manual": "wrong",
+  "partial": false,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-f395b4361a-a",
+  "question": "What was the Total assets in 2019?",
+  "gold": "$ 291,727",
+  "answer": "$291,727.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-f395b4361a-a",
+  "question": "What was the Total assets in 2019?",
+  "gold": "$ 291,727",
+  "answer": "$291,727",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-f395b4361a-a",
+  "question": "What was the Total assets in 2019?",
+  "gold": "$ 291,727",
+  "answer": "$291,727 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-f395b4361a-a",
+  "question": "What was the Total assets in 2019?",
+  "gold": "$ 291,727",
+  "answer": "The Total assets in 2019 were $291,727 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-76228685cf-a",
+  "question": "How is property and equipment stated in the table?",
+  "gold": "stated at cost and are depreciated or amortized using the straight-line method",
+  "answer": "Property and equipment are stated at cost in the table.",
+  "grader": 0.9461,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-76228685cf-a",
+  "question": "How is property and equipment stated in the table?",
+  "gold": "stated at cost and are depreciated or amortized using the straight-line method",
+  "answer": "Property and equipment are stated at cost and depreciated or amortized using the straight-line method.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-76228685cf-a",
+  "question": "How is property and equipment stated in the table?",
+  "gold": "stated at cost and are depreciated or amortized using the straight-line method",
+  "answer": "Property and equipment are stated at cost.",
+  "grader": 0.973,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-76dd403d81-a",
+  "question": "How were transactions conducted?",
+  "gold": "on an arm\u2019s length basis in the ordinary course of business and under normal terms and conditions for customers and employees.",
+  "answer": "All transactions occurred on the basis of normal commercial terms and conditions.",
+  "grader": 0.9819,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-76dd403d81-a",
+  "question": "How were transactions conducted?",
+  "gold": "on an arm\u2019s length basis in the ordinary course of business and under normal terms and conditions for customers and employees.",
+  "answer": "Transactions were conducted on the basis of normal commercial terms and conditions.",
+  "grader": 0.9739,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-76dd403d81-a",
+  "question": "How were transactions conducted?",
+  "gold": "on an arm\u2019s length basis in the ordinary course of business and under normal terms and conditions for customers and employees.",
+  "answer": "Transactions with directors and Key Management Personnel (including their related parties) were conducted on an arm\u2019s length basis in the ordinary course of business.",
+  "grader": 0.988,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-76dd403d81-a",
+  "question": "How were transactions conducted?",
+  "gold": "on an arm\u2019s length basis in the ordinary course of business and under normal terms and conditions for customers and employees.",
+  "answer": "All transactions with directors and Key Management Personnel were conducted on an arm's length basis in the ordinary course of business and under normal terms and conditions.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-0b5c3bcfda-a",
+  "question": "What does the table present?",
+  "gold": "each NEO\u2019s target incentive opportunity for FY19 under the FY19 Executive Annual Incentive Plan",
+  "answer": "The table presents each NEO\u2019s target incentive opportunity for FY19 under the FY19 Executive Annual Incentive Plan.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-0b5c3bcfda-a",
+  "question": "What does the table present?",
+  "gold": "each NEO\u2019s target incentive opportunity for FY19 under the FY19 Executive Annual Incentive Plan",
+  "answer": "The table presents FY19 Individual Annual Incentive Targets for each NEO in percentage and dollar amount.",
+  "grader": 0.9767,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-0b5c3bcfda-a",
+  "question": "What does the table present?",
+  "gold": "each NEO\u2019s target incentive opportunity for FY19 under the FY19 Executive Annual Incentive Plan",
+  "answer": "The table presents each NEO's target incentive opportunity for FY19 under the FY19 Executive Annual Incentive Plan.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-830ad4f81d-a",
+  "question": "What is stated after charging the items in the table?",
+  "gold": "The profit (2018: loss) on ordinary activities before taxation",
+  "answer": "The profit (2018: loss) on ordinary activities before taxation is stated after charging the items in the table.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-830ad4f81d-a",
+  "question": "What is stated after charging the items in the table?",
+  "gold": "The profit (2018: loss) on ordinary activities before taxation",
+  "answer": "The profit on ordinary activities before taxation is $16.8M.",
+  "grader": 0.6293,
+  "manual": "wrong",
+  "partial": false,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-830ad4f81d-a",
+  "question": "What is stated after charging the items in the table?",
+  "gold": "The profit (2018: loss) on ordinary activities before taxation",
+  "answer": "The profit on ordinary activities before taxation.",
+  "grader": 0.853,
+  "manual": "supported",
+  "partial": false,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-830ad4f81d-a",
+  "question": "What is stated after charging the items in the table?",
+  "gold": "The profit (2018: loss) on ordinary activities before taxation",
+  "answer": "The profit (2018: loss) on ordinary activities before taxation.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-c7c3ffb2bd-a",
+  "question": "In 2019, what was the amount contributed to US Treasury securities?",
+  "gold": "$635 million",
+  "answer": "$635 million",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-c7c3ffb2bd-a",
+  "question": "In 2019, what was the amount contributed to US Treasury securities?",
+  "gold": "$635 million",
+  "answer": "The amount contributed to U.S. Treasury securities in 2019 was $635 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-c7c3ffb2bd-a",
+  "question": "In 2019, what was the amount contributed to US Treasury securities?",
+  "gold": "$635 million",
+  "answer": "$635 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-ba1bae16b3-a",
+  "question": "When did Altera canceled the construction contracts for its two UMS newbuildings?",
+  "gold": "June 2016",
+  "answer": "In June 2016.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-ba1bae16b3-a",
+  "question": "When did Altera canceled the construction contracts for its two UMS newbuildings?",
+  "gold": "June 2016",
+  "answer": "June 2016.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-ba1bae16b3-a",
+  "question": "When did Altera canceled the construction contracts for its two UMS newbuildings?",
+  "gold": "June 2016",
+  "answer": "Altera canceled the construction contracts for its two UMS newbuildings in June 2016.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-9aaa4d687d-a",
+  "question": "What are the death benefits?",
+  "gold": "provide a fixed sum to retirees\u2019 survivors and are available to all retirees",
+  "answer": "Death benefits provide a fixed sum to retirees' survivors and are available to all retirees.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-9aaa4d687d-a",
+  "question": "What are the death benefits?",
+  "gold": "provide a fixed sum to retirees\u2019 survivors and are available to all retirees",
+  "answer": "A fixed sum to retirees' survivors.",
+  "grader": 0.996,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-9aaa4d687d-a",
+  "question": "What are the death benefits?",
+  "gold": "provide a fixed sum to retirees\u2019 survivors and are available to all retirees",
+  "answer": "Death benefits provide a fixed sum to retirees\u2019 survivors and are available to all retirees.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-5b0f855143-a",
+  "question": "What information does the table show?",
+  "gold": "information about contract assets and contract liabilities from contracts with customers",
+  "answer": "The table shows contract asset and liability balances for June 30, 2019 and June 30, 2018.",
+  "grader": 0.7178,
+  "manual": "supported",
+  "partial": false,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-5b0f855143-a",
+  "question": "What information does the table show?",
+  "gold": "information about contract assets and contract liabilities from contracts with customers",
+  "answer": "The table shows the amounts of receivables, contract assets, and contract liabilities (deferred revenue) for the periods ended June 30, 2019, and June 30, 2018.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-5b0f855143-a",
+  "question": "What information does the table show?",
+  "gold": "information about contract assets and contract liabilities from contracts with customers",
+  "answer": "The table shows contract balances for receivables, non-current contract assets, and current and non-current deferred revenue at June 30, 2019 and 2018.",
+  "grader": 0.7088,
+  "manual": "supported",
+  "partial": true,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-5b0f855143-a",
+  "question": "What information does the table show?",
+  "gold": "information about contract assets and contract liabilities from contracts with customers",
+  "answer": "The table shows the values of receivables, net, contract assets (both current and non-current), and contract liabilities (deferred revenue, both current and non-current) for two fiscal years, June 30, 2019, and June 30, 2018.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-6fa8141c19-a",
+  "question": "What does Accounting Standards Update (\"ASU\") 2016-16 \u2013 Intra-Entity Transfers Other Than Inventory (\"ASU 2016-16\") specify?",
+  "gold": "requires an entity to recognize the income tax consequences of an intra-entity transfer of an asset other than inventory when the transfer occurs",
+  "answer": "It requires an entity to recognize the income tax consequences of an intra-entity transfer of an asset other than inventory when the transfer occurs.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-6fa8141c19-a",
+  "question": "What does Accounting Standards Update (\"ASU\") 2016-16 \u2013 Intra-Entity Transfers Other Than Inventory (\"ASU 2016-16\") specify?",
+  "gold": "requires an entity to recognize the income tax consequences of an intra-entity transfer of an asset other than inventory when the transfer occurs",
+  "answer": "ASU 2016-16 requires an entity to recognize the income tax consequences of an intra-entity transfer of an asset other than inventory when the transfer occurs.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-28dc221a28-a",
+  "question": "What adjustments are made by the company for deferred tax asset and liabilities?",
+  "gold": "The Company does not offset deferred tax liabilities and assets attributable to different tax-paying components or to different tax jurisdictions.",
+  "answer": "The company offsets all current deferred tax liabilities and assets with those of the same tax-paying component and tax jurisdiction before presenting them as a single net amount. Valuation allowances are also applied to certain deferred tax assets.",
+  "grader": 0.9709,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-28dc221a28-a",
+  "question": "What adjustments are made by the company for deferred tax asset and liabilities?",
+  "gold": "The Company does not offset deferred tax liabilities and assets attributable to different tax-paying components or to different tax jurisdictions.",
+  "answer": "The Company makes adjustments to net deferred tax assets by recording valuation allowances of $1,534 at December 31, 2019.",
+  "grader": 0.3823,
+  "manual": "supported",
+  "partial": true,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-28dc221a28-a",
+  "question": "What adjustments are made by the company for deferred tax asset and liabilities?",
+  "gold": "The Company does not offset deferred tax liabilities and assets attributable to different tax-paying components or to different tax jurisdictions.",
+  "answer": "The company offsets all current deferred tax liabilities and assets within a particular tax jurisdiction and presents them as a single amount, while not offsetting those attributable to different tax-paying components or tax jurisdictions.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-28dc221a28-a",
+  "question": "What adjustments are made by the company for deferred tax asset and liabilities?",
+  "gold": "The Company does not offset deferred tax liabilities and assets attributable to different tax-paying components or to different tax jurisdictions.",
+  "answer": "The company offsets current deferred tax liabilities and assets within a particular tax jurisdiction, but does not offset those attributable to different tax-paying components or jurisdictions.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-1083ef84bc-a",
+  "question": "What was the company's addition to its valuation allowance during Fiscal 2017?",
+  "gold": "14.9",
+  "answer": "The company's addition to its valuation allowance during Fiscal 2017 was $14.9 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-1083ef84bc-a",
+  "question": "What was the company's addition to its valuation allowance during Fiscal 2017?",
+  "gold": "14.9",
+  "answer": "The Company recorded a $14.9 million addition to its valuation allowance relating to continuing losses in certain jurisdictions within the AMER and EMEA segments.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-1083ef84bc-a",
+  "question": "What was the company's addition to its valuation allowance during Fiscal 2017?",
+  "gold": "14.9",
+  "answer": "The company recorded a $14.9 million addition to its valuation allowance during Fiscal 2017.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-1083ef84bc-a",
+  "question": "What was the company's addition to its valuation allowance during Fiscal 2017?",
+  "gold": "14.9",
+  "answer": "The Company recorded a $14.9 million addition to its valuation allowance relating to continuing losses in certain jurisdictions within the AMER and EMEA segments during fiscal 2017.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-91c6d10ce9-a",
+  "question": "When are Deferred tax assets recognized?",
+  "gold": "only if the Group considers it is probable that future taxable amounts will be available to utilise those temporary differences and losses",
+  "answer": "Deferred tax assets are recognised for deductible temporary differences only if the Group considers it is probable that future taxable amounts will be available to utilise those temporary differences and losses.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-91c6d10ce9-a",
+  "question": "When are Deferred tax assets recognized?",
+  "gold": "only if the Group considers it is probable that future taxable amounts will be available to utilise those temporary differences and losses",
+  "answer": "Deferred tax assets are recognized when it is probable that future taxable amounts will be available to utilise the temporary differences.",
+  "grader": 0.997,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-91c6d10ce9-a",
+  "question": "When are Deferred tax assets recognized?",
+  "gold": "only if the Group considers it is probable that future taxable amounts will be available to utilise those temporary differences and losses",
+  "answer": "Deferred tax assets are recognised for deductible temporary differences only if it is probable that future taxable amounts will be available to utilise those temporary differences and losses.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-3f4090474d-a",
+  "question": "What was the average foreign exchange rate of fiscal 2018?",
+  "gold": "1.2773 USD/CDN",
+  "answer": "The average foreign exchange rate for fiscal 2018 was 1.2773 USD/CDN.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-3f4090474d-a",
+  "question": "What was the average foreign exchange rate of fiscal 2018?",
+  "gold": "1.2773 USD/CDN",
+  "answer": "1.2773 USD/CDN.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-3f4090474d-a",
+  "question": "What was the average foreign exchange rate of fiscal 2018?",
+  "gold": "1.2773 USD/CDN",
+  "answer": "The average foreign exchange rate of fiscal 2018 was 1.2773 USD/CDN.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-3f4090474d-a",
+  "question": "What was the average foreign exchange rate of fiscal 2018?",
+  "gold": "1.2773 USD/CDN",
+  "answer": "The average foreign exchange rate used for translation in Fiscal 2019 was 1.2773 USD/CDN, and this is stated as the average foreign exchange rate of fiscal 2018.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-de29e51c62-a",
+  "question": "What does management believe the free cash flow measure provides?",
+  "gold": "useful information to investors regarding our financial condition because it is a measure of cash generated which management evaluates for alternative uses",
+  "answer": "Management believes that the free cash flow measure provides useful information to investors regarding our financial condition because it is a measure of cash generated which management evaluates for alternative uses.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-de29e51c62-a",
+  "question": "What does management believe the free cash flow measure provides?",
+  "gold": "useful information to investors regarding our financial condition because it is a measure of cash generated which management evaluates for alternative uses",
+  "answer": "Management believes the free cash flow measure provides useful information to investors regarding their financial condition.",
+  "grader": 0.903,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-de29e51c62-a",
+  "question": "What does management believe the free cash flow measure provides?",
+  "gold": "useful information to investors regarding our financial condition because it is a measure of cash generated which management evaluates for alternative uses",
+  "answer": "Management believes that the free cash flow measure provides useful information to investors regarding our financial condition.",
+  "grader": 0.9876,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-94b309a28b-a",
+  "question": "What were the valuation allowances for 2019 related to?",
+  "gold": "Substantially all of the valuation allowances as of May 31, 2019 and 2018 related to tax assets established in purchase accounting and other tax credits.",
+  "answer": "Substantially all of the valuation allowances as of May 31, 2019 related to tax assets established in purchase accounting and other tax credits.",
+  "grader": 0.9988,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-94b309a28b-a",
+  "question": "What were the valuation allowances for 2019 related to?",
+  "gold": "Substantially all of the valuation allowances as of May 31, 2019 and 2018 related to tax assets established in purchase accounting and other tax credits.",
+  "answer": "The valuation allowances for 2019 were related to tax assets established in purchase accounting and other tax credits.",
+  "grader": 0.999,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-94b309a28b-a",
+  "question": "What were the valuation allowances for 2019 related to?",
+  "gold": "Substantially all of the valuation allowances as of May 31, 2019 and 2018 related to tax assets established in purchase accounting and other tax credits.",
+  "answer": "Substantially all of the valuation allowances as of May 31, 2019 and 2018 related to tax assets established in purchase accounting and other tax credits.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-91dfbfe80a-a",
+  "question": "What was the amount of trade in 2019?",
+  "gold": "176,715",
+  "answer": "$176,715.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-91dfbfe80a-a",
+  "question": "What was the amount of trade in 2019?",
+  "gold": "176,715",
+  "answer": "The amount of trade in 2019 was $176,715.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-91dfbfe80a-a",
+  "question": "What was the amount of trade in 2019?",
+  "gold": "176,715",
+  "answer": "$176,715",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-8cd02cea71-a",
+  "question": "What is the ASMPT Board responsible for?",
+  "gold": "ongoing monitoring of the performance of the Back-end activities",
+  "answer": "The ASMPT Board is responsible for ongoing monitoring of the performance of the Back-end activities.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-f6dd781b2e-a",
+  "question": "When was United States Tax Cuts and Jobs Act (the \u201cTax Act\u201d) enacted?",
+  "gold": "December 22, 2017",
+  "answer": "December 22, 2017.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-f6dd781b2e-a",
+  "question": "When was United States Tax Cuts and Jobs Act (the \u201cTax Act\u201d) enacted?",
+  "gold": "December 22, 2017",
+  "answer": "The United States Tax Cuts and Jobs Act (the \u201cTax Act\u201d) was enacted on December 22, 2017.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-a247812106-a",
+  "question": "What is the FY19 Funding?",
+  "gold": "35.6",
+  "answer": "35.6%",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-a247812106-a",
+  "question": "What is the FY19 Funding?",
+  "gold": "35.6",
+  "answer": "The FY19 Funding is $0 (since it's a table with blank cells).",
+  "grader": 0.1624,
+  "manual": "wrong",
+  "partial": false,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-a247812106-a",
+  "question": "What is the FY19 Funding?",
+  "gold": "35.6",
+  "answer": "The FY19 Funding is 35.6%.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-56ab693044-a",
+  "question": "What does the cost of revenues include?",
+  "gold": "Cost of revenues includes costs of wireless devices and other equipment sold, network and content costs, and payments to other carriers.",
+  "answer": "The cost of revenues includes costs of wireless devices and other equipment sold, network and content costs, and payments to other carriers.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-56ab693044-a",
+  "question": "What does the cost of revenues include?",
+  "gold": "Cost of revenues includes costs of wireless devices and other equipment sold, network and content costs, and payments to other carriers.",
+  "answer": "Cost of revenues includes costs of wireless devices and other equipment sold, network and content costs, and payments to other carriers.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-15d5e26f9d-a",
+  "question": "What is the sitting fee of N Chandrasekaran?",
+  "gold": "3.60",
+  "answer": "The sitting fee for N Chandrasekaran is \u20b93.60 lakh.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-15d5e26f9d-a",
+  "question": "What is the sitting fee of N Chandrasekaran?",
+  "gold": "3.60",
+  "answer": "3.60",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-15d5e26f9d-a",
+  "question": "What is the sitting fee of N Chandrasekaran?",
+  "gold": "3.60",
+  "answer": "The sitting fee of N Chandrasekaran is 3.60 lakh.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-934dd70683-a",
+  "question": "What was the impact on deferred income on on adoption of IFRS 15?",
+  "gold": "Deferred income recognised in prior periods has substantially been reclassified to contract liabilities on adoption of IFRS 15",
+  "answer": "The remaining balance of \u00a351m of deferred income has substantially been reclassified from prior periods.",
+  "grader": 0.4285,
+  "manual": "wrong",
+  "partial": false,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-934dd70683-a",
+  "question": "What was the impact on deferred income on on adoption of IFRS 15?",
+  "gold": "Deferred income recognised in prior periods has substantially been reclassified to contract liabilities on adoption of IFRS 15",
+  "answer": "Deferred income recognised in prior periods has substantially been reclassified to contract liabilities.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-934dd70683-a",
+  "question": "What was the impact on deferred income on on adoption of IFRS 15?",
+  "gold": "Deferred income recognised in prior periods has substantially been reclassified to contract liabilities on adoption of IFRS 15",
+  "answer": "The impact on deferred income on adoption of IFRS 15 was that deferred income recognised in prior periods has substantially been reclassified to contract liabilities.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-934dd70683-a",
+  "question": "What was the impact on deferred income on on adoption of IFRS 15?",
+  "gold": "Deferred income recognised in prior periods has substantially been reclassified to contract liabilities on adoption of IFRS 15",
+  "answer": "The remaining balance includes \u00a351m current and \u00a3586m non-current liabilities relating to the Broadband Delivery UK programme.",
+  "grader": 0.0449,
+  "manual": "wrong",
+  "partial": false,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-cab30618a0-a",
+  "question": "What were the Pro forma results for the year ended December 31, 2019 adjusted for?",
+  "gold": "adjusted to exclude $1.2 million of AutoGuide acquisition related costs and $0.1 million of AutoGuide non-recurring expense related to fair value adjustment to acquisition-date inventory.",
+  "answer": "Pro forma results for the year ended December 31, 2019 were adjusted to exclude $1.2 million of AutoGuide acquisition related costs and $0.1 million of AutoGuide non-recurring expense related to fair value adjustment to acquisition-date inventory.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-cab30618a0-a",
+  "question": "What were the Pro forma results for the year ended December 31, 2019 adjusted for?",
+  "gold": "adjusted to exclude $1.2 million of AutoGuide acquisition related costs and $0.1 million of AutoGuide non-recurring expense related to fair value adjustment to acquisition-date inventory.",
+  "answer": "The pro forma results for the year ended December 31, 2019 were adjusted to exclude $1.2 million of AutoGuide acquisition related costs and $0.1 million of AutoGuide non-recurring expense related to fair value adjustment to acquisition-date inventory.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-cab30618a0-a",
+  "question": "What were the Pro forma results for the year ended December 31, 2019 adjusted for?",
+  "gold": "adjusted to exclude $1.2 million of AutoGuide acquisition related costs and $0.1 million of AutoGuide non-recurring expense related to fair value adjustment to acquisition-date inventory.",
+  "answer": "The Pro forma results for the year ended December 31, 2019 were adjusted to exclude $1.2 million of AutoGuide acquisition related costs and $0.1 million of AutoGuide non-recurring expense related to fair value adjustment to acquisition-date inventory.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-1fb148ecd7-a",
+  "question": "What was the Leasehold improvements in 2018?",
+  "gold": "206",
+  "answer": "The Leasehold improvements in 2018 were $206 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-1fb148ecd7-a",
+  "question": "What was the Leasehold improvements in 2018?",
+  "gold": "206",
+  "answer": "$206 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-1fb148ecd7-a",
+  "question": "What was the Leasehold improvements in 2018?",
+  "gold": "206",
+  "answer": "206",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-ed1d895b22-a",
+  "question": "What is the amount of undrawn borrowing facilities at 31 December 2019?",
+  "gold": "\u00a3238.5 million",
+  "answer": "The amount of undrawn borrowing facilities at 31 December 2019 is \u00a3238.5 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-ed1d895b22-a",
+  "question": "What is the amount of undrawn borrowing facilities at 31 December 2019?",
+  "gold": "\u00a3238.5 million",
+  "answer": "\u00a3238.5 million",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-ed1d895b22-a",
+  "question": "What is the amount of undrawn borrowing facilities at 31 December 2019?",
+  "gold": "\u00a3238.5 million",
+  "answer": "\u00a3238.5 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-e7785e0b79-a",
+  "question": "What is the total operating revenue recorded in 2019?",
+  "gold": "22,401",
+  "answer": "The total operating revenue recorded in 2019 is $22,401 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-e7785e0b79-a",
+  "question": "What is the total operating revenue recorded in 2019?",
+  "gold": "22,401",
+  "answer": "$22,401 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-e794ac0645-a",
+  "question": "What does the table show?",
+  "gold": "the reconciliation between basic and diluted earnings per share",
+  "answer": "The table shows the reconciliation between basic and diluted earnings per share for the years 2019, 2018, and 2017, including weighted average shares outstanding and earnings per share amounts.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-e794ac0645-a",
+  "question": "What does the table show?",
+  "gold": "the reconciliation between basic and diluted earnings per share",
+  "answer": "The table shows the reconciliation between basic and diluted earnings per share for the years ended June 30, 2019, 2018, and 2017.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-e794ac0645-a",
+  "question": "What does the table show?",
+  "gold": "the reconciliation between basic and diluted earnings per share",
+  "answer": "The table shows a reconciliation between basic and diluted earnings per share for three fiscal years.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-e794ac0645-a",
+  "question": "What does the table show?",
+  "gold": "the reconciliation between basic and diluted earnings per share",
+  "answer": "The table shows a reconciliation between basic and diluted earnings per share for three fiscal years (2019, 2018, and 2017).",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-cc16139a68-a",
+  "question": "What is the value of Derivative financial instruments in 2019?",
+  "gold": "172.7",
+  "answer": "\u00a3172.7 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-cc16139a68-a",
+  "question": "What is the value of Derivative financial instruments in 2019?",
+  "gold": "172.7",
+  "answer": "172.7",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-cc16139a68-a",
+  "question": "What is the value of Derivative financial instruments in 2019?",
+  "gold": "172.7",
+  "answer": "The value of Derivative financial instruments in 2019 is \u00a3172.7 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-cc16139a68-a",
+  "question": "What is the value of Derivative financial instruments in 2019?",
+  "gold": "172.7",
+  "answer": "\u00a3172.7m.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-ef1c657440-a",
+  "question": "What does Autodesk consider the monetary rewards given to partners as?",
+  "gold": "either contra accounts receivable or accounts payable",
+  "answer": "Autodesk considers the monetary rewards given to partners as incentives that reduce maintenance and other revenue in the current period.",
+  "grader": 0.6739,
+  "manual": "supported",
+  "partial": true,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-ef1c657440-a",
+  "question": "What does Autodesk consider the monetary rewards given to partners as?",
+  "gold": "either contra accounts receivable or accounts payable",
+  "answer": "A portion of these incentives reduce maintenance and other revenue in the current period, while the remainder is recorded as a reduction to deferred revenue.",
+  "grader": 0.5927,
+  "manual": "supported",
+  "partial": true,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-ef1c657440-a",
+  "question": "What does Autodesk consider the monetary rewards given to partners as?",
+  "gold": "either contra accounts receivable or accounts payable",
+  "answer": "A portion of these incentives reduce maintenance and other revenue in the current period.",
+  "grader": 0.5874,
+  "manual": "supported",
+  "partial": true,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-ef1c657440-a",
+  "question": "What does Autodesk consider the monetary rewards given to partners as?",
+  "gold": "either contra accounts receivable or accounts payable",
+  "answer": "Monetary rewards given to partners are considered a reduction to deferred revenue and subsequently recognized as a reduction to subscription revenue over the contract period.",
+  "grader": 0.6518,
+  "manual": "supported",
+  "partial": true,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-e4b0780f78-a",
+  "question": "What were the pre-tax losses in 2019?",
+  "gold": "$19,573",
+  "answer": "The pre-tax loss in 2019 was $19,573.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-e4b0780f78-a",
+  "question": "What were the pre-tax losses in 2019?",
+  "gold": "$19,573",
+  "answer": "$19,573.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-e4b0780f78-a",
+  "question": "What were the pre-tax losses in 2019?",
+  "gold": "$19,573",
+  "answer": "The pre-tax losses in 2019 were $19,573.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-9636d16b01-a",
+  "question": "What percentage does the Group own of the Australian Prime Storage Fund in 2018?",
+  "gold": "24.9%",
+  "answer": "24.9%",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-9636d16b01-a",
+  "question": "What percentage does the Group own of the Australian Prime Storage Fund in 2018?",
+  "gold": "24.9%",
+  "answer": "The Group owned 24.9% of the Australia Prime Storage Fund in 2018.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-9636d16b01-a",
+  "question": "What percentage does the Group own of the Australian Prime Storage Fund in 2018?",
+  "gold": "24.9%",
+  "answer": "24.9%.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-9636d16b01-a",
+  "question": "What percentage does the Group own of the Australian Prime Storage Fund in 2018?",
+  "gold": "24.9%",
+  "answer": "The Group owns 24.9% of the Australia Prime Storage Fund in both 2018 and 2019.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-f405533c01-a",
+  "question": "Why is the carrying amounts of the segments of financial instrustments equal to their fair values?",
+  "gold": "because of the short-term nature of these instruments",
+  "answer": "The short-term nature of these instruments.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-f405533c01-a",
+  "question": "Why is the carrying amounts of the segments of financial instrustments equal to their fair values?",
+  "gold": "because of the short-term nature of these instruments",
+  "answer": "The carrying amounts are equal to their fair values because they are short-term instruments.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-f405533c01-a",
+  "question": "Why is the carrying amounts of the segments of financial instrustments equal to their fair values?",
+  "gold": "because of the short-term nature of these instruments",
+  "answer": "Because of the short-term nature of these instruments.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-e26238d739-a",
+  "question": "Was there any transaction-related expenses associated with the acquisition for the year ended December 31, 2018?",
+  "gold": "There were no transaction-related expenses associated with the acquisition for the year ended December 31, 2018.",
+  "answer": "There were no transaction-related expenses associated with the acquisition for the year ended December 31, 2018.",
+  "grader": 0.9991,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-e26238d739-a",
+  "question": "Was there any transaction-related expenses associated with the acquisition for the year ended December 31, 2018?",
+  "gold": "There were no transaction-related expenses associated with the acquisition for the year ended December 31, 2018.",
+  "answer": "Yes, there were no transaction-related expenses associated with the acquisition for the year ended December 31, 2018.",
+  "grader": 0.8616,
+  "manual": "supported",
+  "partial": false,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-e26238d739-a",
+  "question": "Was there any transaction-related expenses associated with the acquisition for the year ended December 31, 2018?",
+  "gold": "There were no transaction-related expenses associated with the acquisition for the year ended December 31, 2018.",
+  "answer": "No, there were no transaction-related expenses associated with the acquisition for the year ended December 31, 2018.",
+  "grader": 0.9978,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-29ab4c64ef-a",
+  "question": "What is the fair value of RSUs and restricted stock equal to?",
+  "gold": "the closing price of our stock on the business day immediately preceding the grant date.",
+  "answer": "The fair value of RSUs and restricted stock is equal to the closing price of our stock on the business day immediately preceding the grant date.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-29ab4c64ef-a",
+  "question": "What is the fair value of RSUs and restricted stock equal to?",
+  "gold": "the closing price of our stock on the business day immediately preceding the grant date.",
+  "answer": "The closing price of our stock on the business day immediately preceding the grant date.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-3ef3d63424-a",
+  "question": "What were the reported marketing and sales expenses?",
+  "gold": "1,183.9",
+  "answer": "$1,183.9",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-3ef3d63424-a",
+  "question": "What were the reported marketing and sales expenses?",
+  "gold": "1,183.9",
+  "answer": "The reported marketing and sales expenses were $1,183.9.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-3ef3d63424-a",
+  "question": "What were the reported marketing and sales expenses?",
+  "gold": "1,183.9",
+  "answer": "$1,183.9.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-aee2c64e3f-a",
+  "question": "How is adjusted EPS defined?",
+  "gold": "adjusted net earnings per BCE common share",
+  "answer": "Adjusted EPS is defined as adjusted net earnings per BCE common share.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-a75d44c2c8-a",
+  "question": "Which accounting standards are the company's financial statements based on?",
+  "gold": "Indian Accounting Standards",
+  "answer": "The company's financial statements are prepared in accordance with the Indian Accounting Standards (Ind AS).",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-a75d44c2c8-a",
+  "question": "Which accounting standards are the company's financial statements based on?",
+  "gold": "Indian Accounting Standards",
+  "answer": "The company's financial statements are based on the Indian Accounting Standards (Ind AS) prescribed under section 133 of the Companies Act, 2013.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-a75d44c2c8-a",
+  "question": "Which accounting standards are the company's financial statements based on?",
+  "gold": "Indian Accounting Standards",
+  "answer": "The company's financial statements are prepared in accordance with Indian Accounting Standards (Ind AS).",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-a75d44c2c8-a",
+  "question": "Which accounting standards are the company's financial statements based on?",
+  "gold": "Indian Accounting Standards",
+  "answer": "The Indian Accounting Standards (Ind AS).",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-8c41e480d8-a",
+  "question": "What was the financial expense decrease in fourth-quarter 2019?",
+  "gold": "15.2%",
+  "answer": "The financial expense decreased by 15.2% in fiscal 2019 fourth-quarter.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-8c41e480d8-a",
+  "question": "What was the financial expense decrease in fourth-quarter 2019?",
+  "gold": "15.2%",
+  "answer": "The financial expense decrease in fourth-quarter 2019 was 15.2%.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-8c41e480d8-a",
+  "question": "What was the financial expense decrease in fourth-quarter 2019?",
+  "gold": "15.2%",
+  "answer": "The financial expense decreased by 15.2%.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-8c41e480d8-a",
+  "question": "What was the financial expense decrease in fourth-quarter 2019?",
+  "gold": "15.2%",
+  "answer": "The financial expense decreased by 15.2% in the fourth quarter of 2019.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-75f4f6b4f9-a",
+  "question": "How much is the 2019 dividend income?",
+  "gold": "1,014",
+  "answer": "RMB1,014 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-75f4f6b4f9-a",
+  "question": "How much is the 2019 dividend income?",
+  "gold": "1,014",
+  "answer": "The 2019 dividend income is RMB1,014 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-75f4f6b4f9-a",
+  "question": "How much is the 2019 dividend income?",
+  "gold": "1,014",
+  "answer": "The 2019 dividend income was RMB1,014 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-75f4f6b4f9-a",
+  "question": "How much is the 2019 dividend income?",
+  "gold": "1,014",
+  "answer": "1,014",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-709f074ced-a",
+  "question": "Why was Oleg Khaykin not included in the table?",
+  "gold": "he was an employee of the Company and as such received no compensation for his services as a director.",
+  "answer": "Oleg Khaykin was not included in this table as he was an employee of the Company and received no compensation for his services as a director.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-709f074ced-a",
+  "question": "Why was Oleg Khaykin not included in the table?",
+  "gold": "he was an employee of the Company and as such received no compensation for his services as a director.",
+  "answer": "Oleg Khaykin was not included in the table because he was an employee of the Company and received no compensation for his services as a director.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-709f074ced-a",
+  "question": "Why was Oleg Khaykin not included in the table?",
+  "gold": "he was an employee of the Company and as such received no compensation for his services as a director.",
+  "answer": "He was an employee of the Company and received no compensation for his services as a director.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-709f074ced-a",
+  "question": "Why was Oleg Khaykin not included in the table?",
+  "gold": "he was an employee of the Company and as such received no compensation for his services as a director.",
+  "answer": "Oleg Khaykin was excluded from the table because he was an employee of the Company and received no compensation for his services as a director.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-3c0f07e617-a",
+  "question": "What was the amount of marketable securities in 2019?",
+  "gold": "811,506",
+  "answer": "The amount of marketable securities in 2019 was $811,506.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-3c0f07e617-a",
+  "question": "What was the amount of marketable securities in 2019?",
+  "gold": "811,506",
+  "answer": "The amount of marketable securities in 2019 was 811,506 (in thousands).",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-3c0f07e617-a",
+  "question": "What was the amount of marketable securities in 2019?",
+  "gold": "811,506",
+  "answer": "$811,506.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-b00c1f1565-a",
+  "question": "What does investment income comprise of?",
+  "gold": "interest received from short-term investments and other receivables as well as certain foreign exchange movements",
+  "answer": "Interest received from short-term investments and other receivables as well as certain foreign exchange movements.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-b00c1f1565-a",
+  "question": "What does investment income comprise of?",
+  "gold": "interest received from short-term investments and other receivables as well as certain foreign exchange movements",
+  "answer": "Investment income comprises interest received from short-term investments and other receivables as well as certain foreign exchange movements.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-915812f778-a",
+  "question": "What was the amount of Land in 2019?",
+  "gold": "$35.6",
+  "answer": "$35.6 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-915812f778-a",
+  "question": "What was the amount of Land in 2019?",
+  "gold": "$35.6",
+  "answer": "The amount of Land in 2019 was $35.6 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-915812f778-a",
+  "question": "What was the amount of Land in 2019?",
+  "gold": "$35.6",
+  "answer": "$35.6 million",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-aeeff3c963-a",
+  "question": "What is the lease duration for the company?",
+  "gold": "typically run up to a period of 5 years",
+  "answer": "Leases typically run up to a period of 5 years.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-aeeff3c963-a",
+  "question": "What is the lease duration for the company?",
+  "gold": "typically run up to a period of 5 years",
+  "answer": "The lease duration for the company typically runs up to a period of 5 years.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-cb96004039-a",
+  "question": "What does the table show?",
+  "gold": "Trade payables and other liabilities",
+  "answer": "The table shows the amounts of various liabilities for BCE as of December 31 for the years 2019 and 2018.",
+  "grader": 0.9133,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-cb96004039-a",
+  "question": "What does the table show?",
+  "gold": "Trade payables and other liabilities",
+  "answer": "The table shows BCE's total trade payables and other liabilities for each year from 2018 to 2019.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-cb96004039-a",
+  "question": "What does the table show?",
+  "gold": "Trade payables and other liabilities",
+  "answer": "The table shows BCE's total trade payables and other liabilities for the years ended December 31, 2019 and 2018.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-cb96004039-a",
+  "question": "What does the table show?",
+  "gold": "Trade payables and other liabilities",
+  "answer": "The table shows the amounts of various trade payables and other liabilities for BCE for the years ended December 31, 2019, and 2018.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-e95117abc8-a",
+  "question": "What did the running royalty fees for online games comprise of?",
+  "gold": "prepaid royalty fees, unamortised running royalty fees and deferred Online Service Fees",
+  "answer": "Prepaid royalty fees, unamortised running royalty fees and deferred Online Service Fees.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-e95117abc8-a",
+  "question": "What did the running royalty fees for online games comprise of?",
+  "gold": "prepaid royalty fees, unamortised running royalty fees and deferred Online Service Fees",
+  "answer": "Running royalty fees for online games comprised prepaid royalty fees, unamortised running royalty fees and deferred Online Service Fees.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-e95117abc8-a",
+  "question": "What did the running royalty fees for online games comprise of?",
+  "gold": "prepaid royalty fees, unamortised running royalty fees and deferred Online Service Fees",
+  "answer": "The running royalty fees for online games comprised prepaid royalty fees, unamortised running royalty fees and deferred Online Service Fees.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-afa1cd96c0-a",
+  "question": "What was the Deferred Revenue as reported?",
+  "gold": "24,264",
+  "answer": "$24,264",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-afa1cd96c0-a",
+  "question": "What was the Deferred Revenue as reported?",
+  "gold": "24,264",
+  "answer": "$24,264.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-afa1cd96c0-a",
+  "question": "What was the Deferred Revenue as reported?",
+  "gold": "24,264",
+  "answer": "The Deferred Revenue as reported was $24,264.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-aa7bf316bf-a",
+  "question": "What does the table show?",
+  "gold": "Cash provided by operating activities for the year ended December 31, 2018 as compared to the year ended December 31, 2017",
+  "answer": "The table shows the adjustments to reconcile net loss to net cash provided by operating activities for two years.",
+  "grader": 0.3037,
+  "manual": "supported",
+  "partial": true,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-aa7bf316bf-a",
+  "question": "What does the table show?",
+  "gold": "Cash provided by operating activities for the year ended December 31, 2018 as compared to the year ended December 31, 2017",
+  "answer": "The table shows adjustments to reconcile net loss to net cash provided by operating activities.",
+  "grader": 0.0862,
+  "manual": "supported",
+  "partial": true,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-aa7bf316bf-a",
+  "question": "What does the table show?",
+  "gold": "Cash provided by operating activities for the year ended December 31, 2018 as compared to the year ended December 31, 2017",
+  "answer": "The table shows adjustments to reconcile net loss to net cash provided by operating activities for the years ended December 31, 2018 and 2017.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-aa7bf316bf-a",
+  "question": "What does the table show?",
+  "gold": "Cash provided by operating activities for the year ended December 31, 2018 as compared to the year ended December 31, 2017",
+  "answer": "The table shows the adjustments made to reconcile net loss to net cash provided by operating activities for the years ended December 31, 2018, and December 31, 2017.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-79b49838f7-a",
+  "question": "What is the duration of postretirement benefit plan over which the amount will be reclassified?",
+  "gold": "7.8 years",
+  "answer": "The amount recorded in Accumulated other comprehensive income for postretirement benefit plans will be reclassified to net periodic benefit cost on a straight-line basis over 7.8 years.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-79b49838f7-a",
+  "question": "What is the duration of postretirement benefit plan over which the amount will be reclassified?",
+  "gold": "7.8 years",
+  "answer": "The duration of the postretirement benefit plan over which the amount will be reclassified is 7.8 years.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-79b49838f7-a",
+  "question": "What is the duration of postretirement benefit plan over which the amount will be reclassified?",
+  "gold": "7.8 years",
+  "answer": "7.8 years.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-79b49838f7-a",
+  "question": "What is the duration of postretirement benefit plan over which the amount will be reclassified?",
+  "gold": "7.8 years",
+  "answer": "The average remaining service period for other postretirement benefit plans is 7.8 years.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-fa5fae3327-a",
+  "question": "What were the gains on the exercise of options by key management personnel in 2019?",
+  "gold": "$2,010,731",
+  "answer": "$2,010,731 (2018 $852,742)",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-fa5fae3327-a",
+  "question": "What were the gains on the exercise of options by key management personnel in 2019?",
+  "gold": "$2,010,731",
+  "answer": "The gains on the exercise of options by key management personnel in 2019 were $2,010,731.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-90aa4a16d6-a",
+  "question": "What is the administration expense in 2019?",
+  "gold": "40.5",
+  "answer": "The administration expense in 2019 was \u00a340.5 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-90aa4a16d6-a",
+  "question": "What is the administration expense in 2019?",
+  "gold": "40.5",
+  "answer": "\u00a340.5 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-90aa4a16d6-a",
+  "question": "What is the administration expense in 2019?",
+  "gold": "40.5",
+  "answer": "Administration expenses in 2019 were \u00a340.5 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-a85941ebc7-a",
+  "question": "What is the basic number of shares in 2017?",
+  "gold": "69,175",
+  "answer": "The basic number of shares in 2017 is 69,175.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-a85941ebc7-a",
+  "question": "What is the basic number of shares in 2017?",
+  "gold": "69,175",
+  "answer": "69,175.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-a85941ebc7-a",
+  "question": "What is the basic number of shares in 2017?",
+  "gold": "69,175",
+  "answer": "The weighted average number of shares for 2017 was 69,175.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-a85941ebc7-a",
+  "question": "What is the basic number of shares in 2017?",
+  "gold": "69,175",
+  "answer": "The basic number of shares in 2017 was 69,175.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-4f8385feb5-a",
+  "question": "What is the post-employment benefits in 2018?",
+  "gold": "184,614",
+  "answer": "The post-employment benefits in 2018 were $184,614.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-4f8385feb5-a",
+  "question": "What is the post-employment benefits in 2018?",
+  "gold": "184,614",
+  "answer": "The post-employment benefits in 2018 was $184,614.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-87f8fce6b7-a",
+  "question": "What is the Opening balance as of March 31, 2018 for Total assets?",
+  "gold": "$16,574",
+  "answer": "$16,574.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-87f8fce6b7-a",
+  "question": "What is the Opening balance as of March 31, 2018 for Total assets?",
+  "gold": "$16,574",
+  "answer": "The opening balance as of March 31, 2018 for Total assets is $16,574 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-87f8fce6b7-a",
+  "question": "What is the Opening balance as of March 31, 2018 for Total assets?",
+  "gold": "$16,574",
+  "answer": "The Opening balance as of March 31, 2018 for Total assets is $16,574 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-87f8fce6b7-a",
+  "question": "What is the Opening balance as of March 31, 2018 for Total assets?",
+  "gold": "$16,574",
+  "answer": "$16,574",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-6852ad3154-a",
+  "question": "Who is the primary beneficiary of the Hilli Lessor VIE ?",
+  "gold": "Hilli LLC",
+  "answer": "Hilli LLC.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-6852ad3154-a",
+  "question": "Who is the primary beneficiary of the Hilli Lessor VIE ?",
+  "gold": "Hilli LLC",
+  "answer": "Hilli LLC is the primary beneficiary of the Hilli Lessor VIE.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-3c7e4e797a-a",
+  "question": "What does accrued income relate to?",
+  "gold": "Group\u2019s rights to consideration for services provided but not invoiced at the reporting date. Accrued income is transferred to receivables when invoiced.",
+  "answer": "Accrued income relates to the Group's rights to consideration for services provided but not invoiced at the reporting date.",
+  "grader": 0.9994,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-3c7e4e797a-a",
+  "question": "What does accrued income relate to?",
+  "gold": "Group\u2019s rights to consideration for services provided but not invoiced at the reporting date. Accrued income is transferred to receivables when invoiced.",
+  "answer": "Accrued income relates to the Group\u2019s rights to consideration for services provided but not invoiced at the reporting date.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-3c7e4e797a-a",
+  "question": "What does accrued income relate to?",
+  "gold": "Group\u2019s rights to consideration for services provided but not invoiced at the reporting date. Accrued income is transferred to receivables when invoiced.",
+  "answer": "The Group\u2019s rights to consideration for services provided but not invoiced at the reporting date.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-2a5762d657-a",
+  "question": "What does the table represent?",
+  "gold": "illustrates the target value of each element under the Fiscal 2021 LTIP for each Named Executive Officer",
+  "answer": "The target value of each element under the Fiscal 2021 LTIP for each Named Executive Officer.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-2a5762d657-a",
+  "question": "What does the table represent?",
+  "gold": "illustrates the target value of each element under the Fiscal 2021 LTIP for each Named Executive Officer",
+  "answer": "The table represents the target value of each element under the Fiscal 2021 LTIP for each Named Executive Officer.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-2a5762d657-a",
+  "question": "What does the table represent?",
+  "gold": "illustrates the target value of each element under the Fiscal 2021 LTIP for each Named Executive Officer",
+  "answer": "The table represents the target values of different types of awards granted to Named Executive Officers under the Fiscal 2021 LTIP in Fiscal 2019.",
+  "grader": 0.9938,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-b32da0d0f8-a",
+  "question": "How many common stock shareholders does the company have on January 31, 2020?",
+  "gold": "126",
+  "answer": "The company had 126 common stock shareholders on January 31, 2020.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-b32da0d0f8-a",
+  "question": "How many common stock shareholders does the company have on January 31, 2020?",
+  "gold": "126",
+  "answer": "The company has 126 holders of record of common stock as of January 31, 2020.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-b32da0d0f8-a",
+  "question": "How many common stock shareholders does the company have on January 31, 2020?",
+  "gold": "126",
+  "answer": "On January 31, 2020, the number of holders of record of common stock was 126.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-b32da0d0f8-a",
+  "question": "How many common stock shareholders does the company have on January 31, 2020?",
+  "gold": "126",
+  "answer": "The number of holders of record of common stock was 126 as of January 31, 2020.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-a695bc5b36-a",
+  "question": "When does the Compensation Committee review compensation levels?",
+  "gold": "at the beginning of each fiscal year",
+  "answer": "The Compensation Committee reviews compensation levels at the beginning of each fiscal year and adjusts as needed based upon market data and executive achievement.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-a695bc5b36-a",
+  "question": "When does the Compensation Committee review compensation levels?",
+  "gold": "at the beginning of each fiscal year",
+  "answer": "The Compensation Committee reviews compensation levels at the beginning of each fiscal year.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-b381fc5160-a",
+  "question": "What is the amount of options granted towards Share Plans in 2019?",
+  "gold": "1,305,399",
+  "answer": "1,305,399.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-b381fc5160-a",
+  "question": "What is the amount of options granted towards Share Plans in 2019?",
+  "gold": "1,305,399",
+  "answer": "The amount of options granted towards Share Plans in 2019 is $3,059 thousand.",
+  "grader": 0.0436,
+  "manual": "wrong",
+  "partial": false,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-b381fc5160-a",
+  "question": "What is the amount of options granted towards Share Plans in 2019?",
+  "gold": "1,305,399",
+  "answer": "3,059",
+  "grader": 0.0007,
+  "manual": "wrong",
+  "partial": false,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-b381fc5160-a",
+  "question": "What is the amount of options granted towards Share Plans in 2019?",
+  "gold": "1,305,399",
+  "answer": "$3,059.",
+  "grader": 0.0046,
+  "manual": "wrong",
+  "partial": false,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-4a66606a33-a",
+  "question": "What was the defined benefit pension plans as of January 31, 2019?",
+  "gold": "As of January 31, 2019, the aggregate accumulated benefit obligation was $85.1 million for the defined benefit pension plans compared to $139.5 million as of January 31, 2018.",
+  "answer": "The defined benefit pension plans as of January 31, 2019, had an aggregate accumulated benefit obligation of $85.1 million.",
+  "grader": 0.9978,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-4a66606a33-a",
+  "question": "What was the defined benefit pension plans as of January 31, 2019?",
+  "gold": "As of January 31, 2019, the aggregate accumulated benefit obligation was $85.1 million for the defined benefit pension plans compared to $139.5 million as of January 31, 2018.",
+  "answer": "The Company's defined benefit pension plans were 88% funded as of January 31, 2019.",
+  "grader": 0.1237,
+  "manual": "supported",
+  "partial": true,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-4a66606a33-a",
+  "question": "What was the defined benefit pension plans as of January 31, 2019?",
+  "gold": "As of January 31, 2019, the aggregate accumulated benefit obligation was $85.1 million for the defined benefit pension plans compared to $139.5 million as of January 31, 2018.",
+  "answer": "The defined benefit pension plans were 88% funded as of January 31, 2019.",
+  "grader": 0.0892,
+  "manual": "supported",
+  "partial": true,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-24b47b4eef-a",
+  "question": "What is the adjustment made to the denominator when loss is reported?",
+  "gold": "the denominator of diluted earnings per share cannot be adjusted for the dilutive impact of share-based compensation awards because doing so would be anti-dilutive",
+  "answer": "The denominator of diluted earnings per share cannot be adjusted for the dilutive impact of share-based compensation awards because doing so would be anti-dilutive.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-24b47b4eef-a",
+  "question": "What is the adjustment made to the denominator when loss is reported?",
+  "gold": "the denominator of diluted earnings per share cannot be adjusted for the dilutive impact of share-based compensation awards because doing so would be anti-dilutive",
+  "answer": "The denominator of diluted earnings per share cannot be adjusted for the dilutive impact of share-based compensation awards.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-24b47b4eef-a",
+  "question": "What is the adjustment made to the denominator when loss is reported?",
+  "gold": "the denominator of diluted earnings per share cannot be adjusted for the dilutive impact of share-based compensation awards because doing so would be anti-dilutive",
+  "answer": "For all periods presented, basic weighted-average shares outstanding were used in calculating the diluted net loss per share.",
+  "grader": 0.9154,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-5ccb63ab72-a",
+  "question": "When did the company adopt IFRS 16?",
+  "gold": "January 1, 2019",
+  "answer": "January 1, 2019.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-5ccb63ab72-a",
+  "question": "When did the company adopt IFRS 16?",
+  "gold": "January 1, 2019",
+  "answer": "The Company adopted IFRS 16 on January 1, 2019.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-5ccb63ab72-a",
+  "question": "When did the company adopt IFRS 16?",
+  "gold": "January 1, 2019",
+  "answer": "The company adopted IFRS 16 on January 1, 2019.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-d170a3807d-a",
+  "question": "For service-based Restricted Stock Awards, when do the restrictions generally lapse?",
+  "gold": "in one-fourth or one-third increments during each year of employment after the grant date",
+  "answer": "Restrictions generally lapse in one-fourth or one-third increments during each year of employment after the grant date.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-d170a3807d-a",
+  "question": "For service-based Restricted Stock Awards, when do the restrictions generally lapse?",
+  "gold": "in one-fourth or one-third increments during each year of employment after the grant date",
+  "answer": "For service-based Restricted Stock Awards, the restrictions generally lapse in one-fourth or one-third increments during each year of employment after the grant date.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-d170a3807d-a",
+  "question": "For service-based Restricted Stock Awards, when do the restrictions generally lapse?",
+  "gold": "in one-fourth or one-third increments during each year of employment after the grant date",
+  "answer": "During each year of employment after the grant date in one-fourth or one-third increments.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-0133459a8b-a",
+  "question": "What was the legal reserve amount in 2019?",
+  "gold": "$963,947",
+  "answer": "The legal reserve amount in 2019 was $963,947 thousand NT dollars.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-0133459a8b-a",
+  "question": "What was the legal reserve amount in 2019?",
+  "gold": "$963,947",
+  "answer": "The legal reserve amount in 2019 was $963,947 thousand.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-0f9b8b0628-a",
+  "question": "What does the table show?",
+  "gold": "for the fiscal year ended March 29, 2019, certain information regarding option exercises and stock vested during the last fiscal year with respect to our named executive officers",
+  "answer": "The table shows information regarding option exercises and stock vested during the last fiscal year (FY19) for certain named executive officers.",
+  "grader": 0.9992,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-0f9b8b0628-a",
+  "question": "What does the table show?",
+  "gold": "for the fiscal year ended March 29, 2019, certain information regarding option exercises and stock vested during the last fiscal year with respect to our named executive officers",
+  "answer": "The table shows the number of shares acquired on exercise and the value realized on exercise, as well as the number of shares acquired on vesting and the value realized on vesting for the named executive officers in fiscal 2019.",
+  "grader": 0.9889,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-0f9b8b0628-a",
+  "question": "What does the table show?",
+  "gold": "for the fiscal year ended March 29, 2019, certain information regarding option exercises and stock vested during the last fiscal year with respect to our named executive officers",
+  "answer": "The table shows option exercises and stock vested for named executive officers during the fiscal year ended March 29, 2019.",
+  "grader": 0.9993,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-0f9b8b0628-a",
+  "question": "What does the table show?",
+  "gold": "for the fiscal year ended March 29, 2019, certain information regarding option exercises and stock vested during the last fiscal year with respect to our named executive officers",
+  "answer": "The table shows information regarding option exercises and stock vested for named executive officers in fiscal year 2019.",
+  "grader": 0.9992,
+  "manual": "supported",
+  "by": "grader"
+ },
+ {
+  "qid": "fin2-a092eb9037-a",
+  "question": "What is the Manufacturing and engineering equipment amount as of June 30, 2019?",
+  "gold": "$1,039,454",
+  "answer": "The Manufacturing and engineering equipment amount as of June 30, 2019 was $1,039,454 thousand.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-a092eb9037-a",
+  "question": "What is the Manufacturing and engineering equipment amount as of June 30, 2019?",
+  "gold": "$1,039,454",
+  "answer": "$1,039,454",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-a092eb9037-a",
+  "question": "What is the Manufacturing and engineering equipment amount as of June 30, 2019?",
+  "gold": "$1,039,454",
+  "answer": "The Manufacturing and engineering equipment amount as of June 30, 2019 is $1,039,454 thousand.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-a092eb9037-a",
+  "question": "What is the Manufacturing and engineering equipment amount as of June 30, 2019?",
+  "gold": "$1,039,454",
+  "answer": "$1,039,454.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-10c0bd1a8b-a",
+  "question": "In which period did Teekay Tankers' ship-to-ship transfer provided operational and maintenance services to Teekay LNG Bahrain?",
+  "gold": "2019",
+  "answer": "During 2019.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-10c0bd1a8b-a",
+  "question": "In which period did Teekay Tankers' ship-to-ship transfer provided operational and maintenance services to Teekay LNG Bahrain?",
+  "gold": "2019",
+  "answer": "In 2019, Teekay Tankers' ship-to-ship transfer provided operational and maintenance services to Teekay LNG Bahrain.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-600e9e0bef-a",
+  "question": "What is the total Inventory purchase commitments for all periods?",
+  "gold": "$53,413",
+  "answer": "$53,413.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-600e9e0bef-a",
+  "question": "What is the total Inventory purchase commitments for all periods?",
+  "gold": "$53,413",
+  "answer": "The total Inventory purchase commitments for all periods is $664,182.",
+  "grader": 0.0002,
+  "manual": "wrong",
+  "partial": false,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-600e9e0bef-a",
+  "question": "What is the total Inventory purchase commitments for all periods?",
+  "gold": "$53,413",
+  "answer": "$53,413",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-20123cf53c-a",
+  "question": "What is the 2018 IFRS9 opening balance of financial assets?",
+  "gold": "100,107",
+  "answer": "The 2018 IFRS9 opening balance of financial assets is RMB 100,107 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-20123cf53c-a",
+  "question": "What is the 2018 IFRS9 opening balance of financial assets?",
+  "gold": "100,107",
+  "answer": "83,934 RMB million.",
+  "grader": 0.0029,
+  "manual": "wrong",
+  "partial": false,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-20123cf53c-a",
+  "question": "What is the 2018 IFRS9 opening balance of financial assets?",
+  "gold": "100,107",
+  "answer": "The 2018 IFRS9 opening balance of financial assets was RMB'Million 100,107.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-077c8c1ebe-a",
+  "question": "What was the amount of gains (losses) that were reclassified from AOCI into earnings as a result of forecasted transactions that failed to occur during fiscal year 2019?",
+  "gold": "No significant amounts of gains (losses) were reclassified from AOCI into earnings as a result of forecasted transactions that failed to occur during fiscal year 2019.",
+  "answer": "No significant amounts of gains (losses) were reclassified.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-077c8c1ebe-a",
+  "question": "What was the amount of gains (losses) that were reclassified from AOCI into earnings as a result of forecasted transactions that failed to occur during fiscal year 2019?",
+  "gold": "No significant amounts of gains (losses) were reclassified from AOCI into earnings as a result of forecasted transactions that failed to occur during fiscal year 2019.",
+  "answer": "No significant amounts of gains (losses) were reclassified from AOCI into earnings as a result of forecasted transactions that failed to occur during fiscal year 2019.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-8c76a56b5e-a",
+  "question": "What was the total long term debt?",
+  "gold": "$ 2,269,713",
+  "answer": "The total long term debt was $2,269,713 thousand.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-8c76a56b5e-a",
+  "question": "What was the total long term debt?",
+  "gold": "$ 2,269,713",
+  "answer": "$2,269,713",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-8c76a56b5e-a",
+  "question": "What was the total long term debt?",
+  "gold": "$ 2,269,713",
+  "answer": "$2,269,713.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-50b3fb6450-a",
+  "question": "What was the reason for a higher adjusted effective tax rate in 2019?",
+  "gold": "change in the mix of the Group\u2019s profit, driven by the financing for the Liberty Global transaction",
+  "answer": "The higher adjusted effective tax rate in 2019 was primarily due to a change in the mix of the Group\u2019s profit, driven by the financing for the Liberty Global transaction.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-50b3fb6450-a",
+  "question": "What was the reason for a higher adjusted effective tax rate in 2019?",
+  "gold": "change in the mix of the Group\u2019s profit, driven by the financing for the Liberty Global transaction",
+  "answer": "The change in the mix of the Group's profit, driven by the financing for the Liberty Global transaction.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-50b3fb6450-a",
+  "question": "What was the reason for a higher adjusted effective tax rate in 2019?",
+  "gold": "change in the mix of the Group\u2019s profit, driven by the financing for the Liberty Global transaction",
+  "answer": "The higher adjusted effective tax rate in 2019 is primarily due to a change in the mix of the Group's profit, driven by financing for the Liberty Global transaction.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-50b3fb6450-a",
+  "question": "What was the reason for a higher adjusted effective tax rate in 2019?",
+  "gold": "change in the mix of the Group\u2019s profit, driven by the financing for the Liberty Global transaction",
+  "answer": "The higher adjusted effective tax rate in 2019 is primarily due to a change in the mix of the Group\u2019s profit, driven by the financing for the Liberty Global transaction.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-3f57c58f16-a",
+  "question": "Where are personnel expense included in the consolidated statement?",
+  "gold": "cost of sales and in operating expenses",
+  "answer": "Personnel expenses are included in cost of sales and in operating expenses.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-3f57c58f16-a",
+  "question": "Where are personnel expense included in the consolidated statement?",
+  "gold": "cost of sales and in operating expenses",
+  "answer": "Personnel expenses are included in cost of sales and in operating expenses in the consolidated statement of profit or loss.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-3f57c58f16-a",
+  "question": "Where are personnel expense included in the consolidated statement?",
+  "gold": "cost of sales and in operating expenses",
+  "answer": "Personnel expenses are included in both cost of sales and operating expenses.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-9e0dc037b0-a",
+  "question": "How was the stimated fair values of the core and developed technology and in-process research and development determined?",
+  "gold": "based on the present value of the expected cash flows to be generated by the respective existing technology or future technology.",
+  "answer": "The estimated fair values of the core and developed technology and in-process research and development were determined based on the present value of the expected cash flows to be generated by the respective existing technology or future technology.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-9e0dc037b0-a",
+  "question": "How was the stimated fair values of the core and developed technology and in-process research and development determined?",
+  "gold": "based on the present value of the expected cash flows to be generated by the respective existing technology or future technology.",
+  "answer": "The estimated fair values were determined based on the present value of the expected cash flows to be generated by the respective existing or future technology.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-3e191e5572-a",
+  "question": "What led to the increase in Equity income in 2019?",
+  "gold": "primarily due to higher earnings recognized in 2019 from the High-Q Investment Ltd. joint venture as a result of higher spot rates earned in 2019.",
+  "answer": "Higher earnings recognized in 2019 from the High-Q Investment Ltd. joint venture as a result of higher spot rates earned in 2019.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-249fc2b784-a",
+  "question": "What is the right to receive one share of NortonLifeLock common stock for each vested RSU upon the settlement date subjected to?",
+  "gold": "continued employment through each vesting date",
+  "answer": "continued employment through each vesting date.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-249fc2b784-a",
+  "question": "What is the right to receive one share of NortonLifeLock common stock for each vested RSU upon the settlement date subjected to?",
+  "gold": "continued employment through each vesting date",
+  "answer": "The right to receive one share of NortonLifeLock common stock for each vested RSU upon the settlement date is subject to continued employment through each vesting date.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-249fc2b784-a",
+  "question": "What is the right to receive one share of NortonLifeLock common stock for each vested RSU upon the settlement date subjected to?",
+  "gold": "continued employment through each vesting date",
+  "answer": "The right to receive one share of NortonLifeLock common stock for each vested RSU upon the settlement date is subjected to continued employment through each vesting date.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-2225c9dc39-a",
+  "question": "What does Net Income include?",
+  "gold": "Includes charges of $0.1 billion in 2019 and $2.0 billion in 2018 associated with U.S. tax reform.",
+  "answer": "Charges associated with U.S. tax reform in 2019 and 2018.",
+  "grader": 0.7541,
+  "manual": "supported",
+  "partial": false,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-2225c9dc39-a",
+  "question": "What does Net Income include?",
+  "gold": "Includes charges of $0.1 billion in 2019 and $2.0 billion in 2018 associated with U.S. tax reform.",
+  "answer": "Net Income includes charges of $0.1 billion in 2019 and $2.0 billion in 2018 associated with U.S. tax reform.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-2225c9dc39-a",
+  "question": "What does Net Income include?",
+  "gold": "Includes charges of $0.1 billion in 2019 and $2.0 billion in 2018 associated with U.S. tax reform.",
+  "answer": "Net income includes the company's net earnings from operations.",
+  "grader": 0.4407,
+  "manual": "wrong",
+  "partial": false,
+  "by": "hand"
+ },
+ {
+  "qid": "fin2-7260b89529-a",
+  "question": "How much was the customer billing during the commissioning period?",
+  "gold": "$33.8 million",
+  "answer": "The customer billing during the commissioning period was $33.8 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-7260b89529-a",
+  "question": "How much was the customer billing during the commissioning period?",
+  "gold": "$33.8 million",
+  "answer": "$33.8 million",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-7260b89529-a",
+  "question": "How much was the customer billing during the commissioning period?",
+  "gold": "$33.8 million",
+  "answer": "$33.8 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-76f9f45bb7-a",
+  "question": "What is the total segment adjusted EBITDA in 2019?",
+  "gold": "$15,987",
+  "answer": "The total segment adjusted EBITDA for the year ended December 31, 2019 was $15,987 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-76f9f45bb7-a",
+  "question": "What is the total segment adjusted EBITDA in 2019?",
+  "gold": "$15,987",
+  "answer": "The total segment adjusted EBITDA in 2019 is $15,987 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-76f9f45bb7-a",
+  "question": "What is the total segment adjusted EBITDA in 2019?",
+  "gold": "$15,987",
+  "answer": "$15,987 million.",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ },
+ {
+  "qid": "fin2-76f9f45bb7-a",
+  "question": "What is the total segment adjusted EBITDA in 2019?",
+  "gold": "$15,987",
+  "answer": "$15,987",
+  "grader": 2.0,
+  "manual": "supported",
+  "by": "rule"
+ }
+]

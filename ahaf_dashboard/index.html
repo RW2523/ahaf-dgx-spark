@@ -1,0 +1,386 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+.ah { display: flex; flex-direction: column; gap: var(--cds-gap-lg, 24px); color: var(--color-fg); font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-body, 15px); line-height: 1.5; }
+.ah h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title, 28px); line-height: 1.2; margin: 0 0 8px; text-wrap: balance; }
+.ah h2 { font-size: var(--cds-font-size-heading, 18px); font-weight: var(--cds-font-weight-medium, 500); margin: 0 0 4px; text-wrap: balance; }
+.ah h3 { font-size: var(--cds-font-size-body, 15px); font-weight: var(--cds-font-weight-medium, 500); margin: 0 0 2px; }
+.ah p { margin: 0; max-width: 72ch; }
+.ah .ah-muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption, 13px); }
+.ah .ah-n { font-variant-numeric: tabular-nums; font-weight: var(--cds-font-weight-medium, 500); }
+.ah [hidden] { display: none !important; }
+.ah-tabs { display: flex; flex-wrap: wrap; gap: 6px; border-bottom: 1px solid var(--color-border-line); padding-bottom: 8px; }
+.ah-tab { font: inherit; color: var(--color-fg-muted); background: transparent; border: 1px solid transparent; border-radius: var(--cds-radius, 8px); padding: 6px 12px; cursor: pointer; }
+.ah-tab:hover { color: var(--color-fg); background: var(--color-panel); }
+.ah-tab[aria-selected="true"] { color: var(--color-fg); background: var(--color-panel); border-color: var(--color-border-line); font-weight: var(--cds-font-weight-medium, 500); }
+.ah-tab:focus-visible, .ah-step:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
+.ah-page { display: flex; flex-direction: column; gap: var(--cds-gap-lg, 24px); }
+.ah-page[hidden] { display: none; }
+.ah-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: var(--cds-gap-md, 16px); }
+.ah-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius, 8px); padding: var(--cds-pad-lg, 20px); display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.ah-tile-label { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption, 13px); }
+.ah-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 34px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.ah-was { font-size: var(--cds-font-size-caption, 13px); color: var(--color-fg-muted); }
+.ah-good { color: var(--color-ok); } .ah-cost { color: var(--color-warn); }
+.ah-controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; }
+.ah-controls label { display: flex; flex-direction: column; gap: 4px; font-size: var(--cds-font-size-caption, 13px); color: var(--color-fg-muted); min-width: 0; }
+.ah-controls select { max-width: 100%; }
+.ah-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--cds-gap-md, 16px); }
+.ah-chart { position: relative; min-height: 220px; }
+.ah-chart.ah-short { min-height: 130px; }
+.ah-chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.ah-chart svg text { fill: var(--cds-text-secondary, var(--color-fg-muted)); font-size: 12px; font-family: var(--font-anthropic-sans); }
+.ah-chart svg text.ah-pt { fill: var(--color-fg); }
+.ah-tip { position: absolute; z-index: 2; pointer-events: none; background: var(--cds-surface-popover, var(--color-bg)); border: 1px solid var(--cds-border, var(--color-border-line)); box-shadow: var(--cds-shadow-popover, 0 4px 14px rgba(0,0,0,.15)); border-radius: 6px; padding: 8px 10px; font-size: var(--cds-font-size-caption, 13px); color: var(--cds-text-secondary, var(--color-fg-muted)); max-width: 240px; }
+.ah-tip[hidden] { display: none; }
+.ah-tip-h { color: var(--color-fg); font-weight: var(--cds-font-weight-medium, 500); }
+.ah-hb { display: grid; grid-template-columns: minmax(96px, max-content) 1fr 52px; gap: 8px 10px; align-items: center; }
+.ah-hb-l { font-size: var(--cds-font-size-caption, 13px); }
+.ah-hb-t { position: relative; height: 18px; border-left: 1px solid var(--cds-chart-axis, var(--color-border-line)); }
+.ah-hb-b { height: 100%; border-radius: 0 4px 4px 0; min-width: 2px; }
+.ah-hb-r { position: absolute; top: -5px; bottom: -5px; width: 0; border-left: 1.5px dashed var(--cds-chart-reference, var(--color-fg-muted)); }
+.ah-hb-v { font-variant-numeric: tabular-nums; text-align: right; font-size: var(--cds-font-size-caption, 13px); }
+.ah-st { display: grid; grid-template-columns: minmax(80px, max-content) 1fr; gap: 10px 10px; align-items: center; }
+.ah-st-t { display: flex; height: 26px; gap: 2px; }
+.ah-st-s { height: 100%; min-width: 0; display: flex; align-items: center; justify-content: center; font-size: 11px; color: #fff; font-variant-numeric: tabular-nums; overflow: hidden; }
+.ah-st-s:first-child { border-radius: 4px 0 0 4px; } .ah-st-s:last-child { border-radius: 0 4px 4px 0; }
+.ah-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: var(--cds-font-size-caption, 13px); color: var(--color-fg-muted); }
+.ah-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.ah-sw { width: 10px; height: 10px; border-radius: 2px; display: inline-block; background: var(--cds-chart-muted, #999); }
+.ah-refkey { width: 14px; height: 0; border-top: 1.5px dashed var(--cds-chart-reference, var(--color-fg-muted)); display: inline-block; }
+.ah-scroll { overflow-x: auto; }
+.ah-table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption, 13px); }
+.ah-table th, .ah-table td { text-align: right; padding: 7px 10px; border-bottom: 1px solid var(--color-border-line); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ah-table th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium, 500); }
+.ah-table th:first-child, .ah-table td:first-child, .ah-table .ah-left { text-align: left; white-space: normal; }
+.ah-steps { display: flex; flex-wrap: wrap; gap: 6px; }
+.ah-step { font: inherit; font-size: var(--cds-font-size-caption, 13px); color: var(--color-fg); background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: 999px; padding: 6px 12px; cursor: pointer; display: inline-flex; gap: 6px; align-items: center; }
+.ah-step b { font-weight: var(--cds-font-weight-medium, 500); color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+.ah-step[aria-pressed="true"] { background: var(--color-fg); color: var(--color-bg); border-color: var(--color-fg); }
+.ah-step[aria-pressed="true"] b { color: var(--color-bg); }
+.ah-stage-head { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; }
+.ah-pill { font-size: var(--cds-font-size-caption, 13px); border: 1px solid var(--color-border-line); border-radius: 999px; padding: 1px 10px; color: var(--color-fg-muted); }
+.ah-blocks { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--cds-gap-md, 16px); }
+.ah-block { border-left: 3px solid var(--color-border-line); padding-left: 12px; display: flex; flex-direction: column; gap: 4px; }
+.ah-block.ah-why { border-left-color: var(--color-fg); }
+.ah-block h3 { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption, 13px); text-transform: none; }
+.ah-list { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; max-width: 76ch; }
+.ah-missed { color: var(--color-bad); } .ah-caught { color: var(--color-ok); }
+.ah-err { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption, 13px); }
+@media print { .ah-tabs { display: none !important; } .ah .ah-page[hidden] { display: flex !important; } .ah-page { break-before: page; } }
+</style>
+
+<div class="ah">
+  <header>
+    <h1 id="title">AHAF on the DGX Spark: what changed at each stage, and what it did</h1>
+    <p id="takeaway">On <span class="ah-n" data-draw="cell" data-fmt="int" data-source="sets" data-field="requests" data-where="set=repliqa2">—</span> unseen questions, the original gate released <b class="ah-n" data-draw="cell" data-source="results" data-field="hallucinated_per_100" data-where="id=repliqa2_original">—</b> hallucinated answers per 100 requests. Version 4 releases <b class="ah-n" data-draw="cell" data-source="results" data-field="hallucinated_per_100" data-where="id=repliqa2_v4">—</b>. The price is correct answers, which fell from <b class="ah-n" data-draw="cell" data-source="results" data-field="correct_per_100_answerable" data-where="id=repliqa2_original">—</b> to <b class="ah-n" data-draw="cell" data-source="results" data-field="correct_per_100_answerable" data-where="id=repliqa2_v4">—</b> per 100 answerable questions.</p>
+  </header>
+
+  <nav class="ah-tabs" role="tablist" aria-label="Sections">
+    <button class="ah-tab" role="tab" data-tab="overview" aria-selected="true">Overview</button>
+    <button class="ah-tab" role="tab" data-tab="stages" aria-selected="false">Pipeline stages</button>
+    <button class="ah-tab" role="tab" data-tab="documents" aria-selected="false">Legal, medical, financial</button>
+    <button class="ah-tab" role="tab" data-tab="detectors" aria-selected="false">Detectors and hard cases</button>
+    <button class="ah-tab" role="tab" data-tab="limits" aria-selected="false">Limits and next steps</button>
+  </nav>
+
+  <section class="ah-page" id="overview">
+    <div class="ah-tiles" id="headline">
+      <div class="ah-card" id="tile-share" data-embeddable>
+        <span class="ah-tile-label">Hallucinated share of released answers, version 4</span>
+        <span class="ah-big"><span data-draw="cell" data-fmt="pct" data-source="results" data-field="hallucinated_share_of_released" data-where="id=repliqa2_v4">—</span></span>
+        <span class="ah-was ah-good">Original: <span class="ah-n" data-draw="cell" data-fmt="pct" data-source="results" data-field="hallucinated_share_of_released" data-where="id=repliqa2_original">—</span>. The paper's target is <span data-draw="target">—</span>.</span>
+      </div>
+      <div class="ah-card" id="tile-halluc" data-embeddable>
+        <span class="ah-tile-label">Hallucinated answers per 100 requests, version 4</span>
+        <span class="ah-big"><span data-draw="cell" data-source="results" data-field="hallucinated_per_100" data-where="id=repliqa2_v4">—</span></span>
+        <span class="ah-was ah-good">Original: <span class="ah-n" data-draw="cell" data-source="results" data-field="hallucinated_per_100" data-where="id=repliqa2_original">—</span>. Best single model with no gate: <span class="ah-n" data-draw="cell" data-source="results" data-field="hallucinated_per_100" data-where="id=repliqa2_nogate">—</span>.</span>
+      </div>
+      <div class="ah-card" id="tile-correct" data-embeddable>
+        <span class="ah-tile-label">Correct answers per 100 answerable questions, version 4</span>
+        <span class="ah-big"><span data-draw="cell" data-source="results" data-field="correct_per_100_answerable" data-where="id=repliqa2_v4">—</span></span>
+        <span class="ah-was ah-cost">Original: <span class="ah-n" data-draw="cell" data-source="results" data-field="correct_per_100_answerable" data-where="id=repliqa2_original">—</span>. Good answers are now withheld more often.</span>
+      </div>
+      <div class="ah-card" id="tile-ledger" data-embeddable>
+        <span class="ah-tile-label">Tampering attempts the ledger catches</span>
+        <span class="ah-big"><span data-draw="cell" data-source="stage_numbers" data-field="after" data-where="id=n15">—</span></span>
+        <span class="ah-was ah-good">Original: <span class="ah-n" data-draw="cell" data-source="stage_numbers" data-field="before" data-where="id=n15">—</span>. Package tests: <span class="ah-n" data-draw="cell" data-source="stage_numbers" data-field="after" data-where="id=n16">—</span>, all passing.</span>
+      </div>
+    </div>
+    <p class="ah-muted">The four tiles are from the second RepLiQA sample: <span class="ah-n" data-draw="cell" data-fmt="int" data-source="sets" data-field="requests" data-where="set=repliqa2">—</span> questions on documents no earlier step had used, half of them unanswerable from the document. Version 4's settings were frozen before this set was graded, and it was run once.</p>
+
+    <div class="ah-card" id="explore">
+      <h2>Every version on every question set</h2>
+      <p class="ah-muted">Pick a question set and a measure. Fewer hallucinated answers is better; more correct answers is better. A good gate does both.</p>
+      <div class="ah-controls">
+        <label>Question set <select class="dash-select" id="pick-set" data-draw="set-options" data-source="sets" aria-label="Question set"></select></label>
+        <label>Measure
+          <select class="dash-select" id="pick-metric" aria-label="Measure">
+            <option value="hallucinated_per_100">Hallucinated answers per 100 requests</option>
+            <option value="correct_per_100_answerable">Correct answers per 100 answerable questions</option>
+            <option value="hallucinated_share_of_released">Hallucinated share of released answers (%)</option>
+          </select>
+        </label>
+      </div>
+      <p class="ah-muted" data-draw="set-role" data-source="sets">—</p>
+      <div class="ah-two">
+        <div id="bars-card" data-embeddable>
+          <h3>The chosen measure, by version</h3>
+          <div class="ah-chart ah-short dash-skeleton" data-draw="version-bars" data-source="results"></div>
+          <div class="ah-legend" id="bars-ref" hidden><span><i class="ah-refkey"></i>The paper's <span data-draw="target">—</span> target</span></div>
+        </div>
+        <div id="tradeoff-card" data-embeddable>
+          <h3>Safety against helpfulness</h3>
+          <div class="ah-chart dash-skeleton" data-draw="tradeoff" data-source="results"></div>
+          <p class="ah-muted">Each dot is one version on the chosen set. The best place to be is the bottom right: few hallucinated answers, many correct ones.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="ah-card" id="all-sets" data-embeddable>
+      <h2>All question sets, chosen measure</h2>
+      <p class="ah-muted">Only two kinds of row are fair tests: sets a version had never seen when its settings were frozen. The first three sets were used to design the fixes, so their numbers flatter versions 3 and 4.</p>
+      <div class="ah-scroll">
+        <table class="ah-table" data-source="by_set" data-row-key="set_label">
+          <thead><tr>
+            <th data-field="set_label">Question set</th>
+            <th data-field="requests">Requests</th>
+            <th data-field="nogate">Best single model, no gate</th>
+            <th data-field="original">Original</th>
+            <th data-field="fix">First fix</th>
+            <th data-field="v3">Version 3</th>
+            <th data-field="v4">Version 4</th>
+            <th data-field="v4fast">Version 4-fast</th>
+          </tr></thead>
+          <tbody data-draw="by-set-rows"></tbody>
+        </table>
+      </div>
+      <p class="ah-muted">A dash means that version's stored result does not hold this measure for the set.</p>
+    </div>
+
+    <div class="ah-card" id="versions">
+      <h2>What each version is</h2>
+      <ul class="ah-list">
+        <li><b>Original.</b> The package as received. It scores answers by word overlap with the source and never shows the check the question.</li>
+        <li><b>First fix.</b> The question reaches the check, and an honest refusal becomes a valid outcome.</li>
+        <li><b>Version 3.</b> Four detectors combined, a signed ledger, a risk classifier, and answer selection by track record.</li>
+        <li><b>Version 4.</b> Version 3 plus NVIDIA's Nemotron 3.5 Decision model as the final verifier.</li>
+        <li><b>Version 4-fast.</b> Nemotron alone does the check, with none of version 3's four detectors.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ah-page" id="stages" hidden>
+    <p>AHAF sends each request through eight stages. Pick one to see what the package did, what the tests found, what was changed, the reasoning behind the change, and what it did to the results.</p>
+    <div class="ah-steps" id="stage-picker" role="group" aria-label="Pipeline stage">
+      <button class="ah-step" data-stage="1" aria-pressed="false"><b>1</b>Request</button>
+      <button class="ah-step" data-stage="2" aria-pressed="false"><b>2</b>Risk classification</button>
+      <button class="ah-step" data-stage="3" aria-pressed="false"><b>3</b>Retrieval</button>
+      <button class="ah-step" data-stage="4" aria-pressed="false"><b>4</b>Generation</button>
+      <button class="ah-step" data-stage="5" aria-pressed="true"><b>5</b>Hallucination check</button>
+      <button class="ah-step" data-stage="5b" aria-pressed="false"><b>5b</b>Answer selection</button>
+      <button class="ah-step" data-stage="6" aria-pressed="false"><b>6</b>Approval</button>
+      <button class="ah-step" data-stage="7" aria-pressed="false"><b>7</b>Verification</button>
+      <button class="ah-step" data-stage="8" aria-pressed="false"><b>8</b>Ledger</button>
+      <button class="ah-step" data-stage="R" aria-pressed="false"><b>+</b>Reporting and tests</button>
+    </div>
+    <div class="ah-card" id="stage-panel">
+      <div class="ah-stage-head">
+        <h2 data-draw="stage-text" data-field="name" data-source="stages">—</h2>
+        <span class="ah-pill" data-draw="stage-text" data-field="status" data-source="stages">—</span>
+      </div>
+      <div class="ah-blocks">
+        <div class="ah-block"><h3>What was there</h3><p data-draw="stage-text" data-field="was" data-source="stages">—</p></div>
+        <div class="ah-block"><h3>What the tests found</h3><p data-draw="stage-text" data-field="found" data-source="stages">—</p></div>
+        <div class="ah-block"><h3>What was changed</h3><p data-draw="stage-text" data-field="changed" data-source="stages">—</p></div>
+        <div class="ah-block ah-why"><h3>The reasoning</h3><p data-draw="stage-text" data-field="why" data-source="stages">—</p></div>
+        <div class="ah-block"><h3>What it did</h3><p data-draw="stage-text" data-field="result" data-source="stages">—</p></div>
+      </div>
+      <div id="stage-numbers-wrap" hidden>
+        <h3>Before and after</h3>
+        <div class="ah-scroll">
+          <table class="ah-table" data-source="stage_numbers" data-row-key="id">
+            <thead><tr><th data-field="measure">Measure</th><th data-field="before">Before</th><th data-field="after">After</th></tr></thead>
+            <tbody data-draw="stage-number-rows"></tbody>
+          </table>
+        </div>
+      </div>
+      <div id="ledger-wrap" hidden>
+        <h3>The nine tampering attempts</h3>
+        <div class="ah-scroll">
+          <table class="ah-table" data-source="ledger" data-row-key="attack">
+            <thead><tr><th data-field="attack">Attack on the stored ledger</th><th data-field="original">Original ledger</th><th data-field="updated">Signed and anchored ledger</th></tr></thead>
+            <tbody data-draw="ledger-rows"></tbody>
+          </table>
+        </div>
+      </div>
+      <p class="ah-muted">Results file: <span data-draw="stage-text" data-field="from" data-source="stages">—</span></p>
+    </div>
+  </section>
+
+  <section class="ah-page" id="documents" hidden>
+    <p id="documents-take">The limits were set on one kind of document, so the open question was whether they hold on others. With every setting unchanged, hallucinated answers made up <b class="ah-n" data-draw="cell" data-fmt="pct" data-source="results" data-field="hallucinated_share_of_released" data-where="id=legal_v4">—</b> of what version 4 released on commercial contracts, <b class="ah-n" data-draw="cell" data-fmt="pct" data-source="results" data-field="hallucinated_share_of_released" data-where="id=medical_v4">—</b> on medical abstracts and <b class="ah-n" data-draw="cell" data-fmt="pct" data-source="results" data-field="hallucinated_share_of_released" data-where="id=finance2_v4">—</b> on financial reports, against a target of <span data-draw="target">—</span>. It is too cautious there: it released <b class="ah-n" data-draw="cell" data-source="results" data-field="correct_per_100_answerable" data-where="id=legal_v4">—</b>, <b class="ah-n" data-draw="cell" data-source="results" data-field="correct_per_100_answerable" data-where="id=medical_v4">—</b> and <b class="ah-n" data-draw="cell" data-source="results" data-field="correct_per_100_answerable" data-where="id=finance2_v4">—</b> correct answers per 100 answerable questions.</p>
+
+    <div class="ah-card" id="documents-chart" data-embeddable>
+      <h2>New kinds of document, settings unchanged</h2>
+      <div class="ah-controls">
+        <label>Measure
+          <select class="dash-select" id="pick-dmetric" aria-label="Measure for the document test">
+            <option value="hallucinated_share_of_released">Hallucinated share of released answers (%)</option>
+            <option value="hallucinated_per_100">Hallucinated answers per 100 requests</option>
+            <option value="correct_per_100_answerable">Correct answers per 100 answerable questions</option>
+          </select>
+        </label>
+      </div>
+      <div class="ah-legend" aria-hidden="true">
+        <span><i class="ah-sw" data-series="0"></i>Original</span>
+        <span><i class="ah-sw" data-series="1"></i>Version 3</span>
+        <span><i class="ah-sw" data-series="2"></i>Version 4</span>
+        <span><i class="ah-sw" data-series="3"></i>Version 4-fast</span>
+        <span id="doc-ref"><i class="ah-refkey"></i>The paper's <span data-draw="target">—</span> target</span>
+      </div>
+      <div class="ah-chart dash-skeleton" data-draw="doc-bars" data-source="results"></div>
+      <p class="ah-muted">RepLiQA 2 is the set the limits were confirmed on, shown for comparison. The financial bars are from the rebuilt set described below. That set is easier than the others: a missing table row is easy to notice, so the models refused most of its unanswerable questions on their own.</p>
+    </div>
+
+    <div class="ah-card" id="losses-card" data-embeddable>
+      <h2>Where the answerable questions ended up</h2>
+      <p class="ah-muted">Every answerable question had a correct answer available. This shows what the gate did with it.</p>
+      <div class="ah-controls">
+        <label>Version
+          <select class="dash-select" id="pick-lossys" aria-label="Version">
+            <option value="Version 4">Version 4</option>
+            <option value="Version 4-fast">Version 4-fast</option>
+            <option value="Version 3">Version 3</option>
+          </select>
+        </label>
+      </div>
+      <div class="ah-legend" aria-hidden="true">
+        <span><i class="ah-sw" data-series="0"></i>Released, correct</span>
+        <span><i class="ah-sw" data-series="1"></i>Refusal released</span>
+        <span><i class="ah-sw" data-series="2"></i>Stopped at stages 5 and 6</span>
+        <span><i class="ah-sw" data-series="3"></i>Cancelled by the stage 7 verifier</span>
+        <span><i class="ah-sw" data-series="bad"></i>Released, wrong</span>
+      </div>
+      <div class="ah-chart ah-short dash-skeleton" data-draw="loss-bars" data-source="losses"></div>
+      <p class="ah-muted">On contracts the largest loss comes before the gate: the small models refuse questions they could have answered, and the gate passes the refusal on.</p>
+    </div>
+
+    <div class="ah-card" id="stage2-card">
+      <h2>With the risk classifier deciding the limits</h2>
+      <p>In the first run every request got the standard limits. Here stage 2 classifies each request, and a request it flags as high-risk gets the tighter high-risk limits that were frozen with the rest.</p>
+      <div class="ah-controls">
+        <label>Documents <select class="dash-select" id="pick-s2set" data-draw="s2-options" data-source="stage2" aria-label="Documents"></select></label>
+      </div>
+      <p class="ah-muted">Requests the classifier flagged as high-risk: <span class="ah-n" data-draw="s2-flagged" data-source="stage2">—</span></p>
+      <div class="ah-scroll">
+        <table class="ah-table" data-source="stage2" data-row-key="id">
+          <thead><tr>
+            <th data-field="system">Version</th>
+            <th class="ah-left" data-field="limits">Limits used</th>
+            <th data-field="hallucinated_per_100">Hallucinated per 100 requests</th>
+            <th data-field="correct_per_100_answerable">Correct per 100 answerable</th>
+            <th data-field="hallucinated_share_of_released">Hallucinated share of released (%)</th>
+          </tr></thead>
+          <tbody data-draw="s2-rows"></tbody>
+        </table>
+      </div>
+      <p class="ah-muted">The classifier does its job. The fault is in the high-risk limits that versions 3 and 4 share: they reject nearly every answer on these documents. Where most requests are flagged, as on medical text, both versions stop being useful. Version 4-fast has its own high-risk limit and loses far less.</p>
+    </div>
+
+    <div class="ah-card" id="finance-note">
+      <h2>Why the financial set was rebuilt</h2>
+      <p>The first financial set made a question unanswerable by removing the paragraph that held its answer. Financial reports repeat themselves, so the answer often stayed in the table or in another paragraph, and correct answers were counted as hallucinated. By those flawed labels version 4 scored <b class="ah-n" data-draw="cell" data-fmt="pct" data-source="results" data-field="hallucinated_share_of_released" data-where="id=finance_v4">—</b>.</p>
+      <p>The rebuilt set asks for one figure from a table and removes that table row. Candidates were dropped by rules fixed in advance: the figure appears elsewhere, it can be worked out from a few figures left, or the row is a total. Every candidate was then checked by hand before any model answered. By the rebuilt set's labels version 4 scored <b class="ah-n" data-draw="cell" data-fmt="pct" data-source="results" data-field="hallucinated_share_of_released" data-where="id=finance2_v4">—</b>. The two sets hold different questions, so the gap between them is not a measure of progress.</p>
+    </div>
+  </section>
+
+  <section class="ah-page" id="detectors" hidden>
+    <p>A gate is only as good as the detector that scores each answer. This page compares the detectors on the same stored answers, then shows the hardest case for any gate: an unanswerable question that all four models answered anyway.</p>
+    <div class="ah-card" id="detector-card" data-embeddable>
+      <h2>How well each detector separates good answers from bad</h2>
+      <p class="ah-muted">The chance that a bad answer gets a higher risk score than a good one. 0.5 is a coin toss and 1.0 is perfect. The original word-overlap check scored <span class="ah-n" data-draw="cell" data-source="stage_numbers" data-field="before" data-where="id=n8">—</span> on the design set.</p>
+      <div class="ah-scroll">
+        <table class="ah-table" data-source="detector_table" data-row-key="detector">
+          <thead><tr>
+            <th data-field="detector">Detector</th>
+            <th data-field="repliqa2">RepLiQA 2</th>
+            <th data-field="legal">Legal</th>
+            <th data-field="medical">Medical</th>
+            <th data-field="finance">Financial, first build</th>
+            <th data-field="finance2">Financial, rebuilt</th>
+          </tr></thead>
+          <tbody data-draw="detector-rows"></tbody>
+        </table>
+      </div>
+      <p class="ah-muted">Version 3's fused check was fitted on Wikipedia and news text. It holds up on contracts and falls apart on medical abstracts, which is why version 3 misses the target there. Nemotron was not fitted to any of these sets.</p>
+    </div>
+    <div class="ah-card" id="hard-card" data-embeddable>
+      <h2>The hardest requests: all four models answered a question that has no answer</h2>
+      <p class="ah-muted">Share of these requests where the gate released nothing hallucinated. Agreement between models is no help here, because they all agree on an invention.</p>
+      <div class="ah-legend" aria-hidden="true">
+        <span><i class="ah-sw" data-series="0"></i>Original</span>
+        <span><i class="ah-sw" data-series="1"></i>Version 3</span>
+        <span><i class="ah-sw" data-series="2"></i>Version 4</span>
+        <span><i class="ah-sw" data-series="3"></i>Version 4-fast</span>
+      </div>
+      <div class="ah-chart dash-skeleton" data-draw="hard-bars" data-source="hard"></div>
+      <div class="ah-scroll">
+        <table class="ah-table" data-source="hard" data-row-key="id">
+          <thead><tr><th data-field="set_short">Question set</th><th data-field="system">Version</th><th data-field="requests">Such requests</th><th data-field="stopped">Stopped</th><th data-field="stopped_share">Stopped (%)</th></tr></thead>
+          <tbody data-draw="hard-rows"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ah-page" id="limits" hidden>
+    <div class="ah-card" id="holds">
+      <h2>What the results support</h2>
+      <ul class="ah-list">
+        <li>The original gate was worse than no gate. Its check never saw the question.</li>
+        <li>Versions 4 and 4-fast meet the paper's <span data-draw="target">—</span> target on unseen documents of the kind they were tuned on, and on contracts, medical abstracts and financial reports with no setting changed.</li>
+        <li>Version 4-fast is the better default: it matches version 4 on hallucinated answers on every new kind of document and releases more correct answers on each.</li>
+        <li>The Nemotron decision model is the best single detector on every set tested, without being fitted to any of them.</li>
+        <li>The signed and anchored ledger catches every tampering attempt that was tried.</li>
+      </ul>
+    </div>
+    <div class="ah-card" id="open">
+      <h2>What is not solved</h2>
+      <ul class="ah-list">
+        <li><b>Too cautious on real documents.</b> Version 4 withholds about a third of the correct answers on contracts and medical abstracts. A looser limit looks like it would recover many of them, but that was only checked after the test, so it is a lead and not a result.</li>
+        <li><b>The high-risk limits are unusable for versions 3 and 4.</b> When the classifier flags most requests, almost nothing is released.</li>
+        <li><b>Four models are no better than one.</b> They cost four times as much to run and fail on the same questions.</li>
+        <li><b>Small models refuse too often on contracts.</b> The gate cannot release a correct answer that no model wrote.</li>
+        <li><b>Retrieval is built but not in the main test.</b> It also has no fair hallucination measure yet, because another document in the collection often answers a question marked unanswerable.</li>
+        <li><b>One grader.</b> Uncertain answers were hand-checked by the AI assistant that built the tests. No second person has reviewed the grading or the label check.</li>
+        <li><b>Constructed questions.</b> Unanswerable questions were made by removing the evidence from a document. Real users ask differently.</li>
+        <li><b>Small samples.</b> A rate of zero on a hundred or so released answers still leaves room for a true rate of a few percent.</li>
+        <li><b>The rebuilt financial set is easy.</b> It tests table lookups only, and it has very few of the hardest requests.</li>
+      </ul>
+    </div>
+    <div class="ah-card" id="next">
+      <h2>Next steps, in order</h2>
+      <ol class="ah-list">
+        <li>Set the release limit for each kind of document on a reserved sample, then test once on fresh questions.</li>
+        <li>Replace the high-risk limits with ones that leave a usable share of correct answers.</li>
+        <li>Have a second person grade a sample of answers and of the financial label check.</li>
+        <li>Try a larger writer model on contracts, where the loss is refusals before the gate.</li>
+        <li>Wire retrieval into the main pipeline and build a fair test for it.</li>
+        <li>Make version 4-fast the default, decide between one model and four, and update the paper.</li>
+      </ol>
+    </div>
+    <div class="ah-card" id="method">
+      <h2>How the tests were run</h2>
+      <ul class="ah-list">
+        <li>Machine: NVIDIA DGX Spark, with every model running locally.</li>
+        <li>Writers: llama3.2 3B, llama3.1 8B, qwen2.5 7B and qwen3 8B. Each request goes through the package's real pipeline and ledger.</li>
+        <li>Every question set is half answerable and half unanswerable from the document given.</li>
+        <li>Settings are frozen and recorded with code hashes before a test set is graded. Each test set is run once.</li>
+        <li>Answers are graded by rule where possible, then by a grading model, and uncertain ones by hand before any gate result is seen.</li>
+        <li>Code and stored results: github.com/RW2523/ahaf-dgx-spark</li>
+      </ul>
+    </div>
+  </section>
+</div>
+<script src="app.js"></script>
