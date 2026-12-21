@@ -20,9 +20,7 @@ SHELL_CSS = """
   --color-ok:#006c10; --color-warn:#9a5b00; --color-bad:#c62f30; --cds-chart-muted:#b0b0b0; --cds-chart-status-critical:#dc3c3d;
   --fl-line:#8a8a8a; --fl-changed:#257de0; --fl-changed-bg:#eaf3fe; --fl-changed-ink:#1757ac; --fl-new:#00a888; --fl-new-bg:#e3f7f2; --fl-new-ink:#00705a;
   --font-anthropic-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-anthropic-serif: "Iowan Old Style", "Palatino Linotype", Georgia, serif; color-scheme: light; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { DARK } }
-:root[data-theme="dark"] { DARK }
+  --font-anthropic-serif: "Iowan Old Style", "Palatino Linotype", Georgia, serif; color-scheme: only light; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-family: var(--font-anthropic-sans); }
 .site-bar { display: flex; flex-wrap: wrap; gap: 8px 16px; justify-content: space-between; align-items: center; max-width: 1180px; margin: 0 auto; padding: 14px 24px 0; font-size: 13px; color: var(--color-fg-muted); }
@@ -77,10 +75,6 @@ a.ah-step { text-decoration: none; }
 .fl-bad { color: var(--color-bad) !important; }
 .ah code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .92em; }
 """
-DARK = ("--color-fg:#efefef; --color-fg-muted:#9c9c9c; --color-bg:#0b0b0b; --color-panel:#191919; --color-border-line:#303030; "
-        "--color-ok:#53c556; --color-warn:#e0a458; --color-bad:#eb6263; --cds-chart-muted:#5c5c5c; --cds-chart-status-critical:#dc3c3d; "
-        "--fl-line:#7a7a7a; --fl-changed:#338ced; --fl-changed-bg:#10233a; --fl-changed-ink:#84b9f3; --fl-new:#00a888; --fl-new-bg:#0c2b26; --fl-new-ink:#5fd3bd; color-scheme: dark;")
-
 ARCH = """
   <section class="ah-page" id="architecture" hidden>
     <p>AHAF sends each request through eight stages. This drawing shows the flow for one version at a time and marks what differs from the version you compare it with. Pick a step to read what it does, how it changed and what the change did.</p>
@@ -165,10 +159,11 @@ def main():
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AHAF on the DGX Spark: results and architecture</title>
 <meta name="description" content="What changed at each stage of the AHAF hallucination-assurance pipeline, how the architecture differs between versions, and what every test measured.">
-<style>{SHELL_CSS.replace("DARK", DARK)}{style}</style>
+<meta name="color-scheme" content="light only">
+<style>{SHELL_CSS}{style}</style>
 </head>
 <body>
-<div class="site-bar"><span>AHAF evaluation · results as of 20 December 2026</span><span><a href="{REPO}">Code and stored results</a><button id="theme-toggle" class="ah-step" type="button">Dark mode</button></span></div>
+<div class="site-bar"><span>AHAF evaluation · results as of 20 December 2026</span><span><a href="{REPO}">Code and stored results</a></span></div>
 <main id="dash-root">
 {body}</main>
 {FOOT}

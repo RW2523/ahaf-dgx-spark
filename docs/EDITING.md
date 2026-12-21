@@ -106,4 +106,6 @@ load the data files that way.
 
 Choices are kept in the address, so a link reopens the same view. For example
 `?version=v4fast&base=v4&node=verify#architecture` opens the flow for version 4-fast compared with version 4, with
-stage 7 selected. Add `theme=dark` or `theme=light` to fix the colours.
+stage 7 selected.
+
+The site always shows in light mode, whatever the reader's device is set to.
